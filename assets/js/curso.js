@@ -137,8 +137,10 @@ function renderInicio() {
   renderVideos3d();
   const acts = DATA.modulos.flatMap((m) => m.actividades);
   $('subtitulo').textContent = DATA.subtitulo;
+  const hrs = (min) => { const h = Math.floor(min / 60), m = Math.round(min % 60); return h ? `${h} h${m ? ' ' + m + ' min' : ''}` : `${m} min`; };
+  $('mixTitulo').textContent = `Así se reparte tu tiempo (${hrs(DATA.duracionMin)})`;
   $('meta').innerHTML = [
-    ['⏳', `${DATA.duracionMin / 60} horas`],
+    ['⏳', hrs(DATA.duracionMin)],
     ['🗂️', `${DATA.modulos.length} módulos`],
     ['✅', `${acts.length} actividades`],
     ['🎯', DATA.nivel],
