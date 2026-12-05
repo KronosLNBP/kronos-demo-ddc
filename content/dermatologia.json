@@ -2,9 +2,9 @@
   "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
   "id": "dermatologia",
   "titulo": "Dermatología",
-  "subtitulo": "Cáncer de piel, dermatosis inflamatorias, infecciones y toxicodermias con enfoque ENARM",
+  "subtitulo": "Cáncer de piel, dermatosis inflamatorias, infecciones, parasitosis, discromías y toxicodermias con enfoque ENARM",
   "especialidad": "Dermatología",
-  "duracionMin": 463,
+  "duracionMin": 573,
   "nivel": "Pregrado, internado y preparación ENARM",
   "palabrasClave": [
     "ABCDE",
@@ -860,7 +860,7 @@
     {
       "id": "m20",
       "titulo": "Liquen plano",
-      "minutos": 42,
+      "minutos": 22,
       "video": "",
       "objetivos": [
         "Reconocer el liquen plano",
@@ -895,6 +895,216 @@
           "titulo": "Flash cards: Liquen plano",
           "minutos": 3,
           "destino": "Liquen plano"
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "titulo": "Celulitis, erisipela y foliculitis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar erisipela, celulitis y foliculitis",
+        "Elegir el antibiótico adecuado"
+      ],
+      "temas": [
+        "Erisipela",
+        "Celulitis",
+        "Foliculitis, forúnculo y ántrax",
+        "Foliculitis especiales"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Celulitis, erisipela y foliculitis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Celulitis y erisipela",
+          "minutos": 5,
+          "destino": "m21"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 21: Infecciones bacterianas profundas de la piel",
+          "minutos": 6,
+          "destino": "p21"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Celulitis y erisipela",
+          "minutos": 3,
+          "destino": "Celulitis y erisipela"
+        }
+      ]
+    },
+    {
+      "id": "m22",
+      "titulo": "Pediculosis, larva migrans y gnatostomiasis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer las parasitosis cutáneas frecuentes",
+        "Indicar su tratamiento"
+      ],
+      "temas": [
+        "Pediculosis de la cabeza, cuerpo y pubis",
+        "Larva migrans cutánea",
+        "Gnatostomiasis",
+        "Tratamiento"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Pediculosis, larva migrans y gnatostomiasis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Parasitosis cutáneas",
+          "minutos": 5,
+          "destino": "m22"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 22: Piojos, larvas y pescado crudo",
+          "minutos": 6,
+          "destino": "p22"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Parasitosis cutáneas",
+          "minutos": 3,
+          "destino": "Parasitosis cutáneas"
+        }
+      ]
+    },
+    {
+      "id": "m23",
+      "titulo": "Vitiligo y melasma",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar vitiligo y melasma",
+        "Indicar su tratamiento"
+      ],
+      "temas": [
+        "Vitiligo: fisiopatología autoinmune",
+        "Diagnóstico y tratamiento del vitiligo",
+        "Melasma: tipos y factores",
+        "Tratamiento del melasma"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Vitiligo y melasma",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Discromías",
+          "minutos": 5,
+          "destino": "m23"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 23: Manchas blancas y manchas oscuras",
+          "minutos": 6,
+          "destino": "p23"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Discromías",
+          "minutos": 3,
+          "destino": "Discromías"
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "titulo": "Pitiriasis alba y liquen simple crónico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer la pitiriasis alba y el liquen simple crónico",
+        "Indicar su manejo"
+      ],
+      "temas": [
+        "Pitiriasis alba",
+        "Liquen simple crónico",
+        "Eccema numular",
+        "Cuidado de la piel"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Pitiriasis alba y liquen simple crónico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Eccemas",
+          "minutos": 5,
+          "destino": "m24"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 24: Eccemas que salen en el examen",
+          "minutos": 6,
+          "destino": "p24"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Eccemas",
+          "minutos": 3,
+          "destino": "Eccemas"
+        }
+      ]
+    },
+    {
+      "id": "m25",
+      "titulo": "Tumores benignos y manifestaciones cutáneas del VIH",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Reconocer los tumores cutáneos benignos frecuentes",
+        "Identificar las dermatosis que sugieren VIH"
+      ],
+      "temas": [
+        "Queratosis seborreica",
+        "Granuloma piógeno",
+        "Dermatosis en VIH",
+        "Sarcoma de Kaposi"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tumores benignos y manifestaciones cutáneas del VIH",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Benignos y VIH",
+          "minutos": 5,
+          "destino": "m25"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 25: Lesiones benignas comunes y la piel en el VIH",
+          "minutos": 6,
+          "destino": "p25"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Benignos y VIH",
+          "minutos": 3,
+          "destino": "Benignos y VIH"
         },
         {
           "tipo": "examen",
@@ -1125,6 +1335,66 @@
         "Tratamiento: esteroides tópicos potentes; formas extensas: esteroides sistémicos por poco tiempo, fototerapia o acitretina. Solicitar serología para hepatitis C."
       ],
       "perla": "Pápulas violáceas poligonales pruriginosas con estrías de Wickham: liquen plano; pide serología de hepatitis C."
+    },
+    {
+      "id": "m21",
+      "titulo": "Celulitis, erisipela y foliculitis",
+      "puntos": [
+        "Erisipela: infección de la dermis superficial y linfáticos, casi siempre por Streptococcus pyogenes; placa roja, caliente, brillante, SOLEVANTADA y de bordes bien delimitados, de inicio agudo con fiebre; más en piernas y cara.",
+        "Celulitis: dermis profunda y tejido subcutáneo; S. pyogenes y S. aureus; eritema, edema y dolor de bordes IMPRECISOS y no elevados. Puerta de entrada: tiña de los pies, heridas, insuficiencia venosa.",
+        "Tratamiento: erisipela con penicilina o amoxicilina; celulitis no purulenta con dicloxacilina o cefalexina (cefalosporina de 1.ª generación); si hay pus o riesgo de SAMR, TMP-SMX o clindamicina. Hospitalizar si hay toxicidad sistémica. Fascitis necrosante: dolor desproporcionado, crepitación, bulas hemorrágicas: urgencia quirúrgica.",
+        "Foliculitis: infección del folículo, sobre todo por S. aureus. Forúnculo: nódulo doloroso y profundo; ántrax: varios forúnculos confluentes. Drenaje si fluctúa; antibiótico si es extenso o hay fiebre.",
+        "Variantes: foliculitis de la barba (sicosis, S. aureus) en hombres que se rasuran con navaja; foliculitis del jacuzzi por Pseudomonas aeruginosa (se autolimita); foliculitis herpética por VHS-1."
+      ],
+      "perla": "Bordes bien definidos y elevados = erisipela (estreptococo: penicilina). Bordes difusos = celulitis."
+    },
+    {
+      "id": "m22",
+      "titulo": "Pediculosis, larva migrans y gnatostomiasis",
+      "puntos": [
+        "Pediculosis de la cabeza (Pediculus humanus capitis): escolares, prurito en nuca y detrás de las orejas, liendres adheridas al tallo. Del cuerpo (P. humanus corporis): vive en la ropa, en personas en situación de calle. Del pubis (Phthirus pubis, \"ladilla\"): se transmite por contacto sexual; buscar otras ITS.",
+        "Tratamiento de la pediculosis: permetrina 1 % o fenotrina, repetir a los 7–10 días; retirar liendres con peine fino; ivermectina oral en casos resistentes; lavar ropa y ropa de cama con agua caliente; tratar a los contactos.",
+        "Larva migrans cutánea (Ancylostoma braziliense, larvas de uncinarias de perros y gatos): caminar descalzo en arena o tierra húmeda; trayecto serpiginoso eritematoso y muy pruriginoso que avanza unos milímetros al día. Tratamiento: albendazol o ivermectina; tiabendazol tópico en lesiones pocas.",
+        "Gnatostomiasis (Gnathostoma spp.): por comer pescado crudo o mal cocido (ceviche) de agua dulce; edema migratorio, eritematoso e intermitente (paniculitis migratoria) con eosinofilia; puede invadir ojo o SNC (meningoencefalitis eosinofílica). Tratamiento: albendazol o ivermectina.",
+        "Prevención: usar calzado, desparasitar mascotas y no consumir pescado de agua dulce crudo."
+      ],
+      "perla": "Paniculitis migratoria + eosinofilia + ceviche = gnatostomiasis."
+    },
+    {
+      "id": "m23",
+      "titulo": "Vitiligo y melasma",
+      "puntos": [
+        "Vitiligo: pérdida de melanocitos mediada por linfocitos T CD8; manchas acrómicas (blanco leche), bien delimitadas, simétricas en cara, manos, pliegues y alrededor de orificios; fenómeno de Koebner. Con la lámpara de Wood se ven blanco brillante. Se asocia a enfermedad tiroidea autoinmune, DM1 y anemia perniciosa.",
+        "Tratamiento del vitiligo: esteroides tópicos o inhibidores de calcineurina (tacrolimus en cara), fototerapia UVB de banda estrecha, ruxolitinib tópico; fotoprotección.",
+        "Melasma: hiperpigmentación café simétrica en zonas expuestas al sol (centrofacial, malar, mandibular), más en mujeres de fototipos intermedios. Factores: radiación UV (principal), embarazo (cloasma), anticonceptivos y genética.",
+        "Tipos con lámpara de Wood: epidérmico (se acentúa, mejor respuesta), dérmico (no se acentúa) y mixto. La gravedad se mide con el índice MASI.",
+        "Tratamiento del melasma: fotoprotección estricta de amplio espectro (lo más importante), hidroquinona 2–4 % (despigmentante), triple combinación (hidroquinona + tretinoína + esteroide), ácido azelaico o tranexámico; suspender anticonceptivos si es posible."
+      ],
+      "perla": "Sin fotoprotector diario no hay tratamiento de melasma que funcione."
+    },
+    {
+      "id": "m24",
+      "titulo": "Pitiriasis alba y liquen simple crónico",
+      "puntos": [
+        "Pitiriasis alba: niños y adolescentes con atopia; manchas hipocrómicas redondeadas, mal delimitadas, con descamación fina en cara y brazos; más visibles tras el sol. Tratamiento: emolientes, fotoprotección y esteroide de baja potencia o inhibidor de calcineurina si hay inflamación; mejora con el tiempo.",
+        "Liquen simple crónico (neurodermatitis): placa liquenificada (piel engrosada con cuadrícula acentuada) por rascado repetido en el ciclo prurito-rascado; nuca, tobillos, genitales. Se asocia a estrés y ansiedad.",
+        "Tratamiento del liquen simple: romper el ciclo: esteroide tópico de alta potencia u oclusivo, antihistamínico sedante nocturno, emolientes y manejo del estrés.",
+        "Eccema numular: placas en forma de moneda, muy pruriginosas, con vesículas y costras, en extremidades; empeora en invierno y con la piel seca. Emolientes y esteroides tópicos.",
+        "Medidas generales: baños cortos con agua tibia, jabón suave, emolientes diarios y ropa de algodón."
+      ],
+      "perla": "Piel engrosada con cuadrícula marcada en la nuca de un paciente estresado = liquen simple crónico."
+    },
+    {
+      "id": "m25",
+      "titulo": "Tumores benignos y manifestaciones cutáneas del VIH",
+      "puntos": [
+        "Queratosis seborreica: el tumor benigno más común en adultos mayores; pápulas o placas café, \"pegadas\" a la piel, verrugosas. No requiere tratamiento; crioterapia por estética. La aparición súbita de muchas (signo de Leser-Trélat) obliga a buscar cáncer interno.",
+        "Granuloma piógeno: proliferación vascular benigna que sangra con facilidad, en dedos, labios o encías (frecuente en el embarazo). Tratamiento: escisión o electrocauterio con estudio histológico.",
+        "En VIH, la piel da pistas: dermatitis seborreica grave, candidiasis oral, leucoplasia vellosa (virus de Epstein-Barr), herpes zóster en jóvenes, molusco contagioso extenso, foliculitis eosinofílica, sífilis y toxicodermias (más frecuentes por TMP-SMX).",
+        "Sarcoma de Kaposi (VHH-8): máculas, placas o nódulos violáceos en piel, mucosa oral y vísceras; es una enfermedad definitoria de sida. Mejora con el tratamiento antirretroviral.",
+        "Ante herpes zóster en un joven o dermatitis seborreica intensa, ofrecer prueba de VIH."
+      ],
+      "perla": "Placas violáceas en piel o paladar en un paciente con VIH = sarcoma de Kaposi (VHH-8)."
     }
   ],
   "infografias": [
@@ -1541,6 +1811,106 @@
       "tema": "Liquen plano",
       "frente": "Tratamiento de primera línea",
       "reverso": "Esteroides tópicos potentes."
+    },
+    {
+      "tema": "Celulitis y erisipela",
+      "frente": "Agente de la erisipela",
+      "reverso": "Streptococcus pyogenes (beta hemolítico del grupo A)."
+    },
+    {
+      "tema": "Celulitis y erisipela",
+      "frente": "Diferencia clínica entre erisipela y celulitis",
+      "reverso": "Erisipela: bordes delimitados y elevados; celulitis: bordes difusos."
+    },
+    {
+      "tema": "Celulitis y erisipela",
+      "frente": "Agente de la foliculitis del jacuzzi",
+      "reverso": "Pseudomonas aeruginosa."
+    },
+    {
+      "tema": "Celulitis y erisipela",
+      "frente": "Signo de alarma de fascitis necrosante",
+      "reverso": "Dolor desproporcionado a la exploración."
+    },
+    {
+      "tema": "Parasitosis cutáneas",
+      "frente": "Tratamiento tópico de la pediculosis de la cabeza",
+      "reverso": "Permetrina 1 % y repetir a los 7–10 días."
+    },
+    {
+      "tema": "Parasitosis cutáneas",
+      "frente": "Agente de la larva migrans cutánea",
+      "reverso": "Ancylostoma braziliense (uncinarias de perros y gatos)."
+    },
+    {
+      "tema": "Parasitosis cutáneas",
+      "frente": "Fuente de la gnatostomiasis",
+      "reverso": "Pescado de agua dulce crudo o mal cocido."
+    },
+    {
+      "tema": "Parasitosis cutáneas",
+      "frente": "Parasitosis que obliga a buscar otras ITS",
+      "reverso": "Pediculosis del pubis (Phthirus pubis)."
+    },
+    {
+      "tema": "Discromías",
+      "frente": "Células que destruyen los melanocitos en el vitiligo",
+      "reverso": "Linfocitos T CD8."
+    },
+    {
+      "tema": "Discromías",
+      "frente": "Enfermedad autoinmune más asociada a vitiligo",
+      "reverso": "Tiroiditis autoinmune."
+    },
+    {
+      "tema": "Discromías",
+      "frente": "Factor más importante del melasma",
+      "reverso": "Radiación ultravioleta."
+    },
+    {
+      "tema": "Discromías",
+      "frente": "Despigmentante clásico para melasma",
+      "reverso": "Hidroquinona 2–4 %."
+    },
+    {
+      "tema": "Eccemas",
+      "frente": "Población típica de pitiriasis alba",
+      "reverso": "Niños con atopia."
+    },
+    {
+      "tema": "Eccemas",
+      "frente": "Mecanismo del liquen simple crónico",
+      "reverso": "Ciclo prurito-rascado que liquenifica la piel."
+    },
+    {
+      "tema": "Eccemas",
+      "frente": "Tratamiento del liquen simple crónico",
+      "reverso": "Esteroide tópico potente, antihistamínico y romper el rascado."
+    },
+    {
+      "tema": "Eccemas",
+      "frente": "Eccema en forma de moneda",
+      "reverso": "Eccema numular."
+    },
+    {
+      "tema": "Benignos y VIH",
+      "frente": "Tumor benigno cutáneo más común en adultos mayores",
+      "reverso": "Queratosis seborreica."
+    },
+    {
+      "tema": "Benignos y VIH",
+      "frente": "Signo de Leser-Trélat",
+      "reverso": "Aparición súbita de múltiples queratosis seborreicas; buscar cáncer interno."
+    },
+    {
+      "tema": "Benignos y VIH",
+      "frente": "Virus asociado al sarcoma de Kaposi",
+      "reverso": "Herpes virus humano 8."
+    },
+    {
+      "tema": "Benignos y VIH",
+      "frente": "Lesión oral por virus de Epstein-Barr en VIH",
+      "reverso": "Leucoplasia vellosa."
     }
   ],
   "podcast": [
@@ -1661,6 +2031,36 @@
     {
       "id": "p20",
       "titulo": "Liquen plano",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p21",
+      "titulo": "Infecciones bacterianas profundas de la piel",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p22",
+      "titulo": "Piojos, larvas y pescado crudo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p23",
+      "titulo": "Manchas blancas y manchas oscuras",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p24",
+      "titulo": "Eccemas que salen en el examen",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p25",
+      "titulo": "Lesiones benignas comunes y la piel en el VIH",
       "minutos": 6,
       "audio": ""
     }
@@ -2511,6 +2911,216 @@
         ],
         "correcta": 3,
         "explicacion": "Las formas erosivas crónicas pueden malignizarse."
+      },
+      {
+        "tema": "Celulitis y erisipela",
+        "modulo": "m21",
+        "caso": "Mujer de 60 años con fiebre y una placa roja, brillante y elevada en la pierna, con bordes nítidos que inició ayer.",
+        "pregunta": "¿Cuál es el tratamiento de elección?",
+        "opciones": [
+          "Aciclovir",
+          "Fluconazol",
+          "Penicilina o amoxicilina",
+          "Esteroide tópico"
+        ],
+        "correcta": 2,
+        "explicacion": "La erisipela es estreptocócica: penicilina."
+      },
+      {
+        "tema": "Celulitis y erisipela",
+        "modulo": "m21",
+        "caso": "Joven que días después de usar un jacuzzi presenta pústulas foliculares en tronco.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "Staphylococcus epidermidis",
+          "Malassezia",
+          "Pseudomonas aeruginosa",
+          "Candida"
+        ],
+        "correcta": 2,
+        "explicacion": "La foliculitis del jacuzzi es por Pseudomonas."
+      },
+      {
+        "tema": "Celulitis y erisipela",
+        "modulo": "m21",
+        "caso": "Diabético con eritema en pierna, dolor muy intenso desproporcionado, bulas hemorrágicas y crepitación.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "Cefalexina oral y cita en una semana",
+          "Esteroides",
+          "Solo elevar la pierna",
+          "Desbridamiento quirúrgico urgente y antibióticos IV de amplio espectro"
+        ],
+        "correcta": 3,
+        "explicacion": "Fascitis necrosante: urgencia quirúrgica."
+      },
+      {
+        "tema": "Parasitosis cutáneas",
+        "modulo": "m22",
+        "caso": "Niño de 8 años que regresó de la playa con una lesión lineal serpiginosa, roja y muy pruriginosa en la planta del pie que avanza cada día.",
+        "pregunta": "¿Cuál es el tratamiento?",
+        "opciones": [
+          "Permetrina",
+          "Albendazol o ivermectina",
+          "Fluconazol",
+          "Aciclovir"
+        ],
+        "correcta": 1,
+        "explicacion": "Larva migrans cutánea: albendazol o ivermectina."
+      },
+      {
+        "tema": "Parasitosis cutáneas",
+        "modulo": "m22",
+        "caso": "Hombre que come ceviche de pescado de río presenta placas edematosas migratorias en tronco y eosinofilia de 25 %.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Urticaria crónica",
+          "Erisipela",
+          "Cisticercosis",
+          "Gnatostomiasis"
+        ],
+        "correcta": 3,
+        "explicacion": "Edema migratorio con eosinofilia tras comer pescado crudo: gnatostomiasis."
+      },
+      {
+        "tema": "Parasitosis cutáneas",
+        "modulo": "m22",
+        "caso": "Escolar con prurito en la nuca y liendres adheridas al cabello.",
+        "pregunta": "¿Qué indicación es correcta además de la permetrina?",
+        "opciones": [
+          "Rapar a toda la familia",
+          "Antibiótico oral",
+          "Repetir a los 7–10 días, retirar liendres y revisar a los contactos",
+          "Esteroide tópico"
+        ],
+        "correcta": 2,
+        "explicacion": "Se repite la aplicación porque la permetrina no mata todos los huevos."
+      },
+      {
+        "tema": "Discromías",
+        "modulo": "m23",
+        "caso": "Mujer de 25 años con manchas blancas, simétricas y bien delimitadas alrededor de ojos, boca y en el dorso de las manos, que con la luz de Wood se ven blanco brillante.",
+        "pregunta": "¿Qué estudio de laboratorio conviene solicitar?",
+        "opciones": [
+          "Biometría hemática solamente",
+          "Perfil tiroideo y anticuerpos antitiroideos",
+          "Examen micológico",
+          "VDRL"
+        ],
+        "correcta": 1,
+        "explicacion": "El vitiligo se asocia a enfermedad tiroidea autoinmune."
+      },
+      {
+        "tema": "Discromías",
+        "modulo": "m23",
+        "caso": "Embarazada de 28 años con manchas café simétricas en mejillas y frente que empeoran con el sol.",
+        "pregunta": "¿Cuál es la medida más importante?",
+        "opciones": [
+          "Antimicótico",
+          "Esteroide sistémico",
+          "Fotoprotección estricta",
+          "Láser inmediato"
+        ],
+        "correcta": 2,
+        "explicacion": "La fotoprotección es la base del tratamiento del melasma."
+      },
+      {
+        "tema": "Discromías",
+        "modulo": "m23",
+        "caso": "Niño con manchas hipocrómicas mal delimitadas, finamente descamativas, en mejillas, más notorias en verano, con piel atópica.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Vitiligo",
+          "Pitiriasis alba",
+          "Lepra",
+          "Pitiriasis versicolor"
+        ],
+        "correcta": 1,
+        "explicacion": "La pitiriasis alba es hipocrómica (no acrómica), mal delimitada y asociada a atopia."
+      },
+      {
+        "tema": "Eccemas",
+        "modulo": "m24",
+        "caso": "Mujer de 40 años con una placa engrosada, hiperpigmentada y con cuadrícula acentuada en la nuca, que se rasca cuando está estresada.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Psoriasis",
+          "Tiña del cuerpo",
+          "Melanoma",
+          "Liquen simple crónico"
+        ],
+        "correcta": 3,
+        "explicacion": "La liquenificación por rascado crónico define el liquen simple."
+      },
+      {
+        "tema": "Eccemas",
+        "modulo": "m24",
+        "caso": "Niño de 7 años atópico con manchas claras mal delimitadas y descamativas en mejillas.",
+        "pregunta": "¿Cuál es el tratamiento?",
+        "opciones": [
+          "Griseofulvina",
+          "Tacrolimus sistémico",
+          "Emolientes, fotoprotección y esteroide de baja potencia si es necesario",
+          "Antibiótico tópico"
+        ],
+        "correcta": 2,
+        "explicacion": "Pitiriasis alba: cuidado de la piel; se resuelve sola."
+      },
+      {
+        "tema": "Eccemas",
+        "modulo": "m24",
+        "caso": "Hombre de 60 años con placas pruriginosas en forma de moneda en piernas durante el invierno.",
+        "pregunta": "¿Qué medida es fundamental?",
+        "opciones": [
+          "Antimicótico oral",
+          "Aciclovir",
+          "Emolientes y esteroide tópico",
+          "Retinoide oral"
+        ],
+        "correcta": 2,
+        "explicacion": "El eccema numular mejora con hidratación de la piel y esteroides tópicos."
+      },
+      {
+        "tema": "Benignos y VIH",
+        "modulo": "m25",
+        "caso": "Embarazada con una pápula roja, friable, que sangra al mínimo roce en la encía.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Melanoma amelanótico",
+          "Hemangioma infantil",
+          "Granuloma piógeno",
+          "Sarcoma de Kaposi"
+        ],
+        "correcta": 2,
+        "explicacion": "El granuloma piógeno es frecuente en el embarazo y sangra con facilidad."
+      },
+      {
+        "tema": "Benignos y VIH",
+        "modulo": "m25",
+        "caso": "Hombre de 30 años con VIH y CD4 de 90 con nódulos violáceos en piernas y paladar.",
+        "pregunta": "¿Qué virus se asocia?",
+        "opciones": [
+          "VPH 16",
+          "Epstein-Barr",
+          "Citomegalovirus",
+          "Herpes virus humano 8"
+        ],
+        "correcta": 3,
+        "explicacion": "El sarcoma de Kaposi se asocia a VHH-8."
+      },
+      {
+        "tema": "Benignos y VIH",
+        "modulo": "m25",
+        "caso": "Hombre de 70 años con aparición en pocos meses de decenas de lesiones café verrugosas en tronco.",
+        "pregunta": "¿Qué debe hacerse?",
+        "opciones": [
+          "Solo tranquilizar",
+          "Buscar una neoplasia interna",
+          "Iniciar antimicótico",
+          "Biopsiar todas las lesiones"
+        ],
+        "correcta": 1,
+        "explicacion": "El signo de Leser-Trélat se asocia sobre todo a adenocarcinoma gástrico."
       }
     ]
   },

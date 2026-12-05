@@ -27,26 +27,26 @@
     {
       "id": "cirugia",
       "titulo": "Cirugía General",
-      "descripcion": "Abdomen agudo, vía biliar, hernias, patología anorrectal, vascular y quemaduras con enfoque ENARM",
+      "descripcion": "Bases quirúrgicas, trauma (ATLS), abdomen agudo, vía biliar, hernias, patología anorrectal, vascular y quemaduras con enfoque ENARM",
       "especialidad": "Cirugía General",
       "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-cirugia.jpg",
-      "modulos": 16,
-      "horas": 6.2,
-      "preguntas": 48,
-      "flashcards": 64
+      "modulos": 25,
+      "horas": 9.6,
+      "preguntas": 75,
+      "flashcards": 100
     },
     {
       "id": "dermatologia",
       "titulo": "Dermatología",
-      "descripcion": "Cáncer de piel, dermatosis inflamatorias, infecciones y toxicodermias con enfoque ENARM",
+      "descripcion": "Cáncer de piel, dermatosis inflamatorias, infecciones, parasitosis, discromías y toxicodermias con enfoque ENARM",
       "especialidad": "Dermatología",
       "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-dermatologia.jpg",
-      "modulos": 20,
-      "horas": 7.7,
-      "preguntas": 60,
-      "flashcards": 80
+      "modulos": 25,
+      "horas": 9.6,
+      "preguntas": 75,
+      "flashcards": 100
     },
     {
       "id": "endocrinologia",

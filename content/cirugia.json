@@ -2,9 +2,9 @@
   "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
   "id": "cirugia",
   "titulo": "Cirugía General",
-  "subtitulo": "Abdomen agudo, vía biliar, hernias, patología anorrectal, vascular y quemaduras con enfoque ENARM",
+  "subtitulo": "Bases quirúrgicas, trauma (ATLS), abdomen agudo, vía biliar, hernias, patología anorrectal, vascular y quemaduras con enfoque ENARM",
   "especialidad": "Cirugía General",
-  "duracionMin": 375,
+  "duracionMin": 573,
   "nivel": "Pregrado, internado y preparación ENARM",
   "palabrasClave": [
     "Alvarado",
@@ -13,7 +13,10 @@
     "Tokio 2018",
     "Parkland",
     "ITB < 0.9",
-    "Goodsall"
+    "Goodsall",
+    "ABCDE",
+    "FAST",
+    "Glasgow ≤ 8 = intubar"
   ],
   "secciones": [
     {
@@ -696,7 +699,7 @@
     {
       "id": "m16",
       "titulo": "Quemaduras",
-      "minutos": 42,
+      "minutos": 22,
       "video": "",
       "objetivos": [
         "Clasificar la profundidad y calcular la superficie quemada",
@@ -731,6 +734,384 @@
           "titulo": "Flash cards: Quemaduras",
           "minutos": 3,
           "destino": "Quemaduras"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Respuesta metabólica al trauma",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las fases de la respuesta al trauma",
+        "Relacionar las hormonas y citocinas con sus efectos"
+      ],
+      "temas": [
+        "Fase de reflujo (ebb)",
+        "Fase de flujo catabólica",
+        "Fase anabólica",
+        "Hormonas y citocinas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Respuesta metabólica al trauma",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Respuesta metabólica",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Qué le pasa al cuerpo después de una cirugía o un trauma",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Respuesta metabólica",
+          "minutos": 3,
+          "destino": "Respuesta metabólica"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Asepsia, quirófano e infección del sitio quirúrgico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Aplicar las medidas para prevenir la infección del sitio quirúrgico",
+        "Conocer las bases del quirófano y la anestesia local"
+      ],
+      "temas": [
+        "Clasificación de heridas",
+        "Prevención de la ISQ",
+        "Lavado quirúrgico y 5 momentos",
+        "Anestesia local"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Asepsia, quirófano e infección del sitio quirúrgico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Asepsia",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: Lavado quirúrgico, quirófano y prevención de infecciones",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Asepsia",
+          "minutos": 3,
+          "destino": "Asepsia"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "Atención inicial del trauma: ABCDE y vía aérea",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Aplicar la revisión primaria ABCDE",
+        "Asegurar la vía aérea con protección cervical"
+      ],
+      "temas": [
+        "Triage y fase prehospitalaria",
+        "Revisión primaria ABCDE",
+        "Técnicas de vía aérea",
+        "Vía aérea definitiva y quirúrgica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Atención inicial del trauma: ABCDE y vía aérea",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: ATLS y vía aérea",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: ATLS: la revisión primaria en orden",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: ATLS y vía aérea",
+          "minutos": 3,
+          "destino": "ATLS y vía aérea"
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "titulo": "Choque en el paciente traumatizado",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar la hemorragia por porcentaje de pérdida",
+        "Reanimar con líquidos y sangre de forma balanceada"
+      ],
+      "temas": [
+        "Fisiopatología y gasto cardiaco",
+        "Clases de hemorragia",
+        "Reanimación y transfusión",
+        "Otros choques: neurogénico, obstructivo, cardiogénico, séptico"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Choque en el paciente traumatizado",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Choque",
+          "minutos": 5,
+          "destino": "m20"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 20: Choque hemorrágico: reconocerlo y detener la sangre",
+          "minutos": 6,
+          "destino": "p20"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Choque",
+          "minutos": 3,
+          "destino": "Choque"
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "titulo": "Trauma de tórax",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer las lesiones torácicas letales de la revisión primaria",
+        "Tratar cada una de inmediato"
+      ],
+      "temas": [
+        "Neumotórax a tensión y abierto",
+        "Hemotórax masivo",
+        "Tamponade cardiaco",
+        "Tórax inestable y ruptura de aorta"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Trauma de tórax",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Trauma de tórax",
+          "minutos": 5,
+          "destino": "m21"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 21: Las lesiones del tórax que matan en minutos",
+          "minutos": 6,
+          "destino": "p21"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Trauma de tórax",
+          "minutos": 3,
+          "destino": "Trauma de tórax"
+        }
+      ]
+    },
+    {
+      "id": "m22",
+      "titulo": "Trauma abdominal y pélvico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Evaluar el trauma abdominal cerrado y penetrante",
+        "Decidir laparotomía y manejar la fractura de pelvis"
+      ],
+      "temas": [
+        "Regiones y mecanismos",
+        "FAST, LPD y TAC",
+        "Indicaciones de laparotomía",
+        "Fractura de pelvis"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Trauma abdominal y pélvico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Trauma abdominal",
+          "minutos": 5,
+          "destino": "m22"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 22: FAST, laparotomía y pelvis",
+          "minutos": 6,
+          "destino": "p22"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Trauma abdominal",
+          "minutos": 3,
+          "destino": "Trauma abdominal"
+        }
+      ]
+    },
+    {
+      "id": "m23",
+      "titulo": "Traumatismo craneoencefálico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar el TCE con la escala de Glasgow",
+        "Reconocer los hematomas y prevenir la lesión secundaria"
+      ],
+      "temas": [
+        "Fisiología: PIC y flujo cerebral",
+        "Clasificación por Glasgow",
+        "Hematoma epidural y subdural",
+        "Manejo de la lesión secundaria"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Traumatismo craneoencefálico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: TCE",
+          "minutos": 5,
+          "destino": "m23"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 23: TCE: Glasgow, hematomas y presión intracraneal",
+          "minutos": 6,
+          "destino": "p23"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: TCE",
+          "minutos": 3,
+          "destino": "TCE"
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "titulo": "Trauma de columna y médula espinal",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Proteger la columna y evaluar la lesión medular",
+        "Reconocer los síndromes medulares incompletos"
+      ],
+      "temas": [
+        "Restricción de movimiento",
+        "Fracturas cervicales",
+        "Síndromes medulares",
+        "Choque medular y neurogénico"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Trauma de columna y médula espinal",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Trauma raquimedular",
+          "minutos": 5,
+          "destino": "m24"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 24: Columna: proteger, evaluar y reconocer síndromes medulares",
+          "minutos": 6,
+          "destino": "p24"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Trauma raquimedular",
+          "minutos": 3,
+          "destino": "Trauma raquimedular"
+        }
+      ]
+    },
+    {
+      "id": "m25",
+      "titulo": "Líquidos, electrolitos y equilibrio ácido-base",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Interpretar una gasometría arterial",
+        "Reconocer las causas de acidosis y alcalosis metabólica"
+      ],
+      "temas": [
+        "Compartimentos de líquidos",
+        "Interpretación de la gasometría",
+        "Acidosis metabólica y anión gap",
+        "Alcalosis metabólica y trastornos respiratorios"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Líquidos, electrolitos y equilibrio ácido-base",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Ácido-base",
+          "minutos": 5,
+          "destino": "m25"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 25: Gasometría en 4 pasos",
+          "minutos": 6,
+          "destino": "p25"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Ácido-base",
+          "minutos": 3,
+          "destino": "Ácido-base"
         },
         {
           "tipo": "examen",
@@ -917,6 +1298,114 @@
         "Vía aérea: intubación temprana si hay quemadura facial, esputo carbonáceo, estridor o ronquera. Referir a unidad de quemados: > 10–20 % SCQ, cara, manos, pies, genitales, articulaciones, eléctricas, químicas, inhalación o circunferenciales."
       ],
       "perla": "Parkland: 4 mL × kg × % SCQ; la mitad en las primeras 8 horas contadas desde la quemadura, no desde la llegada."
+    },
+    {
+      "id": "m17",
+      "titulo": "Respuesta metabólica al trauma",
+      "puntos": [
+        "Fase de reflujo o \"ebb\" (primeras 24–48 h): hipovolemia, menor gasto, vasoconstricción y baja del consumo de oxígeno; el objetivo es reanimar.",
+        "Fase de flujo (2–7 días, más larga en infección o hemorragia): hipermetabolismo y catabolismo: aumentan catecolaminas, cortisol y glucagón; gluconeogénesis, proteólisis muscular (balance nitrogenado negativo), lipólisis e hiperglucemia por resistencia a la insulina.",
+        "Fase anabólica (semanas a meses): se recupera la masa muscular y la grasa, con balance nitrogenado positivo.",
+        "Mediadores: IL-1, IL-6 y TNF-alfa (de macrófagos y monocitos) causan fiebre, proteínas de fase aguda y activan el endotelio (selectina E); la ADH y la aldosterona retienen agua y sodio (oliguria posoperatoria fisiológica).",
+        "Lactato elevado indica hipoperfusión. Nutrición temprana (de preferencia enteral), control de glucosa y analgesia atenúan el catabolismo."
+      ],
+      "perla": "La IL-6 es la citocina que mejor refleja la magnitud del trauma quirúrgico. Lactato alto = hipoperfusión."
+    },
+    {
+      "id": "m18",
+      "titulo": "Asepsia, quirófano e infección del sitio quirúrgico",
+      "puntos": [
+        "Heridas: limpia (sin entrar a tubo digestivo, respiratorio o urinario; infección < 2 %), limpia-contaminada (se entra de forma controlada), contaminada (derrame del contenido o herida traumática reciente) y sucia (pus o perforación). La profilaxis antibiótica se indica en limpias-contaminadas y en limpias con prótesis.",
+        "Prevención de la ISQ: baño con jabón (clorhexidina) la noche previa; NO rasurar con navaja (si es necesario, cortar el vello con máquina justo antes); profilaxis (cefazolina 2 g IV) 30–60 min antes de la incisión y repetirla si la cirugía dura más de 4 h; control de glucosa, normotermia y oxigenación. Obesidad, diabetes y tabaquismo aumentan el riesgo.",
+        "Lavado quirúrgico de manos y antebrazos con antiséptico (clorhexidina o yodopovidona) por 3–5 min. Los 5 momentos de la higiene de manos (OMS): antes del contacto con el paciente, antes de una tarea aséptica, después de exposición a fluidos, después del contacto con el paciente y después del contacto con su entorno.",
+        "La NOM-005-SSA3-2018 establece la infraestructura y el equipo de los consultorios de atención médica; el quirófano tiene zona negra, gris y blanca. Tiempos quirúrgicos: incisión (diéresis), hemostasia, exposición y separación, y síntesis.",
+        "Anestesia local: lidocaína dosis máxima 4.5 mg/kg (7 mg/kg con epinefrina). No usar epinefrina en zonas de circulación terminal (dedos, pene, punta de nariz, orejas). Toxicidad: parestesias peribucales, sabor metálico, convulsiones y arritmias."
+      ],
+      "perla": "Cefazolina 30–60 min antes de la incisión y nada de navaja para rasurar."
+    },
+    {
+      "id": "m19",
+      "titulo": "Atención inicial del trauma: ABCDE y vía aérea",
+      "puntos": [
+        "Revisión primaria (ATLS) en orden: A vía aérea con restricción de movimiento de columna cervical; B respiración y ventilación; C circulación con control de hemorragia; D déficit neurológico (Glasgow, pupilas); E exposición con control de la temperatura. Se corrige cada problema antes de pasar al siguiente; luego se reevalúa.",
+        "Un paciente que habla con voz normal tiene la vía aérea permeable. Signos de obstrucción: estridor, ronquido, disfonía, agitación, uso de músculos accesorios.",
+        "Maniobras: tracción mandibular (de elección en trauma) o elevación del mentón; cánula orofaríngea solo en inconscientes sin reflejo nauseoso; nasofaríngea si hay reflejo (contraindicada si se sospecha fractura de base de cráneo).",
+        "Vía aérea definitiva (tubo con globo en la tráquea): Glasgow ≤ 8, apnea, incapacidad de mantener la vía aérea u oxigenación, quemadura por inhalación, trauma maxilofacial grave. De elección: intubación orotraqueal con secuencia rápida y estabilización manual del cuello.",
+        "Si no se puede intubar ni ventilar: vía quirúrgica. Cricotiroidotomía quirúrgica (en adultos) o con aguja (de elección en < 12 años; da oxigenación temporal unos 30–45 minutos). Los dispositivos extraglóticos (mascarilla laríngea) son puente."
+      ],
+      "perla": "Glasgow ≤ 8 = intubar. Niño < 12 años sin vía aérea: cricotiroidotomía con aguja, no quirúrgica."
+    },
+    {
+      "id": "m20",
+      "titulo": "Choque en el paciente traumatizado",
+      "puntos": [
+        "Choque: perfusión y oxigenación tisular inadecuadas. Gasto cardiaco = FC × volumen sistólico. En trauma, todo choque es hemorrágico hasta demostrar lo contrario.",
+        "Clases (ATLS): I < 15 % (sin cambios); II 15–30 % (taquicardia, presión de pulso disminuida); III 31–40 % (hipotensión, confusión, oliguria); IV > 40 % (choque grave, riesgo de paro). La presión arterial baja hasta la clase III.",
+        "Reanimación: dos vías periféricas gruesas (o intraósea), bolo inicial de 1 L de cristaloide tibio (20 mL/kg en niños) y transfusión temprana con relación balanceada de paquete globular, plasma y plaquetas (1:1:1) si no responde; ácido tranexámico en las primeras 3 h. Hipotensión permisiva hasta controlar la hemorragia (no en TCE). Control definitivo: cirugía o angioembolización.",
+        "Sitios de sangrado oculto: tórax, abdomen, retroperitoneo/pelvis y huesos largos (fémur hasta 1.5 L), además de la hemorragia externa.",
+        "Neurogénico: lesión medular alta con hipotensión y BRADICARDIA, piel caliente. Obstructivo: neumotórax a tensión o tamponade (yugulares ingurgitadas). Cardiogénico: contusión cardiaca. En el hemorrágico los vasopresores están contraindicados como tratamiento inicial."
+      ],
+      "perla": "Hipotensión con bradicardia y piel caliente tras trauma raquimedular = choque neurogénico."
+    },
+    {
+      "id": "m21",
+      "titulo": "Trauma de tórax",
+      "puntos": [
+        "Neumotórax a tensión: diagnóstico clínico (dificultad respiratoria, hipotensión, ingurgitación yugular, desviación traqueal, ruidos abolidos); descompresión inmediata con aguja (4.º–5.º espacio línea axilar media en adultos) y luego sonda pleural.",
+        "Neumotórax abierto (herida \"aspirante\"): apósito oclusivo cerrado en tres lados (efecto de válvula) y sonda pleural lejos de la herida.",
+        "Hemotórax masivo: > 1,500 mL al colocar la sonda o > 200 mL/h por 2–4 h → toracotomía. Hay choque con ruidos abolidos y MATIDEZ.",
+        "Tamponade cardiaco (heridas penetrantes precordiales): triada de Beck (hipotensión, ingurgitación yugular y ruidos cardiacos apagados); FAST con líquido pericárdico; tratamiento: toracotomía o ventana pericárdica (pericardiocentesis solo como puente).",
+        "Tórax inestable (≥ 2 fracturas en ≥ 2 costillas contiguas): movimiento paradójico y contusión pulmonar subyacente (lo que causa la hipoxemia); oxígeno, analgesia y ventilación si es necesario. Ruptura traumática de aorta (desaceleración): mediastino ensanchado en la Rx; angiotomografía; reparación endovascular."
+      ],
+      "perla": "Ruidos abolidos + choque: timpanismo = neumotórax a tensión (aguja); matidez = hemotórax masivo (sonda y quizá toracotomía)."
+    },
+    {
+      "id": "m22",
+      "titulo": "Trauma abdominal y pélvico",
+      "puntos": [
+        "Trauma cerrado: el bazo es el órgano más lesionado, seguido del hígado. Penetrante por arma blanca: hígado; por arma de fuego: intestino delgado. Regiones: abdomen anterior, flancos, dorso, toracoabdominal (diafragma) y retroperitoneo (páncreas, duodeno, riñones; difícil de valorar).",
+        "FAST (ultrasonido en urgencias): líquido libre en Morison, esplenorrenal, pelvis y pericardio; rápido y en el paciente inestable. Lavado peritoneal diagnóstico: alternativa si no hay FAST. TAC con contraste: solo en el paciente ESTABLE.",
+        "Laparotomía urgente: inestable con FAST positivo, peritonitis, evisceración, herida por arma de fuego que penetra el peritoneo, sangrado del tubo digestivo tras trauma penetrante, neumoperitoneo o ruptura diafragmática. El paciente estable con lesión de órgano sólido puede manejarse sin cirugía o con angioembolización.",
+        "Fractura de pelvis (caídas, choque de motocicleta): sangrado venoso retroperitoneal masivo; cerrar la pelvis con faja o sábana a nivel de los trocánteres, transfusión, angioembolización o empaquetamiento preperitoneal. Sangre en el meato uretral: no colocar sonda Foley antes de una uretrografía.",
+        "En la embarazada el útero se eleva: el LPD/incisión se hace supraumbilical; colocar a la paciente inclinada a la izquierda para liberar la cava."
+      ],
+      "perla": "Inestable + FAST positivo = quirófano, no TAC. Sangre en el meato = no sonda Foley."
+    },
+    {
+      "id": "m23",
+      "titulo": "Traumatismo craneoencefálico",
+      "puntos": [
+        "La presión intracraneal normal es de alrededor de 10 mmHg; presión de perfusión cerebral = PAM − PIC. Doctrina de Monro-Kellie: si crece un volumen (hematoma, edema), otro debe disminuir (LCR, sangre) hasta que se agota y hay herniación.",
+        "Glasgow (ojos 4, verbal 5, motor 6): leve 13–15, moderado 9–12, grave 3–8. La mejor respuesta motora es el componente más pronóstico.",
+        "Hematoma epidural: arteria meníngea media, fractura temporal, intervalo lúcido y lente biconvexa en la TAC. Subdural: venas puente, ancianos y alcohólicos, forma de semiluna (cruza suturas). Triada de Cushing (HTA, bradicardia, respiración irregular) = hipertensión intracraneal grave.",
+        "Evitar la lesión secundaria: evitar hipotensión (TAS ≥ 100–110) e hipoxia (SatO2 > 94 %), cabecera a 30°, normocapnia, normoglucemia y normotermia; manitol o solución salina hipertónica si hay herniación. TAC simple ante Glasgow < 15 o factores de riesgo.",
+        "TCE leve (13–15): vigilancia y TAC si hay pérdida de conciencia, amnesia, vómito, anticoagulación, edad > 65 o signos de fractura de base de cráneo (ojos de mapache, signo de Battle, oto/rinorraquia)."
+      ],
+      "perla": "Intervalo lúcido + lente biconvexa = epidural (urgencia quirúrgica). Semiluna en anciano = subdural."
+    },
+    {
+      "id": "m24",
+      "titulo": "Trauma de columna y médula espinal",
+      "puntos": [
+        "Todo politraumatizado tiene lesión de columna hasta demostrar lo contrario: restricción del movimiento (collarín, alineación) sin retrasar la reanimación. La región más afectada es la cervical, seguida de la unión toracolumbar (T11–L1).",
+        "Fracturas: de Jefferson (estallido del atlas, C1), del ahorcado (pedículos de C2), de la odontoides; luxaciones C3–C7. Proyección transoral (boca abierta) para C1–C2, pero la TAC es el estudio de elección. Fractura de Chance: flexión-distracción por cinturón de seguridad (asociada a lesión intestinal).",
+        "Síndrome medular central (el más común; hiperextensión en ancianos con espondilosis): debilidad mayor en brazos que en piernas. Anterior (flexión, isquemia de la arteria espinal anterior): parálisis y pérdida de dolor y temperatura con propiocepción conservada; peor pronóstico. Brown-Séquard (hemisección, herida penetrante): pérdida motora y propioceptiva ipsilateral y del dolor contralateral.",
+        "Choque medular: pérdida transitoria de reflejos y tono por debajo de la lesión. Choque neurogénico: hipotensión con bradicardia por pérdida simpática en lesiones por arriba de T6; líquidos y vasopresores (aquí sí indicados) y atropina si hay bradicardia.",
+        "Dermatomas de referencia: C4 clavícula, T4 pezón, T10 ombligo, L1 ligamento inguinal. No se recomiendan esteroides en dosis altas."
+      ],
+      "perla": "Anciano con caída y brazos más débiles que piernas = síndrome medular central."
+    },
+    {
+      "id": "m25",
+      "titulo": "Líquidos, electrolitos y equilibrio ácido-base",
+      "puntos": [
+        "El agua corporal total es ~60 % del peso: 2/3 intracelular y 1/3 extracelular (de él, 1/4 intravascular). Requerimiento de mantenimiento en adultos: ~30–35 mL/kg/día.",
+        "Gasometría en 4 pasos: 1) pH (< 7.35 acidemia, > 7.45 alcalemia); 2) ¿la causa es metabólica (HCO3) o respiratoria (PaCO2)?; 3) ¿la compensación es adecuada? (en acidosis metabólica, PaCO2 esperada = 1.5 × HCO3 + 8 ± 2, fórmula de Winter); 4) anión gap = Na − (Cl + HCO3), normal 8–12.",
+        "Acidosis metabólica con anión gap alto: cetoacidosis, acidosis láctica (choque, sepsis), insuficiencia renal, intoxicaciones (metanol, etilenglicol, salicilatos). Con anión gap normal (hiperclorémica): diarrea, acidosis tubular renal, exceso de solución salina.",
+        "Alcalosis metabólica: vómito o succión nasogástrica (pérdida de HCl, con hipopotasemia e hipocloremia), diuréticos, hiperaldosteronismo. La de vómito responde a solución salina con potasio.",
+        "Acidosis respiratoria: hipoventilación (EPOC, sedación, neuromuscular); alcalosis respiratoria: hiperventilación (ansiedad, TEP, sepsis temprana, embarazo, altura). La compensación renal tarda días."
+      ],
+      "perla": "Anión gap alto: piensa en MUDPILES (metanol, uremia, cetoacidosis, propilenglicol, isoniazida, láctica, etilenglicol, salicilatos)."
     }
   ],
   "infografias": [
@@ -1253,6 +1742,186 @@
       "tema": "Quemaduras",
       "frente": "Quemadura de espesor total",
       "reverso": "Acartonada, blanquecina o negra, indolora."
+    },
+    {
+      "tema": "Respuesta metabólica",
+      "frente": "Fases de la respuesta metabólica al trauma",
+      "reverso": "Reflujo (ebb), flujo (catabólica) y anabólica."
+    },
+    {
+      "tema": "Respuesta metabólica",
+      "frente": "Hormonas contrarreguladoras que aumentan tras el trauma",
+      "reverso": "Catecolaminas, cortisol y glucagón."
+    },
+    {
+      "tema": "Respuesta metabólica",
+      "frente": "Citocina que mejor se correlaciona con la magnitud del trauma",
+      "reverso": "IL-6."
+    },
+    {
+      "tema": "Respuesta metabólica",
+      "frente": "Balance nitrogenado en la fase de flujo",
+      "reverso": "Negativo (proteólisis)."
+    },
+    {
+      "tema": "Asepsia",
+      "frente": "Antibiótico profiláctico de elección en cirugía limpia-contaminada",
+      "reverso": "Cefazolina 2 g IV 30–60 min antes de la incisión."
+    },
+    {
+      "tema": "Asepsia",
+      "frente": "¿Cómo se retira el vello del sitio quirúrgico?",
+      "reverso": "Con máquina cortadora justo antes; nunca con navaja."
+    },
+    {
+      "tema": "Asepsia",
+      "frente": "Dosis máxima de lidocaína con epinefrina",
+      "reverso": "7 mg/kg (4.5 mg/kg sin epinefrina)."
+    },
+    {
+      "tema": "Asepsia",
+      "frente": "Herida con pus o víscera perforada",
+      "reverso": "Herida sucia."
+    },
+    {
+      "tema": "ATLS y vía aérea",
+      "frente": "Orden de la revisión primaria",
+      "reverso": "A vía aérea + columna, B ventilación, C circulación, D neurológico, E exposición."
+    },
+    {
+      "tema": "ATLS y vía aérea",
+      "frente": "Maniobra de apertura de vía aérea de elección en trauma",
+      "reverso": "Tracción mandibular."
+    },
+    {
+      "tema": "ATLS y vía aérea",
+      "frente": "Glasgow que indica vía aérea definitiva",
+      "reverso": "≤ 8."
+    },
+    {
+      "tema": "ATLS y vía aérea",
+      "frente": "Vía aérea quirúrgica de elección en menores de 12 años",
+      "reverso": "Cricotiroidotomía con aguja."
+    },
+    {
+      "tema": "Choque",
+      "frente": "Pérdida de volumen en hemorragia clase III",
+      "reverso": "31–40 % (hipotensión, confusión)."
+    },
+    {
+      "tema": "Choque",
+      "frente": "Primer signo hemodinámico del choque hemorrágico",
+      "reverso": "Taquicardia (y presión de pulso disminuida)."
+    },
+    {
+      "tema": "Choque",
+      "frente": "Relación de transfusión masiva",
+      "reverso": "Paquete globular, plasma y plaquetas 1:1:1."
+    },
+    {
+      "tema": "Choque",
+      "frente": "Choque con hipotensión y bradicardia",
+      "reverso": "Choque neurogénico."
+    },
+    {
+      "tema": "Trauma de tórax",
+      "frente": "Triada de Beck",
+      "reverso": "Hipotensión, ingurgitación yugular y ruidos cardiacos apagados."
+    },
+    {
+      "tema": "Trauma de tórax",
+      "frente": "Tratamiento del neumotórax abierto",
+      "reverso": "Apósito oclusivo en 3 lados y sonda pleural."
+    },
+    {
+      "tema": "Trauma de tórax",
+      "frente": "Criterio de toracotomía en hemotórax",
+      "reverso": "> 1,500 mL al drenar o > 200 mL/h por 2–4 horas."
+    },
+    {
+      "tema": "Trauma de tórax",
+      "frente": "Signo radiográfico de ruptura de aorta",
+      "reverso": "Mediastino ensanchado."
+    },
+    {
+      "tema": "Trauma abdominal",
+      "frente": "Órgano más lesionado en trauma abdominal cerrado",
+      "reverso": "Bazo."
+    },
+    {
+      "tema": "Trauma abdominal",
+      "frente": "Estudio para el paciente traumatizado inestable",
+      "reverso": "FAST."
+    },
+    {
+      "tema": "Trauma abdominal",
+      "frente": "Contraindicación para colocar sonda Foley en trauma pélvico",
+      "reverso": "Sangre en el meato uretral (lesión de uretra)."
+    },
+    {
+      "tema": "Trauma abdominal",
+      "frente": "Medida inicial ante fractura de pelvis con choque",
+      "reverso": "Cerrar la pelvis con faja o sábana a nivel de los trocánteres."
+    },
+    {
+      "tema": "TCE",
+      "frente": "Clasificación del TCE grave",
+      "reverso": "Glasgow 3–8."
+    },
+    {
+      "tema": "TCE",
+      "frente": "Vaso lesionado en el hematoma epidural",
+      "reverso": "Arteria meníngea media."
+    },
+    {
+      "tema": "TCE",
+      "frente": "Imagen tomográfica del hematoma subdural",
+      "reverso": "Semiluna (cóncavo-convexa) que cruza suturas."
+    },
+    {
+      "tema": "TCE",
+      "frente": "Triada de Cushing",
+      "reverso": "Hipertensión, bradicardia y respiración irregular."
+    },
+    {
+      "tema": "Trauma raquimedular",
+      "frente": "Síndrome medular más frecuente",
+      "reverso": "Síndrome medular central."
+    },
+    {
+      "tema": "Trauma raquimedular",
+      "frente": "Fractura de Jefferson",
+      "reverso": "Estallido del atlas (C1) por carga axial."
+    },
+    {
+      "tema": "Trauma raquimedular",
+      "frente": "Fractura de Chance: mecanismo y lesión asociada",
+      "reverso": "Flexión-distracción por cinturón; lesión intestinal."
+    },
+    {
+      "tema": "Trauma raquimedular",
+      "frente": "Dermatoma del ombligo",
+      "reverso": "T10."
+    },
+    {
+      "tema": "Ácido-base",
+      "frente": "Fórmula del anión gap",
+      "reverso": "Na − (Cl + HCO3); normal 8–12."
+    },
+    {
+      "tema": "Ácido-base",
+      "frente": "Fórmula de Winter",
+      "reverso": "PaCO2 esperada = 1.5 × HCO3 + 8 ± 2."
+    },
+    {
+      "tema": "Ácido-base",
+      "frente": "Trastorno ácido-base por vómito persistente",
+      "reverso": "Alcalosis metabólica hipoclorémica e hipopotasémica."
+    },
+    {
+      "tema": "Ácido-base",
+      "frente": "Acidosis metabólica con anión gap normal más común",
+      "reverso": "Diarrea."
     }
   ],
   "podcast": [
@@ -1349,6 +2018,60 @@
     {
       "id": "p16",
       "titulo": "Quemaduras",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Qué le pasa al cuerpo después de una cirugía o un trauma",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "Lavado quirúrgico, quirófano y prevención de infecciones",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "ATLS: la revisión primaria en orden",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p20",
+      "titulo": "Choque hemorrágico: reconocerlo y detener la sangre",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p21",
+      "titulo": "Las lesiones del tórax que matan en minutos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p22",
+      "titulo": "FAST, laparotomía y pelvis",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p23",
+      "titulo": "TCE: Glasgow, hematomas y presión intracraneal",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p24",
+      "titulo": "Columna: proteger, evaluar y reconocer síndromes medulares",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p25",
+      "titulo": "Gasometría en 4 pasos",
       "minutos": 6,
       "audio": ""
     }
@@ -2031,6 +2754,384 @@
         ],
         "correcta": 3,
         "explicacion": "Ampollas con dolor intenso: espesor parcial superficial."
+      },
+      {
+        "tema": "Respuesta metabólica",
+        "modulo": "m17",
+        "caso": "Paciente en el tercer día de una laparotomía con hiperglucemia, taquicardia y pérdida de masa muscular.",
+        "pregunta": "¿En qué fase de la respuesta al trauma está?",
+        "opciones": [
+          "Fase de reflujo",
+          "Fase anabólica",
+          "Fase de flujo (catabólica)",
+          "Fase de convalecencia tardía"
+        ],
+        "correcta": 2,
+        "explicacion": "Entre los días 2 y 7 predominan el hipermetabolismo y el catabolismo."
+      },
+      {
+        "tema": "Respuesta metabólica",
+        "modulo": "m17",
+        "caso": "En el posoperatorio inmediato un paciente orina poco a pesar de estar bien hidratado.",
+        "pregunta": "¿Qué hormonas explican esta retención?",
+        "opciones": [
+          "Insulina y glucagón",
+          "Hormonas tiroideas",
+          "ADH y aldosterona",
+          "Prolactina"
+        ],
+        "correcta": 2,
+        "explicacion": "La respuesta al estrés aumenta ADH y aldosterona, que retienen agua y sodio."
+      },
+      {
+        "tema": "Respuesta metabólica",
+        "modulo": "m17",
+        "caso": "Paciente politraumatizado con lactato sérico de 6 mmol/L.",
+        "pregunta": "¿Qué indica este valor?",
+        "opciones": [
+          "Buena reanimación",
+          "Hipoperfusión tisular",
+          "Insuficiencia renal únicamente",
+          "Hiperglucemia"
+        ],
+        "correcta": 1,
+        "explicacion": "El lactato alto refleja metabolismo anaerobio por hipoperfusión."
+      },
+      {
+        "tema": "Asepsia",
+        "modulo": "m18",
+        "caso": "Se programará una colecistectomía electiva.",
+        "pregunta": "¿Cuándo debe administrarse la profilaxis antibiótica?",
+        "opciones": [
+          "Al terminar la cirugía",
+          "30–60 minutos antes de la incisión",
+          "24 horas antes",
+          "Solo si hay fiebre posoperatoria"
+        ],
+        "correcta": 1,
+        "explicacion": "La profilaxis debe alcanzar niveles tisulares al momento de la incisión."
+      },
+      {
+        "tema": "Asepsia",
+        "modulo": "m18",
+        "caso": "Un interno quiere rasurar con navaja el abdomen del paciente la noche anterior a la cirugía.",
+        "pregunta": "¿Cuál es la conducta correcta?",
+        "opciones": [
+          "Rasurar con navaja la noche previa",
+          "Rasurar con navaja en el quirófano",
+          "Depilar con cera",
+          "No rasurar con navaja; si es necesario, cortar el vello con máquina justo antes"
+        ],
+        "correcta": 3,
+        "explicacion": "El rasurado con navaja produce microlesiones que aumentan la infección."
+      },
+      {
+        "tema": "Asepsia",
+        "modulo": "m18",
+        "caso": "Para suturar una herida en un dedo se prepara lidocaína.",
+        "pregunta": "¿Qué precaución es la correcta?",
+        "opciones": [
+          "Usar lidocaína con epinefrina para menos sangrado",
+          "Usar lidocaína sin epinefrina",
+          "Usar la dosis máxima",
+          "Aplicarla IV"
+        ],
+        "correcta": 1,
+        "explicacion": "En zonas de circulación terminal se evita la epinefrina por riesgo de isquemia."
+      },
+      {
+        "tema": "ATLS y vía aérea",
+        "modulo": "m19",
+        "caso": "Motociclista con Glasgow de 7, respiración ruidosa y sangre en boca.",
+        "pregunta": "¿Cuál es la acción prioritaria?",
+        "opciones": [
+          "TAC de cráneo",
+          "Colocar dos vías periféricas antes de todo",
+          "Intubación orotraqueal con protección de columna cervical",
+          "Radiografía de columna"
+        ],
+        "correcta": 2,
+        "explicacion": "A es primero: Glasgow ≤ 8 requiere vía aérea definitiva."
+      },
+      {
+        "tema": "ATLS y vía aérea",
+        "modulo": "m19",
+        "caso": "Paciente con trauma facial grave en el que fallan la intubación y la ventilación con bolsa.",
+        "pregunta": "¿Qué procedimiento está indicado en un adulto?",
+        "opciones": [
+          "Traqueostomía electiva en quirófano",
+          "Cánula nasofaríngea",
+          "Cricotiroidotomía quirúrgica",
+          "Esperar a que mejore el edema"
+        ],
+        "correcta": 2,
+        "explicacion": "No intubar-no oxigenar en el adulto: vía aérea quirúrgica por cricotiroidotomía."
+      },
+      {
+        "tema": "ATLS y vía aérea",
+        "modulo": "m19",
+        "caso": "Paciente con equimosis periorbitaria bilateral y rinorraquia que requiere apoyo de vía aérea y está semiconsciente.",
+        "pregunta": "¿Qué dispositivo está contraindicado?",
+        "opciones": [
+          "Cánula orofaríngea",
+          "Cánula nasofaríngea",
+          "Bolsa-válvula-mascarilla",
+          "Intubación orotraqueal"
+        ],
+        "correcta": 1,
+        "explicacion": "La sospecha de fractura de base de cráneo contraindica la cánula nasal."
+      },
+      {
+        "tema": "Choque",
+        "modulo": "m20",
+        "caso": "Hombre de 30 años con herida en muslo: FC 130, TA 85/60, confuso y sin orina.",
+        "pregunta": "¿Qué clase de hemorragia presenta?",
+        "opciones": [
+          "Clase III (31–40 %)",
+          "Clase I",
+          "Clase II",
+          "No hay hemorragia"
+        ],
+        "correcta": 0,
+        "explicacion": "Hipotensión, confusión y oliguria corresponden a clase III."
+      },
+      {
+        "tema": "Choque",
+        "modulo": "m20",
+        "caso": "Paciente que no responde a 1 L de cristaloide y sigue hipotenso por sangrado abdominal.",
+        "pregunta": "¿Qué debe seguir?",
+        "opciones": [
+          "Más cristaloides hasta 6 L",
+          "Noradrenalina",
+          "Transfusión de sangre y control quirúrgico de la hemorragia",
+          "Observación"
+        ],
+        "correcta": 2,
+        "explicacion": "No respondedor: sangre y control definitivo del sangrado."
+      },
+      {
+        "tema": "Choque",
+        "modulo": "m20",
+        "caso": "Tras una caída, un paciente con fractura cervical tiene TA 80/50, FC 52 y piel caliente.",
+        "pregunta": "¿Qué tipo de choque presenta?",
+        "opciones": [
+          "Hemorrágico",
+          "Neurogénico",
+          "Séptico",
+          "Obstructivo"
+        ],
+        "correcta": 1,
+        "explicacion": "La pérdida del tono simpático produce hipotensión con bradicardia."
+      },
+      {
+        "tema": "Trauma de tórax",
+        "modulo": "m21",
+        "caso": "Herida por arma blanca precordial: TA 70/40, yugulares ingurgitadas, ruidos cardiacos apagados y pulmones ventilados.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Neumotórax a tensión",
+          "Tamponade cardiaco",
+          "Hemotórax masivo",
+          "Contusión pulmonar"
+        ],
+        "correcta": 1,
+        "explicacion": "Triada de Beck con ventilación conservada: tamponade."
+      },
+      {
+        "tema": "Trauma de tórax",
+        "modulo": "m21",
+        "caso": "Tras colocar una sonda pleural por herida de bala, salen 1,800 mL de sangre.",
+        "pregunta": "¿Qué está indicado?",
+        "opciones": [
+          "Toracotomía",
+          "Observar el gasto 24 horas",
+          "Retirar la sonda",
+          "Pericardiocentesis"
+        ],
+        "correcta": 0,
+        "explicacion": "Más de 1,500 mL inmediatos define hemotórax masivo con indicación de toracotomía."
+      },
+      {
+        "tema": "Trauma de tórax",
+        "modulo": "m21",
+        "caso": "Conductor en choque frontal a alta velocidad, estable, con mediastino ensanchado en la Rx.",
+        "pregunta": "¿Qué estudio debe hacerse?",
+        "opciones": [
+          "Angiotomografía de tórax",
+          "Ecocardiograma solamente",
+          "Broncoscopia",
+          "Radiografía en 24 horas"
+        ],
+        "correcta": 0,
+        "explicacion": "La desaceleración con mediastino ancho obliga a descartar ruptura de aorta con angio-TAC."
+      },
+      {
+        "tema": "Trauma abdominal",
+        "modulo": "m22",
+        "caso": "Peatón atropellado, TA 75/40 a pesar de 1 L de cristaloide, FAST con líquido en el espacio de Morison.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "TAC de abdomen con contraste",
+          "Observación con FAST seriado",
+          "Laparotomía exploradora urgente",
+          "Lavado peritoneal"
+        ],
+        "correcta": 2,
+        "explicacion": "El paciente inestable con FAST positivo va directo al quirófano."
+      },
+      {
+        "tema": "Trauma abdominal",
+        "modulo": "m22",
+        "caso": "Motociclista con dolor pélvico, inestabilidad de la pelvis a la palpación y sangre en el meato uretral.",
+        "pregunta": "¿Qué debe evitarse?",
+        "opciones": [
+          "Colocar una faja pélvica",
+          "Colocar sonda urinaria antes de una uretrografía retrógrada",
+          "Transfundir",
+          "Hacer FAST"
+        ],
+        "correcta": 1,
+        "explicacion": "La sangre en el meato sugiere lesión uretral."
+      },
+      {
+        "tema": "Trauma abdominal",
+        "modulo": "m22",
+        "caso": "Paciente estable con laceración esplénica de grado II en la TAC, sin otras lesiones.",
+        "pregunta": "¿Cuál es el manejo más adecuado?",
+        "opciones": [
+          "Manejo no quirúrgico con vigilancia estrecha",
+          "Esplenectomía inmediata",
+          "Alta a domicilio",
+          "Laparotomía en todos los casos"
+        ],
+        "correcta": 0,
+        "explicacion": "Lesión de órgano sólido en paciente estable: manejo conservador con vigilancia."
+      },
+      {
+        "tema": "TCE",
+        "modulo": "m23",
+        "caso": "Joven golpeado en la región temporal que pierde la conciencia, se recupera y 2 horas después se deteriora con midriasis ipsilateral.",
+        "pregunta": "¿Qué se espera en la TAC?",
+        "opciones": [
+          "Hematoma subdural en semiluna",
+          "Hemorragia subaracnoidea",
+          "Hematoma epidural biconvexo",
+          "Normal"
+        ],
+        "correcta": 2,
+        "explicacion": "Intervalo lúcido tras golpe temporal: hematoma epidural."
+      },
+      {
+        "tema": "TCE",
+        "modulo": "m23",
+        "caso": "Paciente que abre los ojos al dolor, emite sonidos incomprensibles y retira el miembro al dolor.",
+        "pregunta": "¿Cuál es su Glasgow?",
+        "opciones": [
+          "8",
+          "10",
+          "6",
+          "12"
+        ],
+        "correcta": 0,
+        "explicacion": "Ojos 2 + verbal 2 + motor 4 = 8: TCE grave."
+      },
+      {
+        "tema": "TCE",
+        "modulo": "m23",
+        "caso": "Paciente con TCE grave e hipotensión de 80/50.",
+        "pregunta": "¿Por qué es prioritario corregir la presión?",
+        "opciones": [
+          "Porque baja la PIC",
+          "No es prioritario",
+          "La hipotensión reduce la perfusión cerebral y causa lesión secundaria",
+          "Para poder hacer la TAC"
+        ],
+        "correcta": 2,
+        "explicacion": "Una sola hipotensión duplica la mortalidad en el TCE grave."
+      },
+      {
+        "tema": "Trauma raquimedular",
+        "modulo": "m24",
+        "caso": "Anciano con espondilosis que cae de frente y presenta debilidad intensa en brazos con fuerza casi normal en piernas.",
+        "pregunta": "¿Qué síndrome medular presenta?",
+        "opciones": [
+          "Síndrome medular anterior",
+          "Síndrome medular central",
+          "Brown-Séquard",
+          "Cola de caballo"
+        ],
+        "correcta": 1,
+        "explicacion": "Lesión por hiperextensión con predominio en miembros superiores: medular central."
+      },
+      {
+        "tema": "Trauma raquimedular",
+        "modulo": "m24",
+        "caso": "Herida por arma blanca en la espalda con parálisis y pérdida de propiocepción de la pierna derecha y pérdida del dolor en la izquierda.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Síndrome medular anterior",
+          "Síndrome medular central",
+          "Choque medular completo",
+          "Síndrome de Brown-Séquard"
+        ],
+        "correcta": 3,
+        "explicacion": "Hemisección medular: déficit motor y propioceptivo ipsilateral y del dolor contralateral."
+      },
+      {
+        "tema": "Trauma raquimedular",
+        "modulo": "m24",
+        "caso": "Conductor con cinturón de seguridad abdominal presenta fractura transversal de L1 y dolor abdominal.",
+        "pregunta": "¿Qué lesión asociada debe buscarse?",
+        "opciones": [
+          "Perforación intestinal",
+          "Fractura de cráneo",
+          "Neumotórax",
+          "Ruptura de vejiga únicamente"
+        ],
+        "correcta": 0,
+        "explicacion": "La fractura de Chance se asocia con frecuencia a lesión de víscera hueca."
+      },
+      {
+        "tema": "Ácido-base",
+        "modulo": "m25",
+        "caso": "Paciente con choque séptico: pH 7.22, HCO3 12, PaCO2 26, Na 140, Cl 102.",
+        "pregunta": "¿Qué trastorno presenta?",
+        "opciones": [
+          "Acidosis metabólica con anión gap elevado y compensación adecuada",
+          "Acidosis respiratoria",
+          "Alcalosis metabólica",
+          "Acidosis metabólica con anión gap normal"
+        ],
+        "correcta": 0,
+        "explicacion": "AG = 140 − 114 = 26 (alto); Winter: 1.5 × 12 + 8 = 26: compensación adecuada (láctica)."
+      },
+      {
+        "tema": "Ácido-base",
+        "modulo": "m25",
+        "caso": "Paciente con estenosis pilórica que vomita desde hace una semana.",
+        "pregunta": "¿Qué alteración se espera?",
+        "opciones": [
+          "Acidosis metabólica con anión gap alto",
+          "Acidosis respiratoria",
+          "Alcalosis metabólica con hipocloremia e hipopotasemia",
+          "Hiperpotasemia"
+        ],
+        "correcta": 2,
+        "explicacion": "La pérdida de ácido clorhídrico produce alcalosis metabólica hipoclorémica."
+      },
+      {
+        "tema": "Ácido-base",
+        "modulo": "m25",
+        "caso": "Paciente con diarrea profusa de 4 días: pH 7.28, HCO3 14, Na 138, Cl 114.",
+        "pregunta": "¿Qué tipo de acidosis tiene?",
+        "opciones": [
+          "Metabólica con anión gap alto",
+          "Respiratoria aguda",
+          "Mixta con alcalosis",
+          "Metabólica con anión gap normal (hiperclorémica)"
+        ],
+        "correcta": 3,
+        "explicacion": "AG = 138 − 128 = 10 (normal): pérdida intestinal de bicarbonato."
       }
     ]
   },
