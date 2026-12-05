@@ -1,0 +1,2226 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "neumologia",
+  "titulo": "Neumología",
+  "subtitulo": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio y TEP con enfoque ENARM",
+  "especialidad": "Neumología",
+  "duracionMin": 400,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "VEF1/CVF < 0.70",
+    "CURB-65",
+    "Esteroide inhalado",
+    "BAAR y GeneXpert",
+    "Criterios de Light",
+    "Wells y dímero D",
+    "Neumotórax a tensión: aguja"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Síndromes pleuropulmonares",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Reconocer cada síndrome por inspección, palpación, percusión y auscultación",
+        "Relacionar cada síndrome con sus causas"
+      ],
+      "temas": [
+        "Condensación",
+        "Atelectasia",
+        "Derrame pleural",
+        "Neumotórax",
+        "Rarefacción (enfisema)"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Síndromes pleuropulmonares",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Semiología",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Neumología de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: Explorar el tórax: los 5 síndromes que salen en el examen",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Semiología",
+          "minutos": 3,
+          "destino": "Semiología"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Pruebas de función pulmonar e insuficiencia respiratoria",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Interpretar un patrón obstructivo y uno restrictivo",
+        "Clasificar la insuficiencia respiratoria con la gasometría"
+      ],
+      "temas": [
+        "Espirometría: CVF, VEF1 y su relación",
+        "Prueba broncodilatadora",
+        "Oscilometría",
+        "Insuficiencia respiratoria tipo I y II"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Pruebas de función pulmonar e insuficiencia respiratoria",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Función pulmonar",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Espirometría y gasometría sin miedo",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Función pulmonar",
+          "minutos": 3,
+          "destino": "Función pulmonar"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Asma",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar asma con clínica y espirometría",
+        "Escalonar el tratamiento y manejar una crisis"
+      ],
+      "temas": [
+        "Atopia y fenotipos",
+        "Diagnóstico: obstrucción reversible",
+        "Tratamiento escalonado GINA",
+        "Crisis asmática"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Asma",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Asma",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: Asma: diagnóstico, escalones y crisis",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Asma",
+          "minutos": 3,
+          "destino": "Asma"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "EPOC",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar EPOC con espirometría",
+        "Elegir el tratamiento estable y manejar la exacerbación"
+      ],
+      "temas": [
+        "Factores de riesgo: tabaco, biomasa, alfa-1 antitripsina",
+        "Bronquitis crónica y enfisema",
+        "Tratamiento estable GOLD",
+        "Exacerbación y oxigenoterapia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: EPOC",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: EPOC",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: EPOC: del tabaco a la oxigenoterapia",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: EPOC",
+          "minutos": 3,
+          "destino": "EPOC"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Tabaquismo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer los daños del tabaco",
+        "Aplicar la intervención breve y el tratamiento farmacológico"
+      ],
+      "temas": [
+        "Nicotina y dependencia",
+        "Enfermedades asociadas",
+        "Índice tabáquico",
+        "Las 5 A y fármacos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tabaquismo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Tabaquismo",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: Ayudar a dejar de fumar en 5 minutos",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Tabaquismo",
+          "minutos": 3,
+          "destino": "Tabaquismo"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Neumonía adquirida en la comunidad",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar la neumonía y estimar su gravedad",
+        "Elegir el lugar de tratamiento y el antibiótico"
+      ],
+      "temas": [
+        "Agentes: neumococo, Mycoplasma, virus",
+        "Diagnóstico clínico y radiográfico",
+        "CURB-65",
+        "Tratamiento empírico"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Neumonía adquirida en la comunidad",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: NAC",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: neumonía adquirida en la comunidad",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: NAC: CURB-65 y el antibiótico correcto",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: NAC",
+          "minutos": 3,
+          "destino": "NAC"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Neumonía nosocomial, aspirativa y absceso pulmonar",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Definir neumonía intrahospitalaria y asociada a ventilador",
+        "Reconocer la neumonía por aspiración y el absceso"
+      ],
+      "temas": [
+        "NIH y NAV: definiciones",
+        "ESKAPE y tratamiento",
+        "Neumonía aspirativa",
+        "Absceso pulmonar"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Neumonía nosocomial, aspirativa y absceso pulmonar",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Neumonía nosocomial",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Neumonía en el hospital: gérmenes resistentes y aspiración",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Neumonía nosocomial",
+          "minutos": 3,
+          "destino": "Neumonía nosocomial"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Infecciones respiratorias en niños y neumonía viral",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar bronquiolitis, crup y bronquitis",
+        "Reconocer los virus respiratorios más frecuentes"
+      ],
+      "temas": [
+        "Bronquiolitis por VSR",
+        "Laringotraqueítis (crup)",
+        "Bronquitis aguda",
+        "Neumonía viral"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Infecciones respiratorias en niños y neumonía viral",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Infecciones pediátricas",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Bronquiolitis, crup y neumonía viral",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Infecciones pediátricas",
+          "minutos": 3,
+          "destino": "Infecciones pediátricas"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Tuberculosis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer la TB primaria, la de reactivación y la miliar",
+        "Diagnosticar y tratar la TB pulmonar según la NOM"
+      ],
+      "temas": [
+        "Primaria y complejo de Ghon",
+        "Reactivación: cavernas apicales",
+        "TB miliar y meníngea",
+        "Diagnóstico y TAES"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tuberculosis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Tuberculosis",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Tuberculosis: del foco de Ghon al tratamiento acortado",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Tuberculosis",
+          "minutos": 3,
+          "destino": "Tuberculosis"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Micosis pulmonares y Pneumocystis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Relacionar cada micosis con su exposición y su paciente",
+        "Elegir el antifúngico adecuado"
+      ],
+      "temas": [
+        "Histoplasmosis",
+        "Coccidioidomicosis",
+        "Criptococosis y aspergilosis",
+        "Pneumocystis jirovecii y actinomicosis"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Micosis pulmonares y Pneumocystis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Micosis",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Hongos que llegan al pulmón",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Micosis",
+          "minutos": 3,
+          "destino": "Micosis"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Derrame pleural, empiema y hemotórax",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar un derrame con los criterios de Light",
+        "Decidir cuándo colocar sonda pleural"
+      ],
+      "temas": [
+        "Fisiopatología del líquido pleural",
+        "Criterios de Light",
+        "Derrame paraneumónico y empiema",
+        "Hemotórax"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Derrame pleural, empiema y hemotórax",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Pleura",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: Líquido en la pleura: trasudado, exudado y empiema",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Pleura",
+          "minutos": 3,
+          "destino": "Pleura"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Neumotórax",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar el neumotórax por su causa",
+        "Reconocer y tratar el neumotórax a tensión"
+      ],
+      "temas": [
+        "Espontáneo primario y secundario",
+        "Iatrogénico y traumático",
+        "Neumotórax a tensión",
+        "Tratamiento según tamaño"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Neumotórax",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Neumotórax",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Neumotórax: cuándo observar y cuándo puncionar",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Neumotórax",
+          "minutos": 3,
+          "destino": "Neumotórax"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Bronquiectasias",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer el cuadro clínico y sus causas",
+        "Indicar el estudio y el tratamiento"
+      ],
+      "temas": [
+        "Definición y círculo vicioso",
+        "Causas: posinfecciosas, fibrosis quística, discinesia",
+        "TACAR: signo del anillo de sello",
+        "Tratamiento y Pseudomonas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Bronquiectasias",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Bronquiectasias",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Bronquiectasias: el moco que no se va",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Bronquiectasias",
+          "minutos": 3,
+          "destino": "Bronquiectasias"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Enfermedad pulmonar intersticial",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer la fibrosis pulmonar idiopática",
+        "Identificar neumonitis por hipersensibilidad y neumoconiosis"
+      ],
+      "temas": [
+        "Fibrosis pulmonar idiopática",
+        "Neumonitis por hipersensibilidad",
+        "Neumoconiosis: silicosis y asbestosis",
+        "Intersticio en enfermedades del tejido conectivo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Enfermedad pulmonar intersticial",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Intersticio",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Fibrosis, granjeros y canteros: el intersticio",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Intersticio",
+          "minutos": 3,
+          "destino": "Intersticio"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Tromboembolia pulmonar e hipertensión pulmonar",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Estimar la probabilidad clínica de TEP y elegir el estudio",
+        "Reconocer la hipertensión pulmonar"
+      ],
+      "temas": [
+        "Factores de riesgo y fisiopatología",
+        "Wells, dímero D y angiotomografía",
+        "TEP masiva y trombólisis",
+        "Hipertensión pulmonar"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tromboembolia pulmonar e hipertensión pulmonar",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: TEP e HAP",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: TEP: Wells, dímero D y anticoagular",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: TEP e HAP",
+          "minutos": 3,
+          "destino": "TEP e HAP"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Tumores de tórax: pulmón, mediastino y pared",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer los tipos de cáncer de pulmón",
+        "Ubicar las masas mediastinales por compartimento"
+      ],
+      "temas": [
+        "Cáncer de pulmón y síndromes paraneoplásicos",
+        "Nódulo pulmonar solitario",
+        "Mediastino anterior: las 4 T",
+        "Tumores de pared torácica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tumores de tórax: pulmón, mediastino y pared",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Tumores",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Masas en el tórax: dónde está y qué es",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Tumores",
+          "minutos": 3,
+          "destino": "Tumores"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Apnea obstructiva del sueño",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Sospechar SAOS en consulta",
+        "Indicar el diagnóstico y el tratamiento"
+      ],
+      "temas": [
+        "Fisiopatología y factores de riesgo",
+        "Cuadro clínico y STOP-BANG",
+        "Polisomnografía e IAH",
+        "CPAP"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Apnea obstructiva del sueño",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: SAOS",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Roncar no es normal: apnea del sueño",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: SAOS",
+          "minutos": 3,
+          "destino": "SAOS"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Síndromes pleuropulmonares",
+      "puntos": [
+        "Condensación (alvéolo lleno de exudado: neumonía, TB, tumor): movilidad disminuida, vibraciones vocales AUMENTADAS, matidez, soplo tubario y estertores crepitantes al final de la inspiración.",
+        "Atelectasia (alvéolo colapsado por obstrucción bronquial): matidez, vibraciones y ruidos disminuidos, y retracción: tráquea y mediastino se desplazan HACIA el lado afectado; el hemidiafragma sube.",
+        "Derrame pleural (≥ 300–400 mL para detectarlo clínicamente): vibraciones vocales disminuidas, matidez, ruidos abolidos; si es grande, desplaza el mediastino AL LADO CONTRARIO.",
+        "Neumotórax: vibraciones disminuidas, HIPERRESONANCIA (timpanismo) y ruidos abolidos; el de tensión desplaza tráquea al lado contrario.",
+        "Rarefacción (enfisema): tórax en tonel, costillas horizontales, poca movilidad, hiperresonancia generalizada y ruidos disminuidos. Pleuritis seca: dolor pleurítico y frote pleural."
+      ],
+      "perla": "La percusión separa los dos más preguntados: derrame = MATE; neumotórax = HIPERRESONANTE. Vibraciones aumentadas solo en condensación."
+    },
+    {
+      "id": "m2",
+      "titulo": "Pruebas de función pulmonar e insuficiencia respiratoria",
+      "puntos": [
+        "Espirometría: mide la CVF (todo el aire que se exhala con fuerza tras inspirar al máximo) y el VEF1 (lo exhalado en el primer segundo). Es el estándar para diagnosticar obstrucción.",
+        "Obstrucción: VEF1/CVF < 0.70 posbroncodilatador (asma, EPOC, bronquiectasias). Restricción: relación normal o alta con CVF < 80 % (fibrosis, obesidad, enfermedad neuromuscular); se confirma con capacidad pulmonar total baja.",
+        "Prueba broncodilatadora positiva: mejoría del VEF1 o la CVF ≥ 12 % y ≥ 200 mL; típica del asma. En la EPOC la obstrucción persiste.",
+        "Oscilometría: pulsos de presión pequeños con una bocina miden la impedancia (resistencia y reactancia) a volumen corriente; útil en niños y en quien no puede hacer maniobras forzadas.",
+        "Insuficiencia respiratoria: PaO2 < 60 mmHg (tipo I, hipoxémica: neumonía, SDRA, TEP) o además PaCO2 > 45–50 mmHg (tipo II, hipercápnica: EPOC, neuromuscular, sobredosis). La PaO2 normal baja con la edad."
+      ],
+      "perla": "VEF1/CVF < 0.70 después del broncodilatador = obstrucción fija = EPOC. Si revierte ≥ 12 % y 200 mL, piensa en asma."
+    },
+    {
+      "id": "m3",
+      "titulo": "Asma",
+      "puntos": [
+        "Enfermedad inflamatoria crónica de la vía aérea con hiperreactividad y obstrucción variable y reversible. La atopia es el principal factor de riesgo; el asma extrínseca (alérgica) inicia en la infancia y la intrínseca después de los 35 años, sin atopia.",
+        "Clínica: sibilancias, disnea, opresión torácica y tos, de predominio nocturno o con ejercicio, frío, infecciones virales o alérgenos. Puede haber eosinofilia e IgE elevada.",
+        "Diagnóstico: espirometría con obstrucción que revierte (VEF1 ≥ 12 % y 200 mL) o variabilidad del flujo espiratorio máximo; en crisis, la Rx muestra hiperinsuflación (diafragmas aplanados, costillas horizontales).",
+        "Tratamiento (GINA): el pilar es el esteroide inhalado. De preferencia budesonida-formoterol a demanda en leves y como mantenimiento y rescate en moderados; se agregan LAMA o biológicos en grave. No usar LABA sin esteroide.",
+        "Crisis: salbutamol inhalado repetido (o en nebulización), oxígeno para SatO2 93–95 %, esteroide sistémico temprano (prednisona o hidrocortisona) y bromuro de ipratropio si es grave; sulfato de magnesio IV en crisis que no responde."
+      ],
+      "perla": "Tórax silencioso, confusión, bradicardia o PaCO2 normal o alta en una crisis = asma casi fatal: prepárate para intubar."
+    },
+    {
+      "id": "m4",
+      "titulo": "EPOC",
+      "puntos": [
+        "Obstrucción crónica, progresiva y no reversible por exposición a tabaco (principal), humo de leña o biomasa (muy importante en mujeres mexicanas) y, rara vez, déficit de alfa-1 antitripsina (enfisema panacinar en jóvenes, de bases).",
+        "Bronquitis crónica: tos con expectoración ≥ 3 meses al año durante ≥ 2 años consecutivos. Enfisema: destrucción de paredes alveolares por desequilibrio proteasa-antiproteasa.",
+        "Diagnóstico: síntomas + exposición + espirometría con VEF1/CVF < 0.70 posbroncodilatador. La gravedad (GOLD 1–4) se mide con el VEF1; el tratamiento se elige por síntomas y exacerbaciones.",
+        "Tratamiento estable: dejar de fumar (lo único, junto con el oxígeno, que cambia la mortalidad), vacunas (influenza, neumococo), rehabilitación pulmonar (4–12 semanas; mejora disnea y calidad de vida) y broncodilatadores de acción larga (LAMA y/o LABA); esteroide inhalado si hay eosinófilos altos y exacerbaciones.",
+        "Exacerbación: broncodilatadores de acción corta, prednisona 40 mg 5 días, antibiótico si aumenta la purulencia del esputo; oxígeno con meta de SatO2 88–92 % y ventilación no invasiva si hay acidosis respiratoria. Oxígeno crónico si PaO2 ≤ 55 mmHg o SatO2 ≤ 88 %."
+      ],
+      "perla": "Lo que alarga la vida en la EPOC: dejar de fumar y el oxígeno domiciliario ≥ 15 h/día cuando está indicado."
+    },
+    {
+      "id": "m5",
+      "titulo": "Tabaquismo",
+      "puntos": [
+        "La nicotina es la responsable de la dependencia: estimula la liberación de dopamina, catecolaminas y cortisol, y eleva la presión arterial y la frecuencia cardiaca. El daño pulmonar lo causan el alquitrán y otros compuestos de la combustión.",
+        "El tabaco causa EPOC, cáncer de pulmón, boca, laringe, esófago, vejiga, páncreas, estómago y cérvix, cardiopatía isquémica, EVC y la mayoría de los neumotórax espontáneos primarios.",
+        "Índice tabáquico (paquetes-año) = cigarros al día × años fumando ÷ 20. Más de 20 paquetes-año es riesgo alto de EPOC y cáncer pulmonar.",
+        "Intervención breve (5 A): Averiguar, Aconsejar, Apreciar la disposición, Ayudar y Arreglar seguimiento. Preguntar por tabaco en cada consulta.",
+        "Fármacos de primera línea: terapia de reemplazo de nicotina (parche más una forma de acción rápida), vareniclina (la más eficaz) o bupropión. Combinar fármaco con consejería duplica el éxito."
+      ],
+      "perla": "Índice tabáquico = cigarros/día × años ÷ 20. Ejemplo: 20 cigarros diarios por 30 años = 30 paquetes-año."
+    },
+    {
+      "id": "m6",
+      "titulo": "Neumonía adquirida en la comunidad",
+      "puntos": [
+        "Infección aguda del parénquima pulmonar adquirida fuera del hospital. Streptococcus pneumoniae es el agente más frecuente a cualquier edad adulta; Mycoplasma pneumoniae predomina en jóvenes (atípica), y los virus causan una parte importante.",
+        "Clínica: fiebre, tos, expectoración, disnea y dolor pleurítico con síndrome de condensación. El diagnóstico requiere un infiltrado nuevo en la radiografía de tórax.",
+        "Pistas radiográficas: consolidación lobar con broncograma aéreo (neumococo); lóbulo abombado con cisura desplazada (Klebsiella, alcohólicos); neumatoceles o cavidades bilaterales (S. aureus, posinfluenza); patrón intersticial (atípicos y virus).",
+        "CURB-65 (1 punto cada uno): Confusión, Urea > 7 mmol/L (BUN > 19 mg/dL), FR ≥ 30, TA sistólica < 90 o diastólica ≤ 60, edad ≥ 65. 0–1: ambulatorio; 2: hospitalizar; ≥ 3: grave, valorar UCI.",
+        "Tratamiento ambulatorio sano: amoxicilina en dosis altas o un macrólido/doxiciclina. Con comorbilidad: amoxicilina-clavulanato o cefalosporina + macrólido, o fluoroquinolona respiratoria. Hospitalizado: ceftriaxona + azitromicina."
+      ],
+      "perla": "CURB-65 ≥ 2 = hospitalizar. Neumonía en un alcohólico con lóbulo superior abombado: Klebsiella."
+    },
+    {
+      "id": "m7",
+      "titulo": "Neumonía nosocomial, aspirativa y absceso pulmonar",
+      "puntos": [
+        "Neumonía intrahospitalaria: aparece ≥ 48 h después del ingreso. Asociada a ventilador (NAV): ≥ 48 h tras la intubación; la ventilación multiplica el riesgo varias veces.",
+        "Temprana (< 5 días): gérmenes de la comunidad (neumococo, H. influenzae, S. aureus sensible). Tardía o con factores de riesgo: Pseudomonas aeruginosa, Acinetobacter baumannii, Klebsiella productora de BLEE y S. aureus resistente a meticilina (grupo ESKAPE).",
+        "Diagnóstico: infiltrado nuevo + fiebre, leucocitosis o secreción purulenta y deterioro de la oxigenación; cultivo de secreción traqueal o lavado broncoalveolar antes del antibiótico. Tratamiento empírico con cobertura antipseudomonas (piperacilina-tazobactam, cefepime o meropenem) ± vancomicina o linezolid.",
+        "Neumonía por aspiración: alteración del estado de conciencia, disfagia, alcoholismo, EVC. Afecta los segmentos declives: lóbulo inferior derecho de pie y segmento posterior del lóbulo superior o superior del inferior acostado. Flora mixta con anaerobios.",
+        "Absceso pulmonar: cavidad con pus y nivel hidroaéreo, casi siempre por aspiración (anaerobios orales: Bacteroides, Prevotella, Fusobacterium). Agudo < 6 semanas. Tratamiento: amoxicilina-clavulanato o clindamicina por semanas; drenaje si no responde o es muy grande (> 6 cm)."
+      ],
+      "perla": "Aspiración = bronquio principal derecho (más vertical y ancho). Cavidad con nivel hidroaéreo + mala dentadura o alcohol = absceso por anaerobios."
+    },
+    {
+      "id": "m8",
+      "titulo": "Infecciones respiratorias en niños y neumonía viral",
+      "puntos": [
+        "Bronquiolitis: primer episodio de sibilancias en menores de 2 años, precedido de rinorrea; el VSR causa la mayoría. Tratamiento de soporte: oxígeno si SatO2 < 90–92 %, hidratación y aspiración nasal. No se recomiendan broncodilatadores ni esteroides de rutina.",
+        "Laringotraqueítis (crup): niños de 6 meses a 3 años, por parainfluenza tipo 1 (el más frecuente); tos perruna, disfonía y estridor inspiratorio; Rx con signo de la torre o punta de lápiz. Tratamiento: dexametasona dosis única (0.15–0.6 mg/kg) y adrenalina nebulizada si hay estridor en reposo.",
+        "Bronquitis aguda: tos de hasta 3 semanas, casi siempre viral (influenza, parainfluenza, rinovirus); el antibiótico no está indicado salvo sospecha de tos ferina.",
+        "Neumonía viral: es la causa más frecuente de neumonía en lactantes y preescolares. VSR, influenza, parainfluenza, metapneumovirus, adenovirus y coronavirus. Rx con infiltrado intersticial peribronquial, hiperinsuflación y atelectasias.",
+        "Adenovirus 3, 7 y 21 puede dejar secuelas: bronquiolitis obliterante y pulmón hiperclaro unilateral (síndrome de Swyer-James). El sarampión puede complicarse con neumonía, la principal causa de muerte por esa enfermedad."
+      ],
+      "perla": "Estridor + tos perruna = crup: dexametasona. Primer episodio de sibilancias en < 2 años = bronquiolitis: soporte, sin salbutamol de rutina."
+    },
+    {
+      "id": "m9",
+      "titulo": "Tuberculosis",
+      "puntos": [
+        "Mycobacterium tuberculosis se transmite por gotitas; el macrófago alveolar forma granulomas caseosos. Primoinfección: foco de Ghon (lóbulo medio o inferior) + adenopatía hiliar = complejo de Ghon; suele resolverse y calcificarse.",
+        "Reactivación (posprimaria): segmentos apicales y posteriores de lóbulos superiores, con cavernas. Clínica: tos > 2 semanas, hemoptisis, fiebre vespertina, diaforesis nocturna y pérdida de peso. Secuelas: bronquiectasias, aspergiloma y aneurisma de Rasmussen (hemoptisis masiva).",
+        "TB miliar: diseminación hematógena en inmunosuprimidos, lactantes y ancianos; nódulos de 1–3 mm difusos. TB meníngea: cefalea, fiebre, rigidez de nuca y afección de pares craneales (VI); LCR con linfocitos, glucosa baja y proteínas altas.",
+        "Diagnóstico: baciloscopia seriada (3 muestras) y prueba molecular (GeneXpert MTB/RIF, que además detecta resistencia a rifampicina); cultivo como confirmación. PPD o IGRA solo indican infección, no enfermedad.",
+        "Tratamiento (TAES): fase intensiva de 2 meses con isoniazida, rifampicina, pirazinamida y etambutol (60 dosis), y fase de sostén de 4 meses con isoniazida y rifampicina. Agregar piridoxina con isoniazida. En VIH es la principal causa de muerte."
+      ],
+      "perla": "Efectos adversos: isoniazida = neuropatía (piridoxina) y hepatitis; rifampicina = orina naranja e interacciones; etambutol = neuritis óptica; pirazinamida = hiperuricemia."
+    },
+    {
+      "id": "m10",
+      "titulo": "Micosis pulmonares y Pneumocystis",
+      "puntos": [
+        "Histoplasma capsulatum: suelo con guano de murciélago y aves (cuevas, gallineros). Aguda: cuadro gripal con adenopatía hiliar; diseminada en inmunosuprimidos. Tratamiento grave: anfotericina B; leve-moderada: itraconazol.",
+        "Coccidioides immitis/posadasii: zonas áridas del norte de México. Neumonía con eritema nodoso y artralgias (\"fiebre del valle\"); la mayoría se autolimita. Fluconazol o itraconazol; anfotericina B si es grave o diseminada.",
+        "Cryptococcus neoformans (heces de paloma): neumonía leve, pero su forma más grave es la meningitis en VIH con CD4 < 100 (tinta china, antígeno). Inducción con anfotericina B + flucitosina y después fluconazol.",
+        "Aspergillus fumigatus: aspergiloma en cavidades previas (TB), aspergilosis invasiva en neutropénicos (signo del halo en TAC) y aspergilosis broncopulmonar alérgica en asmáticos. Tratamiento de la invasiva: voriconazol.",
+        "Pneumocystis jirovecii: VIH con CD4 < 200; disnea progresiva, tos seca, hipoxemia, DHL elevada, infiltrado intersticial bilateral en vidrio despulido; predispone a neumotórax. Tratamiento: TMP-SMX 21 días (+ prednisona si PaO2 < 70). Actinomyces israelii: bacteria anaerobia, no hongo; masas con fístulas y gránulos de azufre; penicilina."
+      ],
+      "perla": "VIH con CD4 < 200 + vidrio despulido + DHL alta = Pneumocystis: TMP-SMX 21 días y profilaxis con TMP-SMX."
+    },
+    {
+      "id": "m11",
+      "titulo": "Derrame pleural, empiema y hemotórax",
+      "puntos": [
+        "Normalmente hay 0.1–0.2 mL/kg de líquido pleural. Se acumula por aumento de la presión hidrostática (insuficiencia cardiaca, la causa más frecuente de derrame), baja presión oncótica (cirrosis, síndrome nefrótico), mayor permeabilidad (infección, cáncer) u obstrucción linfática.",
+        "Criterios de Light (exudado si cumple al menos uno): proteínas pleura/suero > 0.5; DHL pleura/suero > 0.6; DHL pleural > 2/3 del límite superior normal sérico. Trasudados: IC, cirrosis, nefrótico. Exudados: neumonía, cáncer, TB, TEP.",
+        "Derrame paraneumónico complicado o empiema (pus): pH < 7.2, glucosa < 60 mg/dL, DHL > 1000 o bacterias en Gram o cultivo → sonda endopleural más antibiótico; si está tabicado, fibrinolíticos o decorticación.",
+        "Derrame tuberculoso: exudado linfocítico con ADA elevada (> 40 U/L). Derrame maligno: el más frecuente por cáncer de pulmón y de mama; recidivante, valorar pleurodesis.",
+        "Hemotórax: hematocrito pleural ≥ 50 % del sanguíneo; la causa más frecuente es el traumatismo. Tratamiento con sonda pleural; toracotomía si drena > 1,500 mL al colocarla o > 200 mL/h por 2–4 horas."
+      ],
+      "perla": "Light: proteínas > 0.5, DHL > 0.6 o DHL > 2/3 del normal = exudado. pH < 7.2 = sonda pleural."
+    },
+    {
+      "id": "m12",
+      "titulo": "Neumotórax",
+      "puntos": [
+        "Aire en el espacio pleural que colapsa el pulmón. Primario espontáneo: varón joven, alto, delgado y fumador, por ruptura de bulas subpleurales apicales; también en Marfan. Secundario: sobre enfermedad pulmonar (EPOC, Pneumocystis en VIH, fibrosis quística, TB).",
+        "Iatrogénico: catéter venoso central (subclavio), biopsias, toracocentesis y ventilación con presión positiva (barotrauma). Traumático: fracturas costales, heridas penetrantes.",
+        "Clínica: dolor torácico súbito y disnea, con hiperresonancia, vibraciones y ruidos disminuidos del lado afectado. Diagnóstico con Rx de tórax en inspiración (línea pleural sin trama distal) o ultrasonido (ausencia de deslizamiento pleural).",
+        "A tensión: el aire entra y no sale (válvula), colapsa el pulmón y desplaza el mediastino, comprime la cava y baja el retorno venoso: hipotensión, taquicardia, ingurgitación yugular, desviación traqueal contralateral y cianosis. Es un diagnóstico CLÍNICO.",
+        "Tratamiento: a tensión → descompresión inmediata con aguja (2.º espacio intercostal línea medioclavicular o 4.º–5.º línea axilar media) y después sonda pleural. Primario pequeño y estable → observación y oxígeno; grande o sintomático → aspiración o sonda. Recurrencia → videotoracoscopia con pleurodesis."
+      ],
+      "perla": "Neumotórax a tensión: NO esperes la radiografía. Aguja primero, sonda después."
+    },
+    {
+      "id": "m13",
+      "titulo": "Bronquiectasias",
+      "puntos": [
+        "Dilatación anormal e irreversible de los bronquios por un círculo vicioso de infección, inflamación y alteración del aclaramiento mucociliar.",
+        "Causas: posinfecciosa (TB, sarampión, tos ferina, neumonías), fibrosis quística (la más frecuente en jóvenes), discinesia ciliar primaria (Kartagener: situs inversus, sinusitis, infertilidad), inmunodeficiencias y aspergilosis broncopulmonar alérgica.",
+        "Clínica: tos crónica con expectoración abundante diaria durante meses o años, exacerbaciones infecciosas y hemoptisis; estertores gruesos y a veces acropaquia. Espirometría con obstrucción.",
+        "Diagnóstico: TAC de alta resolución (estudio de elección): bronquio más ancho que su arteria (signo del anillo de sello) y vía aérea que no se afila hacia la periferia. La Rx puede mostrar \"vías de tren\".",
+        "Tratamiento: fisioterapia y drenaje de secreciones, vacunas, antibiótico en exacerbaciones según cultivo (H. influenzae, Pseudomonas: ciprofloxacino); macrólido a largo plazo si hay ≥ 3 exacerbaciones al año; cirugía si es localizada o hay hemoptisis grave."
+      ],
+      "perla": "Anillo de sello en la TACAR = bronquiectasias. Bronquiectasias + situs inversus + sinusitis = Kartagener."
+    },
+    {
+      "id": "m14",
+      "titulo": "Enfermedad pulmonar intersticial",
+      "puntos": [
+        "Fibrosis pulmonar idiopática: varón > 60 años, exfumador; disnea progresiva, tos seca, estertores tipo velcro en bases y acropaquia. Patrón restrictivo con DLCO baja. TACAR: neumonía intersticial usual (panal de abeja subpleural y basal, bronquiectasias de tracción). Antifibróticos: pirfenidona o nintedanib.",
+        "Neumonitis por hipersensibilidad: reacción a antígenos orgánicos inhalados (pulmón del cuidador de aves, pulmón del granjero por heno húmedo). Aguda: fiebre, escalofríos, tos y disnea 4–8 h después de la exposición, se resuelve en 48 h; crónica: fibrosis. TAC con vidrio despulido y nódulos centrolobulillares. Lo más importante: evitar el antígeno.",
+        "Silicosis (canteros, mineros, chorro de arena): nódulos en lóbulos superiores y adenopatías hiliares con calcificación en cáscara de huevo; aumenta el riesgo de TB. Asbestosis: fibrosis basal, placas pleurales calcificadas; riesgo de mesotelioma y cáncer de pulmón.",
+        "Enfermedad intersticial en artritis reumatoide, esclerodermia, lupus y Sjögren: puede preceder a la enfermedad articular. La esclerodermia se asocia a neumonía intersticial no específica e hipertensión pulmonar.",
+        "Neumonitis química por inhalación de humos, gases o solventes: daño alveolar agudo; tratamiento de soporte con oxígeno."
+      ],
+      "perla": "Panal de abeja basal + velcro + acropaquia en un exfumador mayor = fibrosis pulmonar idiopática."
+    },
+    {
+      "id": "m15",
+      "titulo": "Tromboembolia pulmonar e hipertensión pulmonar",
+      "puntos": [
+        "La mayoría de los émbolos vienen de trombosis venosa profunda de miembros inferiores. Factores (Virchow): estasis (inmovilidad, cirugía, viajes largos), daño endotelial e hipercoagulabilidad (cáncer, embarazo, anticonceptivos, trombofilias).",
+        "Clínica: disnea súbita (lo más frecuente), dolor pleurítico, taquicardia, taquipnea, hemoptisis e hipoxemia. ECG: taquicardia sinusal (lo más común); S1Q3T3 y sobrecarga del VD en los grandes.",
+        "Probabilidad baja o intermedia (Wells): dímero D; si es normal, se descarta. Probabilidad alta o dímero positivo: angiotomografía pulmonar (estándar actual). Gammagrafía V/Q si hay insuficiencia renal o embarazo.",
+        "Tratamiento: anticoagulación (heparina de bajo peso molecular, rivaroxabán/apixabán) al menos 3 meses. TEP masiva (hipotensión o choque): trombólisis sistémica con alteplasa; si está contraindicada, embolectomía. Filtro de cava si no se puede anticoagular.",
+        "Hipertensión pulmonar: presión media de la arteria pulmonar > 20 mmHg (antes > 25) por cateterismo derecho. Disnea de esfuerzo, fatiga, síncope, P2 reforzado y soplo tricuspídeo; termina en falla del VD (cor pulmonale). La TEP crónica es una causa tratable."
+      ],
+      "perla": "Dímero D normal con probabilidad baja descarta TEP. TEP con hipotensión = trombólisis."
+    },
+    {
+      "id": "m16",
+      "titulo": "Tumores de tórax: pulmón, mediastino y pared",
+      "puntos": [
+        "Cáncer de pulmón: primera causa de muerte por cáncer; el tabaco es el factor principal. Adenocarcinoma (el más frecuente, periférico, también en no fumadores); epidermoide (central, cavitado, hipercalcemia por PTHrp); microcítico (central, muy agresivo, SIADH, Cushing ectópico, Lambert-Eaton).",
+        "Tumor de Pancoast (vértice): síndrome de Horner y dolor del hombro por afectar el plexo braquial. Síndrome de vena cava superior: edema de cara y brazos con circulación colateral.",
+        "Mediastino anterior (las 4 T): timoma (el más frecuente en adultos; se asocia a miastenia gravis), teratoma y otros de células germinales, tiroides retroesternal (bocio) y \"terrible\" linfoma. Medio: quistes y adenopatías. Posterior: tumores neurogénicos (schwannoma), los más frecuentes en niños.",
+        "Linfoma de Hodgkin: células de Reed-Sternberg, picos en jóvenes y > 50 años; el subtipo esclerosis nodular suele dar masa mediastinal. Linfoma no Hodgkin más común: difuso de células B grandes.",
+        "Tumores de pared torácica: cerca de la mitad son benignos (osteocondroma, condroma); el maligno más común es el condrosarcoma. Se presentan como masa con o sin dolor; tratamiento quirúrgico."
+      ],
+      "perla": "Mediastino anterior: timoma, teratoma, tiroides y terrible linfoma. Timoma + debilidad que empeora con el uso = miastenia gravis."
+    },
+    {
+      "id": "m17",
+      "titulo": "Apnea obstructiva del sueño",
+      "puntos": [
+        "Colapso repetido de la vía aérea superior durante el sueño que produce apneas (cese del flujo ≥ 10 segundos) e hipopneas con desaturación y microdespertares.",
+        "Factores de riesgo: obesidad (el principal), cuello grueso, sexo masculino, edad, retrognatia, hipertrofia amigdalina (causa principal en niños), alcohol y sedantes, tabaquismo.",
+        "Clínica: ronquido fuerte, apneas presenciadas, somnolencia diurna (escala de Epworth), cefalea matutina, nicturia y mala concentración. Se asocia a HTA resistente, fibrilación auricular, accidentes de tráfico y diabetes.",
+        "Diagnóstico: polisomnografía (estándar) o poligrafía domiciliaria; índice apnea-hipopnea (IAH): 5–14 leve, 15–29 moderado, ≥ 30 grave. STOP-BANG sirve como tamizaje.",
+        "Tratamiento: bajar de peso, evitar alcohol y sedantes, dormir de lado; CPAP en moderado-grave o sintomático (tratamiento de elección); dispositivos de avance mandibular en leves; amigdalectomía en niños."
+      ],
+      "perla": "HTA resistente en un obeso que ronca: busca apnea del sueño. El tratamiento de elección es la CPAP."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Neumología de un vistazo",
+      "imagen": "assets/img/infografias/neumologia-infografia.svg",
+      "alt": "Infografía de Neumología: asma, EPOC, neumonía, tuberculosis y pleura"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: neumonía adquirida en la comunidad",
+      "imagen": "assets/img/infografias/neumologia-algoritmo.svg",
+      "alt": "Algoritmo de estratificación y tratamiento de la neumonía adquirida en la comunidad"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Semiología",
+      "frente": "Síndrome con vibraciones vocales aumentadas y soplo tubario",
+      "reverso": "Condensación (neumonía)."
+    },
+    {
+      "tema": "Semiología",
+      "frente": "¿Hacia dónde se desplaza el mediastino en la atelectasia?",
+      "reverso": "Hacia el lado afectado (retracción)."
+    },
+    {
+      "tema": "Semiología",
+      "frente": "Percusión en neumotórax",
+      "reverso": "Hiperresonancia o timpanismo."
+    },
+    {
+      "tema": "Semiología",
+      "frente": "Volumen mínimo de derrame detectable a la exploración",
+      "reverso": "Aproximadamente 300–400 mL (en Rx lateral, desde 50–75 mL)."
+    },
+    {
+      "tema": "Función pulmonar",
+      "frente": "Cifra de VEF1/CVF que define obstrucción",
+      "reverso": "< 0.70 posbroncodilatador."
+    },
+    {
+      "tema": "Función pulmonar",
+      "frente": "Criterio de prueba broncodilatadora positiva",
+      "reverso": "Aumento del VEF1 ≥ 12 % y ≥ 200 mL."
+    },
+    {
+      "tema": "Función pulmonar",
+      "frente": "Insuficiencia respiratoria tipo II",
+      "reverso": "PaO2 < 60 mmHg con PaCO2 > 45–50 mmHg (hipercapnia)."
+    },
+    {
+      "tema": "Función pulmonar",
+      "frente": "Patrón espirométrico de la fibrosis pulmonar",
+      "reverso": "Restrictivo: CVF baja con VEF1/CVF normal o alta."
+    },
+    {
+      "tema": "Asma",
+      "frente": "Fármaco base del control del asma",
+      "reverso": "Esteroide inhalado."
+    },
+    {
+      "tema": "Asma",
+      "frente": "Tratamiento preferido de rescate en el asma leve (GINA)",
+      "reverso": "Budesonida-formoterol a demanda."
+    },
+    {
+      "tema": "Asma",
+      "frente": "Factor de riesgo más importante para asma",
+      "reverso": "Atopia."
+    },
+    {
+      "tema": "Asma",
+      "frente": "Signo de gravedad extrema en crisis asmática",
+      "reverso": "Tórax silencioso o PaCO2 normal/alta (fatiga)."
+    },
+    {
+      "tema": "EPOC",
+      "frente": "Definición clínica de bronquitis crónica",
+      "reverso": "Tos productiva ≥ 3 meses al año por ≥ 2 años seguidos."
+    },
+    {
+      "tema": "EPOC",
+      "frente": "Meta de saturación al dar oxígeno en EPOC",
+      "reverso": "88–92 %."
+    },
+    {
+      "tema": "EPOC",
+      "frente": "Indicación de oxígeno domiciliario en EPOC",
+      "reverso": "PaO2 ≤ 55 mmHg o SatO2 ≤ 88 % en reposo."
+    },
+    {
+      "tema": "EPOC",
+      "frente": "Causa genética de enfisema en jóvenes no fumadores",
+      "reverso": "Déficit de alfa-1 antitripsina."
+    },
+    {
+      "tema": "Tabaquismo",
+      "frente": "Fórmula del índice tabáquico",
+      "reverso": "Cigarros al día × años fumando ÷ 20."
+    },
+    {
+      "tema": "Tabaquismo",
+      "frente": "Fármaco más eficaz para dejar de fumar",
+      "reverso": "Vareniclina."
+    },
+    {
+      "tema": "Tabaquismo",
+      "frente": "Las 5 A de la intervención breve",
+      "reverso": "Averiguar, Aconsejar, Apreciar, Ayudar, Arreglar seguimiento."
+    },
+    {
+      "tema": "Tabaquismo",
+      "frente": "Componente del tabaco que causa la dependencia",
+      "reverso": "Nicotina."
+    },
+    {
+      "tema": "NAC",
+      "frente": "Agente más frecuente de NAC",
+      "reverso": "Streptococcus pneumoniae."
+    },
+    {
+      "tema": "NAC",
+      "frente": "Componentes de CURB-65",
+      "reverso": "Confusión, Urea, FR ≥ 30, TA baja y edad ≥ 65."
+    },
+    {
+      "tema": "NAC",
+      "frente": "Tratamiento empírico de NAC hospitalizada (no UCI)",
+      "reverso": "Ceftriaxona + azitromicina (o fluoroquinolona respiratoria)."
+    },
+    {
+      "tema": "NAC",
+      "frente": "Neumonía con lóbulo abombado en alcohólico",
+      "reverso": "Klebsiella pneumoniae."
+    },
+    {
+      "tema": "Neumonía nosocomial",
+      "frente": "Tiempo para definir neumonía intrahospitalaria",
+      "reverso": "≥ 48 horas después del ingreso."
+    },
+    {
+      "tema": "Neumonía nosocomial",
+      "frente": "Gérmenes de la NAV tardía",
+      "reverso": "Pseudomonas, Acinetobacter, enterobacterias BLEE y SAMR."
+    },
+    {
+      "tema": "Neumonía nosocomial",
+      "frente": "Lóbulo más afectado en aspiración estando de pie",
+      "reverso": "Lóbulo inferior derecho."
+    },
+    {
+      "tema": "Neumonía nosocomial",
+      "frente": "Tratamiento del absceso pulmonar por aspiración",
+      "reverso": "Amoxicilina-clavulanato o clindamicina."
+    },
+    {
+      "tema": "Infecciones pediátricas",
+      "frente": "Agente más común de la bronquiolitis",
+      "reverso": "Virus sincitial respiratorio."
+    },
+    {
+      "tema": "Infecciones pediátricas",
+      "frente": "Agente más común del crup",
+      "reverso": "Parainfluenza tipo 1."
+    },
+    {
+      "tema": "Infecciones pediátricas",
+      "frente": "Tratamiento base del crup",
+      "reverso": "Dexametasona dosis única; adrenalina nebulizada si hay estridor en reposo."
+    },
+    {
+      "tema": "Infecciones pediátricas",
+      "frente": "Signo radiográfico del crup",
+      "reverso": "Signo de la torre (estrechamiento subglótico)."
+    },
+    {
+      "tema": "Tuberculosis",
+      "frente": "Complejo de Ghon",
+      "reverso": "Foco pulmonar de primoinfección + adenopatía hiliar."
+    },
+    {
+      "tema": "Tuberculosis",
+      "frente": "Localización típica de la TB de reactivación",
+      "reverso": "Segmentos apicales y posteriores de lóbulos superiores."
+    },
+    {
+      "tema": "Tuberculosis",
+      "frente": "Esquema de tratamiento de TB pulmonar sensible",
+      "reverso": "2 meses HRZE + 4 meses HR."
+    },
+    {
+      "tema": "Tuberculosis",
+      "frente": "Fármaco antifímico que causa neuritis óptica",
+      "reverso": "Etambutol."
+    },
+    {
+      "tema": "Micosis",
+      "frente": "Exposición típica de la histoplasmosis",
+      "reverso": "Cuevas con guano de murciélago o gallineros."
+    },
+    {
+      "tema": "Micosis",
+      "frente": "Tratamiento de Pneumocystis jirovecii",
+      "reverso": "TMP-SMX por 21 días (+ esteroide si PaO2 < 70 mmHg)."
+    },
+    {
+      "tema": "Micosis",
+      "frente": "Fármaco de elección en aspergilosis invasiva",
+      "reverso": "Voriconazol."
+    },
+    {
+      "tema": "Micosis",
+      "frente": "Micosis endémica del norte árido de México",
+      "reverso": "Coccidioidomicosis."
+    },
+    {
+      "tema": "Pleura",
+      "frente": "Criterios de Light para exudado",
+      "reverso": "Proteínas P/S > 0.5, DHL P/S > 0.6 o DHL > 2/3 del límite normal."
+    },
+    {
+      "tema": "Pleura",
+      "frente": "Causa más frecuente de derrame pleural",
+      "reverso": "Insuficiencia cardiaca (trasudado)."
+    },
+    {
+      "tema": "Pleura",
+      "frente": "Dato del líquido que indica colocar sonda en un derrame paraneumónico",
+      "reverso": "pH < 7.2 (o glucosa < 60, pus o Gram positivo)."
+    },
+    {
+      "tema": "Pleura",
+      "frente": "Indicación de toracotomía en hemotórax",
+      "reverso": "> 1,500 mL al drenar o > 200 mL/h por 2–4 h."
+    },
+    {
+      "tema": "Neumotórax",
+      "frente": "Perfil típico del neumotórax espontáneo primario",
+      "reverso": "Varón joven, alto, delgado y fumador."
+    },
+    {
+      "tema": "Neumotórax",
+      "frente": "Tratamiento inmediato del neumotórax a tensión",
+      "reverso": "Descompresión con aguja y luego sonda pleural."
+    },
+    {
+      "tema": "Neumotórax",
+      "frente": "Signo ecográfico de neumotórax",
+      "reverso": "Ausencia de deslizamiento pleural (signo de la estratosfera en modo M)."
+    },
+    {
+      "tema": "Neumotórax",
+      "frente": "Causa infecciosa de neumotórax secundario en VIH",
+      "reverso": "Neumonía por Pneumocystis jirovecii."
+    },
+    {
+      "tema": "Bronquiectasias",
+      "frente": "Estudio de elección para bronquiectasias",
+      "reverso": "TAC de alta resolución."
+    },
+    {
+      "tema": "Bronquiectasias",
+      "frente": "Signo tomográfico de bronquiectasia",
+      "reverso": "Signo del anillo de sello (bronquio más ancho que la arteria)."
+    },
+    {
+      "tema": "Bronquiectasias",
+      "frente": "Triada de Kartagener",
+      "reverso": "Situs inversus, sinusitis crónica y bronquiectasias."
+    },
+    {
+      "tema": "Bronquiectasias",
+      "frente": "Antibiótico oral con cobertura para Pseudomonas",
+      "reverso": "Ciprofloxacino."
+    },
+    {
+      "tema": "Intersticio",
+      "frente": "Patrón tomográfico de la fibrosis pulmonar idiopática",
+      "reverso": "Neumonía intersticial usual: panal de abeja subpleural basal."
+    },
+    {
+      "tema": "Intersticio",
+      "frente": "Antifibróticos para la FPI",
+      "reverso": "Pirfenidona y nintedanib."
+    },
+    {
+      "tema": "Intersticio",
+      "frente": "Neumoconiosis con calcificación hiliar en cáscara de huevo",
+      "reverso": "Silicosis."
+    },
+    {
+      "tema": "Intersticio",
+      "frente": "Pulmón del granjero: tipo de enfermedad",
+      "reverso": "Neumonitis por hipersensibilidad (heno húmedo con actinomicetos)."
+    },
+    {
+      "tema": "TEP e HAP",
+      "frente": "Alteración más frecuente en el ECG de la TEP",
+      "reverso": "Taquicardia sinusal."
+    },
+    {
+      "tema": "TEP e HAP",
+      "frente": "Estudio de elección para confirmar TEP",
+      "reverso": "Angiotomografía pulmonar."
+    },
+    {
+      "tema": "TEP e HAP",
+      "frente": "Indicación de trombólisis en TEP",
+      "reverso": "TEP de alto riesgo: hipotensión o choque."
+    },
+    {
+      "tema": "TEP e HAP",
+      "frente": "Definición hemodinámica actual de hipertensión pulmonar",
+      "reverso": "Presión media de la arteria pulmonar > 20 mmHg por cateterismo."
+    },
+    {
+      "tema": "Tumores",
+      "frente": "Tipo histológico más frecuente de cáncer de pulmón",
+      "reverso": "Adenocarcinoma."
+    },
+    {
+      "tema": "Tumores",
+      "frente": "Cáncer pulmonar que causa SIADH",
+      "reverso": "Carcinoma de células pequeñas (microcítico)."
+    },
+    {
+      "tema": "Tumores",
+      "frente": "Las 4 T del mediastino anterior",
+      "reverso": "Timoma, teratoma, tiroides y terrible linfoma."
+    },
+    {
+      "tema": "Tumores",
+      "frente": "Tumor de Pancoast: síndrome asociado",
+      "reverso": "Síndrome de Horner (ptosis, miosis, anhidrosis)."
+    },
+    {
+      "tema": "SAOS",
+      "frente": "Duración mínima de una apnea",
+      "reverso": "10 segundos."
+    },
+    {
+      "tema": "SAOS",
+      "frente": "Estudio estándar para diagnosticar SAOS",
+      "reverso": "Polisomnografía."
+    },
+    {
+      "tema": "SAOS",
+      "frente": "IAH que define SAOS grave",
+      "reverso": "≥ 30 eventos por hora."
+    },
+    {
+      "tema": "SAOS",
+      "frente": "Tratamiento de elección del SAOS moderado-grave",
+      "reverso": "CPAP."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "Explorar el tórax: los 5 síndromes que salen en el examen",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Espirometría y gasometría sin miedo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "Asma: diagnóstico, escalones y crisis",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "EPOC: del tabaco a la oxigenoterapia",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "Ayudar a dejar de fumar en 5 minutos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "NAC: CURB-65 y el antibiótico correcto",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Neumonía en el hospital: gérmenes resistentes y aspiración",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Bronquiolitis, crup y neumonía viral",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Tuberculosis: del foco de Ghon al tratamiento acortado",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Hongos que llegan al pulmón",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "Líquido en la pleura: trasudado, exudado y empiema",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Neumotórax: cuándo observar y cuándo puncionar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Bronquiectasias: el moco que no se va",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Fibrosis, granjeros y canteros: el intersticio",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "TEP: Wells, dímero D y anticoagular",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Masas en el tórax: dónde está y qué es",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Roncar no es normal: apnea del sueño",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Semiología",
+        "modulo": "m1",
+        "caso": "Hombre de 60 años con fiebre y tos. En la base derecha hay matidez, vibraciones vocales aumentadas, soplo tubario y crepitantes.",
+        "pregunta": "¿Qué síndrome pleuropulmonar presenta?",
+        "opciones": [
+          "Derrame pleural",
+          "Atelectasia",
+          "Condensación",
+          "Neumotórax"
+        ],
+        "correcta": 2,
+        "explicacion": "Vibraciones aumentadas con soplo tubario indican parénquima consolidado: condensación."
+      },
+      {
+        "tema": "Semiología",
+        "modulo": "m1",
+        "caso": "Mujer de 70 años intubada que de pronto desatura. Hay matidez basal izquierda, ruidos abolidos y la tráquea se desvía a la izquierda.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Atelectasia por tapón de moco",
+          "Derrame pleural masivo",
+          "Neumotórax a tensión",
+          "Neumonía lobar"
+        ],
+        "correcta": 0,
+        "explicacion": "Matidez con retracción hacia el lado afectado es atelectasia; el derrame masivo empuja al lado contrario."
+      },
+      {
+        "tema": "Semiología",
+        "modulo": "m1",
+        "caso": "Hombre de 68 años, fumador de 40 paquetes-año, con tórax en tonel, hiperresonancia generalizada y ruidos respiratorios disminuidos.",
+        "pregunta": "¿Qué síndrome describe la exploración?",
+        "opciones": [
+          "Condensación",
+          "Rarefacción pulmonar (enfisema)",
+          "Derrame pleural bilateral",
+          "Paquipleuritis"
+        ],
+        "correcta": 1,
+        "explicacion": "El atrapamiento aéreo del enfisema produce tórax en tonel e hiperresonancia difusa."
+      },
+      {
+        "tema": "Función pulmonar",
+        "modulo": "m2",
+        "caso": "Hombre de 58 años fumador. Espirometría posbroncodilatador: VEF1/CVF de 0.62 y VEF1 de 65 % del predicho, sin respuesta significativa al broncodilatador.",
+        "pregunta": "¿Qué patrón muestra?",
+        "opciones": [
+          "Restrictivo",
+          "Normal",
+          "Obstructivo no reversible",
+          "Mixto reversible"
+        ],
+        "correcta": 2,
+        "explicacion": "Relación < 0.70 que no revierte: obstrucción fija, compatible con EPOC."
+      },
+      {
+        "tema": "Función pulmonar",
+        "modulo": "m2",
+        "caso": "Mujer de 55 años con disnea progresiva y crepitantes tipo velcro. VEF1/CVF de 0.88 con CVF de 58 %.",
+        "pregunta": "¿Qué patrón espirométrico presenta?",
+        "opciones": [
+          "Restrictivo",
+          "Obstructivo",
+          "Obstructivo con respuesta broncodilatadora",
+          "Normal"
+        ],
+        "correcta": 0,
+        "explicacion": "CVF baja con relación conservada sugiere restricción, típica de la fibrosis pulmonar."
+      },
+      {
+        "tema": "Función pulmonar",
+        "modulo": "m2",
+        "caso": "Paciente con EPOC en urgencias: pH 7.29, PaO2 52 mmHg, PaCO2 68 mmHg, HCO3 32.",
+        "pregunta": "¿Qué tipo de insuficiencia respiratoria tiene?",
+        "opciones": [
+          "Tipo I (hipoxémica) pura",
+          "Alcalosis respiratoria",
+          "Tipo II (hipercápnica) agudizada",
+          "No hay insuficiencia respiratoria"
+        ],
+        "correcta": 2,
+        "explicacion": "Hipoxemia con hipercapnia y acidosis sobre un bicarbonato ya compensado: insuficiencia tipo II crónica agudizada."
+      },
+      {
+        "tema": "Asma",
+        "modulo": "m3",
+        "caso": "Niña de 9 años con tos nocturna y sibilancias al correr desde hace 6 meses; tiene rinitis alérgica. La espirometría mejora 18 % con salbutamol.",
+        "pregunta": "¿Cuál es el tratamiento de control más adecuado?",
+        "opciones": [
+          "Salbutamol oral diario",
+          "Antibiótico profiláctico",
+          "Montelukast como único y para siempre",
+          "Esteroide inhalado"
+        ],
+        "correcta": 3,
+        "explicacion": "Asma con obstrucción reversible: el control se basa en esteroide inhalado."
+      },
+      {
+        "tema": "Asma",
+        "modulo": "m3",
+        "caso": "Hombre de 25 años asmático usa salmeterol solo, dos veces al día, desde hace un año.",
+        "pregunta": "¿Qué riesgo tiene este esquema?",
+        "opciones": [
+          "Ninguno, es el tratamiento ideal",
+          "Hipotiroidismo",
+          "Hipoglucemia",
+          "Mayor riesgo de crisis grave y muerte por usar LABA sin esteroide"
+        ],
+        "correcta": 3,
+        "explicacion": "El LABA sin esteroide inhalado aumenta las exacerbaciones graves y la mortalidad."
+      },
+      {
+        "tema": "Asma",
+        "modulo": "m3",
+        "caso": "Mujer de 30 años en crisis asmática: no puede hablar, SatO2 88 %, FR 32, uso de músculos accesorios. Ya recibió salbutamol.",
+        "pregunta": "¿Qué debe agregarse de inmediato?",
+        "opciones": [
+          "Antibiótico IV",
+          "Esteroide sistémico, oxígeno e ipratropio",
+          "Sedación con benzodiacepina",
+          "Propranolol"
+        ],
+        "correcta": 1,
+        "explicacion": "Crisis grave: oxígeno, broncodilatadores repetidos con ipratropio y esteroide sistémico temprano."
+      },
+      {
+        "tema": "EPOC",
+        "modulo": "m4",
+        "caso": "Mujer de 66 años que cocinó con leña 40 años, con tos productiva y disnea. VEF1/CVF posbroncodilatador de 0.60.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Asma",
+          "EPOC por exposición a biomasa",
+          "Fibrosis pulmonar",
+          "Insuficiencia cardiaca"
+        ],
+        "correcta": 1,
+        "explicacion": "Obstrucción fija con exposición crónica a humo de leña es EPOC."
+      },
+      {
+        "tema": "EPOC",
+        "modulo": "m4",
+        "caso": "Hombre de 70 años con EPOC estable, PaO2 de 52 mmHg en reposo en dos mediciones.",
+        "pregunta": "¿Qué medida reduce su mortalidad?",
+        "opciones": [
+          "Teofilina en dosis altas",
+          "Antibiótico profiláctico continuo",
+          "Esteroide oral diario",
+          "Oxígeno domiciliario al menos 15 horas al día"
+        ],
+        "correcta": 3,
+        "explicacion": "El oxígeno crónico prolonga la supervivencia cuando la PaO2 es ≤ 55 mmHg."
+      },
+      {
+        "tema": "EPOC",
+        "modulo": "m4",
+        "caso": "Hombre de 72 años con EPOC que llega con más disnea y esputo purulento. pH 7.30 y PaCO2 62 mmHg a pesar del tratamiento inicial.",
+        "pregunta": "¿Qué soporte ventilatorio está indicado?",
+        "opciones": [
+          "Ventilación mecánica no invasiva",
+          "Oxígeno a 15 L/min con mascarilla con reservorio sin vigilancia",
+          "Ningún soporte",
+          "Traqueostomía urgente"
+        ],
+        "correcta": 0,
+        "explicacion": "La VMNI en la exacerbación con acidosis respiratoria reduce intubación y mortalidad."
+      },
+      {
+        "tema": "Tabaquismo",
+        "modulo": "m5",
+        "caso": "Hombre que fuma 15 cigarros al día desde hace 24 años.",
+        "pregunta": "¿Cuál es su índice tabáquico?",
+        "opciones": [
+          "36 paquetes-año",
+          "18 paquetes-año",
+          "9 paquetes-año",
+          "24 paquetes-año"
+        ],
+        "correcta": 1,
+        "explicacion": "15 × 24 ÷ 20 = 18 paquetes-año."
+      },
+      {
+        "tema": "Tabaquismo",
+        "modulo": "m5",
+        "caso": "Mujer de 40 años fumadora que dice que quiere dejarlo este mes y ya lo intentó sola dos veces.",
+        "pregunta": "¿Cuál es el manejo más eficaz?",
+        "opciones": [
+          "Solo decirle que fume menos",
+          "Ansiolítico",
+          "Esperar a que tenga una enfermedad para motivarla",
+          "Fármaco (vareniclina o reemplazo de nicotina) junto con consejería y seguimiento"
+        ],
+        "correcta": 3,
+        "explicacion": "La combinación de farmacoterapia y consejería ofrece la mayor tasa de abstinencia."
+      },
+      {
+        "tema": "Tabaquismo",
+        "modulo": "m5",
+        "caso": "Joven de 22 años, alto y delgado, fumador, con dolor torácico súbito y disnea.",
+        "pregunta": "¿Qué complicación del tabaco es la más probable?",
+        "opciones": [
+          "Cáncer de pulmón",
+          "Neumotórax espontáneo primario",
+          "EPOC grave",
+          "Tromboembolia pulmonar"
+        ],
+        "correcta": 1,
+        "explicacion": "El tabaquismo es el principal factor de riesgo del neumotórax espontáneo primario en varones jóvenes, altos y delgados."
+      },
+      {
+        "tema": "NAC",
+        "modulo": "m6",
+        "caso": "Hombre de 72 años con fiebre, tos y confusión. FR 32, TA 100/58, BUN de 25 mg/dL. Rx con consolidación lobar.",
+        "pregunta": "¿Cuál es su puntaje CURB-65 y el lugar de manejo?",
+        "opciones": [
+          "1 punto; manejo en casa",
+          "2 puntos; manejo en casa",
+          "0 puntos; sin antibiótico",
+          "5 puntos; hospitalización y valorar UCI"
+        ],
+        "correcta": 3,
+        "explicacion": "Confusión, urea alta, FR ≥ 30, diastólica ≤ 60 y edad ≥ 65 = 5 puntos: neumonía grave."
+      },
+      {
+        "tema": "NAC",
+        "modulo": "m6",
+        "caso": "Estudiante de 20 años con tos seca, cefalea y febrícula de una semana; la Rx muestra infiltrado intersticial bilateral más llamativo que la exploración.",
+        "pregunta": "¿Qué agente es el más probable?",
+        "opciones": [
+          "Klebsiella pneumoniae",
+          "Mycoplasma pneumoniae",
+          "Pseudomonas aeruginosa",
+          "Staphylococcus aureus"
+        ],
+        "correcta": 1,
+        "explicacion": "Neumonía atípica en un joven con disociación clínico-radiológica: Mycoplasma."
+      },
+      {
+        "tema": "NAC",
+        "modulo": "m6",
+        "caso": "Mujer de 35 años sana, CURB-65 de 0, con neumonía lobar.",
+        "pregunta": "¿Cuál es el tratamiento adecuado?",
+        "opciones": [
+          "Hospitalizar con carbapenémico",
+          "Vancomicina IV",
+          "Solo antivirales",
+          "Amoxicilina oral en dosis altas en casa"
+        ],
+        "correcta": 3,
+        "explicacion": "NAC leve en paciente sano: manejo ambulatorio con amoxicilina (o macrólido/doxiciclina)."
+      },
+      {
+        "tema": "Neumonía nosocomial",
+        "modulo": "m7",
+        "caso": "Paciente intubado hace 8 días en UCI, con fiebre, secreción purulenta e infiltrado nuevo.",
+        "pregunta": "¿Qué agente debe cubrirse obligadamente?",
+        "opciones": [
+          "Mycoplasma pneumoniae",
+          "Virus de influenza solamente",
+          "Pseudomonas aeruginosa",
+          "Streptococcus pyogenes"
+        ],
+        "correcta": 2,
+        "explicacion": "La NAV tardía requiere cobertura antipseudomonas (y SAMR según riesgo)."
+      },
+      {
+        "tema": "Neumonía nosocomial",
+        "modulo": "m7",
+        "caso": "Hombre de 50 años alcohólico, con mala higiene dental, con fiebre de 3 semanas, esputo fétido y una cavidad con nivel hidroaéreo en el lóbulo inferior derecho.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Tuberculosis miliar",
+          "Cáncer de pulmón microcítico",
+          "Neumotórax",
+          "Absceso pulmonar por anaerobios"
+        ],
+        "correcta": 3,
+        "explicacion": "Aspiración + esputo pútrido + cavidad con nivel = absceso por anaerobios."
+      },
+      {
+        "tema": "Neumonía nosocomial",
+        "modulo": "m7",
+        "caso": "Anciana con EVC previo y disfagia presenta neumonía después de atragantarse.",
+        "pregunta": "¿Dónde se espera el infiltrado si estaba sentada?",
+        "opciones": [
+          "Lóbulo superior izquierdo",
+          "Língula",
+          "Lóbulo inferior derecho",
+          "Ápices bilaterales"
+        ],
+        "correcta": 2,
+        "explicacion": "En posición erguida el material aspirado cae al lóbulo inferior derecho."
+      },
+      {
+        "tema": "Infecciones pediátricas",
+        "modulo": "m8",
+        "caso": "Niño de 2 años con tos perruna, disfonía y estridor inspiratorio solo al llorar, después de un cuadro de rinorrea.",
+        "pregunta": "¿Cuál es el tratamiento indicado?",
+        "opciones": [
+          "Dexametasona oral en dosis única",
+          "Amoxicilina",
+          "Salbutamol cada 4 horas",
+          "Intubación inmediata"
+        ],
+        "correcta": 0,
+        "explicacion": "Crup leve-moderado: dexametasona dosis única."
+      },
+      {
+        "tema": "Infecciones pediátricas",
+        "modulo": "m8",
+        "caso": "Lactante de 4 meses con rinorrea seguida de tiraje, sibilancias y SatO2 de 89 %.",
+        "pregunta": "¿Cuál es el manejo correcto?",
+        "opciones": [
+          "Esteroide sistémico de rutina",
+          "Antibiótico IV",
+          "Oxígeno, hidratación y aspiración de secreciones",
+          "Salbutamol de rutina cada hora"
+        ],
+        "correcta": 2,
+        "explicacion": "Bronquiolitis: manejo de soporte; las guías no recomiendan broncodilatadores ni esteroides de rutina."
+      },
+      {
+        "tema": "Infecciones pediátricas",
+        "modulo": "m8",
+        "caso": "Adulto de 35 años con tos seca de 10 días sin fiebre, exploración pulmonar normal.",
+        "pregunta": "¿Qué conducta es la adecuada?",
+        "opciones": [
+          "Azitromicina",
+          "Radiografía y TAC",
+          "Esteroide sistémico",
+          "Manejo sintomático sin antibiótico"
+        ],
+        "correcta": 3,
+        "explicacion": "La bronquitis aguda es viral en la gran mayoría; los antibióticos no ayudan."
+      },
+      {
+        "tema": "Tuberculosis",
+        "modulo": "m9",
+        "caso": "Hombre de 45 años diabético con tos de 6 semanas, fiebre vespertina, diaforesis nocturna y pérdida de 8 kg. Rx con cavitación apical derecha.",
+        "pregunta": "¿Qué estudio confirma el diagnóstico de forma rápida?",
+        "opciones": [
+          "Baciloscopia y prueba molecular (GeneXpert) en esputo",
+          "PPD",
+          "Hemocultivo",
+          "Dímero D"
+        ],
+        "correcta": 0,
+        "explicacion": "Baciloscopia seriada y GeneXpert confirman TB pulmonar; el PPD solo indica infección."
+      },
+      {
+        "tema": "Tuberculosis",
+        "modulo": "m9",
+        "caso": "Paciente con TB pulmonar en tratamiento que refiere hormigueo en pies.",
+        "pregunta": "¿Qué fármaco lo causa y cómo se previene?",
+        "opciones": [
+          "Isoniazida; piridoxina",
+          "Rifampicina; ácido fólico",
+          "Etambutol; vitamina A",
+          "Pirazinamida; alopurinol"
+        ],
+        "correcta": 0,
+        "explicacion": "La isoniazida causa neuropatía periférica por déficit de B6; se previene con piridoxina."
+      },
+      {
+        "tema": "Tuberculosis",
+        "modulo": "m9",
+        "caso": "Lactante con VIH, fiebre y nódulos difusos de 2 mm en ambos pulmones.",
+        "pregunta": "¿Qué forma de tuberculosis es la más probable?",
+        "opciones": [
+          "Tuberculosis miliar",
+          "Tuberculosis cavitada apical",
+          "Tuberculoma solitario",
+          "Derrame pleural tuberculoso"
+        ],
+        "correcta": 0,
+        "explicacion": "Micronódulos difusos por diseminación hematógena en un inmunosuprimido: TB miliar."
+      },
+      {
+        "tema": "Micosis",
+        "modulo": "m10",
+        "caso": "Espeleólogo de 30 años con fiebre, tos y adenopatías hiliares 2 semanas después de explorar una cueva con murciélagos.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "Histoplasma capsulatum",
+          "Cryptococcus neoformans",
+          "Aspergillus fumigatus",
+          "Candida albicans"
+        ],
+        "correcta": 0,
+        "explicacion": "La histoplasmosis se adquiere al inhalar esporas del guano de murciélago."
+      },
+      {
+        "tema": "Micosis",
+        "modulo": "m10",
+        "caso": "Hombre de 32 años con VIH sin tratamiento, CD4 de 80, con disnea progresiva, tos seca, SatO2 86 % e infiltrado bilateral en vidrio despulido.",
+        "pregunta": "¿Cuál es el tratamiento de elección?",
+        "opciones": [
+          "Fluconazol",
+          "Anfotericina B sola",
+          "Isoniazida",
+          "TMP-SMX más prednisona"
+        ],
+        "correcta": 3,
+        "explicacion": "Neumonía por Pneumocystis con hipoxemia: TMP-SMX 21 días con esteroide."
+      },
+      {
+        "tema": "Micosis",
+        "modulo": "m10",
+        "caso": "Paciente con leucemia y neutropenia profunda presenta nódulo pulmonar con signo del halo en la TAC.",
+        "pregunta": "¿Qué fármaco está indicado?",
+        "opciones": [
+          "Fluconazol",
+          "TMP-SMX",
+          "Penicilina",
+          "Voriconazol"
+        ],
+        "correcta": 3,
+        "explicacion": "Aspergilosis invasiva en neutropénico: voriconazol."
+      },
+      {
+        "tema": "Pleura",
+        "modulo": "m11",
+        "caso": "Hombre de 60 años con neumonía y derrame. Líquido: pH 7.05, glucosa 40 mg/dL, Gram con cocos grampositivos.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "Solo antibiótico oral",
+          "Diurético",
+          "Toracocentesis repetida cada semana",
+          "Colocar sonda endopleural y continuar antibióticos"
+        ],
+        "correcta": 3,
+        "explicacion": "Derrame paraneumónico complicado: requiere drenaje con sonda."
+      },
+      {
+        "tema": "Pleura",
+        "modulo": "m11",
+        "caso": "Mujer de 70 años con insuficiencia cardiaca y derrame bilateral. Proteínas P/S 0.3, DHL P/S 0.4.",
+        "pregunta": "¿Cómo se clasifica el derrame?",
+        "opciones": [
+          "Exudado",
+          "Trasudado",
+          "Empiema",
+          "Quilotórax"
+        ],
+        "correcta": 1,
+        "explicacion": "No cumple ningún criterio de Light: trasudado, típico de la IC."
+      },
+      {
+        "tema": "Pleura",
+        "modulo": "m11",
+        "caso": "Joven de 25 años con derrame pleural unilateral, exudado linfocítico y ADA de 75 U/L.",
+        "pregunta": "¿Cuál es la causa más probable?",
+        "opciones": [
+          "Insuficiencia cardiaca",
+          "Síndrome nefrótico",
+          "Tuberculosis pleural",
+          "Hipotiroidismo"
+        ],
+        "correcta": 2,
+        "explicacion": "Exudado linfocítico con ADA elevada sugiere tuberculosis pleural."
+      },
+      {
+        "tema": "Neumotórax",
+        "modulo": "m12",
+        "caso": "Motociclista con trauma torácico derecho, TA 70/40, FC 135, yugulares ingurgitadas, tráquea desviada a la izquierda y ruidos abolidos a la derecha.",
+        "pregunta": "¿Cuál es la acción inmediata?",
+        "opciones": [
+          "Radiografía de tórax antes de actuar",
+          "Pericardiocentesis",
+          "TAC de tórax",
+          "Descompresión con aguja del hemitórax derecho"
+        ],
+        "correcta": 3,
+        "explicacion": "Neumotórax a tensión: diagnóstico clínico y descompresión inmediata."
+      },
+      {
+        "tema": "Neumotórax",
+        "modulo": "m12",
+        "caso": "Varón de 19 años, alto y delgado, con dolor torácico súbito; está estable y la Rx muestra un neumotórax apical pequeño.",
+        "pregunta": "¿Cuál es el manejo adecuado?",
+        "opciones": [
+          "Toracotomía urgente",
+          "Anticoagulación",
+          "Intubación",
+          "Observación con oxígeno y Rx de control"
+        ],
+        "correcta": 3,
+        "explicacion": "El neumotórax primario pequeño y estable puede observarse."
+      },
+      {
+        "tema": "Neumotórax",
+        "modulo": "m12",
+        "caso": "Tras la colocación de un catéter subclavio, un paciente presenta disnea y disminución de ruidos del mismo lado.",
+        "pregunta": "¿Qué tipo de neumotórax es?",
+        "opciones": [
+          "Espontáneo primario",
+          "Catamenial",
+          "Espontáneo secundario",
+          "Iatrogénico"
+        ],
+        "correcta": 3,
+        "explicacion": "La punción de la subclavia es causa frecuente de neumotórax iatrogénico."
+      },
+      {
+        "tema": "Bronquiectasias",
+        "modulo": "m13",
+        "caso": "Mujer de 40 años con tos y expectoración abundante diaria desde hace años, que tuvo sarampión complicado de niña. Hay estertores gruesos basales.",
+        "pregunta": "¿Qué estudio confirma el diagnóstico?",
+        "opciones": [
+          "Broncoscopia",
+          "TAC de alta resolución",
+          "Radiografía lateral",
+          "Gammagrafía V/Q"
+        ],
+        "correcta": 1,
+        "explicacion": "La TACAR es el estudio de elección para bronquiectasias."
+      },
+      {
+        "tema": "Bronquiectasias",
+        "modulo": "m13",
+        "caso": "Hombre de 25 años con sinusitis crónica, bronquiectasias, infertilidad y el corazón a la derecha.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Fibrosis quística",
+          "Asma grave",
+          "Síndrome de Kartagener (discinesia ciliar primaria)",
+          "Déficit de alfa-1 antitripsina"
+        ],
+        "correcta": 2,
+        "explicacion": "Situs inversus con sinusitis y bronquiectasias es el síndrome de Kartagener."
+      },
+      {
+        "tema": "Bronquiectasias",
+        "modulo": "m13",
+        "caso": "Paciente con bronquiectasias cuyo cultivo de esputo desarrolla Pseudomonas aeruginosa durante una exacerbación.",
+        "pregunta": "¿Qué antibiótico oral es adecuado?",
+        "opciones": [
+          "Amoxicilina",
+          "Azitromicina como única terapia",
+          "Ciprofloxacino",
+          "Cefalexina"
+        ],
+        "correcta": 2,
+        "explicacion": "El ciprofloxacino es el antibiótico oral con actividad antipseudomonas."
+      },
+      {
+        "tema": "Intersticio",
+        "modulo": "m14",
+        "caso": "Hombre de 68 años exfumador con disnea progresiva de 2 años, tos seca, crepitantes tipo velcro bibasales y acropaquia. TACAR con panal de abeja subpleural.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "EPOC",
+          "Sarcoidosis",
+          "Fibrosis pulmonar idiopática",
+          "Asma"
+        ],
+        "correcta": 2,
+        "explicacion": "Cuadro clásico con patrón de neumonía intersticial usual: FPI."
+      },
+      {
+        "tema": "Intersticio",
+        "modulo": "m14",
+        "caso": "Mujer de 50 años que cría palomas presenta fiebre, tos y disnea unas horas después de limpiar el palomar, que mejoran en 2 días.",
+        "pregunta": "¿Cuál es la medida más importante?",
+        "opciones": [
+          "Antibiótico prolongado",
+          "Antifúngico",
+          "Broncodilatador solo",
+          "Evitar la exposición a las aves"
+        ],
+        "correcta": 3,
+        "explicacion": "En la neumonitis por hipersensibilidad la clave es eliminar el antígeno."
+      },
+      {
+        "tema": "Intersticio",
+        "modulo": "m14",
+        "caso": "Minero de 55 años con nódulos en lóbulos superiores y calcificación hiliar en cáscara de huevo.",
+        "pregunta": "¿Qué infección tiene mayor riesgo de presentar?",
+        "opciones": [
+          "Tuberculosis",
+          "Neumonía por Pneumocystis",
+          "Histoplasmosis diseminada",
+          "Influenza"
+        ],
+        "correcta": 0,
+        "explicacion": "La silicosis altera al macrófago y aumenta el riesgo de tuberculosis."
+      },
+      {
+        "tema": "TEP e HAP",
+        "modulo": "m15",
+        "caso": "Mujer de 35 años con disnea leve tras un viaje en avión. Wells de baja probabilidad y dímero D normal.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "Angiotomografía obligatoria",
+          "Anticoagular 6 meses",
+          "Trombólisis",
+          "Se descarta TEP; buscar otra causa"
+        ],
+        "correcta": 3,
+        "explicacion": "Probabilidad baja con dímero D negativo excluye TEP."
+      },
+      {
+        "tema": "TEP e HAP",
+        "modulo": "m15",
+        "caso": "Hombre de 60 años operado de cadera hace 10 días con disnea súbita, TA 78/50 y dilatación del VD en el ecocardiograma; no tiene contraindicaciones.",
+        "pregunta": "¿Qué tratamiento está indicado?",
+        "opciones": [
+          "Trombólisis sistémica con alteplasa",
+          "Solo aspirina",
+          "Filtro de vena cava como primera opción",
+          "Observación"
+        ],
+        "correcta": 0,
+        "explicacion": "TEP masiva con choque: trombólisis."
+      },
+      {
+        "tema": "TEP e HAP",
+        "modulo": "m15",
+        "caso": "Mujer de 40 años con disnea de esfuerzo progresiva, síncope al subir escaleras, P2 reforzado y soplo tricuspídeo.",
+        "pregunta": "¿Qué estudio confirma la sospecha diagnóstica?",
+        "opciones": [
+          "Cateterismo cardiaco derecho",
+          "Espirometría",
+          "Prueba de esfuerzo",
+          "Radiografía simple"
+        ],
+        "correcta": 0,
+        "explicacion": "La hipertensión pulmonar se confirma midiendo la presión media pulmonar por cateterismo derecho; el eco es el estudio inicial."
+      },
+      {
+        "tema": "Tumores",
+        "modulo": "m16",
+        "caso": "Mujer de 45 años con ptosis palpebral y debilidad que empeora al final del día. La TAC muestra una masa en el mediastino anterior.",
+        "pregunta": "¿Cuál es la masa más probable?",
+        "opciones": [
+          "Schwannoma",
+          "Quiste broncogénico",
+          "Timoma",
+          "Hernia de Bochdalek"
+        ],
+        "correcta": 2,
+        "explicacion": "Masa mediastinal anterior con miastenia gravis: timoma."
+      },
+      {
+        "tema": "Tumores",
+        "modulo": "m16",
+        "caso": "Fumador de 65 años con masa hiliar central, hiponatremia euvolémica y osmolaridad urinaria alta.",
+        "pregunta": "¿Qué tipo de cáncer es el más probable?",
+        "opciones": [
+          "Adenocarcinoma",
+          "Carcinoma de células pequeñas",
+          "Carcinoide típico",
+          "Hamartoma"
+        ],
+        "correcta": 1,
+        "explicacion": "El microcítico se asocia a SIADH."
+      },
+      {
+        "tema": "Tumores",
+        "modulo": "m16",
+        "caso": "Hombre de 60 años, fumador, con dolor en hombro y brazo derechos, ptosis y miosis derechas; Rx con masa en el vértice.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Mesotelioma",
+          "Timoma",
+          "Tumor de Pancoast",
+          "Linfoma de Hodgkin"
+        ],
+        "correcta": 2,
+        "explicacion": "Tumor del vértice que invade el plexo braquial y la cadena simpática: Pancoast."
+      },
+      {
+        "tema": "SAOS",
+        "modulo": "m17",
+        "caso": "Hombre de 50 años, IMC 36, cuello de 45 cm, con ronquido fuerte, somnolencia al manejar y HTA de difícil control.",
+        "pregunta": "¿Qué estudio confirma la sospecha?",
+        "opciones": [
+          "Espirometría",
+          "Electroencefalograma de vigilia",
+          "Polisomnografía",
+          "TAC de cráneo"
+        ],
+        "correcta": 2,
+        "explicacion": "La polisomnografía confirma el SAOS y mide el IAH."
+      },
+      {
+        "tema": "SAOS",
+        "modulo": "m17",
+        "caso": "Paciente con SAOS e índice apnea-hipopnea de 38 eventos por hora.",
+        "pregunta": "¿Cuál es el tratamiento de elección además de bajar de peso?",
+        "opciones": [
+          "Benzodiacepina para dormir",
+          "CPAP nocturna",
+          "Oxígeno solo",
+          "Teofilina"
+        ],
+        "correcta": 1,
+        "explicacion": "SAOS grave: CPAP. Las benzodiacepinas empeoran el colapso de la vía aérea."
+      },
+      {
+        "tema": "SAOS",
+        "modulo": "m17",
+        "caso": "Niño de 5 años que ronca, hace pausas respiratorias al dormir y tiene amígdalas grado IV.",
+        "pregunta": "¿Cuál es el tratamiento de primera línea?",
+        "opciones": [
+          "CPAP de por vida",
+          "Adenoamigdalectomía",
+          "Antibiótico",
+          "Esteroide oral prolongado"
+        ],
+        "correcta": 1,
+        "explicacion": "En niños el SAOS suele deberse a hipertrofia adenoamigdalina: la cirugía es el tratamiento de primera línea."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/neumologia_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/neumologia_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/neumologia_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/neumologia_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/neumologia_hoja.pdf"
+      }
+    ]
+  }
+}

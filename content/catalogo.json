@@ -47,6 +47,18 @@
       "horas": 7.7,
       "preguntas": 60,
       "flashcards": 80
+    },
+    {
+      "id": "neumologia",
+      "titulo": "Neumología",
+      "descripcion": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio y TEP con enfoque ENARM",
+      "especialidad": "Neumología",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-neumologia.jpg",
+      "modulos": 17,
+      "horas": 6.7,
+      "preguntas": 51,
+      "flashcards": 68
     }
   ]
 }

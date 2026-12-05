@@ -48,6 +48,15 @@ FLUJOS = {
         ("Escisión amplia: in situ 0.5–1 cm · ≤ 1 mm 1 cm · 1–2 mm 1–2 cm · > 2 mm 2 cm", 'box', None),
         ("Ganglio centinela si Breslow > 0.8 mm o ulceración · seguimiento de por vida", 'end', None),
     ]),
+    'neumologia': ("Neumonía adquirida en la comunidad", [
+        ("Fiebre, tos, expectoración, disnea o dolor pleurítico", 'box', None),
+        ("Radiografía de tórax: ¿infiltrado nuevo?", 'dec', "No: buscar otro diagnóstico (bronquitis, IC, TEP)"),
+        ("Calcular CURB-65: confusión, urea, FR ≥ 30, TA baja, edad ≥ 65", 'act', None),
+        ("¿CURB-65 de 0–1 y tolera la vía oral?", 'dec', "No (≥ 2): hospitalizar · ceftriaxona + azitromicina"),
+        ("Tratamiento en casa: amoxicilina dosis altas o macrólido/doxiciclina", 'box', None),
+        ("Con comorbilidad: amoxicilina-clavulanato + macrólido o fluoroquinolona respiratoria", 'box', None),
+        ("CURB-65 ≥ 3, choque o ventilación: UCI · revalorar a las 48–72 h", 'end', None),
+    ]),
 }
 
 
