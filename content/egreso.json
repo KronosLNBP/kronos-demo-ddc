@@ -1,0 +1,2021 @@
+{
+ "titulo": "Preparación para tus exámenes de egreso",
+ "minutosPorPregunta": 2,
+ "preguntas": [
+  {
+   "n": 1,
+   "area": "Salud pública",
+   "caso": "Hombre de 50 años con diabetes tipo 2 e IMC de 33. Trabaja como repartidor en motocicleta 13 horas al día, come casi siempre en puestos callejeros y dice que \"no le da tiempo\" de caminar. Hace poco le robaron la moto cerca de su casa y su pareja quiere cambiarse de colonia por miedo.",
+   "pregunta": "¿Qué determinante social explica mejor que no logre cumplir los cambios de estilo de vida?",
+   "opciones": [
+    "Conflicto en la dinámica familiar",
+    "Condiciones laborales precarias",
+    "Inseguridad en su colonia"
+   ],
+   "correcta": 1,
+   "explicacion": "Las jornadas largas y sin horario fijo le impiden alimentarse en casa y hacer ejercicio; la alimentación es el pilar más afectado."
+  },
+  {
+   "n": 2,
+   "area": "Geriatría",
+   "caso": "Mujer de 78 años llevada por su hijo porque tropezó en casa. En el último año la nota más aislada y distraída. Le cuesta leer de cerca y subir el volumen de la televisión. Signos vitales normales.",
+   "pregunta": "¿Qué cambio propio del envejecimiento explica su dificultad para ver de cerca?",
+   "opciones": [
+    "Pérdida de elasticidad y engrosamiento del cristalino",
+    "Engrosamiento de la córnea",
+    "Atrofia del nervio óptico"
+   ],
+   "correcta": 0,
+   "explicacion": "La presbicia se debe a que el cristalino se engruesa y pierde elasticidad, lo que reduce la acomodación para visión cercana."
+  },
+  {
+   "n": 3,
+   "area": "Psiquiatría",
+   "caso": "Mujer de 58 años que vive sola. Desde hace dos meses tiene episodios súbitos de miedo intenso con palpitaciones, dolor torácico, sudoración y náusea, que duran minutos, con temor a morir o \"volverse loca\". Entre episodios teme que vuelvan a ocurrir.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Agorafobia",
+    "Trastorno de ansiedad generalizada",
+    "Trastorno de pánico (crisis de angustia)"
+   ],
+   "correcta": 2,
+   "explicacion": "Crisis súbitas de miedo intenso con síntomas autonómicos y miedo anticipatorio a nuevas crisis definen el trastorno de pánico."
+  },
+  {
+   "n": 4,
+   "area": "Salud mental",
+   "caso": "Hombre de 50 años, cargador en un mercado, con diabetes tipo 2 mal controlada. Se le realiza amputación supracondílea derecha por pie diabético infectado con osteomielitis. Es el único sostén económico de su familia.",
+   "pregunta": "¿Qué aspecto psicosocial debe abordarse de forma prioritaria después de la cirugía?",
+   "opciones": [
+    "Pérdida de su capacidad laboral y fortalecimiento de su red de apoyo",
+    "Riesgo de abuso de sustancias",
+    "Aparición de un trastorno disociativo"
+   ],
+   "correcta": 0,
+   "explicacion": "La amputación limita su trabajo físico y afecta el sustento familiar: hay que planear rehabilitación, reinserción laboral y apoyo social."
+  },
+  {
+   "n": 5,
+   "area": "Salud pública",
+   "caso": "Hombre de 30 años de una comunidad sin agua potable ni drenaje. Desde hace 10 horas tiene evacuaciones líquidas abundantes, blanquecinas, \"en agua de arroz\", sin sangre, con vómito. Está hipotenso y taquicárdico. Varios vecinos que comieron lo mismo tienen el mismo cuadro.",
+   "pregunta": "¿Cuál es el agente causal más probable del brote?",
+   "opciones": [
+    "Shigella dysenteriae",
+    "Vibrio cholerae",
+    "Rotavirus"
+   ],
+   "correcta": 1,
+   "explicacion": "Diarrea secretora masiva \"en agua de arroz\", deshidratación rápida y brote ligado a agua contaminada son típicos del cólera."
+  },
+  {
+   "n": 6,
+   "area": "Neumología",
+   "caso": "Hombre de 55 años que trabaja desde los 15 años como cantero cortando piedra, sin protección respiratoria. Tiene tos crónica, disnea progresiva y pérdida de peso. No fuma.",
+   "pregunta": "¿Qué exposición ocupacional explica mejor su enfermedad pulmonar?",
+   "opciones": [
+    "Polvo de algodón",
+    "Fibras de asbesto",
+    "Polvo de sílice (cuarzo)"
+   ],
+   "correcta": 2,
+   "explicacion": "La inhalación crónica de sílice cristalina en canteras, minas y construcción produce silicosis."
+  },
+  {
+   "n": 7,
+   "area": "Endocrinología",
+   "caso": "Mujer de 50 años con diabetes tipo 2 que toma sus medicamentos correctamente. Desde hace 5 días tiene una celulitis en la pierna izquierda. Llega con fiebre, taquipnea, aliento afrutado, glucosa de 460 mg/dL, pH 7.15, bicarbonato de 12 y cetonas positivas.",
+   "pregunta": "¿Cuál es el factor desencadenante más probable de su complicación aguda?",
+   "opciones": [
+    "La deshidratación previa",
+    "La infección de tejidos blandos",
+    "Un error en la dosis de insulina"
+   ],
+   "correcta": 1,
+   "explicacion": "La infección es el desencadenante más frecuente de la cetoacidosis diabética; aquí la paciente es apegada al tratamiento."
+  },
+  {
+   "n": 8,
+   "area": "Dermatología",
+   "caso": "Hombre de 68 años que inició alopurinol hace tres semanas. Presenta máculas eritematovioláceas confluentes con ampollas y despegamiento de la piel en el 60 % de la superficie corporal, erosiones en boca y conjuntivas, y signo de Nikolsky positivo.",
+   "pregunta": "¿Cuál es el diagnóstico?",
+   "opciones": [
+    "Pénfigo vulgar",
+    "Eritema multiforme menor",
+    "Necrólisis epidérmica tóxica"
+   ],
+   "correcta": 2,
+   "explicacion": "Despegamiento cutáneo mayor al 30 % con afectación de mucosas tras un fármaco (alopurinol, sulfas, anticonvulsivos) es necrólisis epidérmica tóxica."
+  },
+  {
+   "n": 9,
+   "area": "Infectología",
+   "caso": "Niño de 6 años de una zona rural con fiebre, malestar y edema indoloro de ambos párpados del ojo izquierdo desde hace 10 días, con adenopatía preauricular. Vive en una casa de bajareque con techo de palma y paredes agrietadas.",
+   "pregunta": "¿Qué factor de riesgo es el más importante para la enfermedad que se sospecha?",
+   "opciones": [
+    "Abundancia de mosquitos en la zona",
+    "Convivencia con perros",
+    "Vivienda de adobe o bajareque con techo de palma"
+   ],
+   "correcta": 2,
+   "explicacion": "El signo de Romaña sugiere Chagas agudo; el triatomino vive en grietas de paredes de adobe y techos de palma."
+  },
+  {
+   "n": 10,
+   "area": "Dermatología",
+   "caso": "Mujer de 70 años en quimioterapia por cáncer de colon. Desde hace tres días tiene dolor urente y vesículas agrupadas sobre base eritematosa en una franja del costado izquierdo del tórax, que no cruza la línea media. Cambió de detergente hace una semana.",
+   "pregunta": "¿Qué datos de la historia apoyan el diagnóstico más probable?",
+   "opciones": [
+    "Fricción de la ropa y lesiones bilaterales",
+    "Cambio de detergente y lesiones pruriginosas",
+    "Inmunosupresión por quimioterapia, distribución en dermatoma y edad"
+   ],
+   "correcta": 2,
+   "explicacion": "Vesículas dolorosas en un dermatoma unilateral en un adulto mayor inmunosuprimido son herpes zóster, no dermatitis de contacto."
+  },
+  {
+   "n": 11,
+   "area": "Gastroenterología",
+   "caso": "Hombre de 66 años con saciedad temprana, vómito y astenia de un mes. Es de grupo sanguíneo A, consume a diario alimentos ahumados y en salmuera, y tuvo infección por H. pylori que nunca trató. Tiene un ganglio supraclavicular izquierdo palpable.",
+   "pregunta": "¿Qué antecedentes se asocian con la neoplasia que se sospecha?",
+   "opciones": [
+    "Dieta rica en frutas y consumo de vitamina C",
+    "Tratamiento con antihipertensivos",
+    "Grupo sanguíneo A, alimentos ahumados y en salmuera"
+   ],
+   "correcta": 2,
+   "explicacion": "Cáncer gástrico: se asocia a H. pylori, nitrosaminas de ahumados y salados, y al grupo sanguíneo A; el ganglio de Virchow sugiere diseminación."
+  },
+  {
+   "n": 12,
+   "area": "Salud pública",
+   "caso": "En una comunidad agrícola, un bloqueo carretero lleva seis meses impidiendo la entrada de alimentos, y las sequías destruyeron las cosechas y el ganado. Muchos habitantes, de todas las edades, presentan pérdida de peso, falta de apetito, fatiga y debilidad.",
+   "pregunta": "¿Cuál es el principal problema de salud de esta comunidad?",
+   "opciones": [
+    "Intoxicación crónica por plaguicidas",
+    "Desnutrición por inseguridad alimentaria",
+    "Cisticercosis"
+   ],
+   "correcta": 1,
+   "explicacion": "La falta prolongada de alimentos afecta a toda la población y explica la pérdida de peso y la debilidad generalizada."
+  },
+  {
+   "n": 13,
+   "area": "Otorrinolaringología",
+   "caso": "Niño de 8 años con síndrome de Down. Sus padres notan que no escucha bien. La membrana timpánica está opaca, retraída e inmóvil, con líquido seroso detrás, sin fiebre ni dolor.",
+   "pregunta": "¿Qué mecanismo explica su padecimiento?",
+   "opciones": [
+    "Perforación crónica de la membrana timpánica",
+    "Lesión del nervio coclear",
+    "Trompa de Eustaquio corta, más horizontal y con poca función"
+   ],
+   "correcta": 2,
+   "explicacion": "En el síndrome de Down la trompa de Eustaquio es corta, horizontal e hipotónica, lo que favorece la otitis media con derrame."
+  },
+  {
+   "n": 14,
+   "area": "Ginecología",
+   "caso": "Mujer de 30 años con dolor abdominal agudo en fosa ilíaca derecha, amenorrea de 7 semanas y prueba de embarazo positiva. Tuvo dos episodios de enfermedad pélvica inflamatoria por clamidia hace tres años. Fuma 3 cigarrillos al día.",
+   "pregunta": "Ante la sospecha de embarazo ectópico, ¿cuál es su factor de riesgo más importante?",
+   "opciones": [
+    "Tabaquismo leve",
+    "Edad de 30 años",
+    "Antecedente de enfermedad pélvica inflamatoria"
+   ],
+   "correcta": 2,
+   "explicacion": "El daño tubario por salpingitis previa es el factor de riesgo más fuerte para embarazo ectópico."
+  },
+  {
+   "n": 15,
+   "area": "Neumología",
+   "caso": "Hombre de 62 años, fumador intenso, con disnea súbita, dolor pleurítico, hemoptisis y palpitaciones desde hace 5 horas. Tiene una pierna edematosa. TA 95/60, FC 125, SatO2 87 %. El ECG muestra S1Q3T3 y T invertidas de V1 a V4.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Tromboembolia pulmonar",
+    "Edema agudo de pulmón",
+    "Neumonía adquirida en la comunidad"
+   ],
+   "correcta": 0,
+   "explicacion": "Disnea súbita, dolor pleurítico, hemoptisis, hipoxemia, taquicardia y patrón S1Q3T3 sugieren TEP con sobrecarga del ventrículo derecho."
+  },
+  {
+   "n": 16,
+   "area": "Urgencias",
+   "caso": "Hombre de 25 años tras un choque en motocicleta. Tiene dolor en el hemitórax derecho y dificultad respiratoria. En ese lado hay menor movimiento respiratorio, vibraciones vocales disminuidas, hiperresonancia a la percusión y murmullo vesicular abolido.",
+   "pregunta": "¿Qué síndrome pleuropulmonar presenta?",
+   "opciones": [
+    "Neumotórax",
+    "Consolidación",
+    "Derrame pleural"
+   ],
+   "correcta": 0,
+   "explicacion": "Hiperresonancia con ruidos y vibraciones disminuidos es típico del neumotórax; el derrame da matidez."
+  },
+  {
+   "n": 17,
+   "area": "Pediatría",
+   "caso": "Niña de 4 años sin vacunas después del año de edad. Tiene fiebre alta, tos, rinorrea y conjuntivitis desde hace 4 días; hoy apareció un exantema maculopapular que empezó en la cara. En la mucosa yugal hay puntos blancos sobre fondo rojo.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Rubéola",
+    "Sarampión",
+    "Varicela"
+   ],
+   "correcta": 1,
+   "explicacion": "Pródromo con tos, coriza y conjuntivitis, exantema cefalocaudal y manchas de Koplik son patognomónicos de sarampión."
+  },
+  {
+   "n": 18,
+   "area": "Cardiología",
+   "caso": "Hombre de 50 años, hipertenso, con dolor opresivo retroesternal súbito irradiado al brazo izquierdo, diaforesis y disnea desde hace 40 minutos.",
+   "pregunta": "¿Cuál es el primer estudio que debe realizarse para establecer el diagnóstico?",
+   "opciones": [
+    "Radiografía de tórax",
+    "Electrocardiograma de 12 derivaciones",
+    "Ecocardiograma transtorácico"
+   ],
+   "correcta": 1,
+   "explicacion": "Ante dolor torácico sugestivo de SICA, el ECG debe tomarse e interpretarse en menos de 10 minutos."
+  },
+  {
+   "n": 19,
+   "area": "Hematología",
+   "caso": "Mujer de 24 años con fatiga, uñas quebradizas, caída de cabello y menstruaciones abundantes y frecuentes desde hace un año. Está pálida.",
+   "pregunta": "¿Qué estudio confirma la deficiencia de hierro?",
+   "opciones": [
+    "Frotis de sangre periférica",
+    "Ferritina sérica",
+    "Cuenta de reticulocitos"
+   ],
+   "correcta": 1,
+   "explicacion": "La ferritina baja refleja depósitos de hierro disminuidos; es la prueba más útil para confirmar ferropenia."
+  },
+  {
+   "n": 20,
+   "area": "Ginecología",
+   "caso": "Mujer de 27 años con flujo vaginal grisáceo, homogéneo, con olor a pescado que empeora después del coito. pH vaginal de 5.2, prueba de aminas positiva con KOH y células clave en el examen en fresco.",
+   "pregunta": "¿Cuál es el agente más probable?",
+   "opciones": [
+    "Trichomonas vaginalis",
+    "Candida albicans",
+    "Gardnerella vaginalis"
+   ],
+   "correcta": 2,
+   "explicacion": "Criterios de Amsel: flujo homogéneo, pH > 4.5, prueba de aminas positiva y células clave: vaginosis bacteriana."
+  },
+  {
+   "n": 21,
+   "area": "Hematología",
+   "caso": "Hombre de 60 años vegetariano estricto desde hace 10 años con fatiga, palidez, glositis y parestesias en pies. La biometría muestra anemia macrocítica.",
+   "pregunta": "¿Qué estudio confirma la causa de su anemia?",
+   "opciones": [
+    "Ácido fólico sérico",
+    "Ferritina sérica",
+    "Concentración sérica de vitamina B12"
+   ],
+   "correcta": 2,
+   "explicacion": "Anemia macrocítica con síntomas neurológicos en un vegetariano estricto sugiere deficiencia de B12; se confirma midiéndola."
+  },
+  {
+   "n": 22,
+   "area": "Pediatría",
+   "caso": "Lactante de 8 meses en temporada invernal con rinorrea, tos y fiebre baja de 2 días; hoy tiene tiraje, sibilancias y crepitantes finos difusos. Es su primer episodio de sibilancias.",
+   "pregunta": "¿Cuál es el agente etiológico más frecuente de este padecimiento?",
+   "opciones": [
+    "Streptococcus pneumoniae",
+    "Virus parainfluenza tipo 1",
+    "Virus sincitial respiratorio"
+   ],
+   "correcta": 2,
+   "explicacion": "La bronquiolitis es el primer episodio de sibilancias en menores de 2 años; el VSR es su causa más común."
+  },
+  {
+   "n": 23,
+   "area": "Pediatría",
+   "caso": "Niño de 5 años que se cae con frecuencia y para levantarse del suelo se apoya en sus rodillas y muslos. Tiene pantorrillas grandes y marcha de pato. La CPK está muy elevada.",
+   "pregunta": "¿Qué biopsia confirma el diagnóstico?",
+   "opciones": [
+    "Biopsia de músculo",
+    "Biopsia de nervio periférico",
+    "Biopsia de piel"
+   ],
+   "correcta": 0,
+   "explicacion": "Signo de Gowers, seudohipertrofia de pantorrillas y CPK alta sugieren distrofia muscular de Duchenne; la biopsia muscular muestra ausencia de distrofina."
+  },
+  {
+   "n": 24,
+   "area": "Hematología",
+   "caso": "Niña de 4 años con palidez, fiebre, petequias y dolor óseo. El aspirado de médula ósea reporta 70 % de linfoblastos y 5 % de mieloblastos.",
+   "pregunta": "¿Qué tipo de leucemia presenta?",
+   "opciones": [
+    "Leucemia mieloide crónica",
+    "Leucemia mieloide aguda",
+    "Leucemia linfoblástica aguda"
+   ],
+   "correcta": 2,
+   "explicacion": "Predominio de linfoblastos en médula (más de 20 %) en un preescolar corresponde a LLA, la leucemia más común en la infancia."
+  },
+  {
+   "n": 25,
+   "area": "Salud pública",
+   "caso": "En un municipio de 20,000 habitantes aumentan los casos de dengue. Hay agua estancada en patios, mala recolección de basura, alta densidad de Aedes aegypti y ningún programa de control de vectores.",
+   "pregunta": "¿Qué factores son los principales determinantes del problema?",
+   "opciones": [
+    "Alta densidad del vector y falta de saneamiento ambiental",
+    "Envejecimiento de la población",
+    "Migración laboral y bajo nivel educativo"
+   ],
+   "correcta": 0,
+   "explicacion": "La transmisión del dengue depende del criadero del mosquito: agua estancada, basura y ausencia de control vectorial."
+  },
+  {
+   "n": 26,
+   "area": "Cardiología",
+   "caso": "Joven de 17 años con síncope durante un partido de futbol. Su padre murió súbitamente a los 40 años con autopsia normal. El ECG en reposo es normal, pero en la prueba de esfuerzo aparece taquicardia ventricular bidireccional.",
+   "pregunta": "¿Qué gen debe estudiarse para confirmar la sospecha diagnóstica?",
+   "opciones": [
+    "KCNQ1",
+    "RYR2",
+    "SCN5A"
+   ],
+   "correcta": 1,
+   "explicacion": "La taquicardia ventricular polimórfica catecolaminérgica se asocia a mutaciones del receptor de rianodina (RYR2)."
+  },
+  {
+   "n": 27,
+   "area": "Endocrinología",
+   "caso": "Mujer de 38 años con astenia, pérdida de peso, náusea y diarrea. Tiene hiperpigmentación de encías, pliegues y cicatrices, TA de 85/50, sodio de 128 y potasio de 5.9 mEq/L.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Insuficiencia suprarrenal primaria (enfermedad de Addison)",
+    "Hipotiroidismo primario",
+    "Síndrome de Cushing"
+   ],
+   "correcta": 0,
+   "explicacion": "Hiperpigmentación, hipotensión, hiponatremia e hiperpotasemia indican falta de cortisol y aldosterona: enfermedad de Addison."
+  },
+  {
+   "n": 28,
+   "area": "Salud pública",
+   "caso": "En una comunidad indígena de 1,500 habitantes, con acceso limitado a servicios de salud, se confirman seis casos de influenza estacional en noviembre.",
+   "pregunta": "¿Qué medida inmediata es la más adecuada?",
+   "opciones": [
+    "Iniciar antiviral en todo caso sospechoso, sin importar si fue vacunado",
+    "Esperar la confirmación por laboratorio de cada caso antes de tratar",
+    "Dar quimioprofilaxis a toda la comunidad"
+   ],
+   "correcta": 0,
+   "explicacion": "El oseltamivir debe iniciarse pronto en los casos sospechosos, sobre todo en grupos de riesgo, sin esperar la confirmación."
+  },
+  {
+   "n": 29,
+   "area": "Salud pública",
+   "caso": "Una localidad rural reporta una incidencia de cáncer cervicouterino del doble del promedio nacional. Muchas mujeres de 25 a 34 años nunca se han realizado una prueba de detección.",
+   "pregunta": "¿Qué acción de salud pública debe fortalecerse de inmediato?",
+   "opciones": [
+    "Programa de tamizaje con citología cervical",
+    "Vacunación contra VPH a mujeres de 50 años",
+    "Campaña sobre alimentación saludable"
+   ],
+   "correcta": 0,
+   "explicacion": "La detección oportuna (prevención secundaria) con citología identifica lesiones precursoras; en mayores de 35 años se agrega prueba de VPH."
+  },
+  {
+   "n": 30,
+   "area": "Salud pública",
+   "caso": "Al iniciar su servicio social, una médica recopila la ubicación de la comunidad, su pirámide poblacional, las principales causas de enfermedad y muerte, los factores ambientales y los recursos de salud disponibles.",
+   "pregunta": "¿Qué documento integra con esta información?",
+   "opciones": [
+    "Informe de actividades",
+    "Diagnóstico de salud de la comunidad",
+    "Programa de trabajo"
+   ],
+   "correcta": 1,
+   "explicacion": "El diagnóstico de salud reúne datos demográficos, daños a la salud, determinantes y recursos para identificar y priorizar problemas."
+  },
+  {
+   "n": 31,
+   "area": "Salud pública",
+   "caso": "En una localidad, el cáncer más frecuente en mujeres de 25 a 64 años es el cervicouterino. El centro de salud quiere reducir la mortalidad mediante detección temprana.",
+   "pregunta": "¿Qué recurso necesita principalmente para esta estrategia de prevención secundaria?",
+   "opciones": [
+    "Insumos para toma de citología o prueba de VPH",
+    "Vacunas contra VPH",
+    "Folletos de promoción de la salud"
+   ],
+   "correcta": 0,
+   "explicacion": "La prevención secundaria busca detectar la enfermedad en etapas tempranas; requiere insumos de tamizaje. La vacuna es prevención primaria."
+  },
+  {
+   "n": 32,
+   "area": "Salud pública",
+   "caso": "Un comité aplica el método de Hanlon. Problema A: magnitud 6, severidad 3, eficacia 1.5. Problema B: magnitud 4, severidad 5, eficacia 0.5. Problema C: magnitud 3, severidad 4, eficacia 1. Los tres tienen factibilidad de 1.",
+   "pregunta": "¿Qué problema debe atenderse primero?",
+   "opciones": [
+    "El problema B",
+    "El problema A",
+    "El problema C"
+   ],
+   "correcta": 1,
+   "explicacion": "Hanlon: (A + B) × C × D. A = (6 + 3) × 1.5 = 13.5; B = 9 × 0.5 = 4.5; C = 7 × 1 = 7."
+  },
+  {
+   "n": 33,
+   "area": "Farmacología",
+   "caso": "Mujer de 64 años hipertensa tratada con felodipino. Hace una semana empezó a tomar cada mañana un vaso grande de jugo de toronja para bajar de peso. Ahora tiene mareo, rubor, hipotensión y taquicardia.",
+   "pregunta": "¿Qué interacción explica sus síntomas?",
+   "opciones": [
+    "Jugo de toronja con ejercicio",
+    "Felodipino con jugo de toronja",
+    "Felodipino con dieta hiposódica"
+   ],
+   "correcta": 1,
+   "explicacion": "La toronja inhibe el CYP3A4 intestinal y eleva los niveles de felodipino (y de simvastatina), con hipotensión y taquicardia refleja."
+  },
+  {
+   "n": 34,
+   "area": "Farmacología",
+   "caso": "Hombre de 66 años con trasplante renal, en tratamiento con tacrolimus. Hace 4 días le indicaron claritromicina por una infección respiratoria. Ahora tiene temblor, confusión y habla incoherente, y su creatinina subió a 2.1 mg/dL.",
+   "pregunta": "¿Qué mecanismo explica su cuadro?",
+   "opciones": [
+    "Neumonía grave con sepsis",
+    "Inhibición del CYP3A4 por claritromicina que eleva el tacrolimus",
+    "Rechazo agudo del trasplante"
+   ],
+   "correcta": 1,
+   "explicacion": "Los macrólidos inhiben el CYP3A4 y elevan el tacrolimus, que causa neurotoxicidad (temblor, confusión) y nefrotoxicidad."
+  },
+  {
+   "n": 35,
+   "area": "Obstetricia",
+   "caso": "Mujer de 30 años con embarazo de 12 semanas, peso de 92 kg y talla de 1.58 m (IMC de 37).",
+   "pregunta": "¿Cuánto peso se recomienda que gane durante todo el embarazo?",
+   "opciones": [
+    "De 5 a 9 kg",
+    "De 11 a 16 kg",
+    "De 12.5 a 18 kg"
+   ],
+   "correcta": 0,
+   "explicacion": "En mujeres con obesidad (IMC ≥ 30) se recomienda una ganancia total de 5 a 9 kg."
+  },
+  {
+   "n": 36,
+   "area": "Nutrición",
+   "caso": "Mujer de 52 años con hipertensión e hipercolesterolemia que inicia enalapril y atorvastatina. Pregunta qué alimento le ayuda a mejorar su perfil de lípidos sin interferir con sus medicamentos.",
+   "pregunta": "¿Qué recomendación es la más adecuada?",
+   "opciones": [
+    "Aumentar mucho los alimentos ricos en potasio",
+    "Tomar jugo de toronja diariamente",
+    "Aumentar el consumo de fibra soluble"
+   ],
+   "correcta": 2,
+   "explicacion": "La fibra soluble reduce el colesterol LDL; la toronja eleva la atorvastatina y el exceso de potasio con IECA favorece hiperpotasemia."
+  },
+  {
+   "n": 37,
+   "area": "Medicina familiar",
+   "caso": "Mujer de 35 años, costurera, con dolor lumbar mecánico de 2 semanas que mejora con el reposo y empeora al cargar. Exploración neurológica normal, sin datos de alarma.",
+   "pregunta": "¿Qué recomendación de actividad es la más adecuada?",
+   "opciones": [
+    "Mantenerse activa y retomar gradualmente sus actividades",
+    "Ejercicios con carga y torsión diarios",
+    "Reposo absoluto en cama por una semana"
+   ],
+   "correcta": 0,
+   "explicacion": "En la lumbalgia aguda inespecífica, mantenerse activo acelera la recuperación; el reposo en cama la retrasa."
+  },
+  {
+   "n": 38,
+   "area": "Nutrición",
+   "caso": "Hombre de 40 años con obesidad (IMC de 33) e hipertensión que quiere bajar de peso de forma sostenida.",
+   "pregunta": "¿Qué recomendación dietética es la más adecuada?",
+   "opciones": [
+    "Eliminar por completo los carbohidratos",
+    "Déficit de 500 a 750 kcal al día con un patrón tipo mediterráneo o DASH",
+    "Dieta de 800 kcal al día por tiempo indefinido"
+   ],
+   "correcta": 1,
+   "explicacion": "Un déficit moderado y sostenido, con un patrón saludable, logra pérdida de peso y mejora la presión arterial."
+  },
+  {
+   "n": 39,
+   "area": "Pediatría",
+   "caso": "Niño de 8 años, de 24 kg, con fiebre de 39 °C, odinofagia, adenopatías cervicales dolorosas y exudado amigdalino, sin tos.",
+   "pregunta": "¿Cuál es el tratamiento de elección?",
+   "opciones": [
+    "Trimetoprim con sulfametoxazol 10 días",
+    "Penicilina benzatínica 600,000 UI IM dosis única",
+    "Azitromicina como primera opción"
+   ],
+   "correcta": 1,
+   "explicacion": "Faringoamigdalitis estreptocócica: penicilina; benzatínica 600,000 UI si pesa menos de 27 kg, o amoxicilina oral 10 días."
+  },
+  {
+   "n": 40,
+   "area": "Dermatología",
+   "caso": "Mujer de 25 años con manchas hipocrómicas redondas, finamente descamativas, en espalda y hombros, que se notan más después de ir a la playa. Con la lámpara de Wood muestran fluorescencia amarillo verdosa.",
+   "pregunta": "¿Qué recomendación general es la más adecuada además del antimicótico?",
+   "opciones": [
+    "Secar bien la piel y evitar la humedad y la ropa sintética",
+    "Aplicar cremas grasosas varias veces al día",
+    "Exponerse al sol para igualar el tono"
+   ],
+   "correcta": 0,
+   "explicacion": "Pitiriasis versicolor (Malassezia): la humedad, la sudoración y los aceites la favorecen."
+  },
+  {
+   "n": 41,
+   "area": "Gastroenterología",
+   "caso": "Hombre de 45 años con pancreatitis aguda biliar. A las 48 horas persiste con hipotensión que requiere vasopresores y creatinina en aumento.",
+   "pregunta": "¿Qué dato indica que debe ingresar a terapia intensiva?",
+   "opciones": [
+    "Falla orgánica persistente por más de 48 horas",
+    "Lipasa tres veces mayor al límite normal",
+    "Dolor epigástrico irradiado a la espalda"
+   ],
+   "correcta": 0,
+   "explicacion": "La pancreatitis grave se define por falla orgánica persistente (más de 48 h) y requiere manejo en UCI."
+  },
+  {
+   "n": 42,
+   "area": "Cirugía",
+   "caso": "Adolescente de 15 años con dolor periumbilical que migró a fosa ilíaca derecha, fiebre de 39 °C, rebote positivo y leucocitosis. El ultrasonido muestra apéndice engrosado con líquido libre.",
+   "pregunta": "¿Qué medida forma parte del manejo preoperatorio?",
+   "opciones": [
+    "Laxantes por vía oral",
+    "Analgesia y antibiótico intravenosos",
+    "Procinéticos"
+   ],
+   "correcta": 1,
+   "explicacion": "Antes de la apendicectomía se dan ayuno, líquidos, analgesia y antibiótico IV; los laxantes están contraindicados."
+  },
+  {
+   "n": 43,
+   "area": "Pediatría",
+   "caso": "Niño de 3 años, de 15 kg, con bradicardia de 45 lpm, hipotensión y llenado capilar lento a pesar de oxigenación y ventilación adecuadas.",
+   "pregunta": "Si se decide usar atropina, ¿cuál es la dosis inicial?",
+   "opciones": [
+    "1 mg/kg",
+    "0.2 mg/kg",
+    "0.02 mg/kg"
+   ],
+   "correcta": 2,
+   "explicacion": "La dosis pediátrica de atropina para bradicardia es 0.02 mg/kg (mínimo 0.1 mg); la adrenalina es el fármaco de primera línea."
+  },
+  {
+   "n": 44,
+   "area": "Endocrinología",
+   "caso": "Hombre de 48 años con diabetes tipo 2 recién diagnosticada, fumador, sedentario y con antecedente familiar. LDL de 155 mg/dL y HbA1c de 6.4 %.",
+   "pregunta": "¿Cuál es el plan más adecuado para sus lípidos?",
+   "opciones": [
+    "Solo cambios de estilo de vida y repetir el perfil en un año",
+    "Iniciar estatina de alta intensidad y repetir el perfil en 4 a 12 semanas",
+    "Iniciar fibrato y repetir el perfil en 6 meses"
+   ],
+   "correcta": 1,
+   "explicacion": "En diabéticos de 40 a 75 años con factores de riesgo se indica estatina de alta intensidad, con control de lípidos en 4 a 12 semanas."
+  },
+  {
+   "n": 45,
+   "area": "Obstetricia",
+   "caso": "Mujer de 26 años con diabetes tipo 1 desde la infancia y embarazo de 18 semanas.",
+   "pregunta": "¿Cuáles son las metas de control glucémico durante el embarazo?",
+   "opciones": [
+    "Ayuno < 95 mg/dL, 1 h posprandial < 140 mg/dL y HbA1c < 6 %",
+    "Ayuno < 130 mg/dL, 2 h posprandial < 180 mg/dL y HbA1c < 7 %",
+    "Ayuno < 150 mg/dL y HbA1c < 8 %"
+   ],
+   "correcta": 0,
+   "explicacion": "Metas en el embarazo: ayuno < 95, 1 h < 140 o 2 h < 120 mg/dL, y HbA1c < 6 % si se logra sin hipoglucemias."
+  },
+  {
+   "n": 46,
+   "area": "Cirugía",
+   "caso": "Mujer de 62 años con colelitiasis conocida que presenta fiebre de 39 °C, ictericia y dolor en hipocondrio derecho. Tiene leucocitosis, bilirrubina directa elevada y colédoco dilatado de 11 mm.",
+   "pregunta": "Además de líquidos intravenosos, ¿qué medida inicial es indispensable?",
+   "opciones": [
+    "Esperar resultados del hemocultivo antes de tratar",
+    "Antibióticos de amplio espectro intravenosos",
+    "Analgésicos orales y egreso"
+   ],
+   "correcta": 1,
+   "explicacion": "La triada de Charcot sugiere colangitis aguda: antibióticos IV de inmediato y drenaje biliar (CPRE)."
+  },
+  {
+   "n": 47,
+   "area": "Obstetricia",
+   "caso": "Primigesta de 27 años con 37 semanas de gestación, TA de 165/112 mmHg, cefalea intensa que no cede con analgésicos y edema de tobillos. Está en trabajo de parto con 3 cm de dilatación.",
+   "pregunta": "¿Cuál es el dato de alarma que indica gravedad?",
+   "opciones": [
+    "El edema de tobillos",
+    "La cefalea intensa persistente",
+    "Las contracciones uterinas"
+   ],
+   "correcta": 1,
+   "explicacion": "La cefalea persistente es un síntoma de daño neurológico en preeclampsia con datos de severidad y riesgo de eclampsia."
+  },
+  {
+   "n": 48,
+   "area": "Pediatría",
+   "caso": "Niña de 2 años con fiebre de 39 °C, otalgia e irritabilidad. La membrana timpánica está abombada, eritematosa y con movilidad disminuida.",
+   "pregunta": "¿Cuál es el tratamiento inicial de elección?",
+   "opciones": [
+    "Amoxicilina 80 a 90 mg/kg/día",
+    "Claritromicina y referencia",
+    "Solo analgésico y revaloración en una semana"
+   ],
+   "correcta": 0,
+   "explicacion": "Otitis media aguda con fiebre ≥ 39 °C en menor de 2 años: antibiótico inmediato, amoxicilina en dosis altas."
+  },
+  {
+   "n": 49,
+   "area": "Cardiología",
+   "caso": "Mujer de 55 años hipertensa y diabética que suspendió su tratamiento. Tiene TA de 205/120 mmHg, cefalea leve, sin dolor torácico, sin déficit neurológico y con exploración y ECG normales.",
+   "pregunta": "¿Cuál es el manejo más adecuado?",
+   "opciones": [
+    "Nifedipino sublingual cada 30 minutos",
+    "Reducción gradual de la presión en 24 a 48 horas con fármacos orales",
+    "Nitroprusiato intravenoso para bajarla rápido"
+   ],
+   "correcta": 1,
+   "explicacion": "Es una urgencia hipertensiva (sin daño agudo a órgano blanco): se baja gradualmente con fármacos orales; el nifedipino sublingual está contraindicado."
+  },
+  {
+   "n": 50,
+   "area": "Nefrología",
+   "caso": "Hombre de 58 años con diabetes tipo 2, HbA1c de 6.5 % y TA de 128/80. En el seguimiento se encuentra albuminuria de 250 mg en 24 horas.",
+   "pregunta": "¿Qué medida reduce la progresión de su daño renal?",
+   "opciones": [
+    "Agregar una sulfonilurea",
+    "Restringir por completo las proteínas",
+    "Agregar un IECA o un ARA II"
+   ],
+   "correcta": 2,
+   "explicacion": "La albuminuria indica enfermedad renal diabética: los IECA o ARA II (y los iSGLT2) reducen su progresión aun con presión normal."
+  },
+  {
+   "n": 51,
+   "area": "Urgencias",
+   "caso": "Durante una jornada de vacunación en una comunidad rural, una adolescente es mordida en el tobillo por una serpiente probablemente venenosa. Tiene dos marcas puntiformes, dolor intenso, edema y eritema local. El hospital está a una hora.",
+   "pregunta": "¿Cuál es el manejo inicial correcto mientras se traslada?",
+   "opciones": [
+    "Colocar un torniquete y aplicar hielo",
+    "Hacer una incisión y succionar el veneno",
+    "Lavar la herida, inmovilizar la extremidad y trasladar de inmediato"
+   ],
+   "correcta": 2,
+   "explicacion": "Se lava, se inmoviliza y se traslada para valorar el antiveneno. El torniquete, el hielo, las incisiones y la succión empeoran el daño."
+  },
+  {
+   "n": 52,
+   "area": "Investigación",
+   "caso": "Para probar un fármaco contra la hiperplasia prostática se reclutan 120 hombres de 50 a 65 años, todos en etapa inicial, y todos atendidos en una sola clínica privada.",
+   "pregunta": "¿Qué puede afirmarse sobre la muestra?",
+   "opciones": [
+    "Es representativa porque todos tienen el mismo diagnóstico",
+    "Es representativa porque el tamaño de muestra es grande",
+    "Su representatividad es limitada: los resultados no se pueden generalizar a todos los pacientes"
+   ],
+   "correcta": 2,
+   "explicacion": "Restringir la muestra a una clínica, un rango de edad y una sola etapa limita la validez externa."
+  },
+  {
+   "n": 53,
+   "area": "Investigación",
+   "caso": "Para conocer los factores de riesgo de diabetes en un municipio, se incluye solo a los pacientes que acuden a un centro de salud público.",
+   "pregunta": "¿Qué sesgo tiene este estudio?",
+   "opciones": [
+    "Sesgo de información",
+    "Sesgo de selección",
+    "Sesgo de confusión"
+   ],
+   "correcta": 1,
+   "explicacion": "No todos los diabéticos del municipio tienen la misma probabilidad de entrar al estudio: es un sesgo de selección."
+  },
+  {
+   "n": 54,
+   "area": "Investigación",
+   "caso": "Aparece una enfermedad respiratoria nueva, recién declarada pandemia. Aún no se conocen bien sus síntomas, su evolución ni a quién afecta más.",
+   "pregunta": "¿Qué tipo de estudio debe realizarse primero?",
+   "opciones": [
+    "Estudio de cohortes de 10 años",
+    "Descriptivo, como una serie de casos",
+    "Ensayo clínico controlado"
+   ],
+   "correcta": 1,
+   "explicacion": "Ante una enfermedad desconocida, primero se describe quién, cómo y dónde enferma; eso genera hipótesis para estudios analíticos."
+  },
+  {
+   "n": 55,
+   "area": "Investigación",
+   "caso": "Un grupo quiere saber si las mediciones de presión arterial que el paciente hace en casa son tan buenas como el monitoreo ambulatorio de 24 horas para diagnosticar hipertensión.",
+   "pregunta": "¿Qué pregunta de investigación es la más adecuada?",
+   "opciones": [
+    "¿El automonitoreo mejora la adherencia al tratamiento?",
+    "¿Cuántos pacientes prefieren medirse en casa?",
+    "¿Cuál es la sensibilidad y la especificidad del automonitoreo frente al monitoreo ambulatorio?"
+   ],
+   "correcta": 2,
+   "explicacion": "Para evaluar la validez de una prueba diagnóstica se compara contra un estándar de referencia con sensibilidad y especificidad."
+  },
+  {
+   "n": 56,
+   "area": "Investigación",
+   "caso": "En una clínica se comparan tres tratamientos para gastroenteritis en adolescentes. Los pacientes se asignan a cada grupo según el día de la semana en que llegan.",
+   "pregunta": "¿Qué sesgo es el más probable?",
+   "opciones": [
+    "Sesgo de memoria",
+    "Sesgo de publicación",
+    "Sesgo de selección por falta de asignación aleatoria"
+   ],
+   "correcta": 2,
+   "explicacion": "Sin aleatorización los grupos pueden no ser comparables desde el inicio."
+  },
+  {
+   "n": 57,
+   "area": "Investigación",
+   "caso": "Un ensayo compara tres inhibidores de SGLT2 contra placebo para prevenir eventos cardiovasculares. Fármaco A: HR 0.84 (IC 95 % 0.73–0.96). Fármaco B: HR 0.91 (IC 95 % 0.80–1.04). Fármaco C: HR 0.97 (IC 95 % 0.85–1.10).",
+   "pregunta": "¿Qué fármaco demostró reducir significativamente los eventos?",
+   "opciones": [
+    "El fármaco B",
+    "El fármaco C",
+    "El fármaco A"
+   ],
+   "correcta": 2,
+   "explicacion": "Solo el intervalo de confianza del fármaco A no incluye el 1, por lo que su efecto protector es estadísticamente significativo."
+  },
+  {
+   "n": 58,
+   "area": "Bioestadística",
+   "caso": "Un médico dio en cuatro meses 58, 41, 33 y 17 consultas.",
+   "pregunta": "¿Cuál es el rango?",
+   "opciones": [
+    "41",
+    "37.25",
+    "58"
+   ],
+   "correcta": 0,
+   "explicacion": "Rango = valor máximo − valor mínimo = 58 − 17 = 41."
+  },
+  {
+   "n": 59,
+   "area": "Bioestadística",
+   "caso": "Se estudia la relación entre la puntuación de una escala de ansiedad (0 a 40) y una escala de calidad del sueño (0 a 21), ambas ordinales, en 250 estudiantes.",
+   "pregunta": "¿Qué prueba es la adecuada para medir la correlación?",
+   "opciones": [
+    "Chi cuadrada",
+    "Coeficiente de correlación de Spearman",
+    "Prueba t de Student"
+   ],
+   "correcta": 1,
+   "explicacion": "Para correlacionar dos variables ordinales (o sin distribución normal) se usa la correlación de Spearman."
+  },
+  {
+   "n": 60,
+   "area": "Bioestadística",
+   "caso": "Un investigador planea usar una prueba t de Student para comparar los niveles de colesterol entre dos grupos.",
+   "pregunta": "¿Qué supuesto debe verificar antes?",
+   "opciones": [
+    "Que los datos tengan distribución normal",
+    "Que la muestra sea mayor de 1,000",
+    "Que las variables sean cualitativas"
+   ],
+   "correcta": 0,
+   "explicacion": "Las pruebas paramétricas suponen distribución normal (además de varianzas similares)."
+  },
+  {
+   "n": 61,
+   "area": "Bioética",
+   "caso": "A la mitad de un estudio sobre técnicas de sutura, una participante que firmó el consentimiento informado decide que ya no quiere seguir.",
+   "pregunta": "¿Qué debe hacer el investigador?",
+   "opciones": [
+    "Permitir que se retire en cualquier momento sin consecuencias en su atención",
+    "Pedirle que termine el estudio porque ya firmó",
+    "Retirarla solo si justifica su decisión por escrito"
+   ],
+   "correcta": 0,
+   "explicacion": "El participante puede retirarse en cualquier momento sin dar explicaciones y sin afectar su atención médica."
+  },
+  {
+   "n": 62,
+   "area": "Investigación",
+   "caso": "Sesenta pacientes en hemodiálisis se asignan al azar, mediante una tabla de números aleatorios, a recibir omega-3 o placebo.",
+   "pregunta": "¿Qué método de asignación se utilizó?",
+   "opciones": [
+    "Por cuotas",
+    "Por conveniencia",
+    "Aleatorio simple"
+   ],
+   "correcta": 2,
+   "explicacion": "Cada paciente tuvo la misma probabilidad de quedar en cualquier grupo: es asignación aleatoria simple."
+  },
+  {
+   "n": 63,
+   "area": "Salud pública",
+   "caso": "En una comunidad serrana, el pasante atiende a muchas personas con fatiga, estreñimiento, intolerancia al frío, bradicardia y crecimiento difuso del cuello.",
+   "pregunta": "¿Qué pregunta orienta mejor la búsqueda del problema de salud?",
+   "opciones": [
+    "¿Cuántos tienen antecedente familiar de cáncer?",
+    "¿Qué tipo de cáncer de tiroides es más frecuente aquí?",
+    "¿Existe deficiencia de yodo en la población?"
+   ],
+   "correcta": 2,
+   "explicacion": "Bocio con hipotiroidismo en muchos habitantes sugiere bocio endémico por deficiencia de yodo."
+  },
+  {
+   "n": 64,
+   "area": "Bioestadística",
+   "caso": "Un estudio busca la prevalencia de síntomas depresivos en estudiantes usando el inventario de Beck, con punto de corte de 14.",
+   "pregunta": "¿Cómo deben describirse los resultados principales?",
+   "opciones": [
+    "Calculando solo la media de edad",
+    "Buscando relaciones causales con histogramas",
+    "Clasificando los puntajes y reportando frecuencias y porcentajes"
+   ],
+   "correcta": 2,
+   "explicacion": "La prevalencia se obtiene clasificando a los participantes según el punto de corte y reportando frecuencias."
+  },
+  {
+   "n": 65,
+   "area": "Medicina basada en evidencia",
+   "caso": "En urgencias pediátricas se indicaron tres manejos: hidratación oral en gastroenteritis sin deshidratación, broncodilatadores de rutina en bronquiolitis sin broncoespasmo, y valoración quirúrgica en apendicitis.",
+   "pregunta": "¿Qué práctica conviene revisar con la evidencia porque podría no estar justificada?",
+   "opciones": [
+    "La hidratación oral en gastroenteritis",
+    "Los broncodilatadores de rutina en bronquiolitis",
+    "La valoración quirúrgica en apendicitis"
+   ],
+   "correcta": 1,
+   "explicacion": "Las guías no recomiendan broncodilatadores de rutina en la bronquiolitis: no mejoran la evolución."
+  },
+  {
+   "n": 66,
+   "area": "Medicina basada en evidencia",
+   "caso": "Un distrito sanitario quiere actualizar el manejo de la diabetes porque su mortalidad está por arriba de la media nacional.",
+   "pregunta": "¿Qué fuente ofrece recomendaciones con nivel de evidencia para cambiar la práctica?",
+   "opciones": [
+    "La opinión de un experto local",
+    "Un reporte de caso",
+    "Guías de práctica clínica"
+   ],
+   "correcta": 2,
+   "explicacion": "Las guías integran la mejor evidencia disponible y la convierten en recomendaciones graduadas."
+  },
+  {
+   "n": 67,
+   "area": "Farmacología",
+   "caso": "Hombre de 74 años con insuficiencia cardiaca y fibrilación auricular, anticoagulado con warfarina, pregunta si puede tomar coenzima Q10 que vio en internet.",
+   "pregunta": "¿Qué información es prioritario darle?",
+   "opciones": [
+    "Que puede tomarla sin ninguna precaución",
+    "Que la coenzima Q10 puede interactuar con la warfarina y alterar su efecto",
+    "Que la coenzima Q10 cura la insuficiencia cardiaca"
+   ],
+   "correcta": 1,
+   "explicacion": "La seguridad es lo primero: la coenzima Q10 puede reducir el efecto de la warfarina y aumentar el riesgo trombótico."
+  },
+  {
+   "n": 68,
+   "area": "Medicina basada en evidencia",
+   "caso": "Se encuentra un estudio transversal que encuestó a 400 adultos mayores sobre tabaquismo y EPOC en un solo momento.",
+   "pregunta": "En la jerarquía clásica de evidencia, ¿qué nivel tiene este estudio?",
+   "opciones": [
+    "Nivel II (cohorte bien diseñada)",
+    "Nivel I (ensayo clínico aleatorizado)",
+    "Nivel III (observacional descriptivo)"
+   ],
+   "correcta": 2,
+   "explicacion": "Los estudios transversales miden asociación, no causalidad; se ubican por debajo de los ensayos y las cohortes."
+  },
+  {
+   "n": 69,
+   "area": "Obstetricia",
+   "caso": "Mujer de 29 años con embarazo de 20 semanas, sin complicaciones. Dejó por miedo todo el ejercicio y toma cuatro tazas de café al día.",
+   "pregunta": "¿Qué recomendación es la más adecuada?",
+   "opciones": [
+    "Ejercicio aeróbico moderado regular y limitar el café a una o dos tazas al día",
+    "Reposo absoluto y suspender todo líquido con cafeína",
+    "Ejercicio de alto impacto diario y café sin límite"
+   ],
+   "correcta": 0,
+   "explicacion": "El ejercicio moderado es seguro y benéfico en el embarazo; la cafeína debe limitarse a menos de 200 mg al día."
+  },
+  {
+   "n": 70,
+   "area": "Neurología",
+   "caso": "Mujer de 20 años con cefalea opresiva bilateral, leve a moderada, sin náusea ni fotofobia, que aparece en épocas de estrés. Tiene úlcera péptica en tratamiento.",
+   "pregunta": "¿Qué analgésico es el más adecuado?",
+   "opciones": [
+    "Paracetamol",
+    "Ácido acetilsalicílico",
+    "Ibuprofeno"
+   ],
+   "correcta": 0,
+   "explicacion": "Cefalea tensional en una paciente con enfermedad ácido-péptica: se prefiere paracetamol para evitar el daño gástrico de los AINE."
+  },
+  {
+   "n": 71,
+   "area": "Endocrinología",
+   "caso": "Mujer de 44 años con acantosis nigricans, IMC de 30 y antecedentes familiares de diabetes. No tiene síntomas. Su glucosa en ayuno fue de 132 mg/dL.",
+   "pregunta": "¿Qué resultado confirma el diagnóstico de diabetes?",
+   "opciones": [
+    "Una segunda prueba alterada, como HbA1c ≥ 6.5 %",
+    "Curva de tolerancia a 2 horas ≥ 140 mg/dL",
+    "Glucosa en ayuno mayor de 100 mg/dL"
+   ],
+   "correcta": 0,
+   "explicacion": "Sin síntomas, el diagnóstico requiere dos pruebas alteradas: glucosa en ayuno ≥ 126, HbA1c ≥ 6.5 % o glucosa a 2 h ≥ 200 mg/dL."
+  },
+  {
+   "n": 72,
+   "area": "Medicina basada en evidencia",
+   "caso": "Un estudio pequeño encontró que exponer a recién nacidos por cesárea a fluidos vaginales maternos modifica parcialmente su microbioma, sin demostrar beneficios clínicos a largo plazo.",
+   "pregunta": "¿Qué información debe darse a las madres que pregunten por esta práctica?",
+   "opciones": [
+    "Que siempre debe hacerse en toda cesárea",
+    "Que está demostrado que previene asma y obesidad",
+    "Que la evidencia es exploratoria y aún no demuestra beneficios en la salud"
+   ],
+   "correcta": 2,
+   "explicacion": "Una asociación y un cambio en el microbioma no prueban beneficio clínico; es evidencia preliminar."
+  },
+  {
+   "n": 73,
+   "area": "Bioética",
+   "caso": "Hombre de 72 años con cáncer terminal y ascitis a tensión que le dificulta respirar. Se le propone una paracentesis que no cambiará su pronóstico, pero aliviará su disnea.",
+   "pregunta": "¿Qué principio bioético se aplica principalmente?",
+   "opciones": [
+    "Beneficencia",
+    "No maleficencia",
+    "Justicia"
+   ],
+   "correcta": 0,
+   "explicacion": "El procedimiento busca el bienestar del paciente aliviando su síntoma: beneficencia."
+  },
+  {
+   "n": 74,
+   "area": "Nutrición",
+   "caso": "Mujer de 28 años vegana desde hace 4 años con fatiga, palidez, glositis y anemia macrocítica.",
+   "pregunta": "¿Qué recomendación respeta su estilo de vida y corrige el problema?",
+   "opciones": [
+    "Alimentos fortificados o suplementos de vitamina B12",
+    "Más leguminosas como fuente de hierro",
+    "Más hongos para aumentar la vitamina D"
+   ],
+   "correcta": 0,
+   "explicacion": "La B12 está casi solo en alimentos de origen animal; los veganos necesitan alimentos fortificados o suplemento."
+  },
+  {
+   "n": 75,
+   "area": "Bioética",
+   "caso": "En el ultrasonido de una embarazada de 22 semanas se ve \"lodo\" en el líquido amniótico, que puede deberse a infección o a microsangrados sin importancia.",
+   "pregunta": "¿Qué acción respeta el principio de no maleficencia?",
+   "opciones": [
+    "Completar el estudio para descartar infección antes de dar tratamiento",
+    "Iniciar antibióticos de inmediato",
+    "No hacer nada y citarla al final del embarazo"
+   ],
+   "correcta": 0,
+   "explicacion": "No maleficencia es evitar daño innecesario: no se expone a la madre y al feto a fármacos sin confirmar el diagnóstico."
+  },
+  {
+   "n": 76,
+   "area": "Medicina basada en evidencia",
+   "caso": "Un metaanálisis reporta que el pinzamiento tardío del cordón en prematuros se asocia a transfusión con un RR de 0.65 (IC 95 % 0.50–0.84).",
+   "pregunta": "¿Cómo se interpreta?",
+   "opciones": [
+    "El pinzamiento tardío reduce el riesgo de transfusión",
+    "No hay diferencia entre ambos",
+    "El pinzamiento tardío aumenta el riesgo"
+   ],
+   "correcta": 0,
+   "explicacion": "Un RR menor de 1 con un intervalo que no incluye el 1 indica un efecto protector significativo."
+  },
+  {
+   "n": 77,
+   "area": "Bioética",
+   "caso": "Hombre de 28 años acude a hacerse una prueba de VIH. El personal le da orientación y consejería antes y después de la prueba.",
+   "pregunta": "¿Qué principio se ejerce con la consejería?",
+   "opciones": [
+    "Justicia",
+    "Autonomía",
+    "Beneficencia"
+   ],
+   "correcta": 2,
+   "explicacion": "La consejería busca el bienestar integral del paciente ante un resultado de alto impacto."
+  },
+  {
+   "n": 78,
+   "area": "Bioética",
+   "caso": "Hombre de 50 años, lúcido y con antecedente de depresión, tiene un probable hepatocarcinoma. Su hija pide que no se le diga nada, pero él solicita conocer toda la información.",
+   "pregunta": "¿Cómo debe proceder el médico?",
+   "opciones": [
+    "Ocultar el diagnóstico como pide la hija",
+    "Informar al paciente de forma completa y con apoyo de su familia",
+    "Pedir que se le declare incapaz antes de informar"
+   ],
+   "correcta": 1,
+   "explicacion": "El paciente es capaz y pidió saber: prevalece su autonomía y su derecho a la información."
+  },
+  {
+   "n": 79,
+   "area": "Bioética",
+   "caso": "Hombre de 76 años llevado a urgencias por paramédicos, con fiebre, deshidratación, respiración de Kussmaul y confusión. No tiene familiares presentes y no puede decidir.",
+   "pregunta": "¿Qué debe hacer el médico?",
+   "opciones": [
+    "Esperar a que recupere la conciencia para pedir su consentimiento",
+    "Iniciar de inmediato el tratamiento para preservar su vida",
+    "Esperar a localizar a un familiar para que firme"
+   ],
+   "correcta": 1,
+   "explicacion": "En una urgencia con riesgo vital y sin capacidad para decidir, se actúa de inmediato en beneficio del paciente."
+  },
+  {
+   "n": 80,
+   "area": "Bioética",
+   "caso": "Mujer de 36 años con tres cesáreas previas que se le practicará una cuarta. Se le recomienda la oclusión tubaria por el alto riesgo de otro embarazo, pero la rechaza sin dar motivos.",
+   "pregunta": "¿Qué principio representa su decisión?",
+   "opciones": [
+    "Justicia",
+    "Autonomía",
+    "Beneficencia"
+   ],
+   "correcta": 1,
+   "explicacion": "La paciente capaz puede rechazar un procedimiento recomendado sin justificarse: autonomía."
+  },
+  {
+   "n": 81,
+   "area": "Ética médica",
+   "caso": "Embarazada de 35 semanas acude por cefalea persistente y edema. Un interno le indica analgésicos sin tomar la presión con cuidado ni pedir estudios. Al día siguiente regresa con fosfenos y se diagnostica preeclampsia.",
+   "pregunta": "¿Qué tipo de falta se cometió?",
+   "opciones": [
+    "Impericia por falta de título",
+    "Negligencia: se omitió la valoración y los estudios necesarios",
+    "Ninguna, el cuadro no era sospechoso"
+   ],
+   "correcta": 1,
+   "explicacion": "Omitir la evaluación debida ante síntomas de alarma es negligencia."
+  },
+  {
+   "n": 82,
+   "area": "Ética médica",
+   "caso": "Paciente con neurosífilis que en consultas previas nunca mencionó sus lesiones genitales ni el exantema por vergüenza.",
+   "pregunta": "¿Qué obligación del paciente no cumplió?",
+   "opciones": [
+    "Acudir siempre con el mismo médico",
+    "Dar información veraz y completa sobre su estado de salud",
+    "Pagar sus consultas"
+   ],
+   "correcta": 1,
+   "explicacion": "El paciente tiene la obligación de proporcionar información completa para que el médico pueda diagnosticar y tratar."
+  },
+  {
+   "n": 83,
+   "area": "Ética médica",
+   "caso": "Mujer de 35 años con resfriado común exige ceftriaxona y dexametasona \"porque siempre le funcionan\".",
+   "pregunta": "¿Qué obligación del médico está en juego?",
+   "opciones": [
+    "Dar lo que pide la paciente para mantenerla satisfecha",
+    "Prescribir con base en su juicio clínico y la evidencia científica",
+    "Firmar un consentimiento y prescribir lo solicitado"
+   ],
+   "correcta": 1,
+   "explicacion": "El médico debe prescribir con sustento científico; antibióticos y esteroides no están indicados en infecciones virales."
+  },
+  {
+   "n": 84,
+   "area": "Ética médica",
+   "caso": "La dirección de un centro de salud ordena a los médicos recetar solo ranitidina a todos los pacientes con úlcera, porque hay un lote por caducar, aunque esté indicado el omeprazol.",
+   "pregunta": "¿Qué derecho del médico se vulnera?",
+   "opciones": [
+    "Recibir un trato respetuoso de los pacientes",
+    "Recibir capacitación continua",
+    "Ejercer la profesión libremente y sin presiones"
+   ],
+   "correcta": 2,
+   "explicacion": "El médico tiene derecho a decidir el tratamiento según su juicio clínico, sin presiones administrativas."
+  },
+  {
+   "n": 85,
+   "area": "Medicina legal",
+   "caso": "Embarazada de 37 semanas con preeclampsia que presenta convulsiones; se interrumpe el embarazo y en terapia intensiva sufre una hemorragia cerebral y fallece horas después.",
+   "pregunta": "¿Qué debe anotarse como causa directa de la muerte en el certificado?",
+   "opciones": [
+    "Hemorragia cerebral",
+    "Embarazo de 37 semanas",
+    "Preeclampsia"
+   ],
+   "correcta": 0,
+   "explicacion": "La causa directa es la enfermedad o estado que produjo la muerte en forma inmediata; la eclampsia y la preeclampsia son causas antecedentes."
+  },
+  {
+   "n": 86,
+   "area": "Medicina legal",
+   "caso": "Un paciente llega a urgencias por un accidente automovilístico, con Glasgow de 9 y hemorragia interna en el FAST, y pasa de inmediato a quirófano.",
+   "pregunta": "Según la NOM del expediente clínico, ¿dónde registra el médico que lo recibió su valoración?",
+   "opciones": [
+    "Nota de egreso",
+    "Nota inicial de urgencias",
+    "Nota de interconsulta"
+   ],
+   "correcta": 1,
+   "explicacion": "La nota inicial de urgencias se elabora al recibir al paciente e incluye signos vitales, hallazgos, estudios y decisiones."
+  },
+  {
+   "n": 87,
+   "area": "Medicina legal",
+   "caso": "Antes de ingresar a terapia intensiva por neumonía grave, a un paciente de 40 años se le pide firmar el consentimiento informado.",
+   "pregunta": "¿Cuál es el fundamento principal de este documento?",
+   "opciones": [
+    "Proteger al hospital de demandas",
+    "Cumplir un trámite administrativo",
+    "Respetar la autonomía, informando para que el paciente decida"
+   ],
+   "correcta": 2,
+   "explicacion": "El consentimiento informado garantiza que el paciente reciba la información necesaria para decidir."
+  },
+  {
+   "n": 88,
+   "area": "Medicina legal",
+   "caso": "Un cirujano lesiona la vía biliar durante una colecistectomía. La investigación concluye que no tenía la capacitación ni la experiencia para hacer ese procedimiento.",
+   "pregunta": "¿Qué tipo de responsabilidad profesional existe?",
+   "opciones": [
+    "Impericia",
+    "Imprudencia",
+    "Negligencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Impericia es la falta de conocimientos o habilidades para realizar un acto médico."
+  },
+  {
+   "n": 89,
+   "area": "Endocrinología",
+   "caso": "En un centro de salud de primer nivel llega un hombre de 32 años con diabetes tipo 2 que suspendió su tratamiento. Tiene respiración de Kussmaul, dolor abdominal, deshidratación y glucosa capilar de 480 mg/dL.",
+   "pregunta": "¿Cuál es el abordaje correcto?",
+   "opciones": [
+    "Dar hidratación oral en casa",
+    "Iniciar soluciones intravenosas y referir de inmediato a segundo nivel",
+    "Reiniciar metformina y citarlo en una semana"
+   ],
+   "correcta": 1,
+   "explicacion": "La sospecha de cetoacidosis requiere hospitalización: se estabiliza con líquidos y se refiere urgentemente."
+  },
+  {
+   "n": 90,
+   "area": "Medicina legal",
+   "caso": "Mujer de 70 años con enfermedad terminal redacta un documento de voluntad anticipada sobre los tratamientos que no desea recibir.",
+   "pregunta": "¿Qué debe hacer con el documento?",
+   "opciones": [
+    "Entregarlo a su médico para que planee su atención conforme a su voluntad",
+    "Guardarlo y no mostrarlo hasta que esté inconsciente",
+    "Mostrarlo solo si le proponen cirugía"
+   ],
+   "correcta": 0,
+   "explicacion": "El equipo de salud debe conocer la voluntad anticipada para poder respetarla."
+  },
+  {
+   "n": 91,
+   "area": "Salud ocupacional",
+   "caso": "Trabajadoras de una maquiladora pasan 9 horas sentadas en bancos sin respaldo, con la mesa de trabajo muy baja y el cuello flexionado todo el día.",
+   "pregunta": "¿Qué factor de riesgo es el principal para lesiones osteomusculares?",
+   "opciones": [
+    "Posturas forzadas y falta de ergonomía",
+    "Exposición a ruido",
+    "Iluminación excesiva"
+   ],
+   "correcta": 0,
+   "explicacion": "Las posturas mantenidas e inadecuadas y el mobiliario no ergonómico son los principales factores de riesgo musculoesquelético."
+  },
+  {
+   "n": 92,
+   "area": "Epidemiología",
+   "caso": "En una comunidad de 8,000 habitantes, al inicio de agosto había 150 casos de dengue y durante el mes se registraron 40 casos nuevos.",
+   "pregunta": "¿Cuál es la incidencia de agosto por cada 1,000 habitantes?",
+   "opciones": [
+    "18.75",
+    "23.75",
+    "5"
+   ],
+   "correcta": 2,
+   "explicacion": "Incidencia = casos nuevos / población × 1,000 = 40 / 8,000 × 1,000 = 5. Los casos que ya existían cuentan para la prevalencia."
+  },
+  {
+   "n": 93,
+   "area": "Hematología",
+   "caso": "Hombre de 30 años con anemia ferropénica. Hace un mes tenía hemoglobina de 9.4 g/dL; tras 4 semanas de sulfato ferroso ahora tiene 10.7 g/dL y se siente mejor.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Continuar el hierro y controlar con biometría hemática",
+    "Referir de inmediato a hematología",
+    "Suspender el hierro porque ya respondió"
+   ],
+   "correcta": 0,
+   "explicacion": "Una elevación de más de 1 g/dL en 4 semanas indica buena respuesta: se continúa hasta normalizar la Hb y reponer depósitos."
+  },
+  {
+   "n": 94,
+   "area": "Salud pública",
+   "caso": "En una primaria rural hay un brote de pediculosis en varios grupos desde hace semanas.",
+   "pregunta": "¿Cuál es la medida de control más adecuada?",
+   "opciones": [
+    "Tratar a los niños afectados y sus contactos, y educar a padres y maestros",
+    "Expulsar a los niños infestados hasta nuevo aviso",
+    "Fumigar la escuela como única medida"
+   ],
+   "correcta": 0,
+   "explicacion": "El control requiere tratar a los afectados y contactos y educar para cortar la transmisión; la fumigación ambiental no es eficaz."
+  },
+  {
+   "n": 95,
+   "area": "Salud pública",
+   "caso": "En una comunidad costera aumentan los casos de fiebre, cefalea y mialgias, y se sospecha un brote de dengue.",
+   "pregunta": "Según la normatividad de vigilancia epidemiológica, ¿qué debe hacerse?",
+   "opciones": [
+    "Tomar muestras a los casos probables y notificar diariamente durante el brote",
+    "Esperar a tener 100 casos para notificar",
+    "Notificar solo los casos que fallezcan"
+   ],
+   "correcta": 0,
+   "explicacion": "Ante un brote se toman muestras a casos probables y se notifica de forma inmediata y diaria para orientar las acciones de control."
+  },
+  {
+   "n": 96,
+   "area": "Obstetricia",
+   "caso": "Mujer de 33 años con 9 semanas de embarazo e hipertensión crónica tratada con losartán. TA de 140/92 mmHg.",
+   "pregunta": "¿Qué decisión es la más adecuada?",
+   "opciones": [
+    "Cambiar a alfametildopa, nifedipino o labetalol y referir a segundo nivel",
+    "Continuar el losartán y duplicar la dosis",
+    "Suspender todo antihipertensivo hasta el parto"
+   ],
+   "correcta": 0,
+   "explicacion": "Los IECA y ARA II están contraindicados en el embarazo; la hipertensión crónica es un embarazo de alto riesgo."
+  },
+  {
+   "n": 97,
+   "area": "Sistemas de salud",
+   "caso": "Un hombre de 50 años llega a un centro de salud con dolor torácico y un ECG con elevación del ST. No tiene seguridad social.",
+   "pregunta": "En la red de atención de urgencias, ¿qué determina que reciba atención especializada?",
+   "opciones": [
+    "La gravedad de su cuadro clínico",
+    "Que sea derechohabiente",
+    "La distancia al hospital más cercano"
+   ],
+   "correcta": 0,
+   "explicacion": "En una emergencia, el acceso se prioriza por gravedad, sin importar la derechohabiencia."
+  },
+  {
+   "n": 98,
+   "area": "Calidad",
+   "caso": "Al revisar el expediente de un parto complicado se descubre que nunca se elaboró la historia clínica.",
+   "pregunta": "¿Qué tipo de indicador de calidad se incumplió?",
+   "opciones": [
+    "De estructura",
+    "De resultado",
+    "De proceso"
+   ],
+   "correcta": 2,
+   "explicacion": "Elaborar la historia clínica es una actividad de la atención: indicador de proceso (Donabedian)."
+  },
+  {
+   "n": 99,
+   "area": "Calidad",
+   "caso": "Un centro de salud construido en 1980 sin remodelaciones atiende a 6,000 personas con dos consultorios, dos médicos y tres enfermeras. El trato es amable y se explica bien el tratamiento.",
+   "pregunta": "¿Qué indicadores de calidad son deficientes?",
+   "opciones": [
+    "Satisfacción del usuario",
+    "Estructura física y recursos humanos",
+    "Trato digno e información al paciente"
+   ],
+   "correcta": 1,
+   "explicacion": "Instalaciones antiguas y personal insuficiente son deficiencias de estructura; el trato es adecuado."
+  },
+  {
+   "n": 100,
+   "area": "Calidad",
+   "caso": "En un centro de salud, los pacientes del módulo de diabetes se quejan de esperar mucho para pasar a consulta.",
+   "pregunta": "Según el sistema nacional de indicadores de calidad, ¿cuál es el tiempo de espera estándar en primer nivel?",
+   "opciones": [
+    "90 minutos o menos",
+    "30 minutos o menos",
+    "60 minutos o menos"
+   ],
+   "correcta": 1,
+   "explicacion": "El estándar de INDICAS para tiempo de espera en consulta de primer nivel es de 30 minutos o menos."
+  },
+  {
+   "n": 101,
+   "area": "Salud pública",
+   "caso": "Se quiere evaluar si un programa de vacunación en comunidades rurales está funcionando.",
+   "pregunta": "¿Qué indicador mide mejor su efectividad?",
+   "opciones": [
+    "La reducción de hospitalizaciones por enfermedades prevenibles por vacunación",
+    "El número de personas que piden vacunas",
+    "El costo total del programa"
+   ],
+   "correcta": 0,
+   "explicacion": "La efectividad se mide por el impacto en la salud: menos casos y hospitalizaciones por enfermedades prevenibles."
+  },
+  {
+   "n": 102,
+   "area": "Salud global",
+   "caso": "Un brote de sarampión en el país coincide con coberturas de vacunación de 79 % para la primera dosis y 62 % para la segunda.",
+   "pregunta": "¿Qué problema de salud global favorece estos brotes?",
+   "opciones": [
+    "Falta de antivirales específicos",
+    "Coberturas de vacunación insuficientes",
+    "Resistencia del virus a la vacuna"
+   ],
+   "correcta": 1,
+   "explicacion": "El sarampión reemerge cuando la cobertura con dos dosis cae por debajo del 95 % necesario para la inmunidad de grupo."
+  },
+  {
+   "n": 103,
+   "area": "Salud pública",
+   "caso": "Tras un huracán, una comunidad costera tiene inundaciones, daño en el drenaje y depósitos de agua contaminados.",
+   "pregunta": "¿Cuál es la acción prioritaria para prevenir enfermedades?",
+   "opciones": [
+    "Construir un nuevo hospital",
+    "Garantizar agua segura mediante cloración y saneamiento",
+    "Vacunar contra influenza a toda la población"
+   ],
+   "correcta": 1,
+   "explicacion": "Después de un desastre, el mayor riesgo inmediato son las enfermedades transmitidas por agua contaminada."
+  },
+  {
+   "n": 104,
+   "area": "Medicina preventiva",
+   "caso": "Mujer de 40 años con IMC de 28, trabajo sedentario y madre con cardiopatía isquémica, sin otras enfermedades.",
+   "pregunta": "¿Qué recomendación de actividad física es la adecuada?",
+   "opciones": [
+    "Caminar a paso rápido 30 minutos, 5 días a la semana",
+    "Estiramientos 10 minutos al día",
+    "Nadar 30 minutos una vez a la semana"
+   ],
+   "correcta": 0,
+   "explicacion": "Se recomiendan al menos 150 minutos semanales de actividad aeróbica moderada."
+  },
+  {
+   "n": 105,
+   "area": "Medicina preventiva",
+   "caso": "Mujer de 45 años que viajará a un país con 7 horas de diferencia y en viajes previos ha tenido insomnio los primeros días.",
+   "pregunta": "¿Qué medida de higiene del sueño es recomendable?",
+   "opciones": [
+    "Tomar un baño caliente poco antes de acostarse",
+    "Tomar benzodiacepinas varias semanas",
+    "Hacer ejercicio intenso justo antes de dormir"
+   ],
+   "correcta": 0,
+   "explicacion": "Las medidas no farmacológicas, como el baño caliente previo, favorecen el sueño; el ejercicio intenso nocturno lo dificulta."
+  },
+  {
+   "n": 106,
+   "area": "Nutrición",
+   "caso": "Hombre de 55 años con diabetes reciente, sobrepeso, LDL de 165 mg/dL y triglicéridos de 200 mg/dL. Su padre murió de infarto.",
+   "pregunta": "¿Qué patrón de alimentación se le debe recomendar?",
+   "opciones": [
+    "Dieta hiperproteica",
+    "Dieta mediterránea",
+    "Dieta cetogénica"
+   ],
+   "correcta": 1,
+   "explicacion": "La dieta mediterránea reduce eventos cardiovasculares y mejora el perfil de lípidos y el control glucémico."
+  },
+  {
+   "n": 107,
+   "area": "Psiquiatría",
+   "caso": "Mujer de 27 años con episodios repetidos de palpitaciones, dolor torácico y miedo a morir en el metro y en lugares concurridos, que ya evita.",
+   "pregunta": "¿Qué tratamiento no farmacológico es el de elección?",
+   "opciones": [
+    "Terapia de desensibilización ocular",
+    "Psicoanálisis",
+    "Terapia cognitivo-conductual"
+   ],
+   "correcta": 2,
+   "explicacion": "La terapia cognitivo-conductual, con exposición gradual, es la de primera línea en el trastorno de pánico y la agorafobia."
+  },
+  {
+   "n": 108,
+   "area": "Geriatría",
+   "caso": "Mujer de 74 años que se ha caído tres veces en el último año. Se siente débil y camina lento.",
+   "pregunta": "¿Qué estrategia es la más eficaz para prevenir nuevas caídas?",
+   "opciones": [
+    "Que use silla de ruedas",
+    "Reposo para evitar caminar",
+    "Ejercicio de fuerza y equilibrio de forma regular"
+   ],
+   "correcta": 2,
+   "explicacion": "Los programas de ejercicio de fuerza y equilibrio son la intervención con más evidencia para reducir caídas."
+  },
+  {
+   "n": 109,
+   "area": "Medicina preventiva",
+   "caso": "Hombre de 48 años, activo, que toma seis cervezas cada fin de semana. Tiene triglicéridos de 230 mg/dL y glucosa normal.",
+   "pregunta": "¿Qué factor contribuye más a su hipertrigliceridemia?",
+   "opciones": [
+    "El consumo de alcohol",
+    "Su edad",
+    "Su actividad física"
+   ],
+   "correcta": 0,
+   "explicacion": "El alcohol aumenta la síntesis hepática de VLDL y eleva los triglicéridos."
+  },
+  {
+   "n": 110,
+   "area": "Pediatría",
+   "caso": "Niña de 18 meses sana. Tiene BCG, hepatitis B, tres dosis de hexavalente, primera dosis de SRP, neumococo, influenza y rotavirus.",
+   "pregunta": "¿Qué medida preventiva corresponde a su edad?",
+   "opciones": [
+    "Cuarta dosis de hexavalente y prevención de accidentes en el hogar",
+    "Introducir frutos secos enteros en su dieta",
+    "Segunda dosis de SRP y dormir siempre boca arriba"
+   ],
+   "correcta": 0,
+   "explicacion": "A los 18 meses corresponde el refuerzo de hexavalente (pentavalente); a esta edad los accidentes en casa son el principal riesgo. La segunda SRP es a los 6 años."
+  },
+  {
+   "n": 111,
+   "area": "Adicciones",
+   "caso": "Joven de 20 años que pide orientación sobre anticonceptivos. Fuma a diario; la prueba ASSIST muestra riesgo moderado por tabaco.",
+   "pregunta": "¿Qué intervención corresponde?",
+   "opciones": [
+    "Ninguna, porque es joven",
+    "Referencia a hospital psiquiátrico",
+    "Intervención breve y consejería para reducir el consumo"
+   ],
+   "correcta": 2,
+   "explicacion": "El riesgo moderado en ASSIST se maneja con intervención breve; el riesgo alto requiere tratamiento especializado."
+  },
+  {
+   "n": 112,
+   "area": "Obstetricia",
+   "caso": "Embarazada de 36 años, 28 semanas, IMC de 38 y madre hipertensa. TA de 125/80 mmHg.",
+   "pregunta": "¿Qué medida ha demostrado reducir el riesgo de preeclampsia en pacientes como ella?",
+   "opciones": [
+    "Reposo absoluto en cama",
+    "Vitamina C y E",
+    "Ácido acetilsalicílico en dosis baja iniciado antes de las 16 semanas, además de control de peso"
+   ],
+   "correcta": 2,
+   "explicacion": "En alto riesgo se indica aspirina en dosis baja desde el primer trimestre; las vitaminas antioxidantes y el reposo no previenen la preeclampsia."
+  },
+  {
+   "n": 113,
+   "area": "Oncología",
+   "caso": "Adolescente de 14 años con dolor óseo nocturno en la rodilla desde hace meses y ahora una fractura con un traumatismo mínimo.",
+   "pregunta": "¿Qué estudio inicial está indicado para buscar un tumor óseo?",
+   "opciones": [
+    "Radiografía simple AP y lateral del segmento afectado",
+    "Gammagrafía ósea de cuerpo entero",
+    "Solo fosfatasa alcalina"
+   ],
+   "correcta": 0,
+   "explicacion": "La radiografía simple es el primer estudio ante sospecha de tumor óseo (osteosarcoma, Ewing)."
+  },
+  {
+   "n": 114,
+   "area": "Urología",
+   "caso": "Mujer de 64 años con hematuria macroscópica indolora. Fuma desde hace 35 años. La cistoscopia confirma un carcinoma urotelial de vejiga.",
+   "pregunta": "¿Cuál es su principal factor de riesgo?",
+   "opciones": [
+    "Consumo moderado de alcohol",
+    "Tabaquismo",
+    "Sedentarismo"
+   ],
+   "correcta": 1,
+   "explicacion": "El tabaquismo es el factor de riesgo más importante para cáncer de vejiga."
+  },
+  {
+   "n": 115,
+   "area": "Pediatría",
+   "caso": "Madre de un bebé de 4 meses pregunta cuándo empezar a darle otros alimentos y hasta cuándo amamantar.",
+   "pregunta": "¿Qué se le debe recomendar?",
+   "opciones": [
+    "Suspender la leche materna al año",
+    "Iniciar papillas a los 3 meses",
+    "Lactancia exclusiva hasta los 6 meses y continuarla hasta los 2 años o más"
+   ],
+   "correcta": 2,
+   "explicacion": "Recomendación OMS: lactancia exclusiva 6 meses y complementada hasta los 2 años o más."
+  },
+  {
+   "n": 116,
+   "area": "Medicina preventiva",
+   "caso": "Hombre de 55 años, asintomático y sin antecedentes familiares, acude a revisión.",
+   "pregunta": "¿Qué prueba de tamizaje de cáncer colorrectal es adecuada en primer nivel?",
+   "opciones": [
+    "Tomografía de abdomen",
+    "Sangre oculta en heces (inmunoquímica)",
+    "Antígeno carcinoembrionario"
+   ],
+   "correcta": 1,
+   "explicacion": "El tamizaje se hace a partir de los 45–50 años con sangre oculta en heces o colonoscopia; el ACE no sirve para detección."
+  },
+  {
+   "n": 117,
+   "area": "Geriatría",
+   "caso": "Una clínica detecta que las caídas en adultos mayores están por arriba de la media nacional.",
+   "pregunta": "¿Qué medida corresponde a prevención secundaria?",
+   "opciones": [
+    "Capacitar al personal para detectar, tratar y referir oportunamente a quienes tienen riesgo",
+    "Repartir folletos en el mercado",
+    "Organizar una feria de salud para la población general"
+   ],
+   "correcta": 0,
+   "explicacion": "La prevención secundaria busca detectar y tratar oportunamente; las campañas generales son prevención primaria."
+  },
+  {
+   "n": 118,
+   "area": "Gastroenterología",
+   "caso": "Hombre de 58 años con dispepsia que no mejora, tabaquismo y obesidad. Su madre tuvo cáncer gástrico.",
+   "pregunta": "¿Qué acción previene mejor el cáncer gástrico en él?",
+   "opciones": [
+    "Serie esófago-gastroduodenal anual",
+    "Endoscopia y erradicación de H. pylori si está presente",
+    "Solo antiácidos por tiempo indefinido"
+   ],
+   "correcta": 1,
+   "explicacion": "H. pylori es el principal factor modificable; con dispepsia y factores de riesgo se indica endoscopia y erradicación."
+  },
+  {
+   "n": 119,
+   "area": "Endocrinología",
+   "caso": "Mujer de 40 años con diabetes tipo 2 bien controlada desde hace dos años, sin complicaciones conocidas.",
+   "pregunta": "¿Qué revisión anual debe solicitarse para prevenir complicaciones microvasculares?",
+   "opciones": [
+    "Fondo de ojo por oftalmología y búsqueda de albuminuria",
+    "Ecocardiograma anual",
+    "Tomografía de cráneo"
+   ],
+   "correcta": 0,
+   "explicacion": "Las complicaciones microvasculares se detectan con fondo de ojo y albuminuria más creatinina cada año."
+  },
+  {
+   "n": 120,
+   "area": "Endocrinología",
+   "caso": "Hombre de 70 años con diabetes y pulsos pedios disminuidos, sin neuropatía ni deformidades.",
+   "pregunta": "¿Cada cuánto debe revisarse sistemáticamente sus pies?",
+   "opciones": [
+    "Solo si aparece una úlcera",
+    "Cada 2 años",
+    "Cada 3 a 6 meses, con educación sobre calzado adecuado"
+   ],
+   "correcta": 2,
+   "explicacion": "La enfermedad arterial periférica es un factor de riesgo: requiere revisión frecuente y educación sobre calzado."
+  },
+  {
+   "n": 121,
+   "area": "Salud mental",
+   "caso": "Hombre de 64 años a punto de jubilarse, con cansancio, mala concentración y 5 horas de sueño por exceso de trabajo.",
+   "pregunta": "¿Qué medida preventiva favorece su salud mental?",
+   "opciones": [
+    "Incluir actividad física y actividades recreativas en su rutina",
+    "Indicar complejo B",
+    "Iniciar antidepresivo"
+   ],
+   "correcta": 0,
+   "explicacion": "La actividad física y recreativa mejora el ánimo, el sueño y la concentración, y ayuda en la transición a la jubilación."
+  },
+  {
+   "n": 122,
+   "area": "Salud pública",
+   "caso": "Una inundación deja damnificados y daña la red de agua potable de una comunidad.",
+   "pregunta": "¿Cuál es la acción prioritaria de salud ambiental?",
+   "opciones": [
+    "Evaluar daños estructurales de las casas",
+    "Reparar los caminos",
+    "Asegurar agua segura para consumo humano"
+   ],
+   "correcta": 2,
+   "explicacion": "El abastecimiento de agua segura previene brotes de diarrea, cólera y hepatitis A."
+  },
+  {
+   "n": 123,
+   "area": "Pediatría",
+   "caso": "En la guardería de un lactante de 2 meses hubo un caso de meningitis por Haemophilus influenzae tipo b.",
+   "pregunta": "¿Qué vacuna lo protege contra este germen?",
+   "opciones": [
+    "Triple viral (SRP)",
+    "Hexavalente (o pentavalente) acelular",
+    "BCG"
+   ],
+   "correcta": 1,
+   "explicacion": "La vacuna hexavalente incluye el componente contra Haemophilus influenzae tipo b."
+  },
+  {
+   "n": 124,
+   "area": "Ginecología",
+   "caso": "Mujer de 24 años con VIH en tratamiento antirretroviral, sin pareja estable, que pide un método anticonceptivo.",
+   "pregunta": "¿Qué método se recomienda además del condón?",
+   "opciones": [
+    "Un método de acción prolongada, como el acetato de medroxiprogesterona o un implante",
+    "Solo la pastilla de emergencia cuando la necesite",
+    "Ningún otro, el condón basta siempre"
+   ],
+   "correcta": 0,
+   "explicacion": "Se recomienda protección dual: condón para ITS y un método altamente eficaz; hay que revisar interacciones con antirretrovirales."
+  },
+  {
+   "n": 125,
+   "area": "Adicciones",
+   "caso": "Mujer de 45 años en duelo desde hace un año que bebe una botella de vino al día. Tiene ansiedad, palpitaciones y desnutrición.",
+   "pregunta": "¿Qué manejo es el adecuado para su consumo de alcohol?",
+   "opciones": [
+    "Referirla a segundo nivel para manejo especializado",
+    "Indicarle que deje de beber de golpe sin seguimiento",
+    "Solo una consejería breve"
+   ],
+   "correcta": 0,
+   "explicacion": "Un consumo de alto riesgo con repercusión física y psicológica requiere tratamiento especializado."
+  },
+  {
+   "n": 126,
+   "area": "Obstetricia",
+   "caso": "En una zona marginada se detecta que muchas embarazadas tienen deficiencia de vitamina D con alteraciones óseas.",
+   "pregunta": "¿Qué suplemento debe indicarse?",
+   "opciones": [
+    "Vitamina B12",
+    "Zinc",
+    "Vitamina D"
+   ],
+   "correcta": 2,
+   "explicacion": "La deficiencia de vitamina D en el embarazo se asocia a preeclampsia, diabetes gestacional y bajo peso al nacer."
+  },
+  {
+   "n": 127,
+   "area": "Salud ocupacional",
+   "caso": "Una unidad de salud recibe a personal recién egresado que manejará punzocortantes y fluidos.",
+   "pregunta": "¿En qué debe enfocarse la prevención de accidentes con riesgo biológico?",
+   "opciones": [
+    "Capacitación en bioseguridad y manejo de punzocortantes",
+    "Cambiar los horarios de trabajo",
+    "Asignarlos solo a áreas administrativas"
+   ],
+   "correcta": 0,
+   "explicacion": "La falta de experiencia aumenta el riesgo; la capacitación es la medida más importante."
+  },
+  {
+   "n": 128,
+   "area": "Medicina preventiva",
+   "caso": "Una encuesta muestra que pocas mujeres mayores de 40 años de una población se han hecho tamizaje de cáncer de mama.",
+   "pregunta": "¿Qué prueba de tamizaje reduce la mortalidad por cáncer de mama?",
+   "opciones": [
+    "Mastografía",
+    "Autoexploración mensual",
+    "Ultrasonido mamario anual en todas"
+   ],
+   "correcta": 0,
+   "explicacion": "La mastografía es la única prueba de tamizaje que ha demostrado reducir la mortalidad."
+  },
+  {
+   "n": 129,
+   "area": "Ginecología",
+   "caso": "Mujer de 29 años vacunada contra VPH a los 11 años, con vida sexual activa, que nunca se ha hecho citología.",
+   "pregunta": "¿Qué conducta es la correcta?",
+   "opciones": [
+    "Realizar la citología cervical, porque la vacuna no sustituye el tamizaje",
+    "No necesita tamizaje porque está vacunada",
+    "Esperar a los 40 años"
+   ],
+   "correcta": 0,
+   "explicacion": "La vacuna no cubre todos los tipos oncogénicos; el tamizaje se mantiene desde los 25 años."
+  },
+  {
+   "n": 130,
+   "area": "Urología",
+   "caso": "Hombre de 62 años con padre que tuvo cáncer de próstata. Tiene chorro débil y goteo terminal.",
+   "pregunta": "¿Qué prueba se usa para la detección oportuna de cáncer de próstata?",
+   "opciones": [
+    "Ultrasonido renal",
+    "Antígeno prostático específico con tacto rectal",
+    "Examen general de orina"
+   ],
+   "correcta": 1,
+   "explicacion": "La detección se basa en el antígeno prostático específico junto con el tacto rectal."
+  },
+  {
+   "n": 131,
+   "area": "Pediatría",
+   "caso": "Lactante de 5 semanas, sano y alimentado al seno materno. Por falta de insumos en el hospital donde nació no se le tomó el tamiz neonatal.",
+   "pregunta": "¿Qué debe indicarse?",
+   "opciones": [
+    "Esperar a los 6 meses para ver si hay retraso",
+    "Ninguna acción porque se ve sano",
+    "Tomar de inmediato el tamiz (o TSH y T4) para descartar hipotiroidismo congénito"
+   ],
+   "correcta": 2,
+   "explicacion": "El hipotiroidismo congénito no da síntomas al inicio; si no se trata pronto deja daño neurológico irreversible."
+  },
+  {
+   "n": 132,
+   "area": "Salud pública",
+   "caso": "En una comunidad endémica de enfermedad de Chagas, los vecinos ya recibieron capacitación y quieren reducir el riesgo de transmisión.",
+   "pregunta": "¿Qué medidas son las más eficaces contra el vector?",
+   "opciones": [
+    "Solo usar repelente durante el día",
+    "Mejorar la vivienda (resanar grietas, piso y techo firmes) y ordenar el peridomicilio",
+    "Vacunar a los perros"
+   ],
+   "correcta": 1,
+   "explicacion": "La chinche triatoma se esconde en grietas y en acumulaciones de objetos y sale de noche; el mejoramiento de la vivienda es la medida clave."
+  },
+  {
+   "n": 133,
+   "area": "Gastroenterología",
+   "caso": "Hombre de 56 años con pirosis y regurgitación de un mes. Fuma, bebe hasta embriagarse cada semana, es sedentario y tiene IMC de 31.",
+   "pregunta": "¿Qué medida reduce su riesgo de cáncer de esófago?",
+   "opciones": [
+    "Comer más alimentos muy calientes",
+    "Dejar el tabaco y el alcohol y bajar de peso",
+    "Tomar antiácidos por tiempo indefinido"
+   ],
+   "correcta": 1,
+   "explicacion": "El tabaco, el alcohol y la obesidad son factores modificables de cáncer esofágico; los antiácidos solo alivian síntomas."
+  },
+  {
+   "n": 134,
+   "area": "Pediatría",
+   "caso": "Madre de 19 años con un bebé de 3 semanas tiene grietas y dolor al amamantar. Se lava los pezones con agua, sal y jabón antes de cada toma.",
+   "pregunta": "¿Qué recomendación es la adecuada?",
+   "opciones": [
+    "Suspender el lavado de pezones antes de cada toma y corregir el agarre del bebé",
+    "Cambiar a fórmula hasta que sane",
+    "Aplicar alcohol en los pezones"
+   ],
+   "correcta": 0,
+   "explicacion": "El jabón y la sal resecan el pezón; basta el baño diario. El mal agarre es la causa más común de grietas."
+  },
+  {
+   "n": 135,
+   "area": "Obstetricia",
+   "caso": "Mujer de 38 años con embarazo de 15 semanas, muy preocupada porque su madre murió de COVID-19, pregunta si puede vacunarse.",
+   "pregunta": "¿Qué se le debe recomendar?",
+   "opciones": [
+    "Vacunarse durante el embarazo, porque el riesgo de COVID-19 grave supera el de la vacuna",
+    "No vacunarse nunca estando embarazada",
+    "Esperar hasta después del parto"
+   ],
+   "correcta": 0,
+   "explicacion": "Las embarazadas tienen más riesgo de COVID-19 grave; la vacuna es segura en el embarazo."
+  },
+  {
+   "n": 136,
+   "area": "Educación para la salud",
+   "caso": "Se planea un taller para maestros de escuelas con alumnos asmáticos, que pueden tener crisis en clase.",
+   "pregunta": "¿Qué debe hacerse primero al diseñar la intervención?",
+   "opciones": [
+    "Darles un manual extenso de neumología",
+    "Aplicar un examen final",
+    "Explorar los conocimientos, actitudes y creencias de los maestros"
+   ],
+   "correcta": 2,
+   "explicacion": "Toda intervención educativa empieza con un diagnóstico educativo de lo que el grupo sabe y cree."
+  },
+  {
+   "n": 137,
+   "area": "Pediatría",
+   "caso": "Un padre cuida solo a su recién nacido porque la madre sigue hospitalizada y pregunta cómo debe dormir el bebé.",
+   "pregunta": "¿Qué recomendación previene la muerte súbita del lactante?",
+   "opciones": [
+    "Acostarlo boca abajo para que no se ahogue",
+    "Dormirlo en la cama de los adultos con almohadas",
+    "Acostarlo boca arriba, en colchón firme, sin juguetes ni cobijas sueltas"
+   ],
+   "correcta": 2,
+   "explicacion": "Posición supina, superficie firme y cuna sin objetos sueltos son las medidas clave contra el síndrome de muerte súbita."
+  },
+  {
+   "n": 138,
+   "area": "Salud pública",
+   "caso": "En un jardín de niños hay un brote de varicela en niños de 5 años.",
+   "pregunta": "¿Qué medidas son las adecuadas?",
+   "opciones": [
+    "Que los enfermos se queden en casa hasta que todas las lesiones sean costra, higiene de manos y respiratoria, y vacunar a los no vacunados",
+    "Aislar solo cuando haya 10 casos",
+    "Cerrar la escuela 30 días y fumigar"
+   ],
+   "correcta": 0,
+   "explicacion": "La varicela contagia hasta que todas las lesiones están en costra; la vacunación de susceptibles corta el brote."
+  },
+  {
+   "n": 139,
+   "area": "Salud mental",
+   "caso": "En una casa de día para adultos mayores aumentan la depresión, la ansiedad y el aislamiento.",
+   "pregunta": "¿Qué intervención promueve mejor su bienestar emocional?",
+   "opciones": [
+    "Pláticas sobre los síntomas de la depresión",
+    "Que cada uno medite solo en su casa",
+    "Actividades recreativas, culturales y sociales en grupo"
+   ],
+   "correcta": 2,
+   "explicacion": "Las actividades grupales reducen el aislamiento, mejoran el ánimo y dan sentido de pertenencia."
+  },
+  {
+   "n": 140,
+   "area": "Medicina preventiva",
+   "caso": "Mujer de 34 años con IMC de 34, TA de 138/80, glucosa posprandial elevada, sedentaria, fumadora y con dieta rica en harinas refinadas.",
+   "pregunta": "¿Qué cambios de estilo de vida son los más adecuados?",
+   "opciones": [
+    "Actividad física regular, carbohidratos de bajo índice glucémico, sodio menor de 2.4 g/día y dejar de fumar",
+    "Dieta sin proteínas y ejercicio una vez al mes",
+    "Solo reducir el sodio a cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Una intervención multicomponente que baje el peso, mejore la glucosa y la presión y elimine el tabaco reduce su riesgo cardiometabólico."
+  },
+  {
+   "n": 141,
+   "area": "Adicciones",
+   "caso": "Aumenta el consumo de metanfetamina y fentanilo entre adolescentes de una ciudad.",
+   "pregunta": "¿Qué acción educativa es la más eficaz para prevenir el consumo?",
+   "opciones": [
+    "Mostrar videos de miedo una vez al año",
+    "Talleres de habilidades para la vida: toma de decisiones, asertividad y resistencia a la presión del grupo",
+    "Solo informar los efectos de las drogas"
+   ],
+   "correcta": 1,
+   "explicacion": "Desarrollar habilidades psicosociales previene más que la sola información."
+  },
+  {
+   "n": 142,
+   "area": "Pediatría",
+   "caso": "En una comunidad con buen acceso a servicios y agua potable, la diarrea aguda es una de las principales consultas en lactantes.",
+   "pregunta": "¿Qué acción de educación para la salud favorece un factor protector?",
+   "opciones": [
+    "Dar antibióticos preventivos",
+    "Construir un nuevo drenaje",
+    "Promover la lactancia materna exclusiva los primeros 6 meses"
+   ],
+   "correcta": 2,
+   "explicacion": "La lactancia exclusiva aporta defensas y evita la exposición a agua y alimentos contaminados."
+  },
+  {
+   "n": 143,
+   "area": "Ginecología",
+   "caso": "Se planea una intervención para niñas de 10 a 12 años para prevenir el cáncer cervicouterino.",
+   "pregunta": "¿Qué intervención las protege de forma más directa?",
+   "opciones": [
+    "Hablar de los riesgos del tabaco",
+    "Informar y promover la vacunación contra VPH",
+    "Hacerles citología cervical"
+   ],
+   "correcta": 1,
+   "explicacion": "La vacuna contra VPH antes del inicio de la vida sexual previene la infección por los tipos oncogénicos."
+  },
+  {
+   "n": 144,
+   "area": "Cardiología",
+   "caso": "Una campaña busca prevenir el infarto en adultos de 40 a 60 años.",
+   "pregunta": "¿Qué acción con evidencia debe incluirse?",
+   "opciones": [
+    "Tomar aspirina todas las personas sanas",
+    "Estimar el riesgo cardiovascular de cada persona para dirigir las intervenciones",
+    "Revisiones generales cada mes sin un objetivo"
+   ],
+   "correcta": 1,
+   "explicacion": "La estratificación del riesgo (presión, lípidos, diabetes, tabaco, edad) permite tratar a quien más lo necesita."
+  },
+  {
+   "n": 145,
+   "area": "Endocrinología",
+   "caso": "Mujer de 70 años con diabetes tipo 2 asiste a un grupo de ayuda mutua donde aprende a comer sano y a hacer ejercicio.",
+   "pregunta": "¿Qué intervención es un factor protector para su salud?",
+   "opciones": [
+    "Comer solo alimentos sin ningún azúcar natural",
+    "Que el médico ajuste las dosis sin que ella participe",
+    "Participar en grupos de apoyo y ayuda mutua"
+   ],
+   "correcta": 2,
+   "explicacion": "Los grupos de ayuda mutua mejoran el autocuidado, la adherencia y el estilo de vida."
+  },
+  {
+   "n": 146,
+   "area": "Educación para la salud",
+   "caso": "En una secundaria hay alta frecuencia de caries, infecciones de piel y diarrea.",
+   "pregunta": "¿Qué acción atiende directamente estos problemas?",
+   "opciones": [
+    "Explicar los cambios físicos de la pubertad",
+    "Enseñar higiene personal: cepillado dental, lavado de manos y baño diario",
+    "Promover solo el deporte"
+   ],
+   "correcta": 1,
+   "explicacion": "El cepillado previene la caries, el lavado de manos la diarrea y el baño los problemas de piel."
+  },
+  {
+   "n": 147,
+   "area": "Infectología",
+   "caso": "En una ranchería hay casos de brucelosis en trabajadores y sus familias.",
+   "pregunta": "¿Qué mensaje educativo es el más importante?",
+   "opciones": [
+    "Consumir solo leche y quesos pasteurizados o hervidos",
+    "Usar mosquitero",
+    "No tocar a los perros"
+   ],
+   "correcta": 0,
+   "explicacion": "La brucelosis se adquiere sobre todo por lácteos sin pasteurizar y por contacto con animales infectados."
+  },
+  {
+   "n": 148,
+   "area": "Psiquiatría",
+   "caso": "Niño de 6 años que no pone atención, se distrae, no termina tareas y parece no escuchar, en casa y en la escuela. Se sospecha TDAH.",
+   "pregunta": "¿Qué medida educativa ayuda más?",
+   "opciones": [
+    "Un ambiente estructurado con rutinas, reglas claras y horarios fijos",
+    "Dejarlo sin ninguna regla",
+    "Castigos severos cada vez que se distraiga"
+   ],
+   "correcta": 0,
+   "explicacion": "La estructura y la previsibilidad mejoran la atención y la organización en el TDAH."
+  },
+  {
+   "n": 149,
+   "area": "Salud sexual",
+   "caso": "En una secundaria aumentan las infecciones de transmisión sexual en alumnos de 12 a 15 años.",
+   "pregunta": "¿Qué acción educativa es la más adecuada?",
+   "opciones": [
+    "Solo promover la abstinencia",
+    "No hablar del tema",
+    "Educación sexual integral con habilidades para decidir y uso correcto del condón"
+   ],
+   "correcta": 2,
+   "explicacion": "La educación sexual integral reduce las ITS y los embarazos al dar información y habilidades."
+  },
+  {
+   "n": 150,
+   "area": "Adicciones",
+   "caso": "Hombre de 46 años que en el último mes bebe casi a diario, a veces solo, y ya lo amonestaron en el trabajo por llegar tarde.",
+   "pregunta": "¿Qué manejo es el adecuado?",
+   "opciones": [
+    "Solo decirle que tome menos",
+    "Referirlo a una clínica de adicciones o a psiquiatría",
+    "Recetar benzodiacepinas y analgésicos"
+   ],
+   "correcta": 1,
+   "explicacion": "Un consumo con consecuencias laborales y patrón de dependencia requiere atención especializada."
+  },
+  {
+   "n": 151,
+   "area": "Comprensión y redacción",
+   "caso": "Una revista de divulgación científica publicará una nota sobre un alacrán venenoso.",
+   "pregunta": "¿Qué fragmento es el adecuado para la publicación?",
+   "opciones": [
+    "\"¿Sabías que hay un alacrán bien venenoso? Dicen que es amarillito y mide como 6 cm.\"",
+    "\"El alacran mas peligroso son el Centruroides, que miden de 5 a 7 cm.\"",
+    "\"El Centruroides limpidus, de 5 a 7 cm, es una de las especies más peligrosas del centro del país; su cuerpo es amarillo pálido.\""
+   ],
+   "correcta": 2,
+   "explicacion": "La divulgación usa un registro formal, claro y sin errores de concordancia ni ortografía."
+  },
+  {
+   "n": 152,
+   "area": "Comprensión y redacción",
+   "caso": "Elija la oración con concordancia correcta.",
+   "pregunta": "¿Cuál es la correcta?",
+   "opciones": [
+    "Su voz y su mirada ha dejado huella en todos.",
+    "La víctima del asalto era un joven de 20 años y fue trasladada al hospital.",
+    "La víctima del asalto fue trasladado al hospital."
+   ],
+   "correcta": 1,
+   "explicacion": "\"Víctima\" es femenino, por eso \"trasladada\"; dos sujetos coordinados piden el verbo en plural (\"han dejado\")."
+  },
+  {
+   "n": 153,
+   "area": "Comprensión y redacción",
+   "caso": "Elija la oración escrita sin errores ortográficos.",
+   "pregunta": "¿Cuál es la correcta?",
+   "opciones": [
+    "El anciano miraba el atardecer con expresión meditabunda.",
+    "El cielo se llenó de tonos violáseos.",
+    "El discurso incitava a la protesta."
+   ],
+   "correcta": 0,
+   "explicacion": "Lo correcto es \"incitaba\" (copretérito con b) y \"violáceos\" (con c)."
+  },
+  {
+   "n": 154,
+   "area": "Comprensión y redacción",
+   "caso": "Elija la oración con puntuación correcta.",
+   "pregunta": "¿Cuál es la correcta?",
+   "opciones": [
+    "El perro, el gato, y el conejo, son mamíferos.",
+    "Ana, la mayor de las hermanas, estudió medicina; su hermano, derecho.",
+    "Me dijo que no fuera, pero, ¿por qué?."
+   ],
+   "correcta": 1,
+   "explicacion": "No se pone coma entre sujeto y verbo, ni punto después de un signo de interrogación de cierre."
+  },
+  {
+   "n": 155,
+   "area": "Comprensión y redacción",
+   "caso": "Un periódico publicará su postura sobre un tema polémico.",
+   "pregunta": "¿Qué texto corresponde a un editorial?",
+   "opciones": [
+    "Uno que narra los hechos sin opinar",
+    "Uno que cita a dos personas con opiniones distintas sin concluir",
+    "Uno que argumenta una postura clara del periódico y propone una acción a la autoridad"
+   ],
+   "correcta": 2,
+   "explicacion": "El editorial expresa la opinión institucional del medio con argumentos y una exigencia o propuesta."
+  }
+ ]
+}
