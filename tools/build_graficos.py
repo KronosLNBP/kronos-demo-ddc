@@ -57,6 +57,15 @@ FLUJOS = {
         ("Con comorbilidad: amoxicilina-clavulanato + macrólido o fluoroquinolona respiratoria", 'box', None),
         ("CURB-65 ≥ 3, choque o ventilación: UCI · revalorar a las 48–72 h", 'end', None),
     ]),
+    'endocrinologia': ("Tratamiento de la diabetes tipo 2", [
+        ("Diagnóstico de DM2: estilo de vida + metformina (si no hay contraindicación)", 'box', None),
+        ("¿HbA1c > 10 %, glucosa ≥ 300 o síntomas catabólicos?", 'dec', "Sí: iniciar insulina basal desde el inicio (0.1–0.2 U/kg)"),
+        ("¿Enfermedad cardiovascular, insuficiencia cardiaca o ERC?", 'dec', "Sí: agregar iSGLT2 o arGLP-1 sin importar la HbA1c"),
+        ("Revalorar HbA1c en 3 meses · meta general < 7 %", 'act', None),
+        ("¿Fuera de meta?", 'dec', "No: mantener y revisar cada 3–6 meses"),
+        ("Agregar 2.º fármaco según peso, costo e hipoglucemia: arGLP-1, iSGLT2, iDPP-4, pioglitazona o sulfonilurea", 'box', None),
+        ("Si persiste fuera de meta: insulina basal y titular con la glucosa en ayuno", 'end', None),
+    ]),
 }
 
 

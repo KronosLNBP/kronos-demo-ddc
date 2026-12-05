@@ -1,0 +1,2347 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "endocrinologia",
+  "titulo": "Endocrinología",
+  "subtitulo": "Hipófisis, diabetes, obesidad, lípidos, tiroides, calcio, hueso y suprarrenales con enfoque ENARM",
+  "especialidad": "Endocrinología",
+  "duracionMin": 422,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "HbA1c ≥ 6.5 %",
+    "Metformina primero",
+    "iSGLT2 y arGLP-1",
+    "TSH primero",
+    "Bethesda",
+    "Cortisol nocturno",
+    "T-score ≤ −2.5"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Hipófisis: adenomas e hipopituitarismo",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Reconocer los adenomas hipofisarios por su efecto de masa y su hormona",
+        "Tratar el prolactinoma y la acromegalia"
+      ],
+      "temas": [
+        "Eje hipotálamo-hipófisis",
+        "Prolactinoma",
+        "Acromegalia",
+        "Hipopituitarismo y MEN 1"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hipófisis: adenomas e hipopituitarismo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hipófisis",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Endocrinología de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: La glándula maestra y sus tumores",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hipófisis",
+          "minutos": 3,
+          "destino": "Hipófisis"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Diabetes insípida y SIADH",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar la diabetes insípida central de la nefrogénica",
+        "Reconocer y tratar el SIADH"
+      ],
+      "temas": [
+        "Fisiología de la ADH",
+        "Diabetes insípida central y nefrogénica",
+        "Prueba de deshidratación y desmopresina",
+        "SIADH"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diabetes insípida y SIADH",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: ADH",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Agua y sodio: diabetes insípida contra SIADH",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: ADH",
+          "minutos": 3,
+          "destino": "ADH"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Obesidad",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar obesidad y obesidad abdominal",
+        "Elegir el tratamiento según el IMC"
+      ],
+      "temas": [
+        "IMC y cintura",
+        "Factores genéticos, sueño y ambiente",
+        "Tratamiento de estilo de vida y fármacos",
+        "Cirugía bariátrica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Obesidad",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Obesidad",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: Obesidad: diagnóstico y tratamiento con evidencia",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Obesidad",
+          "minutos": 3,
+          "destino": "Obesidad"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Síndrome metabólico y resistencia a la insulina",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar el síndrome metabólico",
+        "Explicar el papel de la resistencia a la insulina"
+      ],
+      "temas": [
+        "Criterios ATP III armonizados",
+        "Resistencia a la insulina",
+        "Acantosis y marcadores clínicos",
+        "Manejo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Síndrome metabólico y resistencia a la insulina",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Síndrome metabólico",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: Síndrome metabólico: cinco criterios y un mismo origen",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Síndrome metabólico",
+          "minutos": 3,
+          "destino": "Síndrome metabólico"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Diabetes tipo 2: diagnóstico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Aplicar los criterios diagnósticos de diabetes y prediabetes",
+        "Saber a quién tamizar"
+      ],
+      "temas": [
+        "Fisiopatología: el octeto ominoso",
+        "Criterios diagnósticos",
+        "Prediabetes",
+        "Tamizaje"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diabetes tipo 2: diagnóstico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: DM2 diagnóstico",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: Diagnosticar diabetes sin errores",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: DM2 diagnóstico",
+          "minutos": 3,
+          "destino": "DM2 diagnóstico"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Diabetes tipo 2: tratamiento farmacológico",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Conocer el mecanismo y los efectos adversos de cada grupo",
+        "Elegir el fármaco según comorbilidades"
+      ],
+      "temas": [
+        "Metformina",
+        "Sulfonilureas, glinidas, glitazonas e iDPP-4",
+        "iSGLT2 y arGLP-1",
+        "Insulina"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diabetes tipo 2: tratamiento farmacológico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: DM2 tratamiento",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: tratamiento de la diabetes tipo 2",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: Antidiabéticos: quién, cuándo y por qué",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: DM2 tratamiento",
+          "minutos": 3,
+          "destino": "DM2 tratamiento"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Complicaciones agudas de la diabetes",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar cetoacidosis y estado hiperosmolar",
+        "Tratar ambas y la hipoglucemia"
+      ],
+      "temas": [
+        "Cetoacidosis diabética",
+        "Estado hiperglucémico hiperosmolar",
+        "Tratamiento: líquidos, potasio e insulina",
+        "Hipoglucemia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Complicaciones agudas de la diabetes",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Crisis hiperglucémicas",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Cetoacidosis, estado hiperosmolar e hipoglucemia",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Crisis hiperglucémicas",
+          "minutos": 3,
+          "destino": "Crisis hiperglucémicas"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Complicaciones crónicas de la diabetes",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Tamizar las complicaciones microvasculares",
+        "Prevenir el pie diabético"
+      ],
+      "temas": [
+        "Retinopatía",
+        "Enfermedad renal diabética",
+        "Neuropatía",
+        "Pie diabético y riesgo cardiovascular"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Complicaciones crónicas de la diabetes",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Complicaciones crónicas",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Ojo, riñón, nervio y pie",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Complicaciones crónicas",
+          "minutos": 3,
+          "destino": "Complicaciones crónicas"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Diabetes tipo 1 e insulinoterapia",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer la DM1 y diferenciarla de la DM2",
+        "Entender el esquema basal-bolo"
+      ],
+      "temas": [
+        "Autoinmunidad y anticuerpos",
+        "Debut y luna de miel",
+        "Tipos de insulina",
+        "Esquema basal-bolo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diabetes tipo 1 e insulinoterapia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: DM1",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Diabetes tipo 1 y esquemas de insulina",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: DM1",
+          "minutos": 3,
+          "destino": "DM1"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Dislipidemias",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar las dislipidemias",
+        "Indicar estatinas según el riesgo"
+      ],
+      "temas": [
+        "Metabolismo del colesterol y receptor LDL",
+        "Hipercolesterolemia familiar",
+        "Riesgo cardiovascular y metas",
+        "Estatinas, ezetimiba y fibratos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Dislipidemias",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Dislipidemias",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Colesterol: metas y estatinas",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Dislipidemias",
+          "minutos": 3,
+          "destino": "Dislipidemias"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Hipotiroidismo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar hipotiroidismo primario, subclínico y central",
+        "Dosificar la levotiroxina"
+      ],
+      "temas": [
+        "Causas: Hashimoto y deficiencia de yodo",
+        "Clínica",
+        "TSH y T4 libre",
+        "Levotiroxina y coma mixedematoso"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hipotiroidismo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hipotiroidismo",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: Hipotiroidismo y Hashimoto",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hipotiroidismo",
+          "minutos": 3,
+          "destino": "Hipotiroidismo"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Hipertiroidismo y tiroiditis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar la causa de la tirotoxicosis",
+        "Elegir entre antitiroideos, yodo radiactivo y cirugía"
+      ],
+      "temas": [
+        "Enfermedad de Graves",
+        "Bocio multinodular y adenoma tóxico",
+        "Tiroiditis subaguda y por amiodarona",
+        "Tratamiento y tormenta tiroidea"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hipertiroidismo y tiroiditis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hipertiroidismo",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Graves, nódulos calientes y tiroiditis",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hipertiroidismo",
+          "minutos": 3,
+          "destino": "Hipertiroidismo"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Nódulo tiroideo y cáncer de tiroides",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Estudiar un nódulo tiroideo paso a paso",
+        "Reconocer los tipos de cáncer de tiroides"
+      ],
+      "temas": [
+        "Abordaje: TSH y ultrasonido",
+        "BAAF y sistema Bethesda",
+        "Tipos de cáncer",
+        "Tratamiento"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Nódulo tiroideo y cáncer de tiroides",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Nódulo tiroideo",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Nódulo tiroideo: TSH, ultrasonido y Bethesda",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Nódulo tiroideo",
+          "minutos": 3,
+          "destino": "Nódulo tiroideo"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Paratiroides y calcio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar hiperparatiroidismo primario y secundario",
+        "Tratar la hipercalcemia y la hipocalcemia"
+      ],
+      "temas": [
+        "Regulación del calcio: PTH, vitamina D",
+        "Hiperparatiroidismo primario",
+        "Secundario y terciario",
+        "Hipercalcemia e hipocalcemia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Paratiroides y calcio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Paratiroides",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Calcio alto, calcio bajo",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Paratiroides",
+          "minutos": 3,
+          "destino": "Paratiroides"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Osteoporosis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar osteoporosis por densitometría o fractura",
+        "Indicar el tratamiento"
+      ],
+      "temas": [
+        "Fisiopatología y factores de riesgo",
+        "Densitometría: T-score y Z-score",
+        "FRAX",
+        "Tratamiento"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Osteoporosis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Osteoporosis",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: Osteoporosis: T-score, FRAX y bifosfonatos",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Osteoporosis",
+          "minutos": 3,
+          "destino": "Osteoporosis"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Síndrome de Cushing",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer el cuadro clínico del hipercortisolismo",
+        "Seguir el algoritmo diagnóstico"
+      ],
+      "temas": [
+        "Causas: exógena, hipofisaria, suprarrenal, ectópica",
+        "Cuadro clínico",
+        "Pruebas de tamizaje",
+        "Localización y tratamiento"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Síndrome de Cushing",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Cushing",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Cushing: confirmar el exceso y buscar el origen",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Cushing",
+          "minutos": 3,
+          "destino": "Cushing"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Insuficiencia suprarrenal e hiperplasia suprarrenal congénita",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar la insuficiencia suprarrenal y tratar la crisis",
+        "Reconocer la hiperplasia suprarrenal congénita"
+      ],
+      "temas": [
+        "Primaria (Addison) y secundaria",
+        "Diagnóstico con cortisol y ACTH",
+        "Crisis suprarrenal",
+        "Déficit de 21-hidroxilasa"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Insuficiencia suprarrenal e hiperplasia suprarrenal congénita",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Insuficiencia suprarrenal",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Addison, crisis suprarrenal y la 21-hidroxilasa",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Insuficiencia suprarrenal",
+          "minutos": 3,
+          "destino": "Insuficiencia suprarrenal"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Feocromocitoma, hiperaldosteronismo e incidentaloma",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Sospechar feocromocitoma e hiperaldosteronismo",
+        "Estudiar un incidentaloma suprarrenal"
+      ],
+      "temas": [
+        "Feocromocitoma",
+        "Hiperaldosteronismo primario",
+        "Incidentaloma",
+        "Preparación quirúrgica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Feocromocitoma, hiperaldosteronismo e incidentaloma",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Suprarrenal: HTA secundaria",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: Cuando la hipertensión viene de la suprarrenal",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Suprarrenal: HTA secundaria",
+          "minutos": 3,
+          "destino": "Suprarrenal: HTA secundaria"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Hipófisis: adenomas e hipopituitarismo",
+      "puntos": [
+        "La adenohipófisis secreta GH, PRL, ACTH, TSH, FSH y LH; la neurohipófisis solo almacena ADH y oxitocina, producidas en los núcleos supraóptico y paraventricular del hipotálamo.",
+        "Adenomas: microadenoma < 10 mm, macroadenoma ≥ 10 mm. Efecto de masa: cefalea y hemianopsia bitemporal por compresión del quiasma; en el seno cavernoso, afección de pares III, IV y VI. Estudio de imagen: resonancia magnética con gadolinio.",
+        "Prolactinoma (el adenoma funcional más frecuente): amenorrea, galactorrea e infertilidad en mujeres; disfunción eréctil y baja libido en hombres. Descartar embarazo, hipotiroidismo y fármacos (antipsicóticos, metoclopramida). Tratamiento de elección: agonistas dopaminérgicos (cabergolina), aun en macroadenomas.",
+        "Acromegalia (exceso de GH en el adulto): crecimiento de manos, pies y mandíbula, macroglosia, sudoración, DM e HTA. Tamizaje con IGF-1; confirmación con falta de supresión de GH tras carga de glucosa. Tratamiento: cirugía transesfenoidal.",
+        "Hipopituitarismo: se pierden en orden GH, LH/FSH, TSH y al final ACTH. Síndrome de Sheehan: necrosis hipofisaria por hemorragia obstétrica (falla de lactancia, amenorrea). MEN 1: paratiroides, páncreas e hipófisis (las 3 P)."
+      ],
+      "perla": "Hemianopsia bitemporal = compresión del quiasma (macroadenoma). Prolactinoma: cabergolina antes que cirugía."
+    },
+    {
+      "id": "m2",
+      "titulo": "Diabetes insípida y SIADH",
+      "puntos": [
+        "La ADH (arginina vasopresina) se libera cuando sube la osmolaridad plasmática (osmorreceptores hipotalámicos) y hace que el túbulo colector reabsorba agua mediante acuaporinas.",
+        "Diabetes insípida: poliuria > 3 L/día de orina diluida (osmolaridad < 300 mOsm/kg) con polidipsia; hipernatremia si no hay acceso al agua. Central: falta de ADH (trauma, cirugía hipofisaria, tumores como craneofaringioma o glioma). Nefrogénica: el riñón no responde (litio, el fármaco más común; hipercalcemia, hipopotasemia).",
+        "Diagnóstico: prueba de restricción hídrica (la orina no se concentra) seguida de desmopresina: si la orina se concentra > 50 % es central; si no cambia, es nefrogénica. Diferenciar de la polidipsia primaria (sodio bajo-normal, la orina se concentra con la restricción).",
+        "Tratamiento: central → desmopresina; nefrogénica → suspender el litio, dieta baja en sal, tiazidas (o amilorida si es por litio).",
+        "SIADH: hiponatremia hipotónica euvolémica con orina inapropiadamente concentrada y sodio urinario > 30–40 mEq/L. Causas: cáncer microcítico de pulmón, neumonía, patología del SNC, fármacos (carbamazepina, ISRS). Tratamiento: restricción de líquidos; solución salina hipertónica si hay síntomas graves; corregir el sodio no más de 8–10 mEq/L en 24 h."
+      ],
+      "perla": "Corregir rápido una hiponatremia crónica causa mielinólisis pontina: máximo 8–10 mEq/L en 24 horas."
+    },
+    {
+      "id": "m3",
+      "titulo": "Obesidad",
+      "puntos": [
+        "Enfermedad crónica, multifactorial: genética (genes FTO y MC4R), dieta hipercalórica, sedentarismo, falta de sueño y alteración del ritmo circadiano, fármacos y microbiota.",
+        "IMC: sobrepeso 25–29.9; obesidad ≥ 30 (grado I 30–34.9, II 35–39.9, III ≥ 40). En México, la NOM usa ≥ 27 (≥ 25 en talla baja). Obesidad abdominal: cintura ≥ 90 cm en hombres y ≥ 80 cm en mujeres (criterios para población mexicana); índice cintura/talla > 0.5 indica riesgo.",
+        "Se asocia a DM2, HTA, dislipidemia, hígado graso, SAOS, artrosis, enfermedad cardiovascular y varios cánceres.",
+        "Tratamiento base: déficit de 500–750 kcal/día, actividad física ≥ 150 min/semana y terapia conductual; meta inicial: perder 5–10 % del peso en 6 meses. Fármacos si IMC ≥ 30 o ≥ 27 con comorbilidad: arGLP-1 (semaglutida, liraglutida, los más eficaces), orlistat, fentermina por poco tiempo.",
+        "Cirugía bariátrica: IMC ≥ 40, o ≥ 35 con comorbilidades (y en guías recientes ≥ 30–35 con DM2 mal controlada). Es el tratamiento más eficaz para la pérdida de peso sostenida y la remisión de la diabetes."
+      ],
+      "perla": "Perder solo 5–10 % del peso ya mejora la glucosa, la presión y los lípidos."
+    },
+    {
+      "id": "m4",
+      "titulo": "Síndrome metabólico y resistencia a la insulina",
+      "puntos": [
+        "Conjunto de factores de riesgo cardiometabólico ligados a la grasa visceral y la resistencia a la insulina; duplica el riesgo cardiovascular y quintuplica el de DM2.",
+        "Diagnóstico con 3 de 5: cintura aumentada (≥ 90 cm H / ≥ 80 cm M en latinos), triglicéridos ≥ 150 mg/dL, HDL < 40 (H) o < 50 (M), TA ≥ 130/85 o tratamiento, glucosa en ayuno ≥ 100 mg/dL o tratamiento.",
+        "Resistencia a la insulina: el músculo y el tejido adiposo responden menos a la insulina; el páncreas compensa con hiperinsulinemia hasta que la célula beta falla y aparece la hiperglucemia.",
+        "Pistas clínicas: acantosis nigricans, acrocordones, hígado graso, síndrome de ovario poliquístico.",
+        "Manejo: cambios de estilo de vida (pilar), pérdida de 5–10 % de peso y tratar cada componente (estatina, antihipertensivo, metformina si hay prediabetes de alto riesgo)."
+      ],
+      "perla": "Acantosis nigricans en cuello o axilas = marcador clínico de resistencia a la insulina."
+    },
+    {
+      "id": "m5",
+      "titulo": "Diabetes tipo 2: diagnóstico",
+      "puntos": [
+        "La DM2 combina resistencia a la insulina y falla progresiva de la célula beta; también participan menor efecto incretina, exceso de glucagón, más producción hepática de glucosa y más reabsorción renal de glucosa.",
+        "Diagnóstico (cualquiera): glucosa en ayuno ≥ 126 mg/dL; glucosa a las 2 h de una carga de 75 g ≥ 200; HbA1c ≥ 6.5 %; o glucosa al azar ≥ 200 con síntomas clásicos. Sin síntomas se necesitan dos resultados alterados.",
+        "Prediabetes: glucosa en ayuno 100–125 (alterada), a las 2 h 140–199 (intolerancia) o HbA1c 5.7–6.4 %. Cambios de estilo de vida reducen ~58 % la progresión; metformina si es de alto riesgo.",
+        "Tamizaje: adultos con sobrepeso y un factor de riesgo, y a todos desde los 35 años; repetir cada 3 años si es normal. Mujeres con antecedente de diabetes gestacional, de por vida.",
+        "Síntomas clásicos: poliuria, polidipsia, polifagia y pérdida de peso; muchos pacientes debutan asintomáticos o con complicaciones."
+      ],
+      "perla": "Asintomático = dos pruebas alteradas. Con síntomas, una glucosa al azar ≥ 200 basta."
+    },
+    {
+      "id": "m6",
+      "titulo": "Diabetes tipo 2: tratamiento farmacológico",
+      "puntos": [
+        "Metformina (primera línea): reduce la producción hepática de glucosa; no causa hipoglucemia ni aumenta peso. Efectos: diarrea, déficit de B12; acidosis láctica rara. Ajustar si TFG < 45 y suspender < 30.",
+        "Sulfonilureas (glibenclamida, glimepirida, glipizida, gliclazida) y glinidas (repaglinida, nateglinida): estimulan la secreción de insulina en la célula beta; causan hipoglucemia y aumento de peso. Glitazonas (pioglitazona): sensibilizan a la insulina; edema, insuficiencia cardiaca y fracturas. iDPP-4 (sitagliptina): neutros en peso, sin hipoglucemia.",
+        "iSGLT2 (empagliflozina, dapagliflozina): eliminan glucosa por la orina al bloquear el cotransportador sodio-glucosa 2 del túbulo proximal; protegen corazón y riñón (de elección en insuficiencia cardiaca y ERC). Efectos: infecciones genitales, cetoacidosis euglucémica.",
+        "arGLP-1 (semaglutida, liraglutida, dulaglutida; exenatida): aumentan la insulina dependiente de glucosa, bajan glucagón, retrasan el vaciamiento y quitan el apetito; bajan peso y reducen eventos cardiovasculares. Efectos: náusea; contraindicados con antecedente de carcinoma medular de tiroides o MEN 2.",
+        "Insulina: si HbA1c > 10 %, glucosa ≥ 300 o síntomas catabólicos; iniciar basal 0.1–0.2 U/kg/día y titular según la glucosa en ayuno. Meta general de HbA1c < 7 % (más laxa en ancianos frágiles)."
+      ],
+      "perla": "Enfermedad cardiovascular, IC o ERC: agrega iSGLT2 o arGLP-1 sin importar la HbA1c."
+    },
+    {
+      "id": "m7",
+      "titulo": "Complicaciones agudas de la diabetes",
+      "puntos": [
+        "Cetoacidosis (más en DM1): glucosa > 250, pH < 7.3, bicarbonato < 18, cetonas positivas y anión gap elevado. Clínica: náusea, vómito, dolor abdominal, respiración de Kussmaul, aliento afrutado. Desencadenantes: infección (el más común) y suspensión de la insulina.",
+        "Estado hiperosmolar (DM2, ancianos): glucosa > 600, osmolaridad > 320 mOsm/kg, sin acidosis importante, deshidratación grave y alteración neurológica; mayor mortalidad.",
+        "Tratamiento: 1) solución salina 0.9 % 1–1.5 L en la primera hora; 2) potasio: si es < 3.3 reponerlo ANTES de la insulina; 3) insulina regular IV 0.1 U/kg/h; 4) agregar glucosa cuando baje a ~200–250 mg/dL. Bicarbonato solo si pH < 6.9.",
+        "Resolución de la CAD: glucosa < 200 con dos de estos: bicarbonato ≥ 15, pH > 7.3, anión gap ≤ 12. Traslapar insulina subcutánea 1–2 h antes de suspender la IV.",
+        "Hipoglucemia: < 70 mg/dL (grave: requiere ayuda de otra persona). Consciente: 15–20 g de glucosa oral y revalorar a los 15 min (regla 15/15). Inconsciente: glucosa IV al 50 % o glucagón IM."
+      ],
+      "perla": "En CAD el potasio manda: si está < 3.3, primero potasio y después insulina."
+    },
+    {
+      "id": "m8",
+      "titulo": "Complicaciones crónicas de la diabetes",
+      "puntos": [
+        "Retinopatía: principal causa de ceguera en edad productiva. No proliferativa (microaneurismas, hemorragias, exudados) y proliferativa (neovasos). Fondo de ojo al diagnóstico en DM2 y a los 5 años en DM1, luego cada año. Tratamiento: fotocoagulación y anti-VEGF.",
+        "Enfermedad renal diabética: primera causa de ERC terminal. Tamizaje anual con cociente albúmina/creatinina en orina (albuminuria ≥ 30 mg/g) y TFG. Tratamiento: IECA o ARA II, iSGLT2, control de presión (< 130/80) y glucosa.",
+        "Neuropatía: polineuropatía simétrica distal en guante y calcetín (la más frecuente); exploración anual con monofilamento de 10 g y diapasón. Dolor: pregabalina, duloxetina o amitriptilina. Autonómica: hipotensión ortostática, gastroparesia, disfunción eréctil.",
+        "Pie diabético: neuropatía + isquemia + trauma. Revisar los pies en cada consulta, calzado adecuado, no caminar descalzo. Úlcera infectada: clasificar (Wagner) y tratar; osteomielitis si el hueso se toca con sonda.",
+        "La principal causa de muerte en diabéticos es cardiovascular: estatina en casi todos los mayores de 40 años, control de presión y dejar de fumar."
+      ],
+      "perla": "Microvasculares: tamiza cada año fondo de ojo, albuminuria y monofilamento."
+    },
+    {
+      "id": "m9",
+      "titulo": "Diabetes tipo 1 e insulinoterapia",
+      "puntos": [
+        "Destrucción autoinmune de la célula beta con déficit absoluto de insulina; más común en niños y adolescentes, pero puede aparecer a cualquier edad (LADA en adultos). Anticuerpos: anti-GAD, anti-IA2, antiinsulina, anti-ZnT8. Péptido C bajo.",
+        "Debut con poliuria, polidipsia, pérdida de peso y, con frecuencia, cetoacidosis. Tras iniciar insulina puede haber una fase de \"luna de miel\" con requerimientos bajos.",
+        "Insulinas: rápidas y ultrarrápidas (regular, lispro, aspart) para las comidas; intermedia (NPH); basales (glargina, detemir, degludec) de 24 h sin pico.",
+        "Esquema basal-bolo: dosis total 0.5 U/kg/día, mitad basal y mitad repartida en bolos antes de cada comida, más correcciones. Las bombas de insulina y el monitoreo continuo mejoran el control.",
+        "Se asocia a otras autoinmunes: tiroiditis de Hashimoto, enfermedad celíaca, vitiligo y Addison; tamizar tiroides y celiaquía."
+      ],
+      "perla": "Péptido C bajo + anticuerpos anti-GAD = DM1 (o LADA en el adulto delgado que no responde a orales)."
+    },
+    {
+      "id": "m10",
+      "titulo": "Dislipidemias",
+      "puntos": [
+        "Caso probable de dislipidemia (NOM): colesterol total ≥ 200, triglicéridos ≥ 150 o HDL < 40 mg/dL. El LDL es el principal blanco del tratamiento.",
+        "Hipercolesterolemia familiar: autosómica dominante, mutación del receptor LDL (la mayoría), APOB o PCSK9. LDL ≥ 190 mg/dL en adultos, xantomas tendinosos, arco corneal temprano e infartos prematuros.",
+        "Secundarias: DM, hipotiroidismo, síndrome nefrótico, colestasis, Cushing, alcohol, fármacos (esteroides, tiazidas, antirretrovirales).",
+        "Estatinas: inhiben la HMG-CoA reductasa (paso limitante de la síntesis de colesterol) y aumentan los receptores LDL. Alta intensidad (atorvastatina 40–80, rosuvastatina 20–40) en enfermedad cardiovascular, LDL ≥ 190 o diabéticos con riesgo alto. Efectos: mialgias, miopatía, elevación de transaminasas.",
+        "Si no se alcanza la meta: agregar ezetimiba y después inhibidores de PCSK9. Triglicéridos ≥ 500 (riesgo de pancreatitis): fibrato y control de alcohol y glucosa; ≥ 1000 es urgencia."
+      ],
+      "perla": "LDL ≥ 190 = estatina de alta intensidad sin calcular riesgo; piensa en hipercolesterolemia familiar."
+    },
+    {
+      "id": "m11",
+      "titulo": "Hipotiroidismo",
+      "puntos": [
+        "Primario (90 %): de la tiroides; central: hipófisis (secundario) o hipotálamo (terciario). Causa más común: tiroiditis de Hashimoto donde hay yodo suficiente; en el mundo, la deficiencia de yodo.",
+        "Hashimoto: autoinmune, mujeres de 30–50 años, anticuerpos antiperoxidasa (TPO) en ~90 % y antitiroglobulina; bocio indoloro. Se asocia a otras autoinmunes (gastritis atrófica, DM1, vitiligo) y a linfoma tiroideo.",
+        "Clínica: fatiga, intolerancia al frío, aumento de peso, estreñimiento, piel seca, caída de cabello, bradicardia, hiporreflexia, depresión, menorragia, ronquera, macroglosia, mixedema; puede elevar colesterol y CPK.",
+        "Diagnóstico: la TSH es la mejor prueba inicial. Primario: TSH alta y T4 libre baja. Subclínico: TSH alta con T4 libre normal (tratar si TSH > 10, embarazo o síntomas). Central: TSH baja o normal con T4 libre baja (se vigila con T4L, no con TSH).",
+        "Tratamiento: levotiroxina 1.6–1.8 µg/kg/día en ayunas; en ancianos o cardiópatas iniciar con 12.5–25 µg. Controlar la TSH a las 6–8 semanas. Coma mixedematoso: levotiroxina IV + hidrocortisona. Tiroiditis posparto: fase hiper y luego hipo en el primer año."
+      ],
+      "perla": "Levotiroxina en ayunas, separada de hierro y calcio; control de TSH a las 6–8 semanas."
+    },
+    {
+      "id": "m12",
+      "titulo": "Hipertiroidismo y tiroiditis",
+      "puntos": [
+        "Tirotoxicosis es el exceso de hormonas en los tejidos; hipertiroidismo es la producción aumentada por la tiroides. Clínica: nerviosismo, palpitaciones, pérdida de peso con apetito, intolerancia al calor, temblor, diarrea, fibrilación auricular.",
+        "Graves (la causa más común): anticuerpos estimulantes del receptor de TSH (TRAb); bocio difuso, oftalmopatía (exoftalmos) y mixedema pretibial. Captación difusa aumentada en la gammagrafía.",
+        "Bocio multinodular tóxico y adenoma tóxico (Plummer): captación en nódulos \"calientes\". Tiroiditis subaguda de De Quervain: posviral, tiroides muy dolorosa, VSG elevada y captación BAJA; tratamiento con AINE o esteroide y betabloqueador; se autolimita.",
+        "Amiodarona: tipo 1 (exceso de yodo en tiroides con enfermedad previa: metimazol) y tipo 2 (tiroiditis destructiva: esteroides).",
+        "Tratamiento: betabloqueador (propranolol) para los síntomas; metimazol 12–18 meses (propiltiouracilo en el primer trimestre del embarazo y en la tormenta); yodo radiactivo (contraindicado en embarazo y oftalmopatía activa grave) o tiroidectomía (bocio grande, compresión, sospecha de cáncer). Efecto grave de los antitiroideos: agranulocitosis."
+      ],
+      "perla": "Tiroides dolorosa + captación baja = tiroiditis subaguda: no se dan antitiroideos."
+    },
+    {
+      "id": "m13",
+      "titulo": "Nódulo tiroideo y cáncer de tiroides",
+      "puntos": [
+        "Los nódulos son muy comunes; la mayoría son benignos. Factores de riesgo de malignidad: radiación en cuello en la infancia, antecedente familiar, sexo masculino, edades extremas, crecimiento rápido, nódulo duro y fijo, adenopatías, disfonía.",
+        "Abordaje: 1) TSH: si está baja, gammagrafía (un nódulo caliente casi nunca es cáncer). 2) Ultrasonido: datos sospechosos (hipoecoico, microcalcificaciones, bordes irregulares, más alto que ancho). 3) BAAF según tamaño y aspecto.",
+        "Bethesda: I no diagnóstica (repetir); II benigna (seguimiento); III atipia y IV neoplasia folicular (repetir, pruebas moleculares o lobectomía); V sospechosa y VI maligna (cirugía).",
+        "Papilar (80–85 %, el más común y de mejor pronóstico; cuerpos de psamoma, diseminación linfática); folicular (diseminación hematógena, se diagnostica por invasión capsular, no por BAAF); medular (células C, calcitonina, MEN 2); anaplásico (ancianos, muy agresivo).",
+        "Tratamiento: tiroidectomía (total o lobectomía según tamaño y riesgo), yodo radiactivo en riesgo intermedio-alto y levotiroxina para suprimir la TSH; seguimiento con tiroglobulina."
+      ],
+      "perla": "Primer paso ante un nódulo: TSH. Si está baja, gammagrafía; si es normal o alta, ultrasonido y BAAF."
+    },
+    {
+      "id": "m14",
+      "titulo": "Paratiroides y calcio",
+      "puntos": [
+        "El calcio ionizado regula la PTH; la PTH sube el calcio (resorción ósea, reabsorción renal, activación de vitamina D) y baja el fósforo.",
+        "Hiperparatiroidismo primario: calcio y PTH altos. Causa: adenoma único (~80–85 %), hiperplasia (MEN 1 y 2A) y rara vez carcinoma. La mayoría se descubre asintomático; clínica clásica: \"huesos, piedras, quejidos abdominales y gemidos psíquicos\" (osteítis fibrosa quística, litiasis, úlcera/pancreatitis, depresión).",
+        "Cirugía (paratiroidectomía) si: calcio > 1 mg/dL por arriba del normal, osteoporosis o fractura, TFG < 60, litiasis o hipercalciuria, o edad < 50 años.",
+        "Secundario: PTH alta por calcio bajo (ERC, déficit de vitamina D); fósforo alto en ERC. Terciario: PTH autónoma con calcio alto tras un secundario prolongado (ERC).",
+        "Hipercalcemia grave: solución salina IV abundante, luego bifosfonato (zoledronato); calcitonina para efecto rápido. La causa más frecuente en hospitalizados es el cáncer (PTHrp). Hipocalcemia (poscirugía de tiroides): Chvostek, Trousseau, tetania, QT largo; gluconato de calcio IV si hay síntomas."
+      ],
+      "perla": "Calcio alto + PTH alta = hiperparatiroidismo primario. Calcio alto + PTH suprimida = piensa en cáncer."
+    },
+    {
+      "id": "m15",
+      "titulo": "Osteoporosis",
+      "puntos": [
+        "Enfermedad con baja masa ósea y deterioro de la microarquitectura que aumenta las fracturas (vértebras, cadera, muñeca). El pico de masa ósea se alcanza alrededor de los 30–35 años.",
+        "Factores de riesgo: mujer posmenopáusica, edad, delgadez, antecedente familiar de fractura de cadera, tabaco, alcohol, esteroides (la causa secundaria más común), hipogonadismo, hipertiroidismo, hiperparatiroidismo, anticonvulsivos inductores (fenitoína, carbamazepina, fenobarbital).",
+        "Densitometría (DXA) de cadera y columna: T-score (comparación con adulto joven) ≤ −2.5 = osteoporosis; −1 a −2.5 = osteopenia. Z-score (comparación con su misma edad y sexo) se usa en premenopáusicas y hombres jóvenes. Una fractura por fragilidad de cadera o vértebra diagnostica osteoporosis sin importar la DXA.",
+        "Tamizaje con DXA en mujeres ≥ 65 años y hombres ≥ 70, o antes con factores de riesgo. FRAX calcula el riesgo de fractura a 10 años.",
+        "Tratamiento: calcio, vitamina D, ejercicio de carga y prevención de caídas; primera línea: bifosfonatos (alendronato, risedronato; zoledronato IV). Tomar el alendronato en ayunas con agua y quedarse de pie 30 min (esofagitis). Alternativas: denosumab, teriparatida en casos graves."
+      ],
+      "perla": "T-score ≤ −2.5 o fractura de cadera/vértebra por fragilidad = osteoporosis."
+    },
+    {
+      "id": "m16",
+      "titulo": "Síndrome de Cushing",
+      "puntos": [
+        "Exceso crónico de glucocorticoides. La causa más común es exógena (esteroides). Endógeno: enfermedad de Cushing (adenoma hipofisario productor de ACTH, ~70–80 %), tumor suprarrenal y ACTH ectópica (carcinoma microcítico de pulmón).",
+        "Clínica: obesidad central, cara de luna llena, giba dorsal, estrías rojo-violáceas > 1 cm, equimosis fáciles, debilidad muscular proximal, HTA, hiperglucemia, osteoporosis, alteraciones menstruales, depresión e infecciones. Hipopotasemia marcada en la ectópica.",
+        "Tamizaje (dos positivos): cortisol libre en orina de 24 h, cortisol salival a las 23 h (se pierde el descenso nocturno) y supresión con 1 mg de dexametasona nocturna (cortisol matutino > 1.8 µg/dL no suprime).",
+        "Localización: ACTH plasmática. Baja → suprarrenal (TAC de suprarrenales). Alta → hipofisaria o ectópica (RM de hipófisis; dexametasona a dosis alta suprime en la hipofisaria; cateterismo de senos petrosos si hay duda).",
+        "Tratamiento: retirar gradualmente el esteroide exógeno; cirugía transesfenoidal en la enfermedad de Cushing; adrenalectomía en el tumor suprarrenal; resección del tumor ectópico. Después de la cirugía se requiere hidrocortisona temporal."
+      ],
+      "perla": "Primero confirma el hipercortisolismo (2 pruebas) y DESPUÉS mide la ACTH para localizar; nunca empieces por la imagen."
+    },
+    {
+      "id": "m17",
+      "titulo": "Insuficiencia suprarrenal e hiperplasia suprarrenal congénita",
+      "puntos": [
+        "Primaria (Addison): destrucción de la corteza (los síntomas aparecen cuando se pierde ~90 %); causa más común: autoinmune; otras: TB, metástasis, hemorragia (Waterhouse-Friderichsen). Falta cortisol Y aldosterona: hiperpigmentación (ACTH alta), hipotensión, hiponatremia, hiperpotasemia, avidez por la sal.",
+        "Secundaria: falta de ACTH (la causa más común es suspender bruscamente esteroides crónicos); no hay hiperpigmentación ni hiperpotasemia porque la aldosterona se conserva.",
+        "Diagnóstico: cortisol matutino bajo (< 3 µg/dL lo confirma; > 15 lo descarta); prueba de estimulación con ACTH (cosintropina): cortisol < 18 µg/dL a los 30–60 min. ACTH alta = primaria; baja = secundaria.",
+        "Crisis suprarrenal (choque, vómito, dolor abdominal): hidrocortisona 100 mg IV de inmediato, sin esperar resultados, y solución salina con glucosa. Crónico: hidrocortisona + fludrocortisona (en la primaria); duplicar o triplicar la dosis en enfermedad (\"reglas de días de enfermedad\").",
+        "Hiperplasia suprarrenal congénita: autosómica recesiva; el déficit de 21-hidroxilasa causa ~95 %. No se forma cortisol ni aldosterona y se acumulan andrógenos: genitales ambiguos en niñas, crisis perdedora de sal en la 2.ª semana de vida y 17-hidroxiprogesterona elevada (tamiz neonatal). Tratamiento: hidrocortisona y fludrocortisona."
+      ],
+      "perla": "Sospecha de crisis suprarrenal: hidrocortisona 100 mg IV YA; los estudios pueden esperar."
+    },
+    {
+      "id": "m18",
+      "titulo": "Feocromocitoma, hiperaldosteronismo e incidentaloma",
+      "puntos": [
+        "Feocromocitoma: tumor de la médula suprarrenal productor de catecolaminas. Triada: cefalea, sudoración y palpitaciones en crisis, con HTA paroxística o sostenida. Regla del 10 (aunque hoy ~30–40 % son hereditarios: MEN 2, Von Hippel-Lindau, NF1).",
+        "Diagnóstico: metanefrinas fraccionadas en plasma o en orina de 24 h; después TAC o RM. Preparación: alfabloqueador (fenoxibenzamina o doxazosina) 10–14 días ANTES del betabloqueador, luego adrenalectomía. Un betabloqueador solo puede causar crisis hipertensiva.",
+        "Hiperaldosteronismo primario (la causa endocrina más común de HTA secundaria): HTA resistente con o sin hipopotasemia y alcalosis metabólica. Tamizaje: cociente aldosterona/renina elevado (renina suprimida). Causas: hiperplasia bilateral (espironolactona) y adenoma de Conn (adrenalectomía tras cateterismo de venas suprarrenales).",
+        "Incidentaloma suprarrenal: masa hallada en una imagen hecha por otro motivo. A todos: descartar feocromocitoma (metanefrinas), Cushing subclínico (supresión con 1 mg de dexametasona) y, si hay HTA, hiperaldosteronismo.",
+        "Datos de malignidad en la TAC: > 4 cm, densidad > 10 UH, bordes irregulares, lavado lento del contraste. Cirugía si es funcional o sospechoso."
+      ],
+      "perla": "Feocromocitoma: alfa antes que beta. Nunca betabloqueador solo."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Endocrinología de un vistazo",
+      "imagen": "assets/img/infografias/endocrinologia-infografia.svg",
+      "alt": "Infografía de Endocrinología: diabetes, tiroides, suprarrenales y hueso"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: tratamiento de la diabetes tipo 2",
+      "imagen": "assets/img/infografias/endocrinologia-algoritmo.svg",
+      "alt": "Algoritmo de tratamiento farmacológico de la diabetes tipo 2"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Hipófisis",
+      "frente": "Defecto visual típico del macroadenoma hipofisario",
+      "reverso": "Hemianopsia bitemporal."
+    },
+    {
+      "tema": "Hipófisis",
+      "frente": "Tratamiento de elección del prolactinoma",
+      "reverso": "Agonista dopaminérgico (cabergolina)."
+    },
+    {
+      "tema": "Hipófisis",
+      "frente": "Prueba de tamizaje de acromegalia",
+      "reverso": "IGF-1."
+    },
+    {
+      "tema": "Hipófisis",
+      "frente": "Componentes de MEN 1",
+      "reverso": "Paratiroides, páncreas e hipófisis."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Fármaco que más causa diabetes insípida nefrogénica",
+      "reverso": "Litio."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Respuesta a desmopresina en DI central",
+      "reverso": "La orina se concentra más de 50 %."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Perfil del SIADH",
+      "reverso": "Hiponatremia euvolémica, osmolaridad urinaria alta y Na urinario > 30 mEq/L."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Límite de corrección del sodio en hiponatremia crónica",
+      "reverso": "8–10 mEq/L en 24 horas."
+    },
+    {
+      "tema": "Obesidad",
+      "frente": "IMC que define obesidad (OMS)",
+      "reverso": "≥ 30 kg/m²."
+    },
+    {
+      "tema": "Obesidad",
+      "frente": "Cintura de riesgo en población mexicana",
+      "reverso": "≥ 90 cm hombres y ≥ 80 cm mujeres."
+    },
+    {
+      "tema": "Obesidad",
+      "frente": "Indicación clásica de cirugía bariátrica",
+      "reverso": "IMC ≥ 40, o ≥ 35 con comorbilidades."
+    },
+    {
+      "tema": "Obesidad",
+      "frente": "Mecanismo del orlistat",
+      "reverso": "Inhibe la lipasa intestinal y reduce la absorción de grasa."
+    },
+    {
+      "tema": "Síndrome metabólico",
+      "frente": "Número de criterios para síndrome metabólico",
+      "reverso": "3 de 5."
+    },
+    {
+      "tema": "Síndrome metabólico",
+      "frente": "Triglicéridos que cuentan como criterio",
+      "reverso": "≥ 150 mg/dL."
+    },
+    {
+      "tema": "Síndrome metabólico",
+      "frente": "HDL baja como criterio en mujeres",
+      "reverso": "< 50 mg/dL."
+    },
+    {
+      "tema": "Síndrome metabólico",
+      "frente": "Signo cutáneo de resistencia a la insulina",
+      "reverso": "Acantosis nigricans."
+    },
+    {
+      "tema": "DM2 diagnóstico",
+      "frente": "Glucosa en ayuno diagnóstica de diabetes",
+      "reverso": "≥ 126 mg/dL."
+    },
+    {
+      "tema": "DM2 diagnóstico",
+      "frente": "HbA1c diagnóstica de diabetes",
+      "reverso": "≥ 6.5 %."
+    },
+    {
+      "tema": "DM2 diagnóstico",
+      "frente": "Rango de HbA1c de prediabetes",
+      "reverso": "5.7–6.4 %."
+    },
+    {
+      "tema": "DM2 diagnóstico",
+      "frente": "Edad para tamizar diabetes a todos",
+      "reverso": "Desde los 35 años (antes si hay sobrepeso y factores de riesgo)."
+    },
+    {
+      "tema": "DM2 tratamiento",
+      "frente": "Fármaco de primera línea en DM2",
+      "reverso": "Metformina."
+    },
+    {
+      "tema": "DM2 tratamiento",
+      "frente": "Mecanismo de los iSGLT2",
+      "reverso": "Bloquean el cotransportador sodio-glucosa 2 del túbulo proximal (glucosuria)."
+    },
+    {
+      "tema": "DM2 tratamiento",
+      "frente": "Antidiabéticos que más causan hipoglucemia",
+      "reverso": "Sulfonilureas (glibenclamida) e insulina."
+    },
+    {
+      "tema": "DM2 tratamiento",
+      "frente": "Contraindicación de los arGLP-1",
+      "reverso": "Antecedente personal o familiar de carcinoma medular de tiroides o MEN 2."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Criterios de cetoacidosis",
+      "reverso": "Glucosa > 250, pH < 7.3, HCO3 < 18 y cetonas positivas."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Desencadenante más común de CAD",
+      "reverso": "Infección."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Potasio por debajo del cual se retrasa la insulina en CAD",
+      "reverso": "3.3 mEq/L."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Regla de la hipoglucemia en paciente consciente",
+      "reverso": "15 g de glucosa oral y revalorar en 15 minutos."
+    },
+    {
+      "tema": "Complicaciones crónicas",
+      "frente": "Estudio anual para nefropatía diabética",
+      "reverso": "Cociente albúmina/creatinina en orina y TFG."
+    },
+    {
+      "tema": "Complicaciones crónicas",
+      "frente": "Herramienta para tamizar neuropatía",
+      "reverso": "Monofilamento de 10 g."
+    },
+    {
+      "tema": "Complicaciones crónicas",
+      "frente": "Antihipertensivos de elección con albuminuria",
+      "reverso": "IECA o ARA II."
+    },
+    {
+      "tema": "Complicaciones crónicas",
+      "frente": "Principal causa de muerte en diabetes",
+      "reverso": "Enfermedad cardiovascular."
+    },
+    {
+      "tema": "DM1",
+      "frente": "Anticuerpo más usado para confirmar DM1",
+      "reverso": "Anti-GAD."
+    },
+    {
+      "tema": "DM1",
+      "frente": "Dosis total inicial de insulina en DM1",
+      "reverso": "0.5 U/kg/día (mitad basal, mitad bolos)."
+    },
+    {
+      "tema": "DM1",
+      "frente": "Insulinas basales sin pico",
+      "reverso": "Glargina, detemir y degludec."
+    },
+    {
+      "tema": "DM1",
+      "frente": "Enfermedades autoinmunes que se tamizan en DM1",
+      "reverso": "Tiroiditis de Hashimoto y enfermedad celíaca."
+    },
+    {
+      "tema": "Dislipidemias",
+      "frente": "Enzima que inhiben las estatinas",
+      "reverso": "HMG-CoA reductasa."
+    },
+    {
+      "tema": "Dislipidemias",
+      "frente": "Gen más afectado en hipercolesterolemia familiar",
+      "reverso": "Receptor de LDL."
+    },
+    {
+      "tema": "Dislipidemias",
+      "frente": "Fármaco de elección con triglicéridos ≥ 500 mg/dL",
+      "reverso": "Fibrato (por riesgo de pancreatitis)."
+    },
+    {
+      "tema": "Dislipidemias",
+      "frente": "Segundo fármaco si no se logra la meta de LDL con estatina",
+      "reverso": "Ezetimiba."
+    },
+    {
+      "tema": "Hipotiroidismo",
+      "frente": "Mejor prueba inicial para función tiroidea",
+      "reverso": "TSH."
+    },
+    {
+      "tema": "Hipotiroidismo",
+      "frente": "Anticuerpo más sensible de Hashimoto",
+      "reverso": "Antiperoxidasa (anti-TPO)."
+    },
+    {
+      "tema": "Hipotiroidismo",
+      "frente": "Dosis de levotiroxina de sustitución completa",
+      "reverso": "1.6–1.8 µg/kg/día."
+    },
+    {
+      "tema": "Hipotiroidismo",
+      "frente": "Tratamiento del coma mixedematoso",
+      "reverso": "Levotiroxina IV + hidrocortisona y soporte."
+    },
+    {
+      "tema": "Hipertiroidismo",
+      "frente": "Causa más común de hipertiroidismo",
+      "reverso": "Enfermedad de Graves."
+    },
+    {
+      "tema": "Hipertiroidismo",
+      "frente": "Anticuerpos de Graves",
+      "reverso": "Estimulantes del receptor de TSH (TRAb/TSI)."
+    },
+    {
+      "tema": "Hipertiroidismo",
+      "frente": "Antitiroideo de elección en el primer trimestre del embarazo",
+      "reverso": "Propiltiouracilo."
+    },
+    {
+      "tema": "Hipertiroidismo",
+      "frente": "Efecto adverso grave de los antitiroideos",
+      "reverso": "Agranulocitosis."
+    },
+    {
+      "tema": "Nódulo tiroideo",
+      "frente": "Primer estudio ante un nódulo tiroideo",
+      "reverso": "TSH."
+    },
+    {
+      "tema": "Nódulo tiroideo",
+      "frente": "Cáncer de tiroides más frecuente",
+      "reverso": "Carcinoma papilar."
+    },
+    {
+      "tema": "Nódulo tiroideo",
+      "frente": "Marcador del carcinoma medular",
+      "reverso": "Calcitonina."
+    },
+    {
+      "tema": "Nódulo tiroideo",
+      "frente": "Conducta en Bethesda VI",
+      "reverso": "Cirugía (tiroidectomía)."
+    },
+    {
+      "tema": "Paratiroides",
+      "frente": "Causa más común de hiperparatiroidismo primario",
+      "reverso": "Adenoma paratiroideo único."
+    },
+    {
+      "tema": "Paratiroides",
+      "frente": "Primer paso en hipercalcemia grave",
+      "reverso": "Hidratación con solución salina IV."
+    },
+    {
+      "tema": "Paratiroides",
+      "frente": "Signos clínicos de hipocalcemia",
+      "reverso": "Chvostek y Trousseau, tetania, QT largo."
+    },
+    {
+      "tema": "Paratiroides",
+      "frente": "Causa más común de hipercalcemia en hospitalizados",
+      "reverso": "Cáncer (PTHrp o metástasis óseas)."
+    },
+    {
+      "tema": "Osteoporosis",
+      "frente": "T-score que define osteoporosis",
+      "reverso": "≤ −2.5."
+    },
+    {
+      "tema": "Osteoporosis",
+      "frente": "Causa secundaria más común de osteoporosis",
+      "reverso": "Uso crónico de glucocorticoides."
+    },
+    {
+      "tema": "Osteoporosis",
+      "frente": "Tratamiento de primera línea",
+      "reverso": "Bifosfonatos (alendronato)."
+    },
+    {
+      "tema": "Osteoporosis",
+      "frente": "Cuándo se usa el Z-score",
+      "reverso": "Premenopáusicas, hombres jóvenes y niños."
+    },
+    {
+      "tema": "Cushing",
+      "frente": "Causa más común de síndrome de Cushing",
+      "reverso": "Uso de glucocorticoides exógenos."
+    },
+    {
+      "tema": "Cushing",
+      "frente": "Causa endógena más común",
+      "reverso": "Adenoma hipofisario productor de ACTH (enfermedad de Cushing)."
+    },
+    {
+      "tema": "Cushing",
+      "frente": "Pruebas de tamizaje de Cushing",
+      "reverso": "Cortisol urinario 24 h, cortisol salival nocturno y supresión con 1 mg de dexametasona."
+    },
+    {
+      "tema": "Cushing",
+      "frente": "Cushing con ACTH baja",
+      "reverso": "Origen suprarrenal."
+    },
+    {
+      "tema": "Insuficiencia suprarrenal",
+      "frente": "Causa más común de Addison",
+      "reverso": "Autoinmune."
+    },
+    {
+      "tema": "Insuficiencia suprarrenal",
+      "frente": "Dato que distingue la insuficiencia primaria de la secundaria",
+      "reverso": "Hiperpigmentación e hiperpotasemia en la primaria."
+    },
+    {
+      "tema": "Insuficiencia suprarrenal",
+      "frente": "Tratamiento de la crisis suprarrenal",
+      "reverso": "Hidrocortisona 100 mg IV y solución salina."
+    },
+    {
+      "tema": "Insuficiencia suprarrenal",
+      "frente": "Marcador de la hiperplasia suprarrenal congénita por 21-hidroxilasa",
+      "reverso": "17-hidroxiprogesterona elevada."
+    },
+    {
+      "tema": "Suprarrenal: HTA secundaria",
+      "frente": "Triada clásica del feocromocitoma",
+      "reverso": "Cefalea, sudoración y palpitaciones."
+    },
+    {
+      "tema": "Suprarrenal: HTA secundaria",
+      "frente": "Prueba de tamizaje del feocromocitoma",
+      "reverso": "Metanefrinas fraccionadas en plasma u orina."
+    },
+    {
+      "tema": "Suprarrenal: HTA secundaria",
+      "frente": "Tamizaje de hiperaldosteronismo primario",
+      "reverso": "Cociente aldosterona/renina."
+    },
+    {
+      "tema": "Suprarrenal: HTA secundaria",
+      "frente": "Tamaño de incidentaloma que sugiere malignidad",
+      "reverso": "> 4 cm."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "La glándula maestra y sus tumores",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Agua y sodio: diabetes insípida contra SIADH",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "Obesidad: diagnóstico y tratamiento con evidencia",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "Síndrome metabólico: cinco criterios y un mismo origen",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "Diagnosticar diabetes sin errores",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "Antidiabéticos: quién, cuándo y por qué",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Cetoacidosis, estado hiperosmolar e hipoglucemia",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Ojo, riñón, nervio y pie",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Diabetes tipo 1 y esquemas de insulina",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Colesterol: metas y estatinas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "Hipotiroidismo y Hashimoto",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Graves, nódulos calientes y tiroiditis",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Nódulo tiroideo: TSH, ultrasonido y Bethesda",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Calcio alto, calcio bajo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "Osteoporosis: T-score, FRAX y bifosfonatos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Cushing: confirmar el exceso y buscar el origen",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Addison, crisis suprarrenal y la 21-hidroxilasa",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "Cuando la hipertensión viene de la suprarrenal",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Hipófisis",
+        "modulo": "m1",
+        "caso": "Mujer de 28 años con amenorrea de 6 meses, galactorrea y prueba de embarazo negativa. Prolactina de 180 ng/mL y microadenoma de 7 mm en la RM.",
+        "pregunta": "¿Cuál es el tratamiento de elección?",
+        "opciones": [
+          "Cirugía transesfenoidal",
+          "Cabergolina",
+          "Radioterapia",
+          "Anticonceptivos orales"
+        ],
+        "correcta": 1,
+        "explicacion": "El prolactinoma se trata primero con agonistas dopaminérgicos."
+      },
+      {
+        "tema": "Hipófisis",
+        "modulo": "m1",
+        "caso": "Hombre de 45 años al que le quedan chicos sus anillos y zapatos, con prognatismo, sudoración y diabetes reciente.",
+        "pregunta": "¿Qué estudio de laboratorio es el de tamizaje?",
+        "opciones": [
+          "IGF-1",
+          "Cortisol urinario",
+          "Prolactina",
+          "TSH"
+        ],
+        "correcta": 0,
+        "explicacion": "El exceso de GH se tamiza con IGF-1 y se confirma con la falta de supresión de GH tras glucosa."
+      },
+      {
+        "tema": "Hipófisis",
+        "modulo": "m1",
+        "caso": "Mujer que tuvo una hemorragia posparto masiva y no pudo amamantar; a los meses tiene amenorrea, fatiga e intolerancia al frío.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Prolactinoma",
+          "Síndrome de Asherman",
+          "Síndrome de Sheehan",
+          "Menopausia precoz"
+        ],
+        "correcta": 2,
+        "explicacion": "Necrosis hipofisaria posparto con hipopituitarismo: Sheehan."
+      },
+      {
+        "tema": "ADH",
+        "modulo": "m2",
+        "caso": "Hombre de 40 años con trastorno bipolar tratado con litio por años, con poliuria de 6 L/día. La orina no se concentra con restricción hídrica ni con desmopresina.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Diabetes insípida central",
+          "Diabetes insípida nefrogénica",
+          "Polidipsia primaria",
+          "SIADH"
+        ],
+        "correcta": 1,
+        "explicacion": "Falta de respuesta a desmopresina en un paciente con litio: DI nefrogénica."
+      },
+      {
+        "tema": "ADH",
+        "modulo": "m2",
+        "caso": "Paciente operado de un adenoma hipofisario que al día siguiente orina 7 litros diluidos y tiene sodio de 151 mEq/L.",
+        "pregunta": "¿Qué tratamiento está indicado?",
+        "opciones": [
+          "Tiazida",
+          "Restricción de líquidos",
+          "Desmopresina",
+          "Solución hipertónica"
+        ],
+        "correcta": 2,
+        "explicacion": "DI central posquirúrgica: reponer la ADH con desmopresina."
+      },
+      {
+        "tema": "ADH",
+        "modulo": "m2",
+        "caso": "Fumador de 66 años con masa pulmonar central, sodio de 122 mEq/L, euvolémico, osmolaridad urinaria de 560 y sodio urinario de 55.",
+        "pregunta": "¿Cuál es el manejo inicial si está asintomático?",
+        "opciones": [
+          "Solución salina al 0.9 % abundante",
+          "Desmopresina",
+          "Restricción de líquidos",
+          "Furosemida sola en dosis altas"
+        ],
+        "correcta": 2,
+        "explicacion": "SIADH (paraneoplásico) asintomático: restricción hídrica."
+      },
+      {
+        "tema": "Obesidad",
+        "modulo": "m3",
+        "caso": "Mujer de 42 años con IMC de 37, hipertensión y diabetes mal controlada a pesar de 1 año de dieta, ejercicio y fármacos.",
+        "pregunta": "¿Qué tratamiento ofrece la mayor pérdida de peso sostenida?",
+        "opciones": [
+          "Orlistat",
+          "Cirugía bariátrica",
+          "Dieta de 600 kcal indefinida",
+          "Diurético"
+        ],
+        "correcta": 1,
+        "explicacion": "IMC ≥ 35 con comorbilidad que no responde: candidata a cirugía bariátrica."
+      },
+      {
+        "tema": "Obesidad",
+        "modulo": "m3",
+        "caso": "Hombre de 38 años con IMC de 31 sin otras enfermedades.",
+        "pregunta": "¿Cuál es la meta inicial razonable?",
+        "opciones": [
+          "Perder 30 % en un mes",
+          "Llegar a IMC de 18",
+          "No bajar de peso, solo hacer ejercicio",
+          "Perder 5–10 % de su peso en 6 meses"
+        ],
+        "correcta": 3,
+        "explicacion": "Una pérdida inicial del 5–10 % es alcanzable y mejora el riesgo cardiometabólico."
+      },
+      {
+        "tema": "Obesidad",
+        "modulo": "m3",
+        "caso": "Paciente con obesidad que toma orlistat y presenta heces aceitosas y urgencia fecal.",
+        "pregunta": "¿Cuál es el mecanismo de estos efectos?",
+        "opciones": [
+          "Inhibición de la lipasa intestinal",
+          "Estimulación del GLP-1",
+          "Bloqueo de la recaptura de serotonina",
+          "Aumento del vaciamiento gástrico"
+        ],
+        "correcta": 0,
+        "explicacion": "El orlistat impide la absorción de grasa, que se elimina en las heces."
+      },
+      {
+        "tema": "Síndrome metabólico",
+        "modulo": "m4",
+        "caso": "Hombre de 46 años: cintura de 104 cm, TA 132/86, triglicéridos de 210, HDL de 38 y glucosa en ayuno de 96 mg/dL.",
+        "pregunta": "¿Tiene síndrome metabólico?",
+        "opciones": [
+          "No, porque la glucosa es normal",
+          "No, porque el IMC no es criterio",
+          "Sí, cumple 4 criterios",
+          "Solo si tiene diabetes"
+        ],
+        "correcta": 2,
+        "explicacion": "Cintura, presión, triglicéridos y HDL: 4 de 5 criterios."
+      },
+      {
+        "tema": "Síndrome metabólico",
+        "modulo": "m4",
+        "caso": "Adolescente de 15 años con obesidad y placas aterciopeladas hiperpigmentadas en cuello y axilas.",
+        "pregunta": "¿Qué indica este hallazgo?",
+        "opciones": [
+          "Insuficiencia suprarrenal",
+          "Hipotiroidismo",
+          "Resistencia a la insulina",
+          "Deficiencia de hierro"
+        ],
+        "correcta": 2,
+        "explicacion": "La acantosis nigricans es un marcador de hiperinsulinemia."
+      },
+      {
+        "tema": "Síndrome metabólico",
+        "modulo": "m4",
+        "caso": "Mujer de 40 años con síndrome metabólico sin diabetes.",
+        "pregunta": "¿Cuál es el tratamiento de primera línea?",
+        "opciones": [
+          "Insulina",
+          "Sulfonilurea",
+          "Esteroides",
+          "Cambios intensivos en el estilo de vida con pérdida de peso"
+        ],
+        "correcta": 3,
+        "explicacion": "La dieta, el ejercicio y la pérdida de peso son el pilar del tratamiento."
+      },
+      {
+        "tema": "DM2 diagnóstico",
+        "modulo": "m5",
+        "caso": "Mujer de 50 años asintomática con glucosa en ayuno de 131 mg/dL.",
+        "pregunta": "¿Qué se requiere para confirmar el diagnóstico?",
+        "opciones": [
+          "Nada, ya es diabética",
+          "Curva de 5 horas",
+          "Una segunda prueba alterada (repetir glucosa o HbA1c)",
+          "Péptido C"
+        ],
+        "correcta": 2,
+        "explicacion": "Sin síntomas, se necesita confirmar con una segunda prueba alterada."
+      },
+      {
+        "tema": "DM2 diagnóstico",
+        "modulo": "m5",
+        "caso": "Hombre de 44 años con IMC de 29 y HbA1c de 6.1 %.",
+        "pregunta": "¿Cuál es su diagnóstico?",
+        "opciones": [
+          "Diabetes",
+          "Normal",
+          "Diabetes tipo 1",
+          "Prediabetes"
+        ],
+        "correcta": 3,
+        "explicacion": "HbA1c entre 5.7 y 6.4 % corresponde a prediabetes."
+      },
+      {
+        "tema": "DM2 diagnóstico",
+        "modulo": "m5",
+        "caso": "Joven de 30 años con poliuria, polidipsia y pérdida de peso; glucosa al azar de 287 mg/dL.",
+        "pregunta": "¿Qué conducta es correcta?",
+        "opciones": [
+          "Repetir en 3 meses",
+          "Hacer curva de tolerancia obligatoria",
+          "Se establece el diagnóstico de diabetes",
+          "Solo medir HbA1c en un año"
+        ],
+        "correcta": 2,
+        "explicacion": "Síntomas clásicos con glucosa al azar ≥ 200 establecen el diagnóstico."
+      },
+      {
+        "tema": "DM2 tratamiento",
+        "modulo": "m6",
+        "caso": "Hombre de 58 años con DM2, HbA1c de 7.8 % con metformina, e insuficiencia cardiaca con FEVI de 35 %.",
+        "pregunta": "¿Qué fármaco conviene agregar?",
+        "opciones": [
+          "Pioglitazona",
+          "Glibenclamida",
+          "Empagliflozina o dapagliflozina",
+          "Saxagliptina"
+        ],
+        "correcta": 2,
+        "explicacion": "Los iSGLT2 reducen hospitalizaciones por IC; la pioglitazona la empeora."
+      },
+      {
+        "tema": "DM2 tratamiento",
+        "modulo": "m6",
+        "caso": "Mujer de 75 años con DM2 tratada con glibenclamida, encontrada confusa y sudorosa con glucosa de 42 mg/dL.",
+        "pregunta": "¿Qué explica el cuadro?",
+        "opciones": [
+          "Hipoglucemia por sulfonilurea",
+          "Acidosis láctica por metformina",
+          "Cetoacidosis euglucémica",
+          "Efecto de un iDPP-4"
+        ],
+        "correcta": 0,
+        "explicacion": "Las sulfonilureas causan hipoglucemias prolongadas, sobre todo en ancianos."
+      },
+      {
+        "tema": "DM2 tratamiento",
+        "modulo": "m6",
+        "caso": "Paciente recién diagnosticado con HbA1c de 11.8 %, glucosa de 340 y pérdida de peso.",
+        "pregunta": "¿Cuál es el tratamiento inicial más adecuado?",
+        "opciones": [
+          "Solo dieta por 3 meses",
+          "iDPP-4 como monoterapia",
+          "Iniciar insulina junto con metformina",
+          "Acarbosa"
+        ],
+        "correcta": 2,
+        "explicacion": "Hiperglucemia grave con catabolismo requiere insulina desde el inicio."
+      },
+      {
+        "tema": "Crisis hiperglucémicas",
+        "modulo": "m7",
+        "caso": "Joven de 18 años con DM1 que suspendió la insulina: glucosa 480, pH 7.12, HCO3 9, K 3.0 mEq/L, cetonas positivas.",
+        "pregunta": "Después de iniciar soluciones, ¿qué sigue?",
+        "opciones": [
+          "Insulina en bolo de inmediato",
+          "Bicarbonato IV",
+          "Solución glucosada al 5 %",
+          "Reponer potasio antes de iniciar la insulina"
+        ],
+        "correcta": 3,
+        "explicacion": "Con K < 3.3 la insulina provocaría hipopotasemia grave: primero potasio."
+      },
+      {
+        "tema": "Crisis hiperglucémicas",
+        "modulo": "m7",
+        "caso": "Mujer de 80 años con DM2, somnolienta y muy deshidratada: glucosa 980, osmolaridad 360, pH 7.36, cetonas negativas.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Cetoacidosis diabética",
+          "Estado hiperglucémico hiperosmolar",
+          "Acidosis láctica",
+          "Hipoglucemia"
+        ],
+        "correcta": 1,
+        "explicacion": "Hiperglucemia extrema con hiperosmolaridad sin acidosis: estado hiperosmolar."
+      },
+      {
+        "tema": "Crisis hiperglucémicas",
+        "modulo": "m7",
+        "caso": "Paciente diabético inconsciente en su casa con glucosa capilar de 35 mg/dL; no hay acceso venoso.",
+        "pregunta": "¿Qué debe aplicarse?",
+        "opciones": [
+          "Glucagón intramuscular",
+          "Glucosa por vía oral",
+          "Insulina rápida",
+          "Esperar a que despierte"
+        ],
+        "correcta": 0,
+        "explicacion": "Hipoglucemia grave sin vía IV: glucagón IM (no dar nada por boca a un inconsciente)."
+      },
+      {
+        "tema": "Complicaciones crónicas",
+        "modulo": "m8",
+        "caso": "Hombre con DM2 de 8 años, TA de 128/78 y cociente albúmina/creatinina de 180 mg/g en dos ocasiones.",
+        "pregunta": "¿Qué tratamiento reduce la progresión renal?",
+        "opciones": [
+          "Furosemida",
+          "Calcioantagonista no dihidropiridínico solo",
+          "IECA o ARA II, más iSGLT2",
+          "Restricción total de proteínas"
+        ],
+        "correcta": 2,
+        "explicacion": "La albuminuria se trata con bloqueo del SRAA e iSGLT2 aunque la TA sea normal."
+      },
+      {
+        "tema": "Complicaciones crónicas",
+        "modulo": "m8",
+        "caso": "Mujer con DM1 diagnosticada hace 2 años.",
+        "pregunta": "¿Cuándo debe hacerse su primer fondo de ojo?",
+        "opciones": [
+          "A los 5 años del diagnóstico",
+          "En el momento del diagnóstico",
+          "A los 15 años",
+          "Solo si tiene síntomas"
+        ],
+        "correcta": 0,
+        "explicacion": "En DM1 el primer fondo de ojo es a los 5 años; en DM2, al diagnóstico."
+      },
+      {
+        "tema": "Complicaciones crónicas",
+        "modulo": "m8",
+        "caso": "Diabético con úlcera plantar en la que el hueso se palpa con un estilete estéril.",
+        "pregunta": "¿Qué complicación debe sospecharse?",
+        "opciones": [
+          "Osteomielitis",
+          "Celulitis superficial",
+          "Callo simple",
+          "Gota"
+        ],
+        "correcta": 0,
+        "explicacion": "La prueba de contacto óseo positiva sugiere osteomielitis."
+      },
+      {
+        "tema": "DM1",
+        "modulo": "m9",
+        "caso": "Niño de 9 años con poliuria, pérdida de peso y glucosa de 420 mg/dL. Péptido C bajo y anti-GAD positivos.",
+        "pregunta": "¿Cuál es el tratamiento de por vida?",
+        "opciones": [
+          "Insulina",
+          "Metformina",
+          "Sulfonilurea",
+          "Solo dieta"
+        ],
+        "correcta": 0,
+        "explicacion": "La DM1 tiene déficit absoluto de insulina: requiere insulina siempre."
+      },
+      {
+        "tema": "DM1",
+        "modulo": "m9",
+        "caso": "Adulto de 35 años delgado diagnosticado como DM2 que en 1 año dejó de responder a orales; anti-GAD positivo.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "DM2 típica",
+          "MODY",
+          "LADA (diabetes autoinmune latente del adulto)",
+          "Diabetes gestacional"
+        ],
+        "correcta": 2,
+        "explicacion": "Diabetes autoinmune de inicio lento en el adulto: LADA."
+      },
+      {
+        "tema": "DM1",
+        "modulo": "m9",
+        "caso": "Adolescente con DM1 de 60 kg inicia esquema basal-bolo.",
+        "pregunta": "¿Cuál es la dosis basal aproximada?",
+        "opciones": [
+          "60 unidades al día",
+          "15 unidades al día",
+          "5 unidades al día",
+          "30 unidades cada 8 horas"
+        ],
+        "correcta": 1,
+        "explicacion": "0.5 U/kg = 30 U/día; la mitad (15 U) es basal."
+      },
+      {
+        "tema": "Dislipidemias",
+        "modulo": "m10",
+        "caso": "Hombre de 32 años con LDL de 245 mg/dL, xantomas en tendones de Aquiles y padre infartado a los 42 años.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Hipercolesterolemia familiar",
+          "Hipertrigliceridemia familiar",
+          "Dislipidemia secundaria a hipotiroidismo",
+          "Déficit de lipoproteína lipasa"
+        ],
+        "correcta": 0,
+        "explicacion": "LDL muy alto, xantomas tendinosos e infarto familiar precoz: hipercolesterolemia familiar."
+      },
+      {
+        "tema": "Dislipidemias",
+        "modulo": "m10",
+        "caso": "Paciente con infarto hace 2 meses y LDL de 120 mg/dL.",
+        "pregunta": "¿Qué tratamiento está indicado?",
+        "opciones": [
+          "Solo dieta",
+          "Fibrato",
+          "Estatina de alta intensidad",
+          "Omega-3 como único fármaco"
+        ],
+        "correcta": 2,
+        "explicacion": "La prevención secundaria requiere estatina de alta intensidad."
+      },
+      {
+        "tema": "Dislipidemias",
+        "modulo": "m10",
+        "caso": "Mujer con triglicéridos de 1,250 mg/dL y dolor epigástrico intenso.",
+        "pregunta": "¿Qué complicación hay que descartar?",
+        "opciones": [
+          "Colecistitis",
+          "Pancreatitis aguda",
+          "Infarto mesentérico",
+          "Úlcera péptica"
+        ],
+        "correcta": 1,
+        "explicacion": "Triglicéridos > 1000 mg/dL pueden causar pancreatitis aguda."
+      },
+      {
+        "tema": "Hipotiroidismo",
+        "modulo": "m11",
+        "caso": "Mujer de 38 años con fatiga, aumento de peso y estreñimiento. TSH 18 mUI/L, T4 libre baja y anti-TPO positivos.",
+        "pregunta": "¿Cuál es el tratamiento?",
+        "opciones": [
+          "Levotiroxina",
+          "Metimazol",
+          "Yodo radiactivo",
+          "Prednisona"
+        ],
+        "correcta": 0,
+        "explicacion": "Hipotiroidismo primario por Hashimoto: sustitución con levotiroxina."
+      },
+      {
+        "tema": "Hipotiroidismo",
+        "modulo": "m11",
+        "caso": "Hombre de 78 años con cardiopatía isquémica y TSH de 22.",
+        "pregunta": "¿Cómo debe iniciarse la levotiroxina?",
+        "opciones": [
+          "Dosis completa de inmediato",
+          "Por vía IV",
+          "No debe tratarse",
+          "Dosis baja (12.5–25 µg) con incrementos graduales"
+        ],
+        "correcta": 3,
+        "explicacion": "En ancianos y cardiópatas se inicia con dosis bajas para no desencadenar isquemia."
+      },
+      {
+        "tema": "Hipotiroidismo",
+        "modulo": "m11",
+        "caso": "Paciente con TSH de 0.9 (normal) y T4 libre baja, operado de un adenoma hipofisario.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Hipotiroidismo primario",
+          "Hipertiroidismo subclínico",
+          "Resistencia a hormonas tiroideas",
+          "Hipotiroidismo central"
+        ],
+        "correcta": 3,
+        "explicacion": "T4 libre baja con TSH inapropiadamente normal indica origen hipofisario."
+      },
+      {
+        "tema": "Hipertiroidismo",
+        "modulo": "m12",
+        "caso": "Mujer de 30 años con pérdida de peso, palpitaciones, bocio difuso y exoftalmos. TSH suprimida y T4 libre alta.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Enfermedad de Graves",
+          "Tiroiditis subaguda",
+          "Adenoma tóxico",
+          "Hashimoto"
+        ],
+        "correcta": 0,
+        "explicacion": "Bocio difuso con oftalmopatía e hipertiroidismo: Graves."
+      },
+      {
+        "tema": "Hipertiroidismo",
+        "modulo": "m12",
+        "caso": "Mujer de 40 años con dolor intenso en el cuello tras una infección de vías respiratorias, tirotoxicosis, VSG de 80 y captación baja en la gammagrafía.",
+        "pregunta": "¿Cuál es el tratamiento?",
+        "opciones": [
+          "Metimazol",
+          "Yodo radiactivo",
+          "AINE o esteroide y betabloqueador",
+          "Tiroidectomía"
+        ],
+        "correcta": 2,
+        "explicacion": "Tiroiditis subaguda: la hormona sale por destrucción, no por síntesis; antiinflamatorio y betabloqueador."
+      },
+      {
+        "tema": "Hipertiroidismo",
+        "modulo": "m12",
+        "caso": "Paciente en tratamiento con metimazol que presenta fiebre y odinofagia.",
+        "pregunta": "¿Qué estudio debe pedirse de inmediato?",
+        "opciones": [
+          "TSH",
+          "Gammagrafía tiroidea",
+          "Ultrasonido de cuello",
+          "Biometría hemática con diferencial"
+        ],
+        "correcta": 3,
+        "explicacion": "Hay que descartar agranulocitosis y suspender el fármaco si se confirma."
+      },
+      {
+        "tema": "Nódulo tiroideo",
+        "modulo": "m13",
+        "caso": "Mujer de 45 años con nódulo de 2 cm, TSH normal y ultrasonido con nódulo hipoecoico con microcalcificaciones.",
+        "pregunta": "¿Cuál es el siguiente paso?",
+        "opciones": [
+          "Biopsia por aspiración con aguja fina",
+          "Gammagrafía tiroidea",
+          "Levotiroxina para reducirlo",
+          "Repetir ultrasonido en 5 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Nódulo sospechoso con TSH normal: BAAF."
+      },
+      {
+        "tema": "Nódulo tiroideo",
+        "modulo": "m13",
+        "caso": "Paciente con nódulo tiroideo, calcitonina elevada y antecedente familiar de feocromocitoma.",
+        "pregunta": "¿Qué tipo de cáncer se sospecha?",
+        "opciones": [
+          "Carcinoma medular (MEN 2)",
+          "Carcinoma papilar",
+          "Carcinoma folicular",
+          "Linfoma tiroideo"
+        ],
+        "correcta": 0,
+        "explicacion": "Calcitonina alta y feocromocitoma familiar sugieren carcinoma medular en MEN 2."
+      },
+      {
+        "tema": "Nódulo tiroideo",
+        "modulo": "m13",
+        "caso": "Nódulo tiroideo con TSH suprimida y captación intensa en la gammagrafía.",
+        "pregunta": "¿Qué significa este hallazgo?",
+        "opciones": [
+          "Nódulo hiperfuncionante, casi siempre benigno",
+          "Cáncer anaplásico",
+          "Indica BAAF urgente",
+          "Tiroiditis subaguda"
+        ],
+        "correcta": 0,
+        "explicacion": "Los nódulos calientes rara vez son malignos; no requieren BAAF de rutina."
+      },
+      {
+        "tema": "Paratiroides",
+        "modulo": "m14",
+        "caso": "Mujer de 58 años con litiasis renal recurrente, calcio de 11.6 mg/dL y PTH elevada.",
+        "pregunta": "¿Cuál es la causa más probable?",
+        "opciones": [
+          "Metástasis óseas",
+          "Adenoma paratiroideo",
+          "Intoxicación por vitamina D",
+          "Sarcoidosis"
+        ],
+        "correcta": 1,
+        "explicacion": "Hipercalcemia con PTH alta: hiperparatiroidismo primario, casi siempre por adenoma."
+      },
+      {
+        "tema": "Paratiroides",
+        "modulo": "m14",
+        "caso": "Paciente con cáncer de pulmón epidermoide, confuso, con calcio de 14.5 mg/dL y PTH suprimida.",
+        "pregunta": "¿Cuál es el tratamiento inicial?",
+        "opciones": [
+          "Furosemida sola",
+          "Restricción de líquidos",
+          "Paratiroidectomía",
+          "Solución salina IV y después bifosfonato"
+        ],
+        "correcta": 3,
+        "explicacion": "Hipercalcemia maligna grave: hidratación intensa y bifosfonato."
+      },
+      {
+        "tema": "Paratiroides",
+        "modulo": "m14",
+        "caso": "Al día siguiente de una tiroidectomía total, la paciente tiene hormigueo peribucal y espasmo carpal al inflar el baumanómetro.",
+        "pregunta": "¿Qué alteración presenta?",
+        "opciones": [
+          "Hipercalcemia",
+          "Hipopotasemia",
+          "Hipocalcemia por lesión de paratiroides",
+          "Tormenta tiroidea"
+        ],
+        "correcta": 2,
+        "explicacion": "Signo de Trousseau tras tiroidectomía: hipocalcemia por hipoparatiroidismo."
+      },
+      {
+        "tema": "Osteoporosis",
+        "modulo": "m15",
+        "caso": "Mujer de 67 años con DXA de columna con T-score de −2.8.",
+        "pregunta": "¿Cuál es el tratamiento de primera línea además de calcio y vitamina D?",
+        "opciones": [
+          "Estrógenos a dosis altas",
+          "Calcitonina",
+          "Teriparatida como primera opción",
+          "Alendronato"
+        ],
+        "correcta": 3,
+        "explicacion": "Osteoporosis posmenopáusica: bifosfonato oral."
+      },
+      {
+        "tema": "Osteoporosis",
+        "modulo": "m15",
+        "caso": "Mujer de 72 años con fractura de cadera al caer de su altura; DXA con T-score de −2.1.",
+        "pregunta": "¿Cuál es su diagnóstico?",
+        "opciones": [
+          "Osteopenia",
+          "Masa ósea normal",
+          "Osteomalacia",
+          "Osteoporosis"
+        ],
+        "correcta": 3,
+        "explicacion": "La fractura de cadera por fragilidad establece osteoporosis aunque la DXA no llegue a −2.5."
+      },
+      {
+        "tema": "Osteoporosis",
+        "modulo": "m15",
+        "caso": "Paciente que inicia alendronato pregunta cómo tomarlo.",
+        "pregunta": "¿Cuál es la indicación correcta?",
+        "opciones": [
+          "Con leche en la cena",
+          "En ayunas, con un vaso de agua, y permanecer de pie 30 minutos",
+          "Junto con el calcio en el desayuno",
+          "Acostado para evitar mareo"
+        ],
+        "correcta": 1,
+        "explicacion": "Así se mejora la absorción y se evita la esofagitis."
+      },
+      {
+        "tema": "Cushing",
+        "modulo": "m16",
+        "caso": "Mujer de 35 años con obesidad central, estrías violáceas, HTA y diabetes. Cortisol urinario elevado y no suprime con 1 mg de dexametasona.",
+        "pregunta": "¿Cuál es el siguiente estudio?",
+        "opciones": [
+          "ACTH plasmática",
+          "RM de hipófisis directamente",
+          "TAC de tórax",
+          "Prolactina"
+        ],
+        "correcta": 0,
+        "explicacion": "Confirmado el hipercortisolismo, la ACTH distingue el origen dependiente o independiente."
+      },
+      {
+        "tema": "Cushing",
+        "modulo": "m16",
+        "caso": "Paciente con hipercortisolismo confirmado y ACTH suprimida.",
+        "pregunta": "¿Qué estudio de imagen corresponde?",
+        "opciones": [
+          "RM de hipófisis",
+          "TAC de glándulas suprarrenales",
+          "TAC de tórax",
+          "Gammagrafía ósea"
+        ],
+        "correcta": 1,
+        "explicacion": "ACTH baja indica un tumor suprarrenal autónomo."
+      },
+      {
+        "tema": "Cushing",
+        "modulo": "m16",
+        "caso": "Fumador de 60 años con hipopotasemia grave, debilidad, HTA, hiperpigmentación y ACTH muy elevada que no suprime con dexametasona a dosis alta.",
+        "pregunta": "¿Cuál es la causa más probable?",
+        "opciones": [
+          "ACTH ectópica por cáncer de pulmón",
+          "Adenoma suprarrenal",
+          "Enfermedad de Cushing",
+          "Uso de esteroides inhalados"
+        ],
+        "correcta": 0,
+        "explicacion": "ACTH muy alta sin supresión e hipopotasemia marcada sugieren producción ectópica."
+      },
+      {
+        "tema": "Insuficiencia suprarrenal",
+        "modulo": "m17",
+        "caso": "Mujer de 40 años con astenia, pérdida de peso, hiperpigmentación de encías y pliegues, TA 85/50, Na 127 y K 6.0.",
+        "pregunta": "¿Qué estudio confirma el diagnóstico?",
+        "opciones": [
+          "Prueba de estimulación con ACTH (cosintropina)",
+          "Supresión con dexametasona",
+          "Aldosterona/renina",
+          "TSH"
+        ],
+        "correcta": 0,
+        "explicacion": "Sospecha de Addison: el cortisol no se eleva tras ACTH."
+      },
+      {
+        "tema": "Insuficiencia suprarrenal",
+        "modulo": "m17",
+        "caso": "Paciente que tomaba prednisona 20 mg diarios por un año la suspende de golpe y llega con hipotensión que no responde a líquidos.",
+        "pregunta": "¿Qué debe administrarse?",
+        "opciones": [
+          "Noradrenalina sola",
+          "Fludrocortisona oral",
+          "Hidrocortisona IV",
+          "Levotiroxina"
+        ],
+        "correcta": 2,
+        "explicacion": "Insuficiencia suprarrenal secundaria aguda por suspensión de esteroide: hidrocortisona IV."
+      },
+      {
+        "tema": "Insuficiencia suprarrenal",
+        "modulo": "m17",
+        "caso": "Recién nacida con genitales ambiguos que a los 12 días presenta vómito, deshidratación, Na 124 y K 7.1.",
+        "pregunta": "¿Qué deficiencia enzimática es la más probable?",
+        "opciones": [
+          "11-beta-hidroxilasa",
+          "17-alfa-hidroxilasa",
+          "5-alfa-reductasa",
+          "21-hidroxilasa"
+        ],
+        "correcta": 3,
+        "explicacion": "Virilización con crisis perdedora de sal: déficit de 21-hidroxilasa."
+      },
+      {
+        "tema": "Suprarrenal: HTA secundaria",
+        "modulo": "m18",
+        "caso": "Hombre de 35 años con crisis de cefalea, sudoración profusa y palpitaciones, con TA de 210/120 durante los episodios. Metanefrinas plasmáticas muy elevadas y masa suprarrenal de 4 cm.",
+        "pregunta": "¿Qué fármaco debe iniciarse antes de la cirugía?",
+        "opciones": [
+          "Alfabloqueador (fenoxibenzamina o doxazosina)",
+          "Propranolol solo",
+          "Hidroclorotiazida",
+          "Espironolactona"
+        ],
+        "correcta": 0,
+        "explicacion": "El bloqueo alfa debe preceder al beta para evitar una crisis hipertensiva."
+      },
+      {
+        "tema": "Suprarrenal: HTA secundaria",
+        "modulo": "m18",
+        "caso": "Mujer de 45 años con HTA que requiere 4 fármacos, potasio de 3.0 mEq/L y alcalosis metabólica.",
+        "pregunta": "¿Qué estudio de tamizaje corresponde?",
+        "opciones": [
+          "Cociente aldosterona/renina",
+          "Metanefrinas en orina",
+          "Cortisol salival nocturno",
+          "Ecocardiograma"
+        ],
+        "correcta": 0,
+        "explicacion": "HTA resistente con hipopotasemia: tamizar hiperaldosteronismo primario."
+      },
+      {
+        "tema": "Suprarrenal: HTA secundaria",
+        "modulo": "m18",
+        "caso": "En una TAC por cólico renal se encuentra una masa suprarrenal de 2 cm, homogénea, de 5 UH, en un paciente normotenso.",
+        "pregunta": "¿Qué estudios hormonales deben solicitarse?",
+        "opciones": [
+          "Ninguno, es benigna",
+          "Solo TSH",
+          "Biopsia percutánea",
+          "Metanefrinas y supresión con 1 mg de dexametasona"
+        ],
+        "correcta": 3,
+        "explicacion": "Todo incidentaloma requiere descartar feocromocitoma y Cushing subclínico; la biopsia no se hace sin descartar feocromocitoma."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/endocrinologia_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/endocrinologia_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/endocrinologia_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/endocrinologia_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/endocrinologia_hoja.pdf"
+      }
+    ]
+  }
+}

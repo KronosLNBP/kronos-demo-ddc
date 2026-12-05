@@ -49,6 +49,18 @@
       "flashcards": 80
     },
     {
+      "id": "endocrinologia",
+      "titulo": "Endocrinología",
+      "descripcion": "Hipófisis, diabetes, obesidad, lípidos, tiroides, calcio, hueso y suprarrenales con enfoque ENARM",
+      "especialidad": "Endocrinología",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-endocrinologia.jpg",
+      "modulos": 18,
+      "horas": 7.0,
+      "preguntas": 54,
+      "flashcards": 72
+    },
+    {
       "id": "neumologia",
       "titulo": "Neumología",
       "descripcion": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio y TEP con enfoque ENARM",
