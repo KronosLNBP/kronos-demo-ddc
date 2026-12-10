@@ -357,3 +357,15 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .term-ico { display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--surface-2, #1c2547); font-size: 1.4rem; }
 .term-ico.grande { width: 52px; height: 52px; font-size: 1.7rem; margin-right: 12px; vertical-align: middle; }
 .term-cat { display: flex; align-items: center; }
+
+/* Página Nosotros */
+.nos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 26px 0 34px; }
+.nos-card { background: var(--surface, #141b33); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.nos-card h2 { margin: 10px 0 8px; font-size: 1.3rem; }
+.nos-card p { margin: 0; line-height: 1.6; color: var(--muted); }
+.nos-ico { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--surface-2, #1c2547); font-size: 1.6rem; }
+.nos-valores { list-style: none; padding: 0; margin: 14px 0 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.nos-valores li { display: flex; gap: 14px; align-items: flex-start; background: var(--surface, #141b33); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.nos-valores li > span { font-size: 1.5rem; line-height: 1; }
+.nos-valores p { margin: 4px 0 0; color: var(--muted); line-height: 1.5; }
+.nosotros section.nos-card { padding: 22px; margin: 0; min-height: 0; }

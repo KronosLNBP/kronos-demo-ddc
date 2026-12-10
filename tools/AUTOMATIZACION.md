@@ -33,7 +33,8 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 
 ## Términos y condiciones, créditos, pie de página y videos
 - Los términos y condiciones (contenido hecho con IA, herramienta complementaria, no es consejo médico) y los créditos al Dr. Díaz Campuzano con enlace a https://www.clinicaderodillas.com.mx/ están en `terminos.html`. No quitarlos.
-- `assets/js/terminos.js` pinta el pie compacto (Glosario · Términos y condiciones · redes sociales) en todas las páginas; en index solo llena los íconos de `[data-redes]`. Manuel pidió un pie poco saturado: no agregar bloques grandes al pie. Debe seguir incluido junto a `proteccion.js`. Cuando existan las cuentas de redes, poner sus URL en `REDES`.
+- `nosotros.html` tiene misión, visión, filosofía y valores (borrador de Kronos, pendiente de aprobar por el equipo).
+- `assets/js/terminos.js` pinta el pie compacto (Glosario · Términos y condiciones · Nosotros · redes sociales) en todas las páginas; en index solo llena los íconos de `[data-redes]`. Manuel pidió un pie poco saturado: no agregar bloques grandes al pie. Debe seguir incluido junto a `proteccion.js`. Cuando existan las cuentas de redes, poner sus URL en `REDES`.
 - Los videos `assets/videos/intro-*.mp4` (con póster en `assets/img/posters/`) no están publicados en ninguna sección: esperar a que Manuel diga dónde van. Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast).
 
 ## Cursos "Próximamente"
