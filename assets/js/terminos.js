@@ -20,7 +20,7 @@
   var css =
     '.kt-pie{max-width:1100px;margin:0 auto;padding:14px 24px 26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;color:#9aa4c7;font-size:.85rem;border-top:1px solid rgba(154,164,199,.18)}' +
     '.kt-pie a{color:#9aa4c7}.kt-pie a:hover{color:#4fd1c5}' +
-    '.kt-redes{display:inline-flex;gap:6px;align-items:center;vertical-align:middle}' +
+    '.kt-redes{display:inline-flex;gap:14px;align-items:center;vertical-align:middle}' +
     '.kt-red{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(154,164,199,.12);color:#cfd6f0;transition:background .2s,color .2s}' +
     '.kt-red:hover,.kt-red:focus-visible{background:#4fd1c5;color:#0b1020}';
 

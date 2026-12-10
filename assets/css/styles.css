@@ -348,3 +348,12 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .legal h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); margin: 6px 0 8px; }
 .legal-lista { padding-left: 22px; line-height: 1.65; }
 .legal-lista li { margin-bottom: 12px; }
+
+/* Glosario con íconos */
+.term-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.term-filtros .chip-btn.active { background: var(--accent, #4fd1c5); color: #0b1020; }
+.term-lista a { flex-direction: row; align-items: center; gap: 12px; }
+.term-txt { display: flex; flex-direction: column; gap: 2px; }
+.term-ico { display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--surface-2, #1c2547); font-size: 1.4rem; }
+.term-ico.grande { width: 52px; height: 52px; font-size: 1.7rem; margin-right: 12px; vertical-align: middle; }
+.term-cat { display: flex; align-items: center; }

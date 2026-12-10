@@ -54,7 +54,7 @@ function init(data) {
     <div class="course-card disabled">
       <span class="badge">Próximamente</span>
       <h3>${esc(c.titulo)}</h3>
-      <p class="muted">${esc(c.especialidad)} · ${esc(c.horas)} horas</p>
+      <p class="muted">${esc(c.especialidad)}${c.fecha ? ` · Disponible a partir del ${esc(c.fecha)}` : ''}</p>
     </div>`).join('');
 
   // Menú móvil

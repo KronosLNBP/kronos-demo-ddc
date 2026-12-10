@@ -9,6 +9,7 @@
 - Sesión: la página de inicio ya reconoce si iniciaste sesión y muestra tu nombre, "Mi perfil" y "Mis cursos" en lugar de "Iniciar sesión".
 - Catálogo y perfil: el bloque de términos va dentro del área con scroll para no quitarle espacio a los cursos en celular.
 - Ajustes pedidos por Manuel: los términos y condiciones pasan a su propia página (terminos.html, con los créditos al Dr. Díaz Campuzano y la Clínica de Rodillas); el pie de las demás páginas queda en una sola línea (Glosario · Términos y condiciones · redes). Se quitó la sección "Conoce Kronos en 18 segundos"; los 8 videos siguen en `assets/videos/intro-*.mp4` en espera de decidir dónde van. En inicio, con sesión iniciada, se muestra la foto de Google (o la inicial) junto al nombre.
+- Foto de perfil de Google con tamaño fijo de 30 px (antes se veía enorme por la caché del navegador); hojas de estilo con número de versión para que los cambios se vean sin recargar a la fuerza. Pie de inicio sin el enlace "kronosmedicine.com.mx" y con más espacio entre íconos. Cursos pendientes visibles como "Próximamente" en catálogo e inicio (inicio también muestra ya Endocrinología, Neumología y Microbiología). Glosario con íconos por categoría y filtros.
 - El curso de Control de la circulación no se pudo crear hoy (la respuesta se interrumpió); lo hará la corrida automática del viernes 11.
 
 ## 2026-12-09 (automática)

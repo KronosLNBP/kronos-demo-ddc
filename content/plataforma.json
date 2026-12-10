@@ -146,6 +146,90 @@
       ],
       "disponible": true,
       "premium": true
+    },
+    {
+      "id": "endocrinologia",
+      "titulo": "Endocrinología",
+      "especialidad": "Endocrinología",
+      "horas": 7.0,
+      "recursos": [
+        "18 módulos",
+        "Podcast",
+        "Infografía",
+        "72 flash cards",
+        "Banco de 54 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
+    },
+    {
+      "id": "neumologia",
+      "titulo": "Neumología",
+      "especialidad": "Neumología",
+      "horas": 6.7,
+      "recursos": [
+        "17 módulos",
+        "Podcast",
+        "Infografía",
+        "68 flash cards",
+        "Banco de 51 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
+    },
+    {
+      "id": "microbiologia",
+      "titulo": "Microbiología",
+      "especialidad": "Microbiología e Infectología",
+      "horas": 7.8,
+      "recursos": [
+        "20 módulos",
+        "Podcast",
+        "Infografía",
+        "80 flash cards",
+        "Banco de 60 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
+    },
+    {
+      "id": "circulacion",
+      "titulo": "Control de la circulación",
+      "especialidad": "Fisiología",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false,
+      "fecha": "viernes 11 de diciembre"
+    },
+    {
+      "id": "metabolismo",
+      "titulo": "Regulación del metabolismo",
+      "especialidad": "Fisiología",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false,
+      "fecha": "lunes 14 de diciembre"
+    },
+    {
+      "id": "embriologia",
+      "titulo": "Embriología",
+      "especialidad": "Ciencias básicas",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false,
+      "fecha": "miércoles 16 de diciembre"
+    },
+    {
+      "id": "investigacion",
+      "titulo": "Fundamentos de la investigación",
+      "especialidad": "Metodología",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false,
+      "fecha": "viernes 18 de diciembre"
     }
   ],
   "videos3d": [

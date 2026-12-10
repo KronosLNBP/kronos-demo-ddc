@@ -6,7 +6,7 @@
   <title>KronosMedicine | Estudia medicina en menos tiempo</title>
   <meta name="description" content="Resúmenes, diagramas de flujo, flash cards, exámenes cronometrados, clases y podcast para estudiantes de medicina y aspirantes al ENARM.">
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261210b">
 </head>
 <body class="landing">
   <header class="topbar">
@@ -71,7 +71,7 @@
 
   <footer class="footer wrap">
     <span>© 2026 KronosMedicine · <a href="login.html" id="pieSesion">Entrar</a> · <a href="planes.html">Planes</a> · <a href="glosario.html">Glosario</a> · <a href="terminos.html">Términos</a></span>
-    <span class="footer-der"><span data-redes></span><a href="https://kronosmedicine.com.mx/">kronosmedicine.com.mx</a></span>
+    <span class="footer-der" data-redes></span>
   </footer>
 
   <div class="modal" id="modal" hidden>
@@ -87,7 +87,7 @@
     </div>
   </div>
 
-  <script src="assets/js/landing.js"></script>
+  <script src="assets/js/landing.js?v=20261210b"></script>
   <script type="module">
     // Si ya hay sesión iniciada, mostrar el nombre del usuario en lugar de "Iniciar sesión".
     import { auth, db } from "./assets/js/firebase.js";
@@ -100,10 +100,10 @@
       const corto = nombre.split(' ')[0];
       const nav = document.getElementById('navSesion');
       if (nav) {
-        nav.textContent = corto; nav.href = 'app.html'; nav.title = 'Ir a mi perfil'; nav.classList.add('nav-usuario');
-        const ini = document.createElement('span'); ini.className = 'avatar'; ini.textContent = corto.charAt(0).toUpperCase();
+        nav.textContent = corto; nav.href = 'app.html'; nav.title = 'Ir a mi perfil'; nav.classList.add('nav-usuario'); nav.style.cssText = 'display:inline-flex;align-items:center;gap:8px';
+        const ini = document.createElement('span'); ini.className = 'avatar'; ini.style.cssText = 'width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;flex:none'; ini.textContent = corto.charAt(0).toUpperCase();
         if (user.photoURL) {
-          const img = document.createElement('img'); img.src = user.photoURL; img.alt = ''; img.referrerPolicy = 'no-referrer';
+          const img = document.createElement('img'); img.src = user.photoURL; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.width = 30; img.height = 30; img.style.cssText = 'width:30px;height:30px;border-radius:50%;object-fit:cover;flex:none';
           img.onerror = () => img.replaceWith(ini); nav.prepend(img);
         } else nav.prepend(ini);
       }
@@ -113,7 +113,7 @@
       if (cta) { cta.textContent = 'Mis cursos'; cta.href = 'catalogo.html'; }
     });
   </script>
-  <script src="assets/js/terminos.js"></script>
+  <script src="assets/js/terminos.js?v=20261210b"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

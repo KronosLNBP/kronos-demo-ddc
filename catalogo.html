@@ -135,6 +135,24 @@
                         </div>
                     </div>`;
                 });
+                // Cursos en preparación (content/proximamente.json): se muestran como "Próximamente".
+                try {
+                    const ya = new Set(docs.map((d) => d.data().contenido || d.id));
+                    const pr = await (await fetch('content/proximamente.json')).json();
+                    (pr.cursos || []).filter((p) => !ya.has(p.id)).forEach((p) => {
+                        html += `
+                    <div class="bg-slate-800/60 border border-dashed border-slate-600 rounded-2xl overflow-hidden flex flex-col relative">
+                        <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-[10px] font-bold px-3 py-1.5 rounded-full uppercase tracking-wider z-10">Próximamente</span>
+                        <div class="h-48 bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center"><img src="assets/img/logo.png" alt="" class="h-20 opacity-30"></div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <h3 class="text-lg font-bold text-white mb-2 leading-tight">${esc(p.titulo)}</h3>
+                            <p class="text-xs text-teal-300 mb-3">${esc(p.especialidad)}</p>
+                            <p class="text-slate-400 text-sm mb-6 flex-1">Curso en preparación. Disponible a partir del ${esc(p.fecha)}.</p>
+                            <span class="w-full bg-slate-900 border border-slate-700 text-slate-400 py-2.5 rounded-lg text-sm font-semibold text-center mt-auto">En preparación</span>
+                        </div>
+                    </div>`;
+                    });
+                } catch (e) { /* sin lista de próximos cursos */ }
                 grid.innerHTML = html;
             } catch (error) {
                 console.error('Error al cargar los cursos:', error);
@@ -153,7 +171,7 @@
 
         document.getElementById('logout-btn').addEventListener('click', salir);
     </script>
-  <script src="assets/js/terminos.js"></script>
+  <script src="assets/js/terminos.js?v=20261210b"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>
