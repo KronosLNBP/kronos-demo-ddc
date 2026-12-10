@@ -369,3 +369,9 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .nos-valores li > span { font-size: 1.5rem; line-height: 1; }
 .nos-valores p { margin: 4px 0 0; color: var(--muted); line-height: 1.5; }
 .nosotros section.nos-card { padding: 22px; margin: 0; min-height: 0; }
+
+.contacto { list-style: none; padding: 0; margin: 10px 0 30px; display: grid; gap: 12px; }
+.contacto li { display: flex; gap: 14px; align-items: flex-start; background: var(--surface, #141b33); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.contacto li > span { font-size: 1.5rem; line-height: 1; }
+.contacto p { margin: 4px 0 0; color: var(--muted); line-height: 1.55; }
+.contacto a { color: var(--accent, #4fd1c5); word-break: break-word; }
