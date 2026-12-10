@@ -26,6 +26,10 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - Además, cada vez que Manuel pida un curso en el chat, se hace ese mismo día, sin importar el día de la semana (con las mismas reglas, pruebas y reporte). Ese curso cuenta como avance de `lucid_pendientes`.
 - Los mapas de Lucid son copias (cuenta de Saúl Irving Alejo Ramírez) de los mapas del Dr. Díaz Campuzano.
 
+## Tarea nocturna de mejoras (creada 2026-12-10, pedida por Manuel)
+- "Mejoras nocturnas KronosMedicine" corre todos los días a las 12:56 a. m. (CDMX), en la nube. No crea cursos ni preguntas de egreso: corrige ortografía, agrega términos de glosario de 1–2 cursos existentes por noche (lleva el control en `glosario_cursos` de `estado_automatizacion.json`) y revisa diseño UX/UI. Sube el decimal de la versión si publica algo.
+- La tarea de las 6:47 p. m. sigue igual (cursos L/Mi/V, egreso Ma/J).
+
 ## Glosario de términos (desde el viernes 2026-12-11, pedido por Manuel)
 - `content/glosario.json` guarda términos médicos con definición en lenguaje sencillo (para alguien que apenas empieza en medicina). `assets/js/glosario.js` los subraya automáticamente en resúmenes, perlas, flash cards y explicaciones del examen; al tocarlos se abre `glosario.html?t=<id>` en otra pestaña, con enlace para buscar más en MedlinePlus.
 - **Cada curso nuevo** debe agregar al glosario de 15 a 30 términos propios de su tema que un principiante no conozca (id sin acentos, termino, categoria, formas = todas las variantes que aparecen en el texto, definicion de 1–3 frases con palabras propias). No repetir ids ni formas ya existentes. Al mejorar un curso existente, agregar también los términos que le falten.
