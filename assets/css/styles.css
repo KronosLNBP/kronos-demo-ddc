@@ -304,3 +304,33 @@ a.course-card:hover { border-color: var(--accent); transform: translateY(-3px); 
 /* Tarjeta de Preparación para exámenes de egreso */
 .egreso-card { text-decoration: none; color: var(--text); border: 2px solid var(--accent); grid-column: 1 / -1; }
 .egreso-card:hover { background: var(--surface-2); }
+
+
+/* Glosario: términos enlazados dentro de los cursos */
+a.term { color: inherit; text-decoration: underline dotted var(--accent, #4fd1c5); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: help; }
+a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
+.glosario { padding-top: 30px; padding-bottom: 30px; max-width: 820px; }
+.term-card { background: var(--surface, #141b33); border: 1px solid var(--line); border-radius: 18px; padding: 24px; margin: 10px 0 30px; }
+.term-card h1 { margin: 4px 0 12px; font-size: clamp(1.7rem, 5vw, 2.4rem); }
+.term-cat { color: var(--accent, #4fd1c5); font-weight: 700; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; margin: 0; }
+.term-def { font-size: 1.12rem; line-height: 1.6; }
+.term-mas a { color: var(--accent, #4fd1c5); }
+.term-buscar { width: 100%; box-sizing: border-box; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-2, #1c2547); color: inherit; font-size: 1rem; margin: 10px 0 16px; -webkit-user-select: text; user-select: text; }
+.term-lista { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.term-lista a { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; min-height: 44px; box-sizing: border-box; border-radius: 12px; background: var(--surface, #141b33); border: 1px solid var(--line); text-decoration: none; color: inherit; }
+.term-lista a span { color: var(--muted); font-size: .8rem; }
+.term-nota { margin-top: 24px; font-size: .85rem; }
+
+/* Barra superior del curso en celular: que quepan logo, avance y "Salir" sin desbordarse */
+@media (max-width: 480px) {
+  .course .topbar { gap: 8px; }
+  .course .brand b { display: none; }
+  .course .top-progress { gap: 6px; }
+  .course .top-progress .bar { width: 44px; }
+  .course .top-user { margin-left: 6px; }
+}
+/* Objetivos táctiles de al menos 44 px en pantallas táctiles */
+@media (pointer: coarse) {
+  .btn.sm, .chip-btn { min-height: 44px; }
+  .link { min-height: 44px; padding: 10px 12px; }
+}

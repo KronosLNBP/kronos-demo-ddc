@@ -128,8 +128,10 @@
       <button class="btn ghost" id="anterior">← Anterior</button>
       <button class="btn" id="siguiente">Siguiente →</button>
     </nav>
+    <div data-terminos></div>
   </main>
 
+  <script src="assets/js/glosario.js"></script>
   <script src="assets/js/curso.js"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
@@ -181,6 +183,7 @@
     });
     if (!window.KRONOS_INVITADO) document.getElementById('salir').addEventListener('click', salir);
   </script>
+  <script src="assets/js/terminos.js"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

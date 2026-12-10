@@ -1,5 +1,12 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-10 (a pedido de Manuel)
+- UX/UI: la barra superior de los cursos ya cabe en celular (antes el avance se encimaba en el logo y "Salir" quedaba fuera de pantalla); botones y enlaces pequeños con área táctil de 44 px.
+- Términos y condiciones de uso en un desplegable al pie de todas las páginas (contenido hecho con IA y herramienta complementaria de estudio), con crédito al Dr. Díaz Campuzano y enlace a la Clínica de Rodillas. El enlace "Términos" de login ya abre este texto.
+- Sección "Bienvenida" en la página de inicio con 8 videos cortos (comprimidos de ~40 MB a ~2–3 MB cada uno).
+- Glosario médico nuevo (glosario.html, 50 términos): las palabras técnicas se subrayan en resúmenes, flash cards y explicaciones de todos los cursos y, al tocarlas, abren su definición en lenguaje sencillo.
+- El curso de Control de la circulación no se pudo crear hoy (la respuesta se interrumpió); lo hará la corrida automática del viernes 11.
+
 ## 2026-12-09 (automática)
 - Revisión de la página: 42 vistas revisadas (inicio, catálogo, egreso, planes, shorts, app, aula y las 5 rutas de cada curso) sin errores locales, enlaces rotos, `undefined`/`NaN` ni JSON inválido. Protección de contenido presente en todas las páginas de alumnos. Observación: los 9 videos 3D de `content/plataforma.json` no están en el repositorio (los `.mp4` se excluyen de git); confirmar que estén subidos por FTP.
 - Curso nuevo: Microbiología (20 módulos, 80 flash cards, 60 preguntas, ~7.8 h), desde el mapa de Lucid "MICROBIOLOGIA", con infografía, diagrama de flujo de meningitis bacteriana, PDFs y portada. Se corrigieron errores del mapa (p. ej., Mycobacterium y no "Mycoplasma" tuberculosis; toxina alfa de C. perfringens = gangrena gaseosa; R. rickettsii en fiebre manchada; E. coli como primera causa de IVU; criterios SIRS y tríada de meningitis; hepatitis B con tenofovir/entecavir; lepra multibacilar 12 meses).

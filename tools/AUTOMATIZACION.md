@@ -26,6 +26,15 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - Además, cada vez que Manuel pida un curso en el chat, se hace ese mismo día, sin importar el día de la semana (con las mismas reglas, pruebas y reporte). Ese curso cuenta como avance de `lucid_pendientes`.
 - Los mapas de Lucid son copias (cuenta de Saúl Irving Alejo Ramírez) de los mapas del Dr. Díaz Campuzano.
 
+## Glosario de términos (desde el viernes 2026-12-11, pedido por Manuel)
+- `content/glosario.json` guarda términos médicos con definición en lenguaje sencillo (para alguien que apenas empieza en medicina). `assets/js/glosario.js` los subraya automáticamente en resúmenes, perlas, flash cards y explicaciones del examen; al tocarlos se abre `glosario.html?t=<id>` en otra pestaña, con enlace para buscar más en MedlinePlus.
+- **Cada curso nuevo** debe agregar al glosario de 15 a 30 términos propios de su tema que un principiante no conozca (id sin acentos, termino, categoria, formas = todas las variantes que aparecen en el texto, definicion de 1–3 frases con palabras propias). No repetir ids ni formas ya existentes. Al mejorar un curso existente, agregar también los términos que le falten.
+- Probar que los términos aparecen subrayados en el curso y que la página del glosario abre la definición.
+
+## Términos y condiciones, créditos y videos de bienvenida
+- `assets/js/terminos.js` agrega en todas las páginas el desplegable de términos y condiciones (contenido hecho con IA, herramienta complementaria, no es consejo médico) y el crédito al Dr. Díaz Campuzano con enlace a https://www.clinicaderodillas.com.mx/. No quitarlo; debe seguir incluido junto a `proteccion.js`.
+- Los videos de bienvenida (`assets/videos/intro-*.mp4`) se listan en `intro` de `content/plataforma.json` y se muestran en la sección "Bienvenida" de index. Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast) con póster en `assets/img/posters/`.
+
 ## Qué significa "mejorar un curso existente"
 Cuando ya no haya mapas pendientes (o Manuel lo pida), mejorar un curso por corrida en estos frentes:
 1. **Videos**: integrar en los módulos los videos que ya existan en `assets/videos/` o en `content/plataforma.json` (clases, cápsulas, videos 3D) y que correspondan al tema. Solo enlazar videos propios de KronosMedicine; no descargar ni insertar videos de terceros. Si un módulo no tiene video, anotarlo en el reporte como pendiente de producción.

@@ -29,6 +29,22 @@ function init(data) {
     if (b) abrirModal(data.secciones[Number(b.dataset.i)]);
   });
 
+  const intro = data.intro || [];
+  if ($('intro')) {
+    $('intro').innerHTML = intro.map((v, i) => `
+    <button class="v3d" data-i="${i}" style="background-image:url('${esc(v.poster)}')" aria-label="Ver video: ${esc(v.titulo)}">
+      <span class="play">▶</span>
+      <span class="v3d-txt"><small>${esc(v.etiqueta)}</small><strong>${esc(v.titulo)}</strong></span>
+    </button>`).join('');
+    $('intro').addEventListener('click', (e) => {
+      const b = e.target.closest('.v3d');
+      if (!b) return;
+      const v = intro[Number(b.dataset.i)];
+      abrirModal({ id: v.seccion, video: v.video, poster: v.poster, icono: v.etiqueta, titulo: v.titulo, curso: v.curso,
+        texto: v.curso ? 'Este tema se estudia a fondo en el curso.' : 'Así se ve el estudio en KronosMedicine. Pruébalo gratis en el curso demo.' });
+    });
+  }
+
   const v3d = data.videos3d || [];
   $('v3d').innerHTML = v3d.map((v, i) => `
     <button class="v3d" data-i="${i}" style="background-image:url('${esc(v.poster)}')" aria-label="Ver video: ${esc(v.titulo)}">

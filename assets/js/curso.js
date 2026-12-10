@@ -40,9 +40,13 @@ function aplicarNube() {
   progresoNube = null;
 }
 
-fetch(`content/${CURSO}.json`)
-  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(init)
+// Glosario: términos médicos enlazados a glosario.html (si no carga, el curso funciona igual).
+const G = (html) => (window.KronosGlosario ? window.KronosGlosario.marcar(html) : html);
+Promise.all([
+  fetch(`content/${CURSO}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+  window.KronosGlosario ? window.KronosGlosario.cargar() : null,
+])
+  .then(([data]) => init(data))
   .catch(() => { $('crumb').textContent = 'No se pudo cargar el curso.'; });
 
 function init(data) {
@@ -254,8 +258,8 @@ function renderResumen() {
     ${DATA.resumen.map((b) => `
     <article class="block" id="resumenes-${esc(b.id)}">
       <h3>${esc(b.titulo)}</h3>
-      <ul class="points">${b.puntos.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
-      ${b.perla ? `<p class="perla"><strong>Perla ENARM:</strong> ${esc(b.perla)}</p>` : ''}
+      <ul class="points">${b.puntos.map((p) => `<li>${G(esc(p))}</li>`).join('')}</ul>
+      ${b.perla ? `<p class="perla"><strong>Perla ENARM:</strong> ${G(esc(b.perla))}</p>` : ''}
     </article>`).join('')}`;
 }
 
@@ -309,8 +313,8 @@ function pintarCard() {
   }
   const c = fc.mazo[fc.i];
   $('cardTema').textContent = c.tema;
-  $('cardFront').textContent = c.frente;
-  $('cardBack').textContent = c.reverso;
+  $('cardFront').innerHTML = G(esc(c.frente));
+  $('cardBack').innerHTML = G(esc(c.reverso));
 }
 
 /* ---------- Exámenes ---------- */
@@ -446,7 +450,7 @@ function setupExamen() {
           <p class="q-preg">${i + 1}. ${esc(x.p.pregunta)}</p>
           ${x.r !== null && !x.ok ? `<p class="tu">Tu respuesta: ${String.fromCharCode(65 + x.r)}) ${esc(x.p.opciones[x.r])}</p>` : ''}
           <p class="correcta">Respuesta correcta: ${String.fromCharCode(65 + x.p.correcta)}) ${esc(x.p.opciones[x.p.correcta])}</p>
-          <p class="exp">${esc(x.p.explicacion)}</p>
+          <p class="exp">${G(esc(x.p.explicacion))}</p>
         </li>`).join('')}</ol>
 
       <div class="cta">

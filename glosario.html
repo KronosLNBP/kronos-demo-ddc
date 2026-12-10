@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glosario médico | KronosMedicine</title>
+  <meta name="description" content="Glosario de términos médicos explicados en lenguaje sencillo.">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="landing">
+  <header class="topbar">
+    <a class="brand" href="./"><img src="assets/img/logo.png" alt="" class="brand-logo"><b>Kronos<span>Medicine</span></b></a>
+  </header>
+
+  <main class="wrap glosario">
+    <p class="eyebrow">Glosario médico</p>
+    <article class="term-card" id="detalle" hidden>
+      <p class="term-cat" id="cat"></p>
+      <h1 id="nombre"></h1>
+      <p class="term-def" id="def"></p>
+      <p class="term-mas"><a id="mas" target="_blank" rel="noopener">Buscar más información en MedlinePlus (Biblioteca Nacional de Medicina de EE. UU.) ↗</a></p>
+    </article>
+    <p class="lead" id="noEncontrado" hidden>No encontramos ese término en el glosario. Búscalo en la lista de abajo.</p>
+
+    <h2 class="h2">Todos los términos</h2>
+    <input id="buscar" class="term-buscar" type="search" placeholder="Escribe una palabra, por ejemplo: alvéolo" aria-label="Buscar en el glosario">
+    <ul class="term-lista" id="lista"></ul>
+    <p class="muted term-nota">Definiciones breves con fines educativos, redactadas con apoyo de inteligencia artificial. No sustituyen la consulta médica ni la bibliografía de tu carrera.</p>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 KronosMedicine</span>
+    <a href="catalogo.html">Volver a los cursos</a>
+  </footer>
+
+  <script>
+    (function () {
+      var $ = function (id) { return document.getElementById(id); };
+      var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+      var quitarAcentos = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+      var t = new URLSearchParams(location.search).get('t');
+      fetch('content/glosario.json').then(function (r) { return r.json(); }).then(function (d) {
+        var lista = (d.terminos || []).slice().sort(function (a, b) { return a.termino.localeCompare(b.termino, 'es'); });
+        if (t) {
+          var x = lista.find(function (e) { return e.id === t; });
+          if (x) {
+            $('detalle').hidden = false;
+            $('cat').textContent = x.categoria || '';
+            $('nombre').textContent = x.termino;
+            $('def').textContent = x.definicion;
+            $('mas').href = 'https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus-spanish&query=' + encodeURIComponent(x.termino.replace(/\s*\(.*\)$/, ''));
+            document.title = x.termino + ' | Glosario KronosMedicine';
+          } else { $('noEncontrado').hidden = false; }
+        }
+        function pintar(q) {
+          var nq = quitarAcentos(q || '');
+          $('lista').innerHTML = lista.filter(function (e) {
+            return !nq || quitarAcentos(e.termino + ' ' + (e.formas || []).join(' ')).indexOf(nq) >= 0;
+          }).map(function (e) {
+            return '<li><a href="glosario.html?t=' + esc(e.id) + '"><strong>' + esc(e.termino) + '</strong><span>' + esc(e.categoria || '') + '</span></a></li>';
+          }).join('') || '<li class="muted">Sin resultados.</li>';
+        }
+        pintar('');
+        $('buscar').addEventListener('input', function (e) { pintar(e.target.value); });
+      });
+    })();
+  </script>
+  <script src="assets/js/terminos.js"></script>
+  <script src="assets/js/proteccion.js"></script>
+</body>
+</html>
