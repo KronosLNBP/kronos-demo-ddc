@@ -6,7 +6,7 @@
   <title>Términos y condiciones | KronosMedicine</title>
   <meta name="description" content="Términos y condiciones de uso de los cursos de KronosMedicine.">
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261210d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261210e">
 </head>
 <body class="landing">
   <header class="topbar">
@@ -16,8 +16,8 @@
   <main class="wrap legal">
     <p class="eyebrow">Legal</p>
     <h1>Términos y condiciones de uso de los cursos</h1>
-    <p class="muted">Última actualización: 10 de diciembre de 2026.</p>
-    <p class="muted">Índice: <a href="#contacto">Contacto y ubicación</a> · <a href="#creditos">Créditos académicos</a></p>
+    <p class="muted">Última actualización: 10 de diciembre de 2026 · <strong id="versionActual">Versión 3.1</strong> de la plataforma.</p>
+    <p class="muted">Índice: <a href="#versiones">Historial de versiones</a> · <a href="#contacto">Contacto y ubicación</a> · <a href="#creditos">Créditos académicos</a></p>
     <ol class="legal-lista">
       <li><strong>Contenido hecho con inteligencia artificial.</strong> Los resúmenes, flash cards, preguntas, diagramas, podcast, videos y el glosario de KronosMedicine se elaboran con apoyo de herramientas de inteligencia artificial a partir de material de médicos colaboradores y de Guías de Práctica Clínica. Aunque se revisan, pueden contener errores u omisiones.</li>
       <li><strong>Herramienta complementaria de estudio.</strong> KronosMedicine es un apoyo para repasar y practicar. No sustituye tus clases, tus prácticas clínicas, el internado, la supervisión de tus profesores ni la consulta de libros de texto y bibliografía oficial.</li>
@@ -28,8 +28,11 @@
       <li><strong>Suscripciones.</strong> Los cursos Premium requieren una suscripción activa según el plan contratado. Las condiciones de pago y renovación se indican en la página de planes.</li>
       <li><strong>Pagos procesados por Stripe.</strong> Los pagos de las suscripciones se realizan a través de Stripe, una plataforma externa de pagos. KronosMedicine no recibe ni guarda los datos completos de tu tarjeta; su manejo está sujeto a los términos y la política de privacidad de Stripe.</li>
       <li><strong>Política de no devoluciones.</strong> Por tratarse de contenido digital al que se tiene acceso inmediato después del pago, no se hacen reembolsos ni devoluciones de pagos ya realizados, incluidos los meses o el año de suscripción en curso. Puedes cancelar la renovación en cualquier momento y conservarás el acceso hasta que termine el periodo que ya pagaste. Si hubo un cobro duplicado o un error en el cargo, escríbenos al correo de <a href="#contacto">contacto</a> para revisarlo.</li>
-      <li><strong>Cambios.</strong> El contenido y estos términos pueden actualizarse en cualquier momento. Usar la plataforma implica aceptar la versión vigente.</li>
+      <li><strong>Cambios y versiones.</strong> El contenido y estos términos pueden actualizarse en cualquier momento. Usar la plataforma implica aceptar la versión vigente. Cada actualización lleva un número de versión: los cambios grandes (nuevas funciones o secciones) suben el número entero y los cambios pequeños (cursos nuevos, correcciones y ajustes) suben el decimal. Consulta el <a href="#versiones">historial de versiones</a>.</li>
     </ol>
+
+    <h2 class="h2" id="versiones">Historial de versiones</h2>
+    <ul class="versiones" id="versionesLista"><li>Cargando…</li></ul>
 
     <h2 class="h2" id="contacto">Contacto y ubicación</h2>
     <ul class="contacto">
@@ -44,8 +47,15 @@
     <p class="cta"><a class="btn ghost" href="javascript:history.length>1?history.back():location.href='index.html'">← Regresar</a></p>
   </main>
 
-  <script src="assets/js/terminos.js?v=20261210d"></script>
+  <script src="assets/js/terminos.js?v=20261210e"></script>
   <script>
+    fetch('content/version.json').then(function (r) { return r.json(); }).then(function (v) {
+      var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+      document.getElementById('versionActual').textContent = 'Versión ' + v.actual;
+      document.getElementById('versionesLista').innerHTML = v.historial.map(function (h) {
+        return '<li><strong>' + esc(h.version) + '</strong><span>' + esc(h.fecha) + '</span><p>' + esc(h.cambios) + '</p></li>';
+      }).join('');
+    }).catch(function () {});
     (function () { var a = document.getElementById('correoContacto'); var c = window.KronosContacto && window.KronosContacto.correo(); if (a && c) { a.textContent = c; a.href = 'mailto:' + c; } })();
   </script>
   <script src="assets/js/proteccion.js"></script>

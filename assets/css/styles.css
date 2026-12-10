@@ -375,3 +375,9 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .contacto li > span { font-size: 1.5rem; line-height: 1; }
 .contacto p { margin: 4px 0 0; color: var(--muted); line-height: 1.55; }
 .contacto a { color: var(--accent, #4fd1c5); word-break: break-word; }
+
+.versiones { list-style: none; padding: 0; margin: 10px 0 30px; display: grid; gap: 10px; }
+.versiones li { background: var(--surface, #141b33); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.versiones li strong { color: var(--accent, #4fd1c5); font-size: 1.1rem; margin-right: 10px; }
+.versiones li span { color: var(--muted); font-size: .85rem; }
+.versiones li p { margin: 6px 0 0; color: var(--muted); line-height: 1.5; }

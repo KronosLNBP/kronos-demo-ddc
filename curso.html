@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Curso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261210d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261210e">
 </head>
 <body class="course hidden" id="app-body">
   <header class="topbar">
@@ -131,20 +131,23 @@
     <div data-terminos></div>
   </main>
 
-  <script src="assets/js/glosario.js?v=20261210d"></script>
-  <script src="assets/js/curso.js?v=20261210d"></script>
+  <script src="assets/js/glosario.js?v=20261210e"></script>
+  <script src="assets/js/curso.js?v=20261210e"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {
       var p = new URLSearchParams(location.search);
       function invitado() {
         window.KRONOS_INVITADO = true;
+        try { sessionStorage.setItem('kronos-invitado', '1'); } catch (e) { /* sin almacenamiento */ }
         document.getElementById('app-body').classList.remove('hidden');
         document.getElementById('userName').textContent = 'Invitado';
         var b = document.getElementById('salir'); b.textContent = 'Crear cuenta';
         b.onclick = function () { location.href = 'login.html?next=' + encodeURIComponent('curso.html?id=ddc'); };
       }
-      if (p.get('invitado') === '1' && (p.get('id') || 'ddc') === 'ddc') invitado();
+      var yaInvitado = false;
+      try { yaInvitado = sessionStorage.getItem('kronos-invitado') === '1'; } catch (e) { /* sin almacenamiento */ }
+      if ((p.get('invitado') === '1' || yaInvitado) && (p.get('id') || 'ddc') === 'ddc') invitado();
       // Si Firebase no carga (sin conexión a sus servidores), el curso demo sigue disponible como invitado.
       if ((p.get('id') || 'ddc') === 'ddc') setTimeout(function () { if (document.getElementById('app-body').classList.contains('hidden') && !window.KronosCuenta) invitado(); }, 8000);
     })();
@@ -183,7 +186,7 @@
     });
     if (!window.KRONOS_INVITADO) document.getElementById('salir').addEventListener('click', salir);
   </script>
-  <script src="assets/js/terminos.js?v=20261210d"></script>
+  <script src="assets/js/terminos.js?v=20261210e"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

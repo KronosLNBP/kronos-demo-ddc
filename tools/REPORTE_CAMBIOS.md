@@ -12,6 +12,7 @@
 - Foto de perfil de Google con tamaño fijo de 30 px (antes se veía enorme por la caché del navegador); hojas de estilo con número de versión para que los cambios se vean sin recargar a la fuerza. Pie de inicio sin el enlace "kronosmedicine.com.mx" y con más espacio entre íconos. Cursos pendientes visibles como "Próximamente" en catálogo e inicio (inicio también muestra ya Endocrinología, Neumología y Microbiología). Glosario con íconos por categoría y filtros.
 - Términos: se agregan pagos procesados por Stripe y política de no devoluciones. Redes: Facebook e Instagram ya enlazan a las cuentas de Kronos (TikTok sigue como "Próximamente"). Nueva página "Nosotros" (misión, visión, filosofía y valores, en borrador) enlazada en el pie.
 - Pie: el ícono de TikTok se cambia por Google Maps (ubicación de Kronos) y se agrega el ícono de correo de contacto. Términos: nueva sección "Contacto y ubicación".
+- Versión de la plataforma: 3.1, con historial en términos y condiciones. Modo invitado del curso demo: ya no se pierde al abrir una liga directa del curso (hallazgo de la revisión con Claude en Chrome).
 - El curso de Control de la circulación no se pudo crear hoy (la respuesta se interrumpió); lo hará la corrida automática del viernes 11.
 
 ## 2026-12-09 (automática)
