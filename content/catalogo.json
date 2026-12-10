@@ -71,6 +71,18 @@
       "horas": 6.7,
       "preguntas": 51,
       "flashcards": 68
+    },
+    {
+      "id": "microbiologia",
+      "titulo": "Microbiología",
+      "descripcion": "Bacterias, virus, hongos y parásitos de importancia clínica: microbiota, resistencia, sepsis, meningitis, hepatitis, VIH y arbovirus con enfoque ENARM",
+      "especialidad": "Microbiología e Infectología",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-microbiologia.jpg",
+      "modulos": 20,
+      "horas": 7.8,
+      "preguntas": 60,
+      "flashcards": 80
     }
   ]
 }

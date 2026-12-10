@@ -1,17 +1,51 @@
 {
  "lucid_pendientes": [
-  {"id": "microbiologia", "titulo": "Microbiología", "lucid": "d3637942-a0c8-4f9e-9eca-2ca20d5b3929"},
-  {"id": "circulacion", "titulo": "Control de la circulación", "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"},
-  {"id": "metabolismo", "titulo": "Regulación del metabolismo", "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"},
-  {"id": "embriologia", "titulo": "Embriología", "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"},
-  {"id": "investigacion", "titulo": "Fundamentos de la investigación", "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"}
+  {
+   "id": "circulacion",
+   "titulo": "Control de la circulación",
+   "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"
+  },
+  {
+   "id": "metabolismo",
+   "titulo": "Regulación del metabolismo",
+   "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
+  },
+  {
+   "id": "embriologia",
+   "titulo": "Embriología",
+   "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
+  },
+  {
+   "id": "investigacion",
+   "titulo": "Fundamentos de la investigación",
+   "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"
+  }
  ],
  "lucid_hechos": [
-  {"id": "neumologia", "lucid": "c240f8d7-6954-4d49-901d-f3228e45496e"},
-  {"id": "endocrinologia", "lucid": "1f51d3f4-4c06-453f-a69f-20dfeee03343"},
-  {"id": "cirugia", "lucid": "41632807-b0c8-4132-89d9-29d070ab1e85"},
-  {"id": "dermatologia", "lucid": "ecccfc2a-a885-4efd-bb0d-90694b981c75"},
-  {"id": "cardiologia", "lucid": "e8dd0fba-2395-4b0e-9cfa-8f08a687cf6b"}
+  {
+   "id": "neumologia",
+   "lucid": "c240f8d7-6954-4d49-901d-f3228e45496e"
+  },
+  {
+   "id": "endocrinologia",
+   "lucid": "1f51d3f4-4c06-453f-a69f-20dfeee03343"
+  },
+  {
+   "id": "cirugia",
+   "lucid": "41632807-b0c8-4132-89d9-29d070ab1e85"
+  },
+  {
+   "id": "dermatologia",
+   "lucid": "ecccfc2a-a885-4efd-bb0d-90694b981c75"
+  },
+  {
+   "id": "cardiologia",
+   "lucid": "e8dd0fba-2395-4b0e-9cfa-8f08a687cf6b"
+  },
+  {
+   "id": "microbiologia",
+   "lucid": "d3637942-a0c8-4f9e-9eca-2ca20d5b3929"
+  }
  ],
  "egreso_preguntas": 155,
  "ultima_corrida": "2026-12-09"

@@ -66,6 +66,16 @@ FLUJOS = {
         ("Agregar 2.º fármaco según peso, costo e hipoglucemia: arGLP-1, iSGLT2, iDPP-4, pioglitazona o sulfonilurea", 'box', None),
         ("Si persiste fuera de meta: insulina basal y titular con la glucosa en ayuno", 'end', None),
     ]),
+    'microbiologia': ("Sospecha de meningitis bacteriana", [
+        ("Fiebre, cefalea, rigidez de nuca o alteración del estado mental", 'box', None),
+        ("Hemocultivos de inmediato", 'act', None),
+        ("¿Focalidad, papiledema, crisis o Glasgow ≤ 10?", 'dec', "No: punción lumbar inmediata y antibiótico sin demora"),
+        ("Dexametasona + antibiótico empírico ANTES de la TAC de cráneo", 'act', None),
+        ("TAC de cráneo y, si no hay contraindicación, punción lumbar", 'box', None),
+        ("¿LCR turbio, PMN, glucosa baja y proteínas altas?", 'dec', "No: probable viral (linfocitos, glucosa normal); aciclovir si hay encefalitis"),
+        ("Ceftriaxona + vancomicina (+ ampicilina si > 50 años o inmunosupresión)", 'box', None),
+        ("Ajustar con Gram y cultivo · profilaxis a contactos de meningococo", 'end', None),
+    ]),
 }
 
 

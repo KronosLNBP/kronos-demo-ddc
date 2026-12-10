@@ -1,5 +1,10 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-09 (automática)
+- Revisión de la página: 42 vistas revisadas (inicio, catálogo, egreso, planes, shorts, app, aula y las 5 rutas de cada curso) sin errores locales, enlaces rotos, `undefined`/`NaN` ni JSON inválido. Protección de contenido presente en todas las páginas de alumnos. Observación: los 9 videos 3D de `content/plataforma.json` no están en el repositorio (los `.mp4` se excluyen de git); confirmar que estén subidos por FTP.
+- Curso nuevo: Microbiología (20 módulos, 80 flash cards, 60 preguntas, ~7.8 h), desde el mapa de Lucid "MICROBIOLOGIA", con infografía, diagrama de flujo de meningitis bacteriana, PDFs y portada. Se corrigieron errores del mapa (p. ej., Mycobacterium y no "Mycoplasma" tuberculosis; toxina alfa de C. perfringens = gangrena gaseosa; R. rickettsii en fiebre manchada; E. coli como primera causa de IVU; criterios SIRS y tríada de meningitis; hepatitis B con tenofovir/entecavir; lepra multibacilar 12 meses).
+- Pendiente: dar "Publicar todos" en admin.html para copiar el curso a Firestore.
+
 ## 2026-12-09
 - Protección de contenido en todas las páginas de alumnos: sin copiar texto, sin clic derecho, sin descargar videos, sin imprimir; los videos se ocultan al cambiar de ventana o al presionar Impr Pant, y llevan marca de agua con el nombre del alumno.
 - Inicia la actualización automática de lunes a viernes (ver tools/AUTOMATIZACION.md).

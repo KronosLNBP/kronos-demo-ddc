@@ -1,0 +1,2604 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "microbiologia",
+  "titulo": "Microbiología",
+  "subtitulo": "Bacterias, virus, hongos y parásitos de importancia clínica: microbiota, resistencia, sepsis, meningitis, hepatitis, VIH y arbovirus con enfoque ENARM",
+  "especialidad": "Microbiología e Infectología",
+  "duracionMin": 466,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "Gram + / Gram −",
+    "ESKAPE y MDR",
+    "Sepsis: SOFA ≥ 2",
+    "Criterios de Jones",
+    "LCR bacteriano vs viral",
+    "Dengue: signos de alarma",
+    "HBsAg y anti-HBc IgM"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Microbiota humana y estructura bacteriana",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Distinguir microbiota, microbioma, probiótico y prebiótico",
+        "Relacionar la pared bacteriana con la tinción de Gram y los antígenos"
+      ],
+      "temas": [
+        "Microbiota y microbioma",
+        "Probióticos, prebióticos y trasplante fecal",
+        "Morfología bacteriana",
+        "Pared Gram positiva y Gram negativa",
+        "Antígenos O, H y K"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Microbiota humana y estructura bacteriana",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Microbiota y estructura",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Microbiología de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: Los microbios que viven contigo y cómo se ven al microscopio",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Microbiota y estructura",
+          "minutos": 3,
+          "destino": "Microbiota y estructura"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Genética bacteriana y resistencia antimicrobiana",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar los mecanismos de transferencia genética",
+        "Definir MDR, XDR y PDR y reconocer el grupo ESKAPE"
+      ],
+      "temas": [
+        "Plásmidos, transposones e islas de patogenicidad",
+        "Conjugación, transformación y transducción",
+        "Mecanismos de resistencia",
+        "MDR, XDR y PDR",
+        "Grupo ESKAPE"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Genética bacteriana y resistencia antimicrobiana",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Resistencia",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Cómo las bacterias aprenden a burlar a los antibióticos",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Resistencia",
+          "minutos": 3,
+          "destino": "Resistencia"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Fiebre, fiebre de origen desconocido y sepsis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la fisiopatología de la fiebre",
+        "Identificar sepsis y choque séptico e iniciar el manejo en la primera hora"
+      ],
+      "temas": [
+        "Pirógenos y PGE2",
+        "Patrones de fiebre",
+        "Fiebre de origen desconocido",
+        "Sepsis-3 y SOFA",
+        "Paquete de la primera hora"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Fiebre, fiebre de origen desconocido y sepsis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Fiebre y sepsis",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: Del termostato hipotalámico al choque séptico",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Fiebre y sepsis",
+          "minutos": 3,
+          "destino": "Fiebre y sepsis"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Estafilococos y clostridios",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar a S. aureus y sus enfermedades",
+        "Distinguir las especies de Clostridium por su toxina"
+      ],
+      "temas": [
+        "Staphylococcus aureus",
+        "Estafilococos coagulasa negativos",
+        "C. perfringens",
+        "C. tetani y C. botulinum",
+        "C. difficile"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Estafilococos y clostridios",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Staphylococcus y Clostridium",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: Racimos dorados y esporas peligrosas",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Staphylococcus y Clostridium",
+          "minutos": 3,
+          "destino": "Staphylococcus y Clostridium"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Streptococcus pyogenes y sus secuelas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar y tratar la faringoamigdalitis estreptocócica",
+        "Reconocer la fiebre reumática y la glomerulonefritis postestreptocócica"
+      ],
+      "temas": [
+        "Características y factores de virulencia",
+        "Faringoamigdalitis y escarlatina",
+        "Fiebre reumática: criterios de Jones",
+        "Glomerulonefritis postestreptocócica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Streptococcus pyogenes y sus secuelas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: S. pyogenes",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: Del dolor de garganta al corazón y al riñón",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: S. pyogenes",
+          "minutos": 3,
+          "destino": "S. pyogenes"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Neumococo, estreptococo del grupo B, viridans y enterococo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Relacionar cada estreptococo con sus infecciones",
+        "Aplicar la prevención de la sepsis neonatal por estreptococo del grupo B"
+      ],
+      "temas": [
+        "Streptococcus pneumoniae",
+        "Streptococcus agalactiae",
+        "Estreptococos viridans",
+        "Enterococcus"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Neumococo, estreptococo del grupo B, viridans y enterococo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Otros estreptococos",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: Los otros cocos en cadena que salen en el examen",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Otros estreptococos",
+          "minutos": 3,
+          "destino": "Otros estreptococos"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Bacterias respiratorias atípicas, bronquitis y tosferina",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer los agentes de bronquitis aguda y crónica",
+        "Diagnosticar y tratar la tosferina"
+      ],
+      "temas": [
+        "Bronquitis aguda y crónica",
+        "Mycoplasma pneumoniae",
+        "Chlamydophila pneumoniae y psittaci",
+        "Bordetella pertussis"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Bacterias respiratorias atípicas, bronquitis y tosferina",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Atípicas y tosferina",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Mycoplasma, Chlamydophila y la tos de los cien días",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Atípicas y tosferina",
+          "minutos": 3,
+          "destino": "Atípicas y tosferina"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Micobacterias: tuberculosis y lepra",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la patogenia y el diagnóstico de la tuberculosis",
+        "Clasificar la lepra y conocer su tratamiento"
+      ],
+      "temas": [
+        "Patogenia de M. tuberculosis",
+        "Tuberculosis primaria y de reactivación",
+        "Diagnóstico y tratamiento de la TB",
+        "Lepra: formas clínicas",
+        "Leprorreacciones y tratamiento"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Micobacterias: tuberculosis y lepra",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Micobacterias",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Bacilos ácido-alcohol resistentes",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Micobacterias",
+          "minutos": 3,
+          "destino": "Micobacterias"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Bacterias entéricas y diarrea infecciosa",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Distinguir diarrea secretora de inflamatoria y sus agentes",
+        "Aplicar los planes de hidratación A, B y C"
+      ],
+      "temas": [
+        "Diarrea de intestino delgado y de colon",
+        "Patotipos de E. coli",
+        "Salmonella typhi y fiebre tifoidea",
+        "Helicobacter pylori",
+        "Deshidratación y planes A, B y C"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Bacterias entéricas y diarrea infecciosa",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Diarrea infecciosa",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Diarreas: quién la causa y cómo hidratar",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Diarrea infecciosa",
+          "minutos": 3,
+          "destino": "Diarrea infecciosa"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Zoonosis y enfermedades por vectores bacterianos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Sospechar zoonosis por la exposición",
+        "Indicar el tratamiento de cada una"
+      ],
+      "temas": [
+        "Brucelosis",
+        "Rickettsiosis",
+        "Leptospirosis",
+        "Enfermedad de Lyme"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Zoonosis y enfermedades por vectores bacterianos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Zoonosis",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Ganado, garrapatas y ratas: brucela, rickettsias, leptospira y Lyme",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Zoonosis",
+          "minutos": 3,
+          "destino": "Zoonosis"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Infecciones urinarias y nosocomiales por Gram negativos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar los agentes de la infección urinaria",
+        "Reconocer a Pseudomonas aeruginosa y su tratamiento"
+      ],
+      "temas": [
+        "E. coli uropatógena",
+        "Staphylococcus saprophyticus",
+        "Proteus mirabilis y cálculos de estruvita",
+        "Pseudomonas aeruginosa"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Infecciones urinarias y nosocomiales por Gram negativos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: IVU y nosocomiales",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: E. coli, Proteus, Pseudomonas y compañía",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: IVU y nosocomiales",
+          "minutos": 3,
+          "destino": "IVU y nosocomiales"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Meningitis",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Diferenciar meningitis bacteriana de viral por el LCR",
+        "Iniciar el tratamiento empírico según la edad"
+      ],
+      "temas": [
+        "Clínica y signos meníngeos",
+        "Agentes por edad",
+        "Análisis del LCR",
+        "Tratamiento empírico y dexametasona",
+        "Complicaciones"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Meningitis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Meningitis",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: meningitis bacteriana",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Fiebre, rigidez de nuca y la punción lumbar",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Meningitis",
+          "minutos": 3,
+          "destino": "Meningitis"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Virus respiratorios",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Relacionar cada virus respiratorio con su cuadro clínico",
+        "Indicar tratamiento y prevención"
+      ],
+      "temas": [
+        "Influenza",
+        "Virus sincitial respiratorio",
+        "Parainfluenza y crup",
+        "Rinovirus, metapneumovirus y adenovirus",
+        "SARS-CoV-2"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Virus respiratorios",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Virus respiratorios",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Influenza, VSR, crup, resfriado y COVID-19",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Virus respiratorios",
+          "minutos": 3,
+          "destino": "Virus respiratorios"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Enfermedades exantemáticas y virales del niño",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar las principales enfermedades virales de la infancia",
+        "Conocer complicaciones y prevención"
+      ],
+      "temas": [
+        "Sarampión",
+        "Parotiditis",
+        "Enterovirus: mano-pie-boca",
+        "Rotavirus y adenovirus entéricos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Enfermedades exantemáticas y virales del niño",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Exantemáticas",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Sarampión, paperas, enterovirus y rotavirus",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Exantemáticas",
+          "minutos": 3,
+          "destino": "Exantemáticas"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Herpesvirus",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Relacionar cada herpesvirus con su enfermedad",
+        "Elegir el antiviral adecuado"
+      ],
+      "temas": [
+        "Latencia y reactivación",
+        "VHS-1 y VHS-2",
+        "Varicela-zóster",
+        "Epstein-Barr y citomegalovirus",
+        "VHH-6, VHH-7 y VHH-8"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Herpesvirus",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Herpesvirus",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: Ocho virus que se quedan para siempre",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Herpesvirus",
+          "minutos": 3,
+          "destino": "Herpesvirus"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Rabia, poliomielitis y priones",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Indicar la profilaxis posexposición de la rabia",
+        "Reconocer la poliomielitis y las enfermedades por priones"
+      ],
+      "temas": [
+        "Rabia: transmisión y patogenia",
+        "Profilaxis posexposición",
+        "Poliomielitis y síndrome pospolio",
+        "Enfermedad de Creutzfeldt-Jakob"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Rabia, poliomielitis y priones",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Rabia, polio y priones",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Virus que viajan por los nervios y proteínas que matan",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Rabia, polio y priones",
+          "minutos": 3,
+          "destino": "Rabia, polio y priones"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Arbovirus: dengue, chikungunya, Zika y fiebre amarilla",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar el dengue y reconocer sus signos de alarma",
+        "Diferenciar dengue, chikungunya, Zika y fiebre amarilla"
+      ],
+      "temas": [
+        "Fases del dengue",
+        "Signos de alarma y manejo",
+        "Chikungunya",
+        "Zika",
+        "Fiebre amarilla"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Arbovirus: dengue, chikungunya, Zika y fiebre amarilla",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Arbovirus",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Lo que transmite el Aedes aegypti",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Arbovirus",
+          "minutos": 3,
+          "destino": "Arbovirus"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Hepatitis virales",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Interpretar los marcadores serológicos de las hepatitis",
+        "Indicar el tratamiento y la prevención de cada una"
+      ],
+      "temas": [
+        "Hepatitis A y E",
+        "Hepatitis B: marcadores",
+        "Hepatitis B: tratamiento y complicaciones",
+        "Hepatitis C",
+        "Hepatitis D"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hepatitis virales",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hepatitis",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: De la A a la E sin confundir marcadores",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hepatitis",
+          "minutos": 3,
+          "destino": "Hepatitis"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "VIH y virus del papiloma humano",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la historia natural y el diagnóstico del VIH",
+        "Relacionar los tipos de VPH con verrugas y cáncer"
+      ],
+      "temas": [
+        "Estructura y ciclo del VIH",
+        "Infección aguda y SIDA",
+        "Diagnóstico y tratamiento antirretroviral",
+        "VPH: tipos y enfermedades",
+        "Prevención del VPH"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: VIH y virus del papiloma humano",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: VIH y VPH",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: Dos virus de transmisión sexual que cambiaron la medicina",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: VIH y VPH",
+          "minutos": 3,
+          "destino": "VIH y VPH"
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "titulo": "Micosis y parásitos de importancia clínica",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Diagnosticar las micosis superficiales, subcutáneas y sistémicas más frecuentes",
+        "Distinguir teniasis de cisticercosis"
+      ],
+      "temas": [
+        "Malassezia: pitiriasis versicolor y dermatitis seborreica",
+        "Esporotricosis y cromoblastomicosis",
+        "Histoplasmosis y aspergilosis",
+        "Taenia solium y cisticercosis",
+        "Hymenolepis nana"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Micosis y parásitos de importancia clínica",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Micosis y parásitos",
+          "minutos": 5,
+          "destino": "m20"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 20: Hongos de la piel, hongos de los pulmones y la tenia del cerdo",
+          "minutos": 6,
+          "destino": "p20"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Micosis y parásitos",
+          "minutos": 3,
+          "destino": "Micosis y parásitos"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Microbiota humana y estructura bacteriana",
+      "puntos": [
+        "Microbiota: conjunto de microorganismos que habitan un sitio del cuerpo; microbioma: sus genes y su entorno; metaboloma: los metabolitos que producen. Participa en digestión, síntesis de vitaminas (K, B), metabolismo de sales biliares, maduración inmune y resistencia a la colonización por patógenos.",
+        "Probiótico: microorganismo vivo que, en cantidad adecuada, da beneficio (Lactobacillus, Bifidobacterium, Saccharomyces boulardii). Prebiótico: sustrato no digerible (inulina, fructooligosacáridos) que alimenta a la microbiota. Efectos adversos leves: distensión, flatulencia, dolor abdominal.",
+        "Trasplante de microbiota fecal: heces de donante sano estudiado, aplicadas por colonoscopia (vía más usada), sonda nasoenteral o cápsulas. Su indicación con mejor evidencia es la infección recurrente por Clostridioides difficile.",
+        "Formas: cocos (diplococos, estreptococos en cadena, estafilococos en racimo), bacilos, vibrios (coma) y espiroquetas (espiral). Gram positivas: pared gruesa de peptidoglicano con ácidos teicoicos (se tiñen moradas). Gram negativas: peptidoglicano delgado y membrana externa con lipopolisacárido (rosas).",
+        "El lípido A del lipopolisacárido es la endotoxina (fiebre, choque). Antígenos: O = somático (LPS), H = flagelar, K = capsular (en S. typhi se llama Vi). Las micobacterias son ácido-alcohol resistentes por los ácidos micólicos y no se tiñen bien con Gram; Mycoplasma no tiene pared."
+      ],
+      "perla": "Endotoxina = lípido A de las Gram negativas. Mycoplasma no tiene pared: no responde a betalactámicos."
+    },
+    {
+      "id": "m2",
+      "titulo": "Genética bacteriana y resistencia antimicrobiana",
+      "puntos": [
+        "Plásmidos: ADN circular extracromosómico que suele portar genes de resistencia y toxinas. Transposones: segmentos que 'saltan' entre plásmido y cromosoma. Islas de patogenicidad: bloques del cromosoma con genes de virulencia. Bacteriófago: virus que infecta bacterias.",
+        "Transferencia horizontal: conjugación (contacto directo por pilus sexual, el mecanismo principal de diseminación de resistencia), transformación (captura de ADN libre de bacterias lisadas) y transducción (un bacteriófago transporta el ADN).",
+        "Mecanismos de resistencia: inactivación enzimática (betalactamasas, carbapenemasas, enzimas modificadoras de aminoglucósidos), alteración del sitio blanco (PBP2a en SARM, cambios en el ribosoma), menor permeabilidad (pérdida de porinas), bombas de expulsión y biopelículas.",
+        "MDR: no sensible a al menos un fármaco de 3 o más familias. XDR: sensible solo a 1 o 2 familias. PDR: no sensible a ningún fármaco de ninguna familia útil.",
+        "ESKAPE: Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa y Enterobacter; principales causantes de infecciones nosocomiales resistentes. La mejor prevención: higiene de manos y uso racional de antibióticos."
+      ],
+      "perla": "Conjugación = contacto por pilus; transformación = ADN libre; transducción = fago. MDR = resistente a 3 o más familias."
+    },
+    {
+      "id": "m3",
+      "titulo": "Fiebre, fiebre de origen desconocido y sepsis",
+      "puntos": [
+        "Fiebre: los pirógenos endógenos (IL-1, IL-6, TNF-α) inducen COX-2 en el hipotálamo y aumentan la PGE2, que eleva el punto de ajuste térmico. Los antipiréticos inhiben la COX.",
+        "Patrones: terciana cada 48 h (P. vivax, P. ovale, P. falciparum), cuartana cada 72 h (P. malariae), ondulante (brucelosis), Pel-Ebstein, con semanas de fiebre y semanas sin ella (linfoma de Hodgkin).",
+        "Fiebre de origen desconocido: > 38.3 °C en varias ocasiones por más de 3 semanas sin diagnóstico tras estudio adecuado. Causas: infecciones (TB, endocarditis, abscesos), neoplasias (linfoma), autoinmunes (enfermedad de Still, arteritis de células gigantes, LES) y fármacos.",
+        "Sepsis (Sepsis-3): disfunción orgánica que pone en riesgo la vida por respuesta desregulada a la infección; aumento de SOFA ≥ 2. qSOFA (FR ≥ 22, TAS ≤ 100, alteración mental) es solo tamizaje. Choque séptico: vasopresor para PAM ≥ 65 mmHg y lactato > 2 mmol/L pese a líquidos. Foco más común: pulmón, luego abdomen y vía urinaria.",
+        "Primera hora: lactato, hemocultivos antes del antibiótico, antibiótico de amplio espectro, cristaloide 30 mL/kg si hay hipotensión o lactato ≥ 4 y norepinefrina si persiste la hipotensión. El SIRS antiguo (T > 38 o < 36 °C, FC > 90, FR > 20 o PaCO2 < 32 mmHg, leucocitos > 12 000 o < 4 000) ya no define sepsis."
+      ],
+      "perla": "Sepsis = infección + SOFA ≥ 2. Choque séptico = vasopresor para PAM ≥ 65 y lactato > 2 pese a volumen. Antibiótico en la primera hora."
+    },
+    {
+      "id": "m4",
+      "titulo": "Estafilococos y clostridios",
+      "puntos": [
+        "S. aureus: coco Gram positivo en racimos, catalasa y coagulasa positivo, anaerobio facultativo. Coloniza narinas (sitio principal), axilas, ingles y piel. Causa infecciones de piel, osteomielitis, endocarditis aguda (usuarios de drogas IV, válvula tricúspide), neumonía e intoxicación alimentaria por enterotoxina preformada (vómito a las 1–6 h).",
+        "Toxinas de S. aureus: TSST-1 (síndrome de choque tóxico), exfoliatinas (síndrome de piel escaldada) y leucocidina de Panton-Valentine (necrosis en SARM comunitario). SARM: vancomicina o linezolid; sensible a meticilina: dicloxacilina o cefalosporina de primera generación.",
+        "Coagulasa negativos: S. epidermidis (biopelícula en catéteres y prótesis) y S. saprophyticus (IVU en mujeres jóvenes, resistente a novobiocina).",
+        "Clostridium: bacilos Gram positivos anaerobios formadores de esporas. C. perfringens: toxina alfa (lecitinasa) que causa gangrena gaseosa (mionecrosis con crepitación) e intoxicación alimentaria. Tratamiento: desbridamiento quirúrgico urgente + penicilina y clindamicina.",
+        "C. tetani: tetanospasmina bloquea la liberación de GABA y glicina (trismo, risa sardónica, opistótonos). C. botulinum: toxina que bloquea la liberación de acetilcolina (parálisis flácida descendente; miel en lactantes). C. difficile: colitis seudomembranosa tras antibióticos; tratamiento con vancomicina oral o fidaxomicina."
+      ],
+      "perla": "Coagulasa positivo = S. aureus. Toxina alfa de C. perfringens = gangrena gaseosa (no necrosis caseosa). Tétanos = tetanospasmina."
+    },
+    {
+      "id": "m5",
+      "titulo": "Streptococcus pyogenes y sus secuelas",
+      "puntos": [
+        "S. pyogenes (grupo A, betahemolítico): coco Gram positivo en cadenas, inmóvil, catalasa negativo, sensible a bacitracina. Virulencia: proteína M (antifagocítica, la principal), estreptolisinas O y S (hemólisis; ASO), hialuronidasa (diseminación), estreptoquinasa (fibrinólisis) y exotoxinas pirógenas (escarlatina, choque tóxico).",
+        "Faringoamigdalitis: principal causa bacteriana (5–15 años): fiebre, exudado amigdalino, adenopatía cervical anterior, sin tos (Centor/McIsaac). Confirmar con prueba rápida o cultivo. Tratamiento: penicilina benzatínica IM dosis única o amoxicilina 10 días; alérgicos: macrólido. Escarlatina: exantema en lija, lengua en fresa, signo de Pastia.",
+        "Fiebre reumática (2–4 semanas tras faringitis, reacción cruzada con la proteína M). Criterios mayores de Jones: carditis, poliartritis migratoria, corea de Sydenham, eritema marginado y nódulos subcutáneos. Diagnóstico: 2 mayores o 1 mayor + 2 menores, con evidencia de infección estreptocócica.",
+        "Lesión típica: nódulo de Aschoff. La válvula más afectada es la mitral, luego la aórtica. Tratamiento: erradicar con penicilina, ácido acetilsalicílico para la artritis, esteroide en carditis grave. Profilaxis secundaria con penicilina benzatínica cada 3–4 semanas por años.",
+        "Glomerulonefritis postestreptocócica: 1–3 semanas tras faringitis o 3–6 tras impétigo; síndrome nefrítico (hematuria, edema, hipertensión), C3 bajo que se normaliza en 6–8 semanas. Tratamiento de soporte: restricción de sal y agua, furosemida y antihipertensivo; buen pronóstico en niños."
+      ],
+      "perla": "Jones mayores = carditis, poliartritis, corea, eritema marginado y nódulos. La faringitis tratada a tiempo previene la fiebre reumática, no la glomerulonefritis."
+    },
+    {
+      "id": "m6",
+      "titulo": "Neumococo, estreptococo del grupo B, viridans y enterococo",
+      "puntos": [
+        "S. pneumoniae: diplococo Gram positivo lanceolado, alfahemolítico, sensible a optoquina, con cápsula de polisacárido (factor de virulencia principal). Primera causa de neumonía adquirida en la comunidad, otitis media aguda, sinusitis bacteriana y meningitis en adultos. Riesgo en asplenia: vacunar.",
+        "S. agalactiae (grupo B): coloniza vagina y recto. Principal causa de sepsis, neumonía y meningitis neonatal temprana. Tamizaje con cultivo vaginal y rectal a las 36–37 semanas; profilaxis intraparto con penicilina o ampicilina si es positivo, si hubo bacteriuria por SGB o un hijo previo con enfermedad.",
+        "Estreptococos viridans: flora de la boca, alfahemolíticos, resistentes a optoquina; baja virulencia. Causan endocarditis subaguda sobre válvulas previamente dañadas (tras procedimientos dentales) y caries (S. mutans).",
+        "Enterococcus faecalis y faecium: Gram positivos, catalasa negativos, crecen en bilis y NaCl 6.5 %. Causan IVU, infecciones intraabdominales y endocarditis (adultos mayores tras procedimientos urológicos o digestivos). Resistentes a cefalosporinas; tratamiento con ampicilina; vancomicina o linezolid si son resistentes.",
+        "Haemophilus influenzae tipo b: cocobacilo Gram negativo; antes de la vacuna conjugada era causa principal de meningitis y epiglotitis en menores de 5 años. La vacuna conjugada protege desde los 2 meses de edad."
+      ],
+      "perla": "Neumococo = optoquina sensible y cápsula. SGB = tamizaje a las 36–37 semanas. Enterococo = resistente a todas las cefalosporinas."
+    },
+    {
+      "id": "m7",
+      "titulo": "Bacterias respiratorias atípicas, bronquitis y tosferina",
+      "puntos": [
+        "Bronquitis aguda: inflamación bronquial con tos de hasta 3 semanas, casi siempre viral; no requiere antibiótico. Bronquitis crónica: tos productiva al menos 3 meses al año por 2 años consecutivos; sus exacerbaciones bacterianas se deben a H. influenzae, S. pneumoniae y Moraxella catarrhalis.",
+        "Mycoplasma pneumoniae: sin pared, extracelular adherido al epitelio. Traqueobronquitis y neumonía atípica en escolares y adultos jóvenes (disociación clínico-radiológica, crioaglutininas, miringitis bulosa). Tratamiento: macrólido o doxiciclina.",
+        "Chlamydophila (Chlamydia) es intracelular obligada. C. pneumoniae: bronquitis y neumonía leve con faringitis y ronquera. C. psittaci: psitacosis por contacto con aves. C. trachomatis: neumonía afebril del lactante (1–3 meses) con tos en staccato y conjuntivitis, adquirida en el parto.",
+        "Bordetella pertussis: cocobacilo Gram negativo aerobio estricto. Fases: catarral (1–2 semanas, la más contagiosa), paroxística (tos en accesos con estridor inspiratorio o 'gallo', cianosis y vómito; en lactantes, apnea) y convalecencia (semanas a meses). Linfocitosis marcada.",
+        "Diagnóstico de tosferina: PCR de exudado nasofaríngeo (más sensible) o cultivo en Bordet-Gengou. Tratamiento: azitromicina (de elección, también en menores de 1 mes); alternativas claritromicina o TMP-SMX (> 2 meses). Profilaxis a contactos y vacunación con Tdpa en cada embarazo (semanas 27–36)."
+      ],
+      "perla": "Tosferina: la fase catarral es la más contagiosa y la paroxística la más reconocible. Azitromicina es el tratamiento de elección."
+    },
+    {
+      "id": "m8",
+      "titulo": "Micobacterias: tuberculosis y lepra",
+      "puntos": [
+        "Mycobacterium tuberculosis: bacilo ácido-alcohol resistente, aerobio, de crecimiento lento. Se transmite por aerosoles e infecta al macrófago alveolar; factores como ESAT-6 y el cord factor impiden la fusión fagosoma-lisosoma. La respuesta Th1 (IFN-γ) forma el granuloma con necrosis caseosa.",
+        "TB primaria: foco de Ghon en lóbulos medios e inferiores + adenopatía hiliar (complejo de Ghon). Reactivación: segmentos apicales y posteriores de lóbulos superiores (más oxígeno) con cavitación. Clínica: tos > 2 semanas, fiebre vespertina, diaforesis nocturna y pérdida de peso.",
+        "Diagnóstico: baciloscopia seriada (BAAR), prueba molecular Xpert MTB/RIF (detecta resistencia a rifampicina) y cultivo (estándar de oro). Tratamiento TB sensible: 2 meses HRZE y 4 meses HR. Infección latente: PPD ≥ 10 mm (≥ 5 mm en VIH o contactos) o IGRA.",
+        "Lepra (M. leprae): afecta piel y nervios periféricos; incubación larga (2–5 años en promedio, hasta 20). Tuberculoide (paucibacilar, inmunidad Th1 fuerte, lepromina positiva): pocas placas hipocrómicas anestésicas y nervios engrosados. Lepromatosa (multibacilar, Th2, lepromina negativa): lesiones numerosas, simétricas, facies leonina, madarosis.",
+        "Leprorreacciones: tipo 1 (reversa, hipersensibilidad celular: lesiones edematosas y neuritis; se trata con prednisona) y tipo 2 (eritema nodoso leproso, inmunocomplejos: nódulos dolorosos, fiebre, neuritis, iridociclitis; prednisona o talidomida). Tratamiento OMS: rifampicina + dapsona + clofazimina por 6 meses (paucibacilar) o 12 meses (multibacilar)."
+      ],
+      "perla": "TB primaria = lóbulos medios e inferiores; reactivación = ápices. Lepra tuberculoide = lepromina positiva; lepromatosa = negativa."
+    },
+    {
+      "id": "m9",
+      "titulo": "Bacterias entéricas y diarrea infecciosa",
+      "puntos": [
+        "Diarrea: 3 o más evacuaciones disminuidas de consistencia en 24 h. Intestino delgado: acuosa, abundante, sin leucocitos (secretora: V. cholerae, ETEC, rotavirus). Colon: escasa, frecuente, con moco, sangre y leucocitos (inflamatoria o disentería: Shigella, EIEC, Campylobacter, E. histolytica).",
+        "E. coli: ETEC (toxinas LT y ST, diarrea del viajero), EPEC (lactantes, lesión de adherencia y borramiento de microvellosidades), EIEC (invade como Shigella), EHEC O157:H7 (toxina Shiga, diarrea sanguinolenta y síndrome urémico hemolítico; no dar antibiótico), EAEC (diarrea persistente) y DAEC (adherencia difusa).",
+        "Salmonella typhi: bacilo Gram negativo, anaerobio facultativo, antígenos O, H y Vi. La hipoclorhidria facilita su paso; invade las placas de Peyer y se disemina. Fiebre tifoidea: fiebre progresiva, bradicardia relativa, roséola tifoídica, dolor abdominal y hepatoesplenomegalia; complicación grave: perforación ileal. Dx: hemocultivo (1.ª semana). Tx: ceftriaxona o azitromicina. La vesícula es reservorio del portador crónico.",
+        "Helicobacter pylori: bacilo espiral Gram negativo, microaerofílico, con ureasa que produce amonio y neutraliza el ácido a su alrededor; coloniza sobre todo el antro. Causa gastritis, úlcera péptica, adenocarcinoma gástrico y linfoma MALT. Dx: prueba de aliento con urea o antígeno en heces; tratamiento cuádruple 14 días.",
+        "Deshidratación (OMS): plan A sin deshidratación (VSO en casa, continuar alimentación, zinc en niños); plan B leve-moderada (VSO 50–100 mL/kg en 4 h en la unidad); plan C grave o choque (solución IV 100 mL/kg: en menores de 1 año 30 mL/kg en 1 h y 70 mL/kg en 5 h; en mayores 30 mL/kg en 30 min y 70 mL/kg en 2.5 h). Signos de gravedad: letargo, ojos hundidos, no puede beber, pliegue que regresa muy lento."
+      ],
+      "perla": "E. coli O157:H7 = diarrea con sangre + SUH, sin antibiótico. Plan C = 100 mL/kg IV. H. pylori se busca con aliento o antígeno fecal."
+    },
+    {
+      "id": "m10",
+      "titulo": "Zoonosis y enfermedades por vectores bacterianos",
+      "puntos": [
+        "Brucelosis: cocobacilo Gram negativo, aerobio, inmóvil e intracelular. Se adquiere por leche o quesos no pasteurizados o contacto con ganado. Fiebre ondulante con diaforesis de olor fuerte, artralgias, sacroileítis y hepatoesplenomegalia. Dx: rosa de Bengala, aglutinación (SAT) y hemocultivo. Tx: doxiciclina + rifampicina 6 semanas (o + estreptomicina/gentamicina); en menores de 8 años TMP-SMX + rifampicina.",
+        "Rickettsias: bacterias intracelulares obligadas transmitidas por artrópodos. R. rickettsii (fiebre manchada, garrapata del perro; en México, norte del país): fiebre, cefalea y exantema que inicia en muñecas y tobillos con palmas y plantas, vasculitis y riesgo de muerte. R. prowazekii: tifo epidémico (piojo); R. typhi: tifo murino (pulga).",
+        "Tratamiento de rickettsiosis: doxiciclina a cualquier edad (2.2 mg/kg cada 12 h en niños; 100 mg cada 12 h en adultos) iniciada ante la sospecha, sin esperar serología (inmunofluorescencia). Cloranfenicol es la alternativa.",
+        "Leptospirosis: espiroqueta que se elimina en orina de ratas, perros y ganado; entra por piel lesionada o mucosas tras inundaciones. Forma anictérica (90 %, parecida a influenza con mialgias de pantorrillas y sufusión conjuntival) y síndrome de Weil (ictericia, lesión renal aguda y hemorragias). Tx: doxiciclina en leve; penicilina G o ceftriaxona en grave.",
+        "Enfermedad de Lyme (Borrelia burgdorferi, garrapata Ixodes): eritema migratorio (lesión en diana, la manifestación principal), después parálisis facial, meningitis linfocítica, radiculoneuritis y bloqueo AV; artritis tardía. Dx: clínico en fase temprana; ELISA confirmado con Western blot. Tx: doxiciclina 10–21 días (amoxicilina en niños pequeños y embarazadas)."
+      ],
+      "perla": "Fiebre + exantema en palmas y plantas tras garrapata: doxiciclina YA, a cualquier edad. Brucelosis = queso fresco no pasteurizado."
+    },
+    {
+      "id": "m11",
+      "titulo": "Infecciones urinarias y nosocomiales por Gram negativos",
+      "puntos": [
+        "E. coli uropatógena (fimbrias P) es la primera causa de IVU comunitaria (75–90 %); S. saprophyticus es la segunda en mujeres jóvenes sexualmente activas. Cistitis no complicada: nitrofurantoína 100 mg cada 12 h por 5 días o fosfomicina 3 g dosis única; TMP-SMX solo si la resistencia local es < 20 %.",
+        "Dx de IVU: examen general de orina con nitritos y esterasa leucocitaria; urocultivo en pielonefritis, embarazo, hombres, IVU complicada o recurrente (≥ 10⁵ UFC/mL). Bacteriuria asintomática: se trata solo en embarazadas y antes de procedimientos urológicos.",
+        "Proteus mirabilis: bacilo Gram negativo muy móvil (enjambre) con ureasa que alcaliniza la orina (pH ≥ 8) y precipita fosfato amónico magnésico: cálculos de estruvita y coraliformes. Los cristales de estruvita en el sedimento orientan a Proteus.",
+        "Pseudomonas aeruginosa: bacilo Gram negativo aerobio estricto, oxidasa positivo, no fermentador, con pigmento verde (piocianina) y olor a uvas. Causa neumonía asociada a ventilador, infección de quemaduras, otitis externa maligna en diabéticos, IVU por sonda, foliculitis de jacuzzi e infección pulmonar en fibrosis quística.",
+        "Tratamiento de Pseudomonas: piperacilina-tazobactam, ceftazidima o cefepima, carbapenémico (no ertapenem), ciprofloxacino o aminoglucósido, según antibiograma. Klebsiella y Enterobacter productoras de BLEE se tratan con carbapenémico."
+      ],
+      "perla": "Orina alcalina + cálculo coraliforme = Proteus (ureasa). Oxidasa positiva, pigmento verde y ventilador = Pseudomonas."
+    },
+    {
+      "id": "m12",
+      "titulo": "Meningitis",
+      "puntos": [
+        "Clínica: fiebre, cefalea, rigidez de nuca y alteración del estado mental (la tríada completa en menos de la mitad; casi todos tienen al menos 2 de 4 con la cefalea). Kernig y Brudzinski son poco sensibles. Petequias o púrpura sugieren meningococo y mayor riesgo de choque. En lactantes: irritabilidad, fontanela abombada, rechazo al alimento.",
+        "Agentes: neonatos: S. agalactiae, E. coli y Listeria; de 1 mes a 50 años: S. pneumoniae (el más común) y N. meningitidis; mayores de 50 años o inmunosuprimidos: S. pneumoniae, N. meningitidis y Listeria. Viral: enterovirus (echovirus y coxsackie), los más frecuentes.",
+        "LCR bacteriano: turbio, presión de apertura alta, cientos a miles de leucocitos con predominio de polimorfonucleares, glucosa baja (< 40 mg/dL o relación LCR/sangre < 0.4) y proteínas altas. Viral: claro, presión normal, decenas a pocos cientos de células con linfocitos, glucosa normal y proteínas normales o algo altas. El cultivo es el estándar de oro; el Gram orienta rápido.",
+        "Tratamiento empírico en adultos: ceftriaxona 2 g IV cada 12 h + vancomicina; agregar ampicilina si > 50 años o inmunosupresión. Dexametasona 0.15 mg/kg cada 6 h, antes o con la primera dosis de antibiótico (reduce secuelas por neumococo). Neonatos: ampicilina + cefotaxima o gentamicina.",
+        "TAC antes de la punción solo si hay déficit focal, papiledema, crisis convulsivas, Glasgow ≤ 10, inmunosupresión o antecedente neurológico; no se retrasa el antibiótico. Complicaciones: hipoacusia (la secuela más común), hidrocefalia, absceso, trombosis venosa e infartos. Profilaxis a contactos de meningococo: rifampicina, ciprofloxacino o ceftriaxona."
+      ],
+      "perla": "LCR turbio con PMN y glucosa baja = bacteriana. Ceftriaxona + vancomicina (+ ampicilina si > 50 años) y dexametasona con la primera dosis."
+    },
+    {
+      "id": "m13",
+      "titulo": "Virus respiratorios",
+      "puntos": [
+        "Influenza (orthomyxovirus): tipos A (pandemias; cambios antigénicos mayores y menores), B y C. Hemaglutinina (entrada) y neuraminidasa (salida). Inicio súbito con fiebre, mialgias y cefalea. Tx: oseltamivir en las primeras 48 h o en cualquier momento en grupos de riesgo u hospitalizados; vacuna anual desde los 6 meses.",
+        "Virus sincitial respiratorio (paramyxovirus/pneumovirus): principal causa de bronquiolitis en menores de 2 años (casi todos se infectan antes de los 2 años). Tratamiento de soporte (oxígeno, hidratación, aspiración nasal); la ribavirina no es rutinaria. Prevención: palivizumab o nirsevimab (anticuerpos monoclonales contra la proteína F) en lactantes de riesgo, y vacuna materna.",
+        "Parainfluenza tipo 1 (también 2 y 3): principal causa de crup (laringotraqueobronquitis) entre 6 meses y 3 años: tos perruna, disfonía y estridor inspiratorio; en la Rx AP 'signo de la aguja' o del campanario. Tx: dexametasona 0.15–0.6 mg/kg dosis única; epinefrina nebulizada si hay estridor en reposo.",
+        "Rinovirus (picornavirus): primera causa de resfriado común y de exacerbaciones de asma. Metapneumovirus: cuadro parecido al VSR. Adenovirus: fiebre faringoconjuntival, neumonía (serotipos 3, 4, 7), queratoconjuntivitis y cistitis hemorrágica; tratamiento de soporte.",
+        "SARS-CoV-2: entra por el receptor ECA2. Incubación 2–14 días (mediana 5). Dx: PCR o antígeno. Tx: en ambulatorios de riesgo, nirmatrelvir/ritonavir o remdesivir; con necesidad de oxígeno, dexametasona; en progresión, tocilizumab o baricitinib. Indicadores de gravedad: SpO2 < 94 % y PaO2/FiO2 baja."
+      ],
+      "perla": "Bronquiolitis = VSR, manejo de soporte. Crup = parainfluenza 1, dexametasona. Influenza = oseltamivir en 48 h o si hay riesgo."
+    },
+    {
+      "id": "m14",
+      "titulo": "Enfermedades exantemáticas y virales del niño",
+      "puntos": [
+        "Sarampión (paramyxovirus): incubación 10–14 días (7–21). Pródromo con fiebre alta, tos, coriza y conjuntivitis; manchas de Koplik (puntos blancos en mucosa yugal, patognomónicas pero transitorias); después exantema maculopapular de cabeza a pies (cefalocaudal). Contagio desde 4 días antes hasta 4 días después del exantema.",
+        "Sarampión: complicaciones neumonía (principal causa de muerte), otitis, encefalitis y panencefalitis esclerosante subaguda años después. Tx: soporte y vitamina A. Prevención: vacuna triple viral (SRP) a los 12 meses y 18 meses (esquema mexicano). Es enfermedad de notificación inmediata.",
+        "Parotiditis (paramyxovirus): pródromo y aumento doloroso de parótidas (bilateral en la mayoría), conducto de Stensen enrojecido sin pus; 30 % asintomática. Complicaciones: orquitis en varones pospúberes (la más frecuente, ~30 %), ooforitis, meningitis aséptica, pancreatitis e hipoacusia. La parotiditis bacteriana es unilateral, con pus por el conducto; se trata con amoxicilina-clavulanato.",
+        "Enterovirus (picornavirus; transmisión fecal-oral y respiratoria): enfermedad mano-pie-boca por coxsackie A16 y enterovirus A71: fiebre, vesículas y úlceras orales y vesículas en palmas y plantas; autolimitada en 7–10 días. Herpangina: úlceras en paladar blando. Coxsackie B: miocarditis, pericarditis y pleurodinia. Echovirus y coxsackie: meningitis viral.",
+        "Rotavirus (reovirus): principal causa de diarrea grave en menores de 5 años; vómito seguido de diarrea acuosa y fiebre baja; daña el enterocito de las vellosidades (malabsorción de disacáridos). Dx: antígeno en heces. Tx: hidratación; prevención con vacuna oral desde los 2 meses de edad. Adenovirus 40 y 41 y norovirus son otras causas de gastroenteritis viral."
+      ],
+      "perla": "Sarampión = 3 C (tos, coriza, conjuntivitis) + Koplik + exantema cefalocaudal. Rotavirus = vómito y diarrea acuosa en menores de 5 años."
+    },
+    {
+      "id": "m15",
+      "titulo": "Herpesvirus",
+      "puntos": [
+        "Herpesvirus: ADN de doble cadena con envoltura. Tras la primoinfección quedan latentes: VHS y VZV en ganglios sensitivos (viajan de forma retrógrada por el axón y se reactivan de forma anterógrada), VEB en linfocitos B y CMV en monocitos.",
+        "VHS-1: gingivoestomatitis herpética en niños (primoinfección), herpes labial recurrente, queratitis y encefalitis temporal (aciclovir IV). VHS-2: herpes genital y neonatal (aunque ambos pueden dar cualquiera). Dx: PCR; Tzanck con células gigantes multinucleadas. Tx: aciclovir, valaciclovir o famciclovir.",
+        "Varicela-zóster: varicela con lesiones en diferentes estadios (pápula, vesícula, costra), pruriginosas y centrípetas. El zóster es la reactivación en un dermatoma, unilateral, con dolor; síndrome de Ramsay Hunt si afecta el ganglio geniculado (parálisis facial, vesículas en el pabellón auricular). Tx del zóster: valaciclovir 1 g cada 8 h por 7 días dentro de las primeras 72 h. Vacuna recombinante en ≥ 50 años.",
+        "Epstein-Barr: infecta epitelio oral y linfocitos B; se transmite por saliva. Mononucleosis: fiebre, faringitis, linfadenopatía y esplenomegalia con linfocitos atípicos; anticuerpos heterófilos positivos (Paul-Bunnell). Exantema si recibe amoxicilina; evitar deportes de contacto por riesgo de ruptura esplénica. Asociado a linfoma de Burkitt, Hodgkin y carcinoma nasofaríngeo.",
+        "Citomegalovirus: el virus humano más grande; primera causa de infección congénita (hipoacusia, calcificaciones periventriculares) y de infección en trasplantados y VIH (retinitis, colitis); tx ganciclovir o valganciclovir. VHH-6 (y VHH-7): roséola o exantema súbito (fiebre alta 3–5 días, luego exantema al bajar la fiebre). VHH-8: sarcoma de Kaposi."
+      ],
+      "perla": "Mononucleosis + amoxicilina = exantema. CMV = infección congénita más común. VHH-8 = Kaposi. Zóster: valaciclovir en las primeras 72 h."
+    },
+    {
+      "id": "m16",
+      "titulo": "Rabia, poliomielitis y priones",
+      "puntos": [
+        "Rabia (lyssavirus, rhabdovirus): en el mundo el perro causa la mayoría de los casos; en México, gracias a la vacunación canina, los casos humanos recientes se deben a fauna silvestre, sobre todo el murciélago hematófago Desmodus rotundus. El virus se une al receptor nicotínico de acetilcolina y asciende por transporte axonal retrógrado al SNC.",
+        "Rabia: incubación de 1 a 3 meses (de días a más de un año, más corta cuanto más cerca de la cabeza). Fase prodrómica con parestesias en la mordedura; después forma furiosa (hidrofobia, aerofobia, agitación, hipersalivación) o paralítica; coma y muerte casi siempre. Cuerpos de Negri (inclusiones citoplasmáticas en neuronas de Purkinje e hipocampo).",
+        "Profilaxis posexposición: lavar la herida con agua y jabón 15 minutos, vacuna antirrábica (días 0, 3, 7 y 14) e inmunoglobulina antirrábica humana 20 UI/kg infiltrada en la herida en exposiciones graves (alternativa equina 40 UI/kg). Observar al perro o gato 10 días si es posible.",
+        "Poliomielitis (poliovirus, enterovirus): transmisión fecal-oral; destruye las motoneuronas del asta anterior: parálisis flácida asimétrica, arreflexia, sin alteración sensitiva. Síndrome pospolio: debilidad y fatiga nuevas 30–40 años después. Vacuna inactivada (IPV) en el esquema mexicano.",
+        "Priones: proteína PrP mal plegada (PrPSc) que induce el mal plegamiento de la normal; resistente a la esterilización habitual. Creutzfeldt-Jakob: demencia rápidamente progresiva, mioclonías y ataxia; EEG con complejos periódicos, proteína 14-3-3 y RT-QuIC en LCR, RM con hiperintensidad cortical y de ganglios basales; cambios espongiformes; fatal en meses."
+      ],
+      "perla": "Mordedura de murciélago o perro sospechoso: lavar 15 min + vacuna + inmunoglobulina 20 UI/kg. Demencia rápida con mioclonías = Creutzfeldt-Jakob."
+    },
+    {
+      "id": "m17",
+      "titulo": "Arbovirus: dengue, chikungunya, Zika y fiebre amarilla",
+      "puntos": [
+        "Dengue (flavivirus, 4 serotipos; Aedes aegypti): incubación 4–10 días. Fase febril (2–7 días: fiebre alta, cefalea, dolor retroocular, mialgias, exantema, leucopenia), fase crítica al bajar la fiebre (fuga capilar, riesgo de choque) y fase de recuperación (reabsorción de líquidos). Una segunda infección con otro serotipo aumenta el riesgo de dengue grave.",
+        "Signos de alarma: dolor abdominal intenso, vómito persistente, acumulación de líquidos (ascitis, derrame), sangrado de mucosas, letargo o irritabilidad, hepatomegalia > 2 cm y aumento del hematocrito con caída rápida de plaquetas. Dengue grave: choque por fuga, sangrado grave o daño orgánico grave.",
+        "Manejo del dengue: sin alarma, en casa con paracetamol e hidratación (evitar AINE y aspirina); con alarma, hospitalizar con cristaloide IV; choque, bolos de cristaloide. Dx: NS1 o RT-PCR en los primeros 5 días, IgM después del día 5. No se transmite de persona a persona.",
+        "Chikungunya: fiebre súbita con poliartralgia intensa e incapacitante (manos, pies) que puede durar meses; trombocitopenia leve. Zika: fiebre baja o ausente, exantema pruriginoso, conjuntivitis no purulenta y artralgias; transmisión también sexual y vertical; microcefalia congénita y síndrome de Guillain-Barré.",
+        "Fiebre amarilla (flavivirus, Aedes y Haemagogus): fase de infección y, en 15 %, fase tóxica con hepatitis grave (ictericia, de ahí el nombre), falla renal, hemorragias y signo de Faget (bradicardia con fiebre); mortalidad alta. Prevención: vacuna atenuada de dosis única."
+      ],
+      "perla": "El peligro del dengue llega cuando baja la fiebre (fase crítica). Paracetamol sí, AINE no. Artralgia incapacitante = chikungunya; microcefalia = Zika."
+    },
+    {
+      "id": "m18",
+      "titulo": "Hepatitis virales",
+      "puntos": [
+        "Hepatitis A (picornavirus): fecal-oral, incubación 15–50 días, autolimitada, no se cronifica; falla hepática fulminante en < 1 %, más en adultos mayores y hepatopatas. Dx: IgM anti-VHA. Tx de soporte. Prevención: agua segura, higiene de manos y vacuna.",
+        "Hepatitis E: fecal-oral (agua contaminada), autolimitada; grave en embarazadas (mortalidad alta en el tercer trimestre) y puede cronificarse en inmunosuprimidos.",
+        "Hepatitis B (hepadnavirus, ADN): sexual, parenteral y vertical; incubación 30–180 días. HBsAg = infección (> 6 meses = crónica); anti-HBc IgM = infección aguda; HBeAg y ADN-VHB = replicación; anti-HBs aislado = vacunado; anti-HBs + anti-HBc IgG = infección resuelta. La cronicidad es mayor cuanto menor la edad (90 % en recién nacidos, < 5 % en adultos).",
+        "Hepatitis B crónica: riesgo de cirrosis y carcinoma hepatocelular (aun sin cirrosis); tamizaje con ultrasonido cada 6 meses en grupos de riesgo. Tratamiento: tenofovir o entecavir (la lamivudina ya no es de elección por resistencia). Hijo de madre HBsAg positiva: vacuna + inmunoglobulina en las primeras 12 horas.",
+        "Hepatitis C (flavivirus, ARN): principalmente parenteral (transfusiones antes de 1995, drogas IV, tatuajes); se cronifica en 70–85 %; cirrosis y carcinoma hepatocelular. Dx: anti-VHC y confirmación con ARN-VHC. Tx: antivirales de acción directa pangenotípicos (sofosbuvir/velpatasvir 12 semanas o glecaprevir/pibrentasvir 8 semanas) con curación > 95 %. Hepatitis D: virus defectuoso que requiere al VHB (coinfección o sobreinfección)."
+      ],
+      "perla": "Anti-HBc IgM = hepatitis B aguda. Anti-HBs solo = vacunado. La C se cronifica casi siempre y se cura con antivirales de acción directa."
+    },
+    {
+      "id": "m19",
+      "titulo": "VIH y virus del papiloma humano",
+      "puntos": [
+        "VIH: retrovirus con transcriptasa inversa (p66/p51), integrasa y proteasa. Se une al CD4 con gp120 y usa correceptores CCR5 (cepas R5, iniciales) o CXCR4 (cepas X4, tardías). Su alta tasa de error en la replicación genera variantes que evaden la inmunidad. Las primeras células depletadas son los CD4 del tejido linfoide intestinal.",
+        "Infección aguda (síndrome retroviral agudo), 2–4 semanas tras la exposición, en 50–90 %: fiebre, faringitis, linfadenopatía, exantema y úlceras orales, parecido a mononucleosis; carga viral muy alta. Después latencia clínica de años. SIDA: CD4 < 200 células/µL o una enfermedad definitoria (neumonía por Pneumocystis, toxoplasmosis cerebral, sarcoma de Kaposi, TB).",
+        "Diagnóstico: prueba de 4.ª generación (antígeno p24 + anticuerpos), positiva desde 2–3 semanas; confirmar con prueba suplementaria o carga viral. En la infección aguda (periodo de ventana) se solicita carga viral (ARN-VIH).",
+        "Tratamiento antirretroviral a todas las personas con VIH lo antes posible, sin importar el CD4: inhibidor de integrasa + 2 análogos (p. ej., bictegravir/tenofovir alafenamida/emtricitabina o dolutegravir + tenofovir/lamivudina). Indetectable = intransmisible. Profilaxis: PrEP con tenofovir/emtricitabina y PEP en las primeras 72 horas.",
+        "VPH: la infección de transmisión sexual más frecuente. Tipos 6 y 11: condilomas acuminados y papilomatosis laríngea; tipos 16 y 18: cáncer cervicouterino, anal y orofaríngeo (oncoproteínas E6 y E7 inhiben p53 y Rb). Verrugas cutáneas: tipos 1, 2 y 4. Tx de condilomas: imiquimod, podofilotoxina, crioterapia o cirugía. Vacuna en niñas y niños de 9–14 años."
+      ],
+      "perla": "Fiebre, faringitis, exantema y adenopatías tras exposición de riesgo con prueba negativa: pide carga viral. VPH 16/18 = cáncer; 6/11 = verrugas."
+    },
+    {
+      "id": "m20",
+      "titulo": "Micosis y parásitos de importancia clínica",
+      "puntos": [
+        "Malassezia: levadura lipofílica. Pitiriasis versicolor: manchas hipocrómicas (las más frecuentes), hipercrómicas o eritematosas con descamación furfurácea (signo de la uñada) en tronco; KOH con 'espagueti con albóndigas' y fluorescencia amarillo-verdosa con luz de Wood. Tx: ketoconazol o sulfuro de selenio tópicos; itraconazol oral si es extensa. También participa en la dermatitis seborreica y la foliculitis.",
+        "Esporotricosis (Sporothrix schenckii; la micosis subcutánea más frecuente en México): inoculación por espinas, astillas o rosales; forma linfangítica (nódulo en el sitio y nódulos ascendentes en cadena, la más común) o fija. Cultivo en Sabouraud; cuerpos asteroides en biopsia. Tx: itraconazol 200 mg/día o yoduro de potasio.",
+        "Cromoblastomicosis (Fonsecaea pedrosoi): placa verrugosa crónica en extremidades de campesinos; cuerpos fumagoides (células muriformes de Medlar) en el KOH o la biopsia con hiperplasia pseudoepiteliomatosa. Tx: itraconazol, criocirugía o escisión en lesiones pequeñas. Riesgo de carcinoma epidermoide en lesiones antiguas.",
+        "Histoplasmosis (Histoplasma capsulatum): inhalación de esporas del guano de murciélagos y aves (cuevas, minas). Aguda: cuadro gripal; diseminada progresiva en VIH con CD4 bajo (fiebre, pérdida de peso, hepatoesplenomegalia, pancitopenia): anfotericina B liposomal y después itraconazol. Aspergilosis: aspergiloma en cavidades previas (hemoptisis), aspergilosis broncopulmonar alérgica en asma y aspergilosis invasiva en neutropénicos (voriconazol de elección).",
+        "Taenia solium: comer carne de cerdo mal cocida con cisticercos produce teniasis intestinal (el adulto se fija con su escólex en el intestino delgado; proglótides en heces); tx praziquantel o niclosamida. Ingerir HUEVOS (vía fecal-oral) produce cisticercosis; la neurocisticercosis es una causa principal de epilepsia adquirida en México (albendazol + esteroide si hay quistes viables). Hymenolepis nana: el cestodo más frecuente en niños, transmisión fecal-oral directa; tx praziquantel."
+      ],
+      "perla": "Carne de cerdo cruda = teniasis; huevos por fecalismo = cisticercosis. Esporotricosis = nódulos en cadena tras espina; cromoblastomicosis = cuerpos fumagoides."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Microbiología de un vistazo",
+      "imagen": "assets/img/infografias/microbiologia-infografia.svg",
+      "alt": "Infografía de Microbiología: bacterias, virus, hongos, parásitos y resistencia"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: meningitis bacteriana",
+      "imagen": "assets/img/infografias/microbiologia-algoritmo.svg",
+      "alt": "Algoritmo de abordaje inicial de la sospecha de meningitis bacteriana"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Microbiota y estructura",
+      "frente": "Diferencia entre probiótico y prebiótico",
+      "reverso": "Probiótico: microorganismo vivo benéfico. Prebiótico: sustrato no digerible que nutre a la microbiota."
+    },
+    {
+      "tema": "Microbiota y estructura",
+      "frente": "Indicación con mejor evidencia del trasplante de microbiota fecal",
+      "reverso": "Infección recurrente por Clostridioides difficile."
+    },
+    {
+      "tema": "Microbiota y estructura",
+      "frente": "Componente tóxico del lipopolisacárido",
+      "reverso": "Lípido A (endotoxina)."
+    },
+    {
+      "tema": "Microbiota y estructura",
+      "frente": "Antígenos O, H y K",
+      "reverso": "O: somático (LPS) · H: flagelar · K: capsular."
+    },
+    {
+      "tema": "Resistencia",
+      "frente": "Transferencia de ADN mediante bacteriófago",
+      "reverso": "Transducción."
+    },
+    {
+      "tema": "Resistencia",
+      "frente": "Mecanismo de resistencia de S. aureus a meticilina",
+      "reverso": "PBP2a (gen mecA): sitio blanco alterado."
+    },
+    {
+      "tema": "Resistencia",
+      "frente": "Definición de bacteria MDR",
+      "reverso": "No sensible a al menos un antibiótico de 3 o más familias."
+    },
+    {
+      "tema": "Resistencia",
+      "frente": "Bacterias del grupo ESKAPE",
+      "reverso": "Enterococcus, S. aureus, Klebsiella, Acinetobacter, Pseudomonas, Enterobacter."
+    },
+    {
+      "tema": "Fiebre y sepsis",
+      "frente": "Mediador final que eleva el punto de ajuste hipotalámico",
+      "reverso": "Prostaglandina E2 (vía COX-2)."
+    },
+    {
+      "tema": "Fiebre y sepsis",
+      "frente": "Fiebre cuartana",
+      "reverso": "Cada 72 h: Plasmodium malariae."
+    },
+    {
+      "tema": "Fiebre y sepsis",
+      "frente": "Definición de choque séptico",
+      "reverso": "Vasopresor para PAM ≥ 65 mmHg y lactato > 2 mmol/L pese a reanimación con líquidos."
+    },
+    {
+      "tema": "Fiebre y sepsis",
+      "frente": "Volumen inicial de cristaloide en sepsis con hipoperfusión",
+      "reverso": "30 mL/kg en las primeras 3 horas."
+    },
+    {
+      "tema": "Staphylococcus y Clostridium",
+      "frente": "Prueba que distingue a S. aureus de otros estafilococos",
+      "reverso": "Coagulasa positiva."
+    },
+    {
+      "tema": "Staphylococcus y Clostridium",
+      "frente": "Toxina del síndrome de choque tóxico estafilocócico",
+      "reverso": "TSST-1."
+    },
+    {
+      "tema": "Staphylococcus y Clostridium",
+      "frente": "Toxina principal de C. perfringens y enfermedad",
+      "reverso": "Toxina alfa (lecitinasa): gangrena gaseosa."
+    },
+    {
+      "tema": "Staphylococcus y Clostridium",
+      "frente": "Mecanismo de la tetanospasmina",
+      "reverso": "Bloquea la liberación de GABA y glicina en interneuronas inhibitorias."
+    },
+    {
+      "tema": "S. pyogenes",
+      "frente": "Principal factor de virulencia de S. pyogenes",
+      "reverso": "Proteína M."
+    },
+    {
+      "tema": "S. pyogenes",
+      "frente": "Criterios mayores de Jones",
+      "reverso": "Carditis, poliartritis, corea de Sydenham, eritema marginado y nódulos subcutáneos."
+    },
+    {
+      "tema": "S. pyogenes",
+      "frente": "Válvula más afectada en la cardiopatía reumática",
+      "reverso": "Mitral (después la aórtica)."
+    },
+    {
+      "tema": "S. pyogenes",
+      "frente": "Complemento en la glomerulonefritis postestreptocócica",
+      "reverso": "C3 bajo, se normaliza en 6–8 semanas."
+    },
+    {
+      "tema": "Otros estreptococos",
+      "frente": "Prueba que distingue al neumococo de los viridans",
+      "reverso": "Sensibilidad a optoquina (y solubilidad en bilis)."
+    },
+    {
+      "tema": "Otros estreptococos",
+      "frente": "Semana del tamizaje de estreptococo del grupo B",
+      "reverso": "36–37 semanas de gestación."
+    },
+    {
+      "tema": "Otros estreptococos",
+      "frente": "Endocarditis subaguda tras extracción dental",
+      "reverso": "Estreptococos viridans."
+    },
+    {
+      "tema": "Otros estreptococos",
+      "frente": "Antibiótico de elección para Enterococcus faecalis sensible",
+      "reverso": "Ampicilina."
+    },
+    {
+      "tema": "Atípicas y tosferina",
+      "frente": "Definición de bronquitis crónica",
+      "reverso": "Tos productiva ≥ 3 meses al año por 2 años consecutivos."
+    },
+    {
+      "tema": "Atípicas y tosferina",
+      "frente": "Fase más contagiosa de la tosferina",
+      "reverso": "Catarral."
+    },
+    {
+      "tema": "Atípicas y tosferina",
+      "frente": "Neumonía afebril del lactante con tos en staccato y conjuntivitis",
+      "reverso": "Chlamydia trachomatis."
+    },
+    {
+      "tema": "Atípicas y tosferina",
+      "frente": "Tratamiento de elección de la tosferina",
+      "reverso": "Azitromicina."
+    },
+    {
+      "tema": "Micobacterias",
+      "frente": "Célula diana de M. tuberculosis",
+      "reverso": "Macrófago alveolar."
+    },
+    {
+      "tema": "Micobacterias",
+      "frente": "Localización de la tuberculosis de reactivación",
+      "reverso": "Segmentos apicales y posteriores de los lóbulos superiores."
+    },
+    {
+      "tema": "Micobacterias",
+      "frente": "Esquema para TB pulmonar sensible",
+      "reverso": "2 meses HRZE + 4 meses HR."
+    },
+    {
+      "tema": "Micobacterias",
+      "frente": "Tratamiento OMS de la lepra multibacilar",
+      "reverso": "Rifampicina + dapsona + clofazimina por 12 meses."
+    },
+    {
+      "tema": "Diarrea infecciosa",
+      "frente": "Patotipo de E. coli de la diarrea del viajero",
+      "reverso": "Enterotoxigénica (ETEC)."
+    },
+    {
+      "tema": "Diarrea infecciosa",
+      "frente": "Complicación grave de la infección por E. coli O157:H7",
+      "reverso": "Síndrome urémico hemolítico."
+    },
+    {
+      "tema": "Diarrea infecciosa",
+      "frente": "Enzima de H. pylori que le permite sobrevivir en el estómago",
+      "reverso": "Ureasa."
+    },
+    {
+      "tema": "Diarrea infecciosa",
+      "frente": "Volumen total del plan C de hidratación",
+      "reverso": "100 mL/kg IV."
+    },
+    {
+      "tema": "Zoonosis",
+      "frente": "Tratamiento de la brucelosis en adultos",
+      "reverso": "Doxiciclina + rifampicina por 6 semanas."
+    },
+    {
+      "tema": "Zoonosis",
+      "frente": "Agente de la fiebre manchada",
+      "reverso": "Rickettsia rickettsii (garrapata)."
+    },
+    {
+      "tema": "Zoonosis",
+      "frente": "Tríada del síndrome de Weil",
+      "reverso": "Ictericia, lesión renal aguda y hemorragias."
+    },
+    {
+      "tema": "Zoonosis",
+      "frente": "Manifestación inicial característica de la enfermedad de Lyme",
+      "reverso": "Eritema migratorio."
+    },
+    {
+      "tema": "IVU y nosocomiales",
+      "frente": "Primera causa de IVU comunitaria",
+      "reverso": "E. coli uropatógena."
+    },
+    {
+      "tema": "IVU y nosocomiales",
+      "frente": "Bacteria que produce cálculos de estruvita",
+      "reverso": "Proteus mirabilis (ureasa)."
+    },
+    {
+      "tema": "IVU y nosocomiales",
+      "frente": "Pseudomonas: oxígeno y oxidasa",
+      "reverso": "Aerobia estricta, oxidasa positiva."
+    },
+    {
+      "tema": "IVU y nosocomiales",
+      "frente": "Cuándo tratar la bacteriuria asintomática",
+      "reverso": "En el embarazo y antes de procedimientos urológicos invasivos."
+    },
+    {
+      "tema": "Meningitis",
+      "frente": "Agente más común de meningitis bacteriana en adultos",
+      "reverso": "Streptococcus pneumoniae."
+    },
+    {
+      "tema": "Meningitis",
+      "frente": "Glucosa en LCR en meningitis bacteriana",
+      "reverso": "Baja: < 40 mg/dL o relación LCR/sangre < 0.4."
+    },
+    {
+      "tema": "Meningitis",
+      "frente": "Por qué agregar ampicilina en mayores de 50 años",
+      "reverso": "Para cubrir Listeria monocytogenes."
+    },
+    {
+      "tema": "Meningitis",
+      "frente": "Secuela más frecuente de la meningitis bacteriana",
+      "reverso": "Hipoacusia neurosensorial."
+    },
+    {
+      "tema": "Virus respiratorios",
+      "frente": "Principal causa de bronquiolitis",
+      "reverso": "Virus sincitial respiratorio."
+    },
+    {
+      "tema": "Virus respiratorios",
+      "frente": "Principal causa de crup",
+      "reverso": "Parainfluenza tipo 1."
+    },
+    {
+      "tema": "Virus respiratorios",
+      "frente": "Signo radiográfico del crup",
+      "reverso": "Signo de la aguja o del campanario (estrechamiento subglótico)."
+    },
+    {
+      "tema": "Virus respiratorios",
+      "frente": "Receptor del SARS-CoV-2",
+      "reverso": "Enzima convertidora de angiotensina 2 (ECA2)."
+    },
+    {
+      "tema": "Exantemáticas",
+      "frente": "Signo patognomónico del sarampión",
+      "reverso": "Manchas de Koplik."
+    },
+    {
+      "tema": "Exantemáticas",
+      "frente": "Periodo de contagio del sarampión",
+      "reverso": "4 días antes a 4 días después del exantema."
+    },
+    {
+      "tema": "Exantemáticas",
+      "frente": "Complicación más frecuente de la parotiditis en varones pospúberes",
+      "reverso": "Orquitis."
+    },
+    {
+      "tema": "Exantemáticas",
+      "frente": "Agentes de la enfermedad mano-pie-boca",
+      "reverso": "Coxsackie A16 y enterovirus A71."
+    },
+    {
+      "tema": "Herpesvirus",
+      "frente": "Sitio de latencia del VHS y del VZV",
+      "reverso": "Ganglios de las raíces sensitivas."
+    },
+    {
+      "tema": "Herpesvirus",
+      "frente": "Prueba rápida para mononucleosis",
+      "reverso": "Anticuerpos heterófilos (Monospot)."
+    },
+    {
+      "tema": "Herpesvirus",
+      "frente": "Herpesvirus asociado al sarcoma de Kaposi",
+      "reverso": "VHH-8."
+    },
+    {
+      "tema": "Herpesvirus",
+      "frente": "Antiviral de elección para CMV",
+      "reverso": "Ganciclovir (o valganciclovir oral)."
+    },
+    {
+      "tema": "Rabia, polio y priones",
+      "frente": "Inclusiones características de la rabia",
+      "reverso": "Cuerpos de Negri."
+    },
+    {
+      "tema": "Rabia, polio y priones",
+      "frente": "Dosis de inmunoglobulina antirrábica humana",
+      "reverso": "20 UI/kg, infiltrada en la herida."
+    },
+    {
+      "tema": "Rabia, polio y priones",
+      "frente": "Células que destruye el poliovirus",
+      "reverso": "Motoneuronas del asta anterior de la médula."
+    },
+    {
+      "tema": "Rabia, polio y priones",
+      "frente": "Agente de la encefalopatía espongiforme",
+      "reverso": "Priones (PrPSc)."
+    },
+    {
+      "tema": "Arbovirus",
+      "frente": "Fase del dengue con mayor riesgo de choque",
+      "reverso": "Fase crítica, al ceder la fiebre."
+    },
+    {
+      "tema": "Arbovirus",
+      "frente": "Estudio diagnóstico de dengue en los primeros 5 días",
+      "reverso": "Antígeno NS1 o RT-PCR."
+    },
+    {
+      "tema": "Arbovirus",
+      "frente": "Arbovirus con artralgias intensas que pueden durar meses",
+      "reverso": "Chikungunya."
+    },
+    {
+      "tema": "Arbovirus",
+      "frente": "Complicaciones del Zika",
+      "reverso": "Microcefalia congénita y síndrome de Guillain-Barré."
+    },
+    {
+      "tema": "Hepatitis",
+      "frente": "Marcador de hepatitis B aguda",
+      "reverso": "Anti-HBc IgM."
+    },
+    {
+      "tema": "Hepatitis",
+      "frente": "Perfil serológico de una persona vacunada contra VHB",
+      "reverso": "Anti-HBs positivo con anti-HBc negativo."
+    },
+    {
+      "tema": "Hepatitis",
+      "frente": "Hepatitis más grave en embarazadas",
+      "reverso": "Hepatitis E."
+    },
+    {
+      "tema": "Hepatitis",
+      "frente": "Virus que necesita al VHB para replicarse",
+      "reverso": "Virus de la hepatitis D (delta)."
+    },
+    {
+      "tema": "VIH y VPH",
+      "frente": "Correceptores del VIH",
+      "reverso": "CCR5 y CXCR4."
+    },
+    {
+      "tema": "VIH y VPH",
+      "frente": "Definición de SIDA por laboratorio",
+      "reverso": "CD4 < 200 células/µL."
+    },
+    {
+      "tema": "VIH y VPH",
+      "frente": "Qué detecta la prueba de VIH de 4.ª generación",
+      "reverso": "Antígeno p24 y anticuerpos anti-VIH."
+    },
+    {
+      "tema": "VIH y VPH",
+      "frente": "Oncoproteínas del VPH y sus blancos",
+      "reverso": "E6 inactiva p53; E7 inactiva Rb."
+    },
+    {
+      "tema": "Micosis y parásitos",
+      "frente": "Imagen del KOH en pitiriasis versicolor",
+      "reverso": "Hifas cortas y levaduras: 'espagueti con albóndigas'."
+    },
+    {
+      "tema": "Micosis y parásitos",
+      "frente": "Micosis subcutánea con nódulos en cadena tras una espina de rosal",
+      "reverso": "Esporotricosis (Sporothrix schenckii)."
+    },
+    {
+      "tema": "Micosis y parásitos",
+      "frente": "Hallazgo microscópico de la cromoblastomicosis",
+      "reverso": "Cuerpos fumagoides (células muriformes de Medlar)."
+    },
+    {
+      "tema": "Micosis y parásitos",
+      "frente": "Forma de adquirir la cisticercosis",
+      "reverso": "Ingestión de huevos de Taenia solium (fecal-oral)."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "Los microbios que viven contigo y cómo se ven al microscopio",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Cómo las bacterias aprenden a burlar a los antibióticos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "Del termostato hipotalámico al choque séptico",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "Racimos dorados y esporas peligrosas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "Del dolor de garganta al corazón y al riñón",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "Los otros cocos en cadena que salen en el examen",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Mycoplasma, Chlamydophila y la tos de los cien días",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Bacilos ácido-alcohol resistentes",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Diarreas: quién la causa y cómo hidratar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Ganado, garrapatas y ratas: brucela, rickettsias, leptospira y Lyme",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "E. coli, Proteus, Pseudomonas y compañía",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Fiebre, rigidez de nuca y la punción lumbar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Influenza, VSR, crup, resfriado y COVID-19",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Sarampión, paperas, enterovirus y rotavirus",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "Ocho virus que se quedan para siempre",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Virus que viajan por los nervios y proteínas que matan",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Lo que transmite el Aedes aegypti",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "De la A a la E sin confundir marcadores",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "Dos virus de transmisión sexual que cambiaron la medicina",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p20",
+      "titulo": "Hongos de la piel, hongos de los pulmones y la tenia del cerdo",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Microbiota y estructura",
+        "modulo": "m1",
+        "caso": "Mujer de 72 años con tercer episodio de diarrea por Clostridioides difficile en 6 meses pese a tratamiento con vancomicina y fidaxomicina.",
+        "pregunta": "¿Qué medida tiene mejor evidencia para evitar más recurrencias?",
+        "opciones": [
+          "Metronidazol IV prolongado",
+          "Loperamida diaria",
+          "Colectomía electiva",
+          "Trasplante de microbiota fecal"
+        ],
+        "correcta": 3,
+        "explicacion": "La infección recurrente por C. difficile es la indicación con mayor evidencia del trasplante de microbiota fecal."
+      },
+      {
+        "tema": "Microbiota y estructura",
+        "modulo": "m1",
+        "caso": "En el laboratorio, un bacilo se tiñe de rosa con Gram; su pared tiene membrana externa con lipopolisacárido.",
+        "pregunta": "¿Qué componente explica la fiebre y el choque que produce?",
+        "opciones": [
+          "Ácido teicoico",
+          "Ácido micólico",
+          "Lípido A",
+          "Proteína M"
+        ],
+        "correcta": 2,
+        "explicacion": "El lípido A del LPS de las Gram negativas es la endotoxina."
+      },
+      {
+        "tema": "Microbiota y estructura",
+        "modulo": "m1",
+        "caso": "Adolescente con neumonía de evolución subaguda que no mejoró con amoxicilina. Se sospecha Mycoplasma pneumoniae.",
+        "pregunta": "¿Por qué falló la amoxicilina?",
+        "opciones": [
+          "Mycoplasma produce betalactamasa de espectro extendido",
+          "Mycoplasma es intracelular obligado",
+          "Mycoplasma tiene pared con ácidos micólicos",
+          "Mycoplasma carece de pared celular"
+        ],
+        "correcta": 3,
+        "explicacion": "Sin pared celular, los betalactámicos no tienen blanco; se usan macrólidos o doxiciclina."
+      },
+      {
+        "tema": "Resistencia",
+        "modulo": "m2",
+        "caso": "Dos cepas de Klebsiella en la misma UCI comparten un plásmido con carbapenemasa; se demostró paso del plásmido por un puente citoplasmático entre bacterias.",
+        "pregunta": "¿Qué mecanismo de transferencia ocurrió?",
+        "opciones": [
+          "Transformación",
+          "Transducción",
+          "Conjugación",
+          "Mutación puntual"
+        ],
+        "correcta": 2,
+        "explicacion": "El contacto directo mediante pilus sexual define la conjugación."
+      },
+      {
+        "tema": "Resistencia",
+        "modulo": "m2",
+        "caso": "Acinetobacter aislado de un paciente ventilado solo es sensible a colistina y tigeciclina.",
+        "pregunta": "¿Cómo se clasifica?",
+        "opciones": [
+          "Multirresistente (MDR) sin más",
+          "Panresistente (PDR)",
+          "Extensamente resistente (XDR)",
+          "Sensible"
+        ],
+        "correcta": 2,
+        "explicacion": "Sensible solo a 1 o 2 familias = XDR; PDR sería sin ninguna opción."
+      },
+      {
+        "tema": "Resistencia",
+        "modulo": "m2",
+        "caso": "Staphylococcus aureus resistente a oxacilina en un hemocultivo.",
+        "pregunta": "¿Cuál es el mecanismo de resistencia?",
+        "opciones": [
+          "Proteína fijadora de penicilina alterada (PBP2a)",
+          "Bomba de expulsión de macrólidos",
+          "Pérdida de porinas",
+          "Metilación del ribosoma 16S"
+        ],
+        "correcta": 0,
+        "explicacion": "El gen mecA codifica la PBP2a, con baja afinidad por betalactámicos."
+      },
+      {
+        "tema": "Fiebre y sepsis",
+        "modulo": "m3",
+        "caso": "Hombre de 67 años con neumonía, TA 82/48 mmHg tras 30 mL/kg de cristaloide y lactato de 4.5 mmol/L.",
+        "pregunta": "¿Cuál es el siguiente paso?",
+        "opciones": [
+          "Otro bolo de 30 mL/kg y esperar 6 horas",
+          "Iniciar norepinefrina para PAM ≥ 65 mmHg",
+          "Iniciar dobutamina como primera opción",
+          "Esteroide sin vasopresor"
+        ],
+        "correcta": 1,
+        "explicacion": "Hipotensión persistente tras volumen: norepinefrina es el vasopresor de primera elección."
+      },
+      {
+        "tema": "Fiebre y sepsis",
+        "modulo": "m3",
+        "caso": "Mujer de 35 años con fiebre de 38.6 °C intermitente durante 5 semanas; estudios iniciales, urocultivo y hemocultivos sin diagnóstico.",
+        "pregunta": "¿Cómo se clasifica el cuadro?",
+        "opciones": [
+          "Sepsis",
+          "Fiebre de origen desconocido",
+          "Síndrome febril agudo",
+          "Hipertermia maligna"
+        ],
+        "correcta": 1,
+        "explicacion": "Fiebre > 38.3 °C por más de 3 semanas sin diagnóstico tras estudio = FOD."
+      },
+      {
+        "tema": "Fiebre y sepsis",
+        "modulo": "m3",
+        "caso": "Joven con linfadenopatía cervical y fiebre que dura una semana, desaparece una semana y regresa.",
+        "pregunta": "¿Qué diagnóstico sugiere este patrón?",
+        "opciones": [
+          "Paludismo por P. malariae",
+          "Linfoma de Hodgkin",
+          "Brucelosis aguda",
+          "Fiebre tifoidea"
+        ],
+        "correcta": 1,
+        "explicacion": "La fiebre de Pel-Ebstein es característica del linfoma de Hodgkin."
+      },
+      {
+        "tema": "Staphylococcus y Clostridium",
+        "modulo": "m4",
+        "caso": "Usuario de drogas IV con fiebre de 39.5 °C, soplo nuevo en foco tricuspídeo y émbolos pulmonares sépticos.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "Streptococcus viridans",
+          "Enterococcus faecalis",
+          "Staphylococcus aureus",
+          "Staphylococcus saprophyticus"
+        ],
+        "correcta": 2,
+        "explicacion": "Endocarditis aguda tricuspídea en usuarios de drogas IV: S. aureus."
+      },
+      {
+        "tema": "Staphylococcus y Clostridium",
+        "modulo": "m4",
+        "caso": "Trabajador con herida profunda contaminada en el muslo; 24 h después hay dolor intenso, edema, bulas y crepitación; Gram con bacilos grandes Gram positivos.",
+        "pregunta": "¿Cuál es el manejo prioritario?",
+        "opciones": [
+          "Desbridamiento quirúrgico urgente más penicilina y clindamicina",
+          "Vancomicina oral",
+          "Antitoxina botulínica",
+          "Observación y analgesia"
+        ],
+        "correcta": 0,
+        "explicacion": "Gangrena gaseosa por C. perfringens: cirugía urgente y antibióticos."
+      },
+      {
+        "tema": "Staphylococcus y Clostridium",
+        "modulo": "m4",
+        "caso": "Grupo de personas con vómito intenso 2 horas después de comer pasteles con crema en una fiesta; sin fiebre.",
+        "pregunta": "¿Cuál es el mecanismo más probable?",
+        "opciones": [
+          "Invasión de la mucosa por Shigella",
+          "Enterotoxina preformada de S. aureus",
+          "Toxina de Shiga de E. coli O157:H7",
+          "Infección por rotavirus"
+        ],
+        "correcta": 1,
+        "explicacion": "Incubación corta (1–6 h) y vómito predominante: toxina estafilocócica preformada."
+      },
+      {
+        "tema": "S. pyogenes",
+        "modulo": "m5",
+        "caso": "Niño de 9 años con fiebre de 39 °C, exudado amigdalino, adenopatía cervical anterior dolorosa y sin tos; prueba rápida de estreptococo positiva.",
+        "pregunta": "¿Cuál es el tratamiento de elección?",
+        "opciones": [
+          "Ciprofloxacino 5 días",
+          "Solo antiinflamatorio",
+          "Vancomicina IV",
+          "Penicilina benzatínica IM dosis única"
+        ],
+        "correcta": 3,
+        "explicacion": "Faringoamigdalitis por S. pyogenes: penicilina benzatínica o amoxicilina 10 días."
+      },
+      {
+        "tema": "S. pyogenes",
+        "modulo": "m5",
+        "caso": "Niña de 10 años con artritis migratoria de rodillas y tobillos, soplo holosistólico apical nuevo y ASO elevada, 3 semanas después de una faringitis.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Artritis séptica",
+          "Endocarditis por S. aureus",
+          "Artritis idiopática juvenil",
+          "Fiebre reumática aguda"
+        ],
+        "correcta": 3,
+        "explicacion": "Dos criterios mayores (poliartritis y carditis) con infección estreptocócica previa: fiebre reumática."
+      },
+      {
+        "tema": "S. pyogenes",
+        "modulo": "m5",
+        "caso": "Niño de 7 años con orina color refresco de cola, edema palpebral e hipertensión, 2 semanas después de una faringitis. C3 bajo.",
+        "pregunta": "¿Cuál es el manejo inicial?",
+        "opciones": [
+          "Pulsos de metilprednisolona",
+          "Ciclofosfamida",
+          "Restricción de sodio y agua, furosemida y antihipertensivo",
+          "Hemodiálisis inmediata en todos los casos"
+        ],
+        "correcta": 2,
+        "explicacion": "La glomerulonefritis postestreptocócica se trata con medidas de soporte."
+      },
+      {
+        "tema": "Otros estreptococos",
+        "modulo": "m6",
+        "caso": "Recién nacido de 18 horas con dificultad respiratoria, hipotermia e hipotensión. La madre tuvo rotura de membranas de 20 horas y no recibió profilaxis.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "Staphylococcus epidermidis",
+          "Streptococcus agalactiae",
+          "Streptococcus pyogenes",
+          "Haemophilus influenzae tipo b"
+        ],
+        "correcta": 1,
+        "explicacion": "El estreptococo del grupo B es la principal causa de sepsis neonatal temprana."
+      },
+      {
+        "tema": "Otros estreptococos",
+        "modulo": "m6",
+        "caso": "Hombre de 60 años con valvulopatía mitral reumática; 3 semanas después de una extracción dental tiene fiebre, astenia, pérdida de peso y hemorragias en astilla.",
+        "pregunta": "¿Qué agente es el más probable?",
+        "opciones": [
+          "S. aureus",
+          "Pseudomonas aeruginosa",
+          "Candida albicans",
+          "Estreptococos viridans"
+        ],
+        "correcta": 3,
+        "explicacion": "Endocarditis subaguda sobre válvula dañada tras procedimiento dental: viridans."
+      },
+      {
+        "tema": "Otros estreptococos",
+        "modulo": "m6",
+        "caso": "Hombre de 75 años con endocarditis tras una cistoscopia; hemocultivos con coco Gram positivo catalasa negativo que crece en bilis-esculina.",
+        "pregunta": "¿Qué antibiótico NO tendría actividad?",
+        "opciones": [
+          "Ampicilina",
+          "Vancomicina",
+          "Ceftriaxona",
+          "Linezolid"
+        ],
+        "correcta": 2,
+        "explicacion": "Enterococcus es intrínsecamente resistente a las cefalosporinas."
+      },
+      {
+        "tema": "Atípicas y tosferina",
+        "modulo": "m7",
+        "caso": "Lactante de 2 meses sin vacunas con accesos de tos que terminan en vómito y cianosis, y episodios de apnea. Leucocitos 28 000 con 75 % linfocitos.",
+        "pregunta": "¿Cuál es el tratamiento de elección?",
+        "opciones": [
+          "Amoxicilina",
+          "Azitromicina",
+          "Ceftriaxona",
+          "Salbutamol nebulizado como único manejo"
+        ],
+        "correcta": 1,
+        "explicacion": "Tosferina en lactante: azitromicina; hospitalizar por el riesgo de apnea."
+      },
+      {
+        "tema": "Atípicas y tosferina",
+        "modulo": "m7",
+        "caso": "Estudiante de 19 años con tos seca de 10 días, febrícula y cefalea; Rx con infiltrado intersticial más extenso de lo esperado por la exploración.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "Streptococcus pneumoniae",
+          "Mycoplasma pneumoniae",
+          "Klebsiella pneumoniae",
+          "Staphylococcus aureus"
+        ],
+        "correcta": 1,
+        "explicacion": "Neumonía atípica en adulto joven con disociación clínico-radiológica: Mycoplasma."
+      },
+      {
+        "tema": "Atípicas y tosferina",
+        "modulo": "m7",
+        "caso": "Mujer de 45 años que cría pericos; presenta fiebre alta, cefalea intensa, tos seca y esplenomegalia.",
+        "pregunta": "¿Qué agente sospechas?",
+        "opciones": [
+          "Coxiella burnetii",
+          "Legionella pneumophila",
+          "Chlamydophila psittaci",
+          "Histoplasma capsulatum"
+        ],
+        "correcta": 2,
+        "explicacion": "Neumonía atípica con exposición a aves: psitacosis."
+      },
+      {
+        "tema": "Micobacterias",
+        "modulo": "m8",
+        "caso": "Hombre de 45 años con diabetes, tos productiva de 6 semanas, fiebre vespertina y pérdida de 8 kg. Rx con cavitación en el lóbulo superior derecho.",
+        "pregunta": "¿Cuál es el estudio inicial más útil para confirmar el diagnóstico y detectar resistencia a rifampicina?",
+        "opciones": [
+          "PPD",
+          "TAC de tórax",
+          "Prueba molecular Xpert MTB/RIF en expectoración",
+          "Broncoscopia con biopsia"
+        ],
+        "correcta": 2,
+        "explicacion": "Xpert MTB/RIF confirma M. tuberculosis y detecta resistencia a rifampicina en horas."
+      },
+      {
+        "tema": "Micobacterias",
+        "modulo": "m8",
+        "caso": "Mujer de 40 años con placas faciales numerosas, simétricas, infiltradas, pérdida de cejas y nariz en silla de montar. Baciloscopia de linfa con abundantes bacilos.",
+        "pregunta": "¿Qué resultado esperas en la prueba de lepromina?",
+        "opciones": [
+          "Negativa",
+          "Positiva intensa",
+          "Positiva débil",
+          "No aplica en lepra"
+        ],
+        "correcta": 0,
+        "explicacion": "La lepra lepromatosa tiene inmunidad celular deficiente: lepromina negativa."
+      },
+      {
+        "tema": "Micobacterias",
+        "modulo": "m8",
+        "caso": "Paciente con lepra multibacilar en tratamiento que desarrolla nódulos eritematosos dolorosos, fiebre, neuritis e iridociclitis.",
+        "pregunta": "¿Qué tipo de reacción presenta?",
+        "opciones": [
+          "Leprorreacción tipo 2 (eritema nodoso leproso)",
+          "Leprorreacción tipo 1 (reversa)",
+          "Reacción a dapsona por deficiencia de G6PD",
+          "Recaída por resistencia"
+        ],
+        "correcta": 0,
+        "explicacion": "El eritema nodoso leproso es la reacción tipo 2, mediada por inmunocomplejos."
+      },
+      {
+        "tema": "Diarrea infecciosa",
+        "modulo": "m9",
+        "caso": "Niño de 4 años con diarrea sanguinolenta sin fiebre tras comer hamburguesa poco cocida; 6 días después presenta palidez, petequias y oliguria.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "E. coli enterotoxigénica",
+          "E. coli enterohemorrágica O157:H7",
+          "Rotavirus",
+          "Vibrio cholerae"
+        ],
+        "correcta": 1,
+        "explicacion": "Diarrea con sangre seguida de anemia hemolítica, trombocitopenia y lesión renal: SUH por EHEC."
+      },
+      {
+        "tema": "Diarrea infecciosa",
+        "modulo": "m9",
+        "caso": "Lactante de 11 meses con diarrea, letárgico, ojos hundidos, no puede beber y el pliegue cutáneo regresa muy lentamente.",
+        "pregunta": "¿Qué plan de hidratación corresponde?",
+        "opciones": [
+          "Plan A en casa",
+          "Plan C: 100 mL/kg IV (30 mL/kg en 1 h y 70 mL/kg en 5 h)",
+          "Plan B con VSO 50 mL/kg en 4 h",
+          "Solo zinc y continuar lactancia"
+        ],
+        "correcta": 1,
+        "explicacion": "Deshidratación grave en menor de 1 año: plan C con esa distribución."
+      },
+      {
+        "tema": "Diarrea infecciosa",
+        "modulo": "m9",
+        "caso": "Hombre de 30 años con fiebre progresiva de 10 días, dolor abdominal, bradicardia relativa, máculas rosadas en el abdomen y esplenomegalia.",
+        "pregunta": "¿Qué estudio confirma el diagnóstico en esta etapa?",
+        "opciones": [
+          "Reacción de Widal como única prueba",
+          "Coprocultivo de 1 muestra",
+          "Prueba de aliento con urea",
+          "Hemocultivo"
+        ],
+        "correcta": 3,
+        "explicacion": "En la fiebre tifoidea el hemocultivo es el estudio de elección en las primeras semanas; Widal tiene baja especificidad."
+      },
+      {
+        "tema": "Zoonosis",
+        "modulo": "m10",
+        "caso": "Niño de 6 años de Sonora con fiebre alta, cefalea y exantema maculopapular en muñecas, tobillos, palmas y plantas; su perro tiene garrapatas.",
+        "pregunta": "¿Cuál es la conducta correcta?",
+        "opciones": [
+          "Iniciar doxiciclina de inmediato",
+          "Esperar la serología antes de tratar",
+          "Amoxicilina porque la doxiciclina está contraindicada en niños",
+          "Solo antipiréticos"
+        ],
+        "correcta": 0,
+        "explicacion": "En sospecha de fiebre manchada, la doxiciclina es el tratamiento de elección a cualquier edad y no se debe retrasar."
+      },
+      {
+        "tema": "Zoonosis",
+        "modulo": "m10",
+        "caso": "Hombre de 40 años que consume queso fresco de rancho; tiene fiebre de 3 semanas que sube y baja, sudoración nocturna, dolor lumbar y hepatoesplenomegalia.",
+        "pregunta": "¿Cuál es el tratamiento indicado?",
+        "opciones": [
+          "Ceftriaxona por 7 días",
+          "Isoniazida y rifampicina por 6 meses",
+          "Doxiciclina + rifampicina por 6 semanas",
+          "Ciprofloxacino por 3 días"
+        ],
+        "correcta": 2,
+        "explicacion": "Brucelosis: doxiciclina y rifampicina por 6 semanas."
+      },
+      {
+        "tema": "Zoonosis",
+        "modulo": "m10",
+        "caso": "Campesino de Tabasco con fiebre, mialgias intensas en pantorrillas e ictericia 10 días después de una inundación. Creatinina de 3.2 mg/dL.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Leptospirosis grave (síndrome de Weil)",
+          "Hepatitis A",
+          "Dengue grave",
+          "Paludismo por P. vivax"
+        ],
+        "correcta": 0,
+        "explicacion": "Exposición a agua contaminada con ictericia, falla renal y mialgias: síndrome de Weil."
+      },
+      {
+        "tema": "IVU y nosocomiales",
+        "modulo": "m11",
+        "caso": "Mujer de 22 años, sin embarazo, con disuria y polaquiuria de 2 días, sin fiebre ni dolor lumbar. Tira reactiva con nitritos y esterasa positivas.",
+        "pregunta": "¿Cuál es el tratamiento adecuado?",
+        "opciones": [
+          "Nitrofurantoína 100 mg cada 12 h por 5 días",
+          "Ceftriaxona IV por 14 días",
+          "Ciprofloxacino por 6 semanas",
+          "Urocultivo y esperar resultado sin tratar"
+        ],
+        "correcta": 0,
+        "explicacion": "Cistitis no complicada: nitrofurantoína o fosfomicina, sin urocultivo obligatorio."
+      },
+      {
+        "tema": "IVU y nosocomiales",
+        "modulo": "m11",
+        "caso": "Mujer con IVU recurrentes; ultrasonido con cálculo coraliforme y orina con pH de 8.5 y cristales en 'tapa de ataúd'.",
+        "pregunta": "¿Qué agente es el más probable?",
+        "opciones": [
+          "E. coli",
+          "Enterococcus faecalis",
+          "Proteus mirabilis",
+          "Candida albicans"
+        ],
+        "correcta": 2,
+        "explicacion": "La ureasa de Proteus alcaliniza la orina y forma cálculos de estruvita."
+      },
+      {
+        "tema": "IVU y nosocomiales",
+        "modulo": "m11",
+        "caso": "Paciente quemado en 40 % de la superficie corporal; las heridas tienen exudado verde con olor dulce; cultivo con bacilo Gram negativo oxidasa positivo.",
+        "pregunta": "¿Qué antibiótico es adecuado según antibiograma?",
+        "opciones": [
+          "Dicloxacilina",
+          "Ertapenem",
+          "Clindamicina",
+          "Piperacilina-tazobactam"
+        ],
+        "correcta": 3,
+        "explicacion": "Pseudomonas: betalactámico antipseudomónico; ertapenem no la cubre."
+      },
+      {
+        "tema": "Meningitis",
+        "modulo": "m12",
+        "caso": "Hombre de 62 años con fiebre, cefalea, rigidez de nuca y confusión. LCR turbio, 2 400 leucocitos/µL (90 % PMN), glucosa 18 mg/dL y proteínas 280 mg/dL.",
+        "pregunta": "¿Cuál es el tratamiento empírico correcto?",
+        "opciones": [
+          "Aciclovir solo",
+          "Ceftriaxona sola",
+          "Anfotericina B",
+          "Ceftriaxona + vancomicina + ampicilina y dexametasona"
+        ],
+        "correcta": 3,
+        "explicacion": "Meningitis bacteriana en mayor de 50 años: cubrir neumococo, meningococo y Listeria; dexametasona con la primera dosis."
+      },
+      {
+        "tema": "Meningitis",
+        "modulo": "m12",
+        "caso": "Joven de 20 años con fiebre, cefalea y rigidez de nuca, alerta. LCR claro, 120 células/µL (85 % linfocitos), glucosa 62 mg/dL (sérica 95) y proteínas 55 mg/dL.",
+        "pregunta": "¿Cuál es el agente más probable?",
+        "opciones": [
+          "Enterovirus",
+          "Streptococcus pneumoniae",
+          "Neisseria meningitidis",
+          "Mycobacterium tuberculosis"
+        ],
+        "correcta": 0,
+        "explicacion": "LCR con linfocitos y glucosa normal: meningitis viral, sobre todo por enterovirus."
+      },
+      {
+        "tema": "Meningitis",
+        "modulo": "m12",
+        "caso": "Estudiante de 18 años con fiebre, rigidez de nuca, púrpura en piernas e hipotensión. Su compañero de cuarto convivió con él toda la semana.",
+        "pregunta": "¿Qué se le indica al compañero?",
+        "opciones": [
+          "Nada, solo vigilancia",
+          "Vacuna antineumocócica",
+          "Aciclovir",
+          "Profilaxis con rifampicina, ciprofloxacino o ceftriaxona"
+        ],
+        "correcta": 3,
+        "explicacion": "Contactos estrechos de meningococo requieren quimioprofilaxis."
+      },
+      {
+        "tema": "Virus respiratorios",
+        "modulo": "m13",
+        "caso": "Niño de 2 años con 2 días de rinorrea y después tos perruna, disfonía y estridor inspiratorio solo al llorar; afebril y bien hidratado.",
+        "pregunta": "¿Cuál es el tratamiento indicado?",
+        "opciones": [
+          "Amoxicilina por 10 días",
+          "Intubación inmediata",
+          "Dexametasona oral dosis única",
+          "Salbutamol cada 20 minutos"
+        ],
+        "correcta": 2,
+        "explicacion": "Crup leve-moderado: dexametasona en dosis única."
+      },
+      {
+        "tema": "Virus respiratorios",
+        "modulo": "m13",
+        "caso": "Lactante de 4 meses con rinorrea, tos, sibilancias, tiraje y SpO2 de 91 % en enero.",
+        "pregunta": "¿Cuál es el manejo de base?",
+        "opciones": [
+          "Ribavirina inhalada en todos los casos",
+          "Oxígeno, hidratación y aspiración de secreciones",
+          "Esteroide sistémico de rutina",
+          "Antibiótico de amplio espectro"
+        ],
+        "correcta": 1,
+        "explicacion": "La bronquiolitis por VSR se trata con soporte; ribavirina y esteroides no son rutinarios."
+      },
+      {
+        "tema": "Virus respiratorios",
+        "modulo": "m13",
+        "caso": "Mujer de 70 años con diabetes y fiebre súbita, mialgias y tos de 30 horas de evolución durante temporada invernal; prueba rápida de influenza A positiva.",
+        "pregunta": "¿Qué se recomienda?",
+        "opciones": [
+          "Oseltamivir",
+          "Solo vigilancia",
+          "Aciclovir",
+          "Amoxicilina-clavulanato"
+        ],
+        "correcta": 0,
+        "explicacion": "Influenza en grupo de riesgo dentro de las 48 h: oseltamivir."
+      },
+      {
+        "tema": "Exantemáticas",
+        "modulo": "m14",
+        "caso": "Niño de 3 años sin vacunas con 4 días de fiebre, tos, coriza y conjuntivitis; hoy aparece exantema maculopapular en la cara que desciende al tronco. Hay puntos blancos en la mucosa yugal.",
+        "pregunta": "¿Qué medida complementaria disminuye la mortalidad?",
+        "opciones": [
+          "Aciclovir",
+          "Penicilina benzatínica",
+          "Vitamina A",
+          "Inmunoglobulina IV de rutina"
+        ],
+        "correcta": 2,
+        "explicacion": "En sarampión, la vitamina A reduce complicaciones y mortalidad."
+      },
+      {
+        "tema": "Exantemáticas",
+        "modulo": "m14",
+        "caso": "Adolescente de 16 años con parotiditis bilateral hace 6 días que ahora presenta dolor y aumento de volumen testicular derecho con fiebre.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Torsión testicular",
+          "Orquitis por virus de la parotiditis",
+          "Epididimitis por Chlamydia",
+          "Hernia inguinal estrangulada"
+        ],
+        "correcta": 1,
+        "explicacion": "La orquitis aparece 5–10 días después de la parotiditis en varones pospúberes."
+      },
+      {
+        "tema": "Exantemáticas",
+        "modulo": "m14",
+        "caso": "Niña de 3 años de guardería con fiebre, úlceras dolorosas en la boca y vesículas en palmas y plantas.",
+        "pregunta": "¿Cuál es el manejo?",
+        "opciones": [
+          "Sintomático: analgésico, antipirético e hidratación",
+          "Aciclovir oral",
+          "Amoxicilina",
+          "Hospitalización y antivirales IV"
+        ],
+        "correcta": 0,
+        "explicacion": "La enfermedad mano-pie-boca es autolimitada; vigilar hidratación."
+      },
+      {
+        "tema": "Herpesvirus",
+        "modulo": "m15",
+        "caso": "Estudiante de 18 años con fiebre, faringitis exudativa, adenopatías cervicales posteriores y esplenomegalia; tras tomar amoxicilina aparece exantema generalizado.",
+        "pregunta": "¿Qué prueba apoya el diagnóstico?",
+        "opciones": [
+          "ASO",
+          "Cultivo faríngeo para S. pyogenes",
+          "VDRL",
+          "Anticuerpos heterófilos"
+        ],
+        "correcta": 3,
+        "explicacion": "Mononucleosis por VEB: anticuerpos heterófilos y linfocitos atípicos."
+      },
+      {
+        "tema": "Herpesvirus",
+        "modulo": "m15",
+        "caso": "Hombre de 68 años con dolor urente y vesículas agrupadas en banda en el lado derecho del tórax, de 48 horas de evolución.",
+        "pregunta": "¿Cuál es el tratamiento?",
+        "opciones": [
+          "Ganciclovir IV",
+          "Esteroide tópico solo",
+          "Valaciclovir 1 g cada 8 h por 7 días",
+          "Esperar a que se costre sin tratar"
+        ],
+        "correcta": 2,
+        "explicacion": "Herpes zóster en las primeras 72 h: valaciclovir, aciclovir o famciclovir."
+      },
+      {
+        "tema": "Herpesvirus",
+        "modulo": "m15",
+        "caso": "Lactante de 10 meses con fiebre de 40 °C por 3 días, sin foco, en buen estado; al desaparecer la fiebre aparece un exantema rosado en el tronco.",
+        "pregunta": "¿Qué virus lo causa?",
+        "opciones": [
+          "Sarampión",
+          "Parvovirus B19",
+          "Rubéola",
+          "Herpesvirus humano 6"
+        ],
+        "correcta": 3,
+        "explicacion": "Exantema súbito (roséola): fiebre alta que, al ceder, deja un exantema; VHH-6."
+      },
+      {
+        "tema": "Rabia, polio y priones",
+        "modulo": "m16",
+        "caso": "Campesino de 35 años mordido en la mano por un murciélago hace 1 día; nunca se ha vacunado contra la rabia.",
+        "pregunta": "¿Cuál es la conducta correcta?",
+        "opciones": [
+          "Solo antibiótico",
+          "Solo vacuna antitetánica",
+          "Lavar la herida, vacuna antirrábica e inmunoglobulina antirrábica humana 20 UI/kg",
+          "Esperar síntomas para iniciar vacuna"
+        ],
+        "correcta": 2,
+        "explicacion": "Exposición grave por murciélago: profilaxis completa con vacuna e inmunoglobulina."
+      },
+      {
+        "tema": "Rabia, polio y priones",
+        "modulo": "m16",
+        "caso": "Niño de 4 años no vacunado, tras un cuadro febril con diarrea, desarrolla debilidad flácida asimétrica de la pierna izquierda con arreflexia y sensibilidad conservada.",
+        "pregunta": "¿Qué estructura está afectada?",
+        "opciones": [
+          "Cordones posteriores",
+          "Motoneuronas del asta anterior",
+          "Unión neuromuscular",
+          "Nervio periférico desmielinizado"
+        ],
+        "correcta": 1,
+        "explicacion": "Parálisis flácida asimétrica sin déficit sensitivo: poliomielitis."
+      },
+      {
+        "tema": "Rabia, polio y priones",
+        "modulo": "m16",
+        "caso": "Mujer de 63 años con demencia que progresó en 4 meses, mioclonías y ataxia; EEG con complejos periódicos de ondas agudas.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Enfermedad de Alzheimer",
+          "Enfermedad de Creutzfeldt-Jakob",
+          "Encefalitis por VHS",
+          "Demencia vascular"
+        ],
+        "correcta": 1,
+        "explicacion": "Demencia rápidamente progresiva con mioclonías y complejos periódicos: enfermedad por priones."
+      },
+      {
+        "tema": "Arbovirus",
+        "modulo": "m17",
+        "caso": "Mujer de 25 años de Veracruz con 4 días de fiebre que cedió hoy; ahora tiene dolor abdominal intenso, vómito persistente y gingivorragia. Hematocrito en aumento y plaquetas de 45 000.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "Hospitalizar e iniciar cristaloide IV",
+          "Manejo en casa con ibuprofeno",
+          "Transfundir plaquetas de inmediato",
+          "Iniciar antibiótico de amplio espectro"
+        ],
+        "correcta": 0,
+        "explicacion": "Dengue con signos de alarma: hospitalización y líquidos IV; plaquetas solo si hay sangrado grave."
+      },
+      {
+        "tema": "Arbovirus",
+        "modulo": "m17",
+        "caso": "Hombre de 40 años con fiebre súbita de 39.5 °C y dolor articular tan intenso en manos y tobillos que no puede caminar; 2 meses después persisten las artralgias.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Dengue sin signos de alarma",
+          "Zika",
+          "Fiebre amarilla",
+          "Chikungunya"
+        ],
+        "correcta": 3,
+        "explicacion": "La poliartralgia intensa y prolongada caracteriza a chikungunya."
+      },
+      {
+        "tema": "Arbovirus",
+        "modulo": "m17",
+        "caso": "Embarazada de 12 semanas con exantema pruriginoso, conjuntivitis no purulenta y febrícula tras viajar a zona endémica.",
+        "pregunta": "¿Qué complicación fetal preocupa más?",
+        "opciones": [
+          "Microcefalia",
+          "Hidrops por anemia fetal",
+          "Cataratas congénitas",
+          "Atresia esofágica"
+        ],
+        "correcta": 0,
+        "explicacion": "El Zika congénito se asocia a microcefalia y otras alteraciones del SNC."
+      },
+      {
+        "tema": "Hepatitis",
+        "modulo": "m18",
+        "caso": "Hombre de 28 años con ictericia y ALT de 1 800 U/L. Serología: HBsAg positivo, anti-HBc IgM positivo, anti-HBs negativo.",
+        "pregunta": "¿Cuál es la interpretación?",
+        "opciones": [
+          "Hepatitis B crónica inactiva",
+          "Vacunación previa",
+          "Infección resuelta",
+          "Hepatitis B aguda"
+        ],
+        "correcta": 3,
+        "explicacion": "HBsAg con anti-HBc IgM indica infección aguda."
+      },
+      {
+        "tema": "Hepatitis",
+        "modulo": "m18",
+        "caso": "Trabajadora de salud con anti-HBs positivo, HBsAg negativo y anti-HBc total negativo.",
+        "pregunta": "¿Qué significa?",
+        "opciones": [
+          "Inmunidad por vacunación",
+          "Infección pasada resuelta",
+          "Infección aguda en periodo de ventana",
+          "Hepatitis B crónica"
+        ],
+        "correcta": 0,
+        "explicacion": "Anti-HBs aislado sin anti-HBc corresponde a inmunidad por vacuna."
+      },
+      {
+        "tema": "Hepatitis",
+        "modulo": "m18",
+        "caso": "Hombre de 55 años que recibió transfusiones en 1988; anti-VHC positivo y ARN-VHC detectable, sin cirrosis.",
+        "pregunta": "¿Cuál es el tratamiento recomendado?",
+        "opciones": [
+          "Antivirales de acción directa pangenotípicos (sofosbuvir/velpatasvir)",
+          "Interferón pegilado y ribavirina por 48 semanas",
+          "Lamivudina",
+          "Solo vigilancia porque se resuelve sola"
+        ],
+        "correcta": 0,
+        "explicacion": "La hepatitis C crónica se trata con antivirales de acción directa, con curación mayor al 95 %."
+      },
+      {
+        "tema": "VIH y VPH",
+        "modulo": "m19",
+        "caso": "Hombre de 26 años con fiebre, faringitis, exantema y adenopatías 3 semanas después de una relación sexual sin condón; prueba rápida de anticuerpos negativa.",
+        "pregunta": "¿Qué estudio confirma la sospecha de infección aguda por VIH?",
+        "opciones": [
+          "Repetir anticuerpos en 6 meses",
+          "Western blot",
+          "Carga viral de VIH (ARN)",
+          "Conteo de CD4"
+        ],
+        "correcta": 2,
+        "explicacion": "En el periodo de ventana los anticuerpos pueden ser negativos; el ARN viral ya es detectable."
+      },
+      {
+        "tema": "VIH y VPH",
+        "modulo": "m19",
+        "caso": "Mujer de 30 años con diagnóstico reciente de VIH, CD4 de 650 células/µL y sin síntomas.",
+        "pregunta": "¿Cuándo debe iniciar tratamiento antirretroviral?",
+        "opciones": [
+          "Cuando el CD4 baje de 350",
+          "Cuando el CD4 baje de 200",
+          "Solo si presenta una infección oportunista",
+          "Lo antes posible, independientemente del CD4"
+        ],
+        "correcta": 3,
+        "explicacion": "Se recomienda iniciar TAR en todas las personas con VIH lo más pronto posible."
+      },
+      {
+        "tema": "VIH y VPH",
+        "modulo": "m19",
+        "caso": "Hombre de 24 años con lesiones exofíticas en coliflor en la región perianal.",
+        "pregunta": "¿Qué tipos de VPH son los más probables?",
+        "opciones": [
+          "16 y 18",
+          "1 y 2",
+          "6 y 11",
+          "31 y 33"
+        ],
+        "correcta": 2,
+        "explicacion": "Los condilomas acuminados se deben sobre todo a los tipos 6 y 11, de bajo riesgo oncogénico."
+      },
+      {
+        "tema": "Micosis y parásitos",
+        "modulo": "m20",
+        "caso": "Jardinero de 45 años con nódulo ulcerado en el dorso de la mano tras pincharse con un rosal y nódulos que ascienden en línea por el antebrazo.",
+        "pregunta": "¿Cuál es el tratamiento de elección?",
+        "opciones": [
+          "Dicloxacilina",
+          "Anfotericina B como primera opción",
+          "Ketoconazol tópico",
+          "Itraconazol"
+        ],
+        "correcta": 3,
+        "explicacion": "Esporotricosis linfangítica: itraconazol (o yoduro de potasio)."
+      },
+      {
+        "tema": "Micosis y parásitos",
+        "modulo": "m20",
+        "caso": "Hombre de 32 años con VIH y CD4 de 35 células/µL, que exploró una cueva; presenta fiebre, pérdida de peso, hepatoesplenomegalia y pancitopenia.",
+        "pregunta": "¿Cuál es el tratamiento inicial?",
+        "opciones": [
+          "Fluconazol oral",
+          "Isoniazida",
+          "TMP-SMX",
+          "Anfotericina B liposomal"
+        ],
+        "correcta": 3,
+        "explicacion": "Histoplasmosis diseminada grave: anfotericina B liposomal y luego itraconazol."
+      },
+      {
+        "tema": "Micosis y parásitos",
+        "modulo": "m20",
+        "caso": "Mujer de 28 años con primera crisis convulsiva; TAC con quistes con escólex en el parénquima cerebral. Vive en zona rural con fecalismo al aire libre.",
+        "pregunta": "¿Cómo adquirió la enfermedad?",
+        "opciones": [
+          "Por comer carne de cerdo mal cocida con cisticercos",
+          "Por ingestión de huevos de Taenia solium",
+          "Por picadura de mosquito",
+          "Por inhalación de esporas"
+        ],
+        "correcta": 1,
+        "explicacion": "La cisticercosis se adquiere al ingerir huevos; la carne con cisticercos produce teniasis intestinal."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/microbiologia_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/microbiologia_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/microbiologia_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/microbiologia_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/microbiologia_hoja.pdf"
+      }
+    ]
+  }
+}
