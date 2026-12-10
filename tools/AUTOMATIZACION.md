@@ -31,10 +31,10 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - **Cada curso nuevo** debe agregar al glosario de 15 a 30 términos propios de su tema que un principiante no conozca (id sin acentos, termino, categoria, formas = todas las variantes que aparecen en el texto, definicion de 1–3 frases con palabras propias). No repetir ids ni formas ya existentes. Al mejorar un curso existente, agregar también los términos que le falten.
 - Probar que los términos aparecen subrayados en el curso y que la página del glosario abre la definición.
 
-## Términos y condiciones, créditos y videos de bienvenida
-- `assets/js/terminos.js` agrega en todas las páginas el desplegable de términos y condiciones (contenido hecho con IA, herramienta complementaria, no es consejo médico) y el crédito al Dr. Díaz Campuzano con enlace a https://www.clinicaderodillas.com.mx/. No quitarlo; debe seguir incluido junto a `proteccion.js`.
-- Íconos de redes sociales: los pinta `terminos.js`; cuando existan las cuentas, poner sus URL en `REDES`. En páginas con scroll interno (catálogo, perfil) el bloque va dentro de `<div data-terminos>` del `<main>`.
-- Los videos de bienvenida (`assets/videos/intro-*.mp4`) se listan en `intro` de `content/plataforma.json` y se muestran en la sección "Bienvenida" de index. Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast) con póster en `assets/img/posters/`.
+## Términos y condiciones, créditos, pie de página y videos
+- Los términos y condiciones (contenido hecho con IA, herramienta complementaria, no es consejo médico) y los créditos al Dr. Díaz Campuzano con enlace a https://www.clinicaderodillas.com.mx/ están en `terminos.html`. No quitarlos.
+- `assets/js/terminos.js` pinta el pie compacto (Glosario · Términos y condiciones · redes sociales) en todas las páginas; en index solo llena los íconos de `[data-redes]`. Manuel pidió un pie poco saturado: no agregar bloques grandes al pie. Debe seguir incluido junto a `proteccion.js`. Cuando existan las cuentas de redes, poner sus URL en `REDES`.
+- Los videos `assets/videos/intro-*.mp4` (con póster en `assets/img/posters/`) no están publicados en ninguna sección: esperar a que Manuel diga dónde van. Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast).
 
 ## Qué significa "mejorar un curso existente"
 Cuando ya no haya mapas pendientes (o Manuel lo pida), mejorar un curso por corrida en estos frentes:

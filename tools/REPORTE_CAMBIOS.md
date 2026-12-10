@@ -8,6 +8,7 @@
 - Pie de página: íconos de Facebook, Instagram y TikTok en todas las páginas (aún sin cuentas: muestran "Próximamente"; las URL se ponen en `REDES` de `assets/js/terminos.js`) y enlaces Glosario y Términos en el pie de inicio.
 - Sesión: la página de inicio ya reconoce si iniciaste sesión y muestra tu nombre, "Mi perfil" y "Mis cursos" en lugar de "Iniciar sesión".
 - Catálogo y perfil: el bloque de términos va dentro del área con scroll para no quitarle espacio a los cursos en celular.
+- Ajustes pedidos por Manuel: los términos y condiciones pasan a su propia página (terminos.html, con los créditos al Dr. Díaz Campuzano y la Clínica de Rodillas); el pie de las demás páginas queda en una sola línea (Glosario · Términos y condiciones · redes). Se quitó la sección "Conoce Kronos en 18 segundos"; los 8 videos siguen en `assets/videos/intro-*.mp4` en espera de decidir dónde van. En inicio, con sesión iniciada, se muestra la foto de Google (o la inicial) junto al nombre.
 - El curso de Control de la circulación no se pudo crear hoy (la respuesta se interrumpió); lo hará la corrida automática del viernes 11.
 
 ## 2026-12-09 (automática)

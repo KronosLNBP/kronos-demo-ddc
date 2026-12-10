@@ -4,68 +4,6 @@
     "video": "assets/videos/presentacion.mp4",
     "poster": "assets/img/posters/presentacion.jpg"
   },
-  "intro": [
-    {
-      "id": "circulacion-sistemica",
-      "titulo": "La circulación sistémica",
-      "etiqueta": "Fisiología",
-      "video": "assets/videos/intro-circulacion-sistemica.mp4",
-      "poster": "assets/img/posters/intro-circulacion-sistemica.jpg"
-    },
-    {
-      "id": "microcirculacion",
-      "titulo": "En la microcirculación",
-      "etiqueta": "Fisiología",
-      "video": "assets/videos/intro-microcirculacion.mp4",
-      "poster": "assets/img/posters/intro-microcirculacion.jpg"
-    },
-    {
-      "id": "microcirculacion-2",
-      "titulo": "En la microcirculación (versión 2)",
-      "etiqueta": "Fisiología",
-      "video": "assets/videos/intro-microcirculacion-2.mp4",
-      "poster": "assets/img/posters/intro-microcirculacion-2.jpg"
-    },
-    {
-      "id": "alveolos",
-      "titulo": "En los alvéolos",
-      "etiqueta": "Neumología",
-      "video": "assets/videos/intro-alveolos.mp4",
-      "poster": "assets/img/posters/intro-alveolos.jpg",
-      "curso": "neumologia"
-    },
-    {
-      "id": "rinones",
-      "titulo": "En los riñones",
-      "etiqueta": "Fisiología",
-      "video": "assets/videos/intro-rinones.mp4",
-      "poster": "assets/img/posters/intro-rinones.jpg"
-    },
-    {
-      "id": "diagramas",
-      "titulo": "Los diagramas ordenan",
-      "etiqueta": "Cómo estudiar en Kronos",
-      "video": "assets/videos/intro-diagramas.mp4",
-      "poster": "assets/img/posters/intro-diagramas.jpg",
-      "seccion": "diagramas"
-    },
-    {
-      "id": "examenes",
-      "titulo": "Exámenes cronometrados",
-      "etiqueta": "Cómo estudiar en Kronos",
-      "video": "assets/videos/intro-examenes.mp4",
-      "poster": "assets/img/posters/intro-examenes.jpg",
-      "seccion": "examenes"
-    },
-    {
-      "id": "examenes-2",
-      "titulo": "Los exámenes cronometrados",
-      "etiqueta": "Cómo estudiar en Kronos",
-      "video": "assets/videos/intro-examenes-2.mp4",
-      "poster": "assets/img/posters/intro-examenes-2.jpg",
-      "seccion": "examenes"
-    }
-  ],
   "secciones": [
     {
       "id": "resumenes",
