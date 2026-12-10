@@ -25,7 +25,7 @@
         <section id="panel" class="hidden space-y-8">
             <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
                 <div class="flex items-center justify-between mb-4">
-                    <h2 class="text-xl font-bold">Cursos publicados en Firestore</h2>
+                    <div><h2 class="text-xl font-bold">Cursos publicados en Firestore</h2><p class="text-sm text-slate-400">Son los que ven los alumnos en el catálogo. Quitar uno solo lo oculta; puedes volver a publicarlo abajo.</p></div>
                     <button id="btn-borrar" class="bg-red-600 hover:bg-red-700 px-4 py-2 rounded-lg text-sm font-bold">Borrar todos</button>
                 </div>
                 <div id="actuales" class="space-y-2 text-sm text-slate-300">Cargando...</div>
@@ -35,7 +35,7 @@
                 <div class="flex items-center justify-between mb-4">
                     <div>
                         <h2 class="text-xl font-bold">Cursos listos para publicar</h2>
-                        <p class="text-sm text-slate-400">Vienen de <code>content/catalogo.json</code>. Publicar reemplaza la ficha de cada curso, sin duplicarla.</p>
+                        <p class="text-sm text-slate-400">Vienen de <code>content/catalogo.json</code>. Puedes publicar cada curso por separado o todos a la vez; publicar reemplaza la ficha del curso, sin duplicarla.</p>
                     </div>
                     <button id="btn-publicar" class="bg-teal-500 hover:bg-teal-400 text-slate-900 px-4 py-2 rounded-lg text-sm font-bold">Publicar todos</button>
                 </div>
@@ -61,19 +61,61 @@
             if (!esAdmin) { $('uid').textContent = user.uid; $('no-admin').classList.remove('hidden'); $('no-admin').insertAdjacentHTML('beforeend', '<p class="mt-3 text-sm font-semibold text-red-300">Motivo: ' + esc(motivo) + '</p>'); return; }
             $('panel').classList.remove('hidden');
             catalogo = (await fetch('content/catalogo.json?' + Date.now()).then((r) => r.json())).cursos;
-            $('nuevos').innerHTML = catalogo.map((c) => `
-                <div class="flex gap-3 bg-slate-800 rounded-xl p-3 border border-slate-700">
-                    <img src="${esc(c.poster)}" alt="" class="w-24 h-16 object-cover rounded-lg">
-                    <div><b class="text-white">${esc(c.titulo)}</b><br><span class="text-slate-400">${esc(c.modulos)} módulos · ${esc(c.horas)} h · ${esc(c.preguntas)} preguntas</span></div>
-                </div>`).join('');
             listar();
         });
 
+        // Ficha que se guarda en Firestore para un curso del catálogo.
+        const ficha = (c, i) => ({
+            titulo: c.titulo, descripcion: c.descripcion, nivel: c.nivel, especialidad: c.especialidad,
+            estado: 'activo', contenido: c.id, poster: c.poster, modulos: c.modulos, horas: c.horas,
+            preguntas: c.preguntas, flashcards: c.flashcards, orden: i + 1, fechaCreacion: serverTimestamp(),
+        });
+        const aviso = (txt, ok) => { $('log').className = 'text-sm font-medium ' + (ok ? 'text-green-400' : 'text-red-400'); $('log').textContent = txt; };
+        let publicados = new Map();
+
         async function listar() {
             const qs = await getDocs(collection(db, 'cursos'));
+            publicados = new Map(qs.docs.map((d) => [d.id, d.data()]));
+            // Cursos publicados: cada uno con su botón para quitarlo del catálogo.
             $('actuales').innerHTML = qs.empty ? '<p class="text-slate-500">No hay cursos publicados.</p>' :
-                qs.docs.map((d) => `<div class="flex justify-between bg-slate-800 rounded-lg px-3 py-2"><span>${esc(d.data().titulo || '(sin título)')}</span><span class="text-slate-500 font-mono text-xs">${esc(d.id)}</span></div>`).join('');
+                qs.docs.map((d) => `<div class="flex items-center justify-between gap-3 bg-slate-800 rounded-lg px-3 py-2">
+                    <span>${esc(d.data().titulo || '(sin título)')} <span class="text-slate-500 font-mono text-xs ml-2">${esc(d.id)}</span></span>
+                    <button class="quitar shrink-0 bg-slate-700 hover:bg-red-600 text-slate-200 hover:text-white px-3 py-2 rounded-lg text-xs font-bold" data-id="${esc(d.id)}">Quitar del catálogo</button>
+                </div>`).join('');
+            // Cursos listos: estado y botón para publicar o actualizar solo ese curso.
+            $('nuevos').innerHTML = catalogo.map((c, i) => {
+                const pub = publicados.get(c.id);
+                const desact = pub && (pub.modulos !== c.modulos || pub.preguntas !== c.preguntas || pub.flashcards !== c.flashcards || pub.titulo !== c.titulo);
+                const estado = !pub ? '<span class="text-amber-300">No publicado</span>' : desact ? '<span class="text-sky-300">Publicado con datos viejos</span>' : '<span class="text-green-400">Publicado</span>';
+                const txt = !pub ? 'Publicar' : desact ? 'Actualizar' : 'Volver a publicar';
+                return `<div class="flex gap-3 bg-slate-800 rounded-xl p-3 border border-slate-700">
+                    <img src="${esc(c.poster)}" alt="" class="w-24 h-16 object-cover rounded-lg">
+                    <div class="flex-1 min-w-0"><b class="text-white">${esc(c.titulo)}</b><br><span class="text-slate-400">${esc(c.modulos)} módulos · ${esc(c.horas)} h · ${esc(c.preguntas)} preguntas</span><br><span class="text-xs font-semibold">${estado}</span></div>
+                    <button class="publicar self-center shrink-0 ${pub && !desact ? 'bg-slate-700 hover:bg-slate-600 text-slate-200' : 'bg-teal-500 hover:bg-teal-400 text-slate-900'} px-3 py-2 rounded-lg text-xs font-bold" data-i="${i}">${txt}</button>
+                </div>`;
+            }).join('');
         }
+
+        // Publicar o actualizar un solo curso.
+        $('nuevos').addEventListener('click', async (e) => {
+            const b = e.target.closest('button.publicar'); if (!b) return;
+            const i = Number(b.dataset.i), c = catalogo[i];
+            b.disabled = true; b.textContent = 'Publicando...';
+            try { await setDoc(doc(db, 'cursos', c.id), ficha(c, i)); aviso(`Se publicó ${c.titulo}.`, true); }
+            catch (err) { console.error(err); aviso(`No se pudo publicar ${c.titulo}: revisa las reglas de Firestore.`, false); }
+            listar();
+        });
+
+        // Quitar un solo curso del catálogo (se puede volver a publicar después).
+        $('actuales').addEventListener('click', async (e) => {
+            const b = e.target.closest('button.quitar'); if (!b) return;
+            const id = b.dataset.id, nombre = (publicados.get(id) || {}).titulo || id;
+            if (b.dataset.ok !== '1') { b.dataset.ok = '1'; b.textContent = '¿Seguro? Toca otra vez'; setTimeout(() => { if (b.isConnected) { b.dataset.ok = ''; b.textContent = 'Quitar del catálogo'; } }, 4000); return; }
+            b.disabled = true; b.textContent = 'Quitando...';
+            try { await deleteDoc(doc(db, 'cursos', id)); aviso(`Se quitó ${nombre} del catálogo. Puedes volver a publicarlo abajo.`, true); }
+            catch (err) { console.error(err); aviso(`No se pudo quitar ${nombre}: revisa las reglas de Firestore.`, false); }
+            listar();
+        });
 
         $('btn-borrar').addEventListener('click', async () => {
             const b = $('btn-borrar');
@@ -82,23 +124,21 @@
             try {
                 const qs = await getDocs(collection(db, 'cursos'));
                 await Promise.all(qs.docs.map((d) => deleteDoc(d.ref)));
-                $('log').className = 'text-sm font-medium text-green-400'; $('log').textContent = `Se borraron ${qs.size} cursos.`;
-            } catch (e) { console.error(e); $('log').className = 'text-sm font-medium text-red-400'; $('log').textContent = 'No se pudo borrar: revisa las reglas de Firestore.'; }
+                aviso(`Se borraron ${qs.size} cursos.`, true);
+            } catch (e) { console.error(e); aviso('No se pudo borrar: revisa las reglas de Firestore.', false); }
             b.disabled = false; b.dataset.ok = ''; b.textContent = 'Borrar todos'; listar();
         });
 
+        // Publicar todos: cada curso por separado; si uno falla, los demás sí se publican.
         $('btn-publicar').addEventListener('click', async () => {
             const b = $('btn-publicar'); b.disabled = true; b.textContent = 'Publicando...';
-            try {
-                for (const [i, c] of catalogo.entries()) {
-                    await setDoc(doc(db, 'cursos', c.id), {
-                        titulo: c.titulo, descripcion: c.descripcion, nivel: c.nivel, especialidad: c.especialidad,
-                        estado: 'activo', contenido: c.id, poster: c.poster, modulos: c.modulos, horas: c.horas,
-                        preguntas: c.preguntas, flashcards: c.flashcards, orden: i + 1, fechaCreacion: serverTimestamp(),
-                    });
-                }
-                $('log').className = 'text-sm font-medium text-green-400'; $('log').textContent = `Se publicaron ${catalogo.length} cursos.`;
-            } catch (e) { console.error(e); $('log').className = 'text-sm font-medium text-red-400'; $('log').textContent = 'No se pudo publicar: revisa las reglas de Firestore.'; }
+            const fallos = [];
+            for (const [i, c] of catalogo.entries()) {
+                try { await setDoc(doc(db, 'cursos', c.id), ficha(c, i)); }
+                catch (e) { console.error(c.id, e); fallos.push(c.titulo); }
+            }
+            const ok = catalogo.length - fallos.length;
+            aviso(fallos.length ? `Se publicaron ${ok} de ${catalogo.length}. No se pudieron publicar: ${fallos.join(', ')}.` : `Se publicaron ${ok} cursos.`, !fallos.length);
             b.disabled = false; b.textContent = 'Publicar todos'; listar();
         });
     </script>

@@ -13,6 +13,7 @@
 - Términos: se agregan pagos procesados por Stripe y política de no devoluciones. Redes: Facebook e Instagram ya enlazan a las cuentas de Kronos (TikTok sigue como "Próximamente"). Nueva página "Nosotros" (misión, visión, filosofía y valores, en borrador) enlazada en el pie.
 - Pie: el ícono de TikTok se cambia por Google Maps (ubicación de Kronos) y se agrega el ícono de correo de contacto. Términos: nueva sección "Contacto y ubicación".
 - Versión de la plataforma: 3.1, con historial en términos y condiciones. Modo invitado del curso demo: ya no se pierde al abrir una liga directa del curso (hallazgo de la revisión con Claude en Chrome).
+- Versión 3.2 (pedido de Manuel): en admin.html cada curso se puede publicar, actualizar o quitar del catálogo por separado, con su estado (No publicado / Publicado / Publicado con datos viejos); "Publicar todos" sigue con los demás aunque uno falle.
 - El curso de Control de la circulación no se pudo crear hoy (la respuesta se interrumpió); lo hará la corrida automática del viernes 11.
 
 ## 2026-12-09 (automática)

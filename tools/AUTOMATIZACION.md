@@ -41,6 +41,10 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - `assets/js/terminos.js` pinta el pie compacto (Glosario · Términos y condiciones · Nosotros · redes sociales) en todas las páginas; en index solo llena los íconos de `[data-redes]`. Manuel pidió un pie poco saturado: no agregar bloques grandes al pie. Debe seguir incluido junto a `proteccion.js`. Íconos del pie: Facebook, Instagram, Google Maps (Holbein 135, col. Noche Buena, CDMX 03720) y correo. El correo de contacto de Kronos que aparece en el pie y en `terminos.html#contacto` fue autorizado por Manuel (2026-12-10) como correo público oficial: no quitarlo ni confundirlo con un correo personal. Se arma con JavaScript para dificultar el spam. No agregar otros correos. TikTok se agregará cuando exista la cuenta.
 - Los videos `assets/videos/intro-*.mp4` (con póster en `assets/img/posters/`) no están publicados en ninguna sección: esperar a que Manuel diga dónde van. Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast).
 
+## Panel de administración (admin.html)
+- El 2026-12-10, a petición de Manuel, se agregó a admin.html publicar/actualizar/quitar cada curso por separado y que "Publicar todos" no se detenga si un curso falla. Las tareas automáticas siguen sin tocar admin.html.
+- Al terminar un curso nuevo, el reporte debe recordar a Manuel publicarlo desde admin.html (botón "Publicar" de ese curso o "Publicar todos").
+
 ## Versión de la plataforma
 - `content/version.json` guarda la versión actual y el historial que se muestra en `terminos.html#versiones`. Entero = cambio grande (nuevas funciones, páginas o secciones); decimal = cambio pequeño (curso nuevo, preguntas de egreso, correcciones). En cada corrida que publique algo, subir la versión (normalmente el decimal: 3.1 → 3.2) y agregar la entrada arriba del historial con fecha y resumen.
 
