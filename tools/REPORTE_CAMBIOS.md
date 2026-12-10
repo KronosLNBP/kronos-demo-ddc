@@ -5,6 +5,9 @@
 - Términos y condiciones de uso en un desplegable al pie de todas las páginas (contenido hecho con IA y herramienta complementaria de estudio), con crédito al Dr. Díaz Campuzano y enlace a la Clínica de Rodillas. El enlace "Términos" de login ya abre este texto.
 - Sección "Bienvenida" en la página de inicio con 8 videos cortos (comprimidos de ~40 MB a ~2–3 MB cada uno).
 - Glosario médico nuevo (glosario.html, 50 términos): las palabras técnicas se subrayan en resúmenes, flash cards y explicaciones de todos los cursos y, al tocarlas, abren su definición en lenguaje sencillo.
+- Pie de página: íconos de Facebook, Instagram y TikTok en todas las páginas (aún sin cuentas: muestran "Próximamente"; las URL se ponen en `REDES` de `assets/js/terminos.js`) y enlaces Glosario y Términos en el pie de inicio.
+- Sesión: la página de inicio ya reconoce si iniciaste sesión y muestra tu nombre, "Mi perfil" y "Mis cursos" en lugar de "Iniciar sesión".
+- Catálogo y perfil: el bloque de términos va dentro del área con scroll para no quitarle espacio a los cursos en celular.
 - El curso de Control de la circulación no se pudo crear hoy (la respuesta se interrumpió); lo hará la corrida automática del viernes 11.
 
 ## 2026-12-09 (automática)

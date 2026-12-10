@@ -33,6 +33,7 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 
 ## Términos y condiciones, créditos y videos de bienvenida
 - `assets/js/terminos.js` agrega en todas las páginas el desplegable de términos y condiciones (contenido hecho con IA, herramienta complementaria, no es consejo médico) y el crédito al Dr. Díaz Campuzano con enlace a https://www.clinicaderodillas.com.mx/. No quitarlo; debe seguir incluido junto a `proteccion.js`.
+- Íconos de redes sociales: los pinta `terminos.js`; cuando existan las cuentas, poner sus URL en `REDES`. En páginas con scroll interno (catálogo, perfil) el bloque va dentro de `<div data-terminos>` del `<main>`.
 - Los videos de bienvenida (`assets/videos/intro-*.mp4`) se listan en `intro` de `content/plataforma.json` y se muestran en la sección "Bienvenida" de index. Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast) con póster en `assets/img/posters/`.
 
 ## Qué significa "mejorar un curso existente"
