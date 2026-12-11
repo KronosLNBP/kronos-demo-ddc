@@ -48,5 +48,10 @@
   }
  ],
  "egreso_preguntas": 175,
- "ultima_corrida": "2026-12-10"
+ "ultima_corrida": "2026-12-10",
+ "glosario_cursos": [
+  "cardiologia",
+  "endocrinologia"
+ ],
+ "ultima_mejora_nocturna": "2026-12-11"
 }

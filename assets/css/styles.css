@@ -333,6 +333,14 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 @media (pointer: coarse) {
   .btn.sm, .chip-btn { min-height: 44px; }
   .link { min-height: 44px; padding: 10px 12px; }
+  /* 2026-12-11: resto de botones y enlaces que medían menos de 44 px en celular */
+  .btn { min-height: 44px; }
+  .burger { width: 44px; height: 44px; }
+  .course .brand, .drawer .back { min-height: 44px; min-width: 44px; display: flex; align-items: center; }
+  .course .brand { display: inline-flex; }
+  .toc a { display: inline-flex; align-items: center; min-height: 44px; }
+  .brand { min-height: 44px; }
+  .footer a:not(.kt-red) { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 /* Pie de página: redes sociales y sitio */

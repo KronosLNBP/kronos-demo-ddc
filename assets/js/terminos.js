@@ -26,7 +26,9 @@
     '.kt-pie a{color:#9aa4c7}.kt-pie a:hover{color:#4fd1c5}' +
     '.kt-redes{display:inline-flex;gap:14px;align-items:center;vertical-align:middle}' +
     '.kt-red{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(154,164,199,.12);color:#cfd6f0;transition:background .2s,color .2s}' +
-    '.kt-red:hover,.kt-red:focus-visible{background:#4fd1c5;color:#0b1020}';
+    '.kt-red:hover,.kt-red:focus-visible{background:#4fd1c5;color:#0b1020}' +
+    // En pantallas táctiles, área de toque de 44 px sin cambiar el aspecto del pie.
+    '@media (pointer:coarse){.kt-red{width:44px;height:44px}.kt-pie a:not(.kt-red){display:inline-flex;align-items:center;min-height:44px}}';
 
   function montar() {
     if (document.querySelector('.kt-pie, .kt-redes')) return;
