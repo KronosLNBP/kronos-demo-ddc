@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "3.4",
+  "actual": "3.5",
   "historial": [
+    {
+      "version": "3.5",
+      "fecha": "11 de diciembre de 2026",
+      "cambios": "Pie de página solo con Facebook, Instagram y TikTok; se quitan Google Maps, el correo del pie y la dirección física (KronosMedicine es un producto digital)."
+    },
     {
       "version": "3.4",
       "fecha": "11 de diciembre de 2026",

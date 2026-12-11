@@ -1,5 +1,9 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-11 (a pedido del equipo)
+- Pie de página solo con Facebook, Instagram y TikTok (TikTok como "Próximamente" hasta tener la cuenta). Se quitan Google Maps, el ícono de correo del pie y la dirección física de términos: KronosMedicine es un producto digital, sin oficinas. El correo de contacto sigue en términos y condiciones.
+- Versión 3.5.
+
 ## 2026-12-11 (mejora nocturna)
 - Ortografía: revisión automática de los 9 cursos, egreso (175 casos) y las páginas de alumnos (acentos, palabras repetidas, signos de interrogación, espacios): sin errores que corregir. Los errores de "El alacran mas peligroso…" del caso 151 de egreso son intencionales (es el distractor de una pregunta de redacción).
 - Glosario: 30 términos nuevos (80 en total). Cardiología (15): aterosclerosis, troponina, angina de pecho, isquemia, fibrilación, anticoagulante, ecocardiograma, taponamiento cardiaco, pericardio, estenosis, disección aórtica, marcapasos, trombólisis, betabloqueador y síncope. Endocrinología (15): hipotiroidismo, hipertiroidismo, bocio, TSH, hipófisis, adenoma, cetoacidosis diabética, HbA1c, hipoglucemia, acantosis nigricans, síndrome metabólico, osteoporosis, cortisol, síndrome de Cushing y feocromocitoma. Ya salen subrayados en ambos cursos.
