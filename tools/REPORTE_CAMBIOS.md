@@ -1,5 +1,10 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-10 (automática, jueves)
+- Revisión de la página: 51 vistas revisadas (inicio, catálogo, egreso, planes, shorts, app, aula, glosario, términos, nosotros, login y las 5 rutas de los 8 cursos) sin errores locales, enlaces o imágenes rotas, `undefined`/`NaN` ni JSON inválido; sin erratas comunes detectadas. Protección de contenido presente en las 8 páginas de alumnos. No hubo nada que corregir.
+- Egreso: 20 casos clínicos nuevos (n.º 156–175; total 175) en las áreas con menos preguntas: Otorrinolaringología (epistaxis anterior, VPPB), Medicina familiar (confirmación de hipertensión), Nefrología (hiperpotasemia con cambios en ECG, síndrome nefrótico), Neurología (trombólisis en EVC isquémico, migraña), Epidemiología (valor predictivo positivo, tasa de ataque), Sistemas de salud, Salud global (Reglamento Sanitario Internacional), Oncología (BI-RADS 5, cáncer colorrectal), Salud sexual (anticoncepción de emergencia), Neumología (exacerbación de EPOC), Infectología (profilaxis en VIH), Urgencias (anafilaxia), Cirugía (hernia estrangulada), Salud ocupacional (saturnismo) y Urología (litiasis ureteral). Respuesta correcta repartida (7 A, 7 B, 6 C).
+- Versión 3.3.
+
 ## 2026-12-10 (a pedido de Manuel)
 - UX/UI: la barra superior de los cursos ya cabe en celular (antes el avance se encimaba en el logo y "Salir" quedaba fuera de pantalla); botones y enlaces pequeños con área táctil de 44 px.
 - Términos y condiciones de uso en un desplegable al pie de todas las páginas (contenido hecho con IA y herramienta complementaria de estudio), con crédito al Dr. Díaz Campuzano y enlace a la Clínica de Rodillas. El enlace "Términos" de login ya abre este texto.

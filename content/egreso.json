@@ -2016,6 +2016,266 @@
    ],
    "correcta": 2,
    "explicacion": "El editorial expresa la opinión institucional del medio con argumentos y una exigencia o propuesta."
+  },
+  {
+   "n": 156,
+   "area": "Otorrinolaringología",
+   "caso": "Niño de 9 años que empezó a sangrar por la fosa nasal derecha mientras jugaba. Está tranquilo, con signos vitales normales y sin antecedentes de sangrados ni de uso de medicamentos. El sangrado es constante, en goteo, por delante.",
+   "pregunta": "¿Cuál es la primera medida?",
+   "opciones": [
+    "Inclinar la cabeza hacia atrás y colocar hielo en la nuca",
+    "Comprimir las alas nasales de forma continua 10 a 15 minutos con la cabeza inclinada hacia adelante",
+    "Colocar un taponamiento posterior con sonda de Foley"
+   ],
+   "correcta": 1,
+   "explicacion": "La mayoría de las epistaxis infantiles son anteriores (área de Kiesselbach) y ceden con compresión digital sostenida; inclinar la cabeza hacia atrás hace que trague sangre."
+  },
+  {
+   "n": 157,
+   "area": "Otorrinolaringología",
+   "caso": "Mujer de 52 años con episodios de vértigo rotatorio de menos de un minuto que aparecen al voltearse en la cama o al mirar hacia arriba. No tiene hipoacusia, acúfeno ni datos neurológicos. La maniobra de Dix-Hallpike hacia la derecha provoca nistagmo torsional y vertical hacia arriba, con latencia de unos segundos.",
+   "pregunta": "¿Cuál es el tratamiento de elección?",
+   "opciones": [
+    "Betahistina diaria durante tres meses",
+    "Resonancia magnética de cráneo antes de cualquier manejo",
+    "Maniobra de reposicionamiento de partículas (Epley)"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un vértigo posicional paroxístico benigno del conducto semicircular posterior; la maniobra de Epley lo resuelve en la mayoría de los casos y los fármacos vestibulares no se recomiendan de rutina."
+  },
+  {
+   "n": 158,
+   "area": "Medicina familiar",
+   "caso": "Hombre de 46 años, asintomático, que en dos consultas distintas tuvo presión arterial de 148/94 y 150/96 mmHg. No tiene diabetes, enfermedad renal ni datos de daño a órgano blanco.",
+   "pregunta": "¿Qué es lo más adecuado antes de confirmar el diagnóstico de hipertensión?",
+   "opciones": [
+    "Confirmar con mediciones fuera del consultorio (automedición en casa o monitoreo ambulatorio de 24 horas)",
+    "Iniciar de inmediato dos antihipertensivos combinados",
+    "Solicitar un ecocardiograma y una prueba de esfuerzo"
+   ],
+   "correcta": 0,
+   "explicacion": "Las guías piden confirmar cifras de consultorio con mediciones fuera de él para descartar hipertensión de bata blanca antes de etiquetar y tratar."
+  },
+  {
+   "n": 159,
+   "area": "Nefrología",
+   "caso": "Hombre de 71 años con diabetes y enfermedad renal crónica que toma espironolactona y enalapril. Llega con debilidad. El potasio sérico es de 7.0 mEq/L y el electrocardiograma muestra ondas T picudas y QRS ancho.",
+   "pregunta": "¿Cuál es la primera medida terapéutica?",
+   "opciones": [
+    "Resina de intercambio iónico por vía oral",
+    "Gluconato de calcio intravenoso",
+    "Furosemida por vía oral"
+   ],
+   "correcta": 1,
+   "explicacion": "Con hiperpotasemia y cambios en el ECG, el calcio intravenoso estabiliza la membrana del miocardio en minutos; después se mete potasio a la célula (insulina con glucosa, salbutamol) y se elimina."
+  },
+  {
+   "n": 160,
+   "area": "Nefrología",
+   "caso": "Mujer de 31 años con edema de párpados y piernas de tres semanas. Tiene proteinuria de 6 g en 24 horas, albúmina sérica de 2.0 g/dL y colesterol total de 340 mg/dL. Presión arterial normal y sin hematuria.",
+   "pregunta": "¿Qué complicación es característica de este síndrome?",
+   "opciones": [
+    "Hipercalcemia grave",
+    "Hemorragia digestiva alta",
+    "Trombosis de la vena renal"
+   ],
+   "correcta": 2,
+   "explicacion": "En el síndrome nefrótico se pierden anticoagulantes naturales como la antitrombina III por la orina, lo que favorece trombosis venosas, sobre todo de la vena renal."
+  },
+  {
+   "n": 161,
+   "area": "Neurología",
+   "caso": "Hombre de 67 años con debilidad súbita del brazo y la pierna derechos y dificultad para hablar que iniciaron hace 2 horas. Glucosa capilar de 118 mg/dL, TA de 172/96 mmHg. La tomografía de cráneo simple no muestra hemorragia. No tiene contraindicaciones.",
+   "pregunta": "¿Cuál es el tratamiento indicado?",
+   "opciones": [
+    "Trombólisis intravenosa con alteplasa",
+    "Ácido acetilsalicílico y vigilar evolución en 24 horas",
+    "Bajar la presión a 120/80 mmHg con nitroprusiato"
+   ],
+   "correcta": 0,
+   "explicacion": "Es un evento vascular cerebral isquémico dentro de la ventana de 4.5 horas; la trombólisis intravenosa mejora el pronóstico funcional. La TA solo debe estar por debajo de 185/110 mmHg para aplicarla."
+  },
+  {
+   "n": 162,
+   "area": "Neurología",
+   "caso": "Mujer de 24 años con cefalea pulsátil de un lado de la cabeza, con náusea y molestia a la luz, que dura de 6 a 12 horas y la obliga a acostarse. Le ocurre dos veces al mes y el paracetamol ya no le funciona. Exploración neurológica normal.",
+   "pregunta": "¿Qué tratamiento agudo es el más adecuado?",
+   "opciones": [
+    "Opioide por vía oral en cada crisis",
+    "Un triptán, como sumatriptán, al inicio del dolor",
+    "Ergotamina diaria aunque no tenga dolor"
+   ],
+   "correcta": 1,
+   "explicacion": "Es migraña sin aura de intensidad moderada a grave; los triptanes son el tratamiento agudo específico. Los opioides no se recomiendan y la ergotamina diaria causa cefalea por abuso de medicamentos."
+  },
+  {
+   "n": 163,
+   "area": "Epidemiología",
+   "caso": "Una prueba nueva para detectar tuberculosis se aplica a 100 personas enfermas y 400 sanas. Sale positiva en 80 enfermos y en 40 sanos.",
+   "pregunta": "¿Cuál es su valor predictivo positivo?",
+   "opciones": [
+    "80 %",
+    "90 %",
+    "67 %"
+   ],
+   "correcta": 2,
+   "explicacion": "El valor predictivo positivo es verdaderos positivos entre todos los positivos: 80 / (80 + 40) = 0.67, es decir, 67 %. El 80 % es la sensibilidad y el 90 %, la especificidad."
+  },
+  {
+   "n": 164,
+   "area": "Epidemiología",
+   "caso": "Después de una boda con 120 invitados, 48 presentan diarrea y vómito en las siguientes 12 horas. Todos comieron del mismo banquete.",
+   "pregunta": "¿Cuál es la tasa de ataque del brote?",
+   "opciones": [
+    "40 %",
+    "48 %",
+    "2.5 %"
+   ],
+   "correcta": 0,
+   "explicacion": "La tasa de ataque es el número de enfermos entre la población expuesta en el brote: 48 / 120 = 40 %."
+  },
+  {
+   "n": 165,
+   "area": "Sistemas de salud",
+   "caso": "Se inaugura un hospital general con servicios de medicina interna, cirugía general, pediatría y ginecoobstetricia, que recibe pacientes referidos de los centros de salud de la región.",
+   "pregunta": "¿A qué nivel de atención corresponde?",
+   "opciones": [
+    "Primer nivel",
+    "Segundo nivel",
+    "Tercer nivel"
+   ],
+   "correcta": 1,
+   "explicacion": "El segundo nivel lo forman los hospitales generales con las especialidades básicas; el tercero, los hospitales de alta especialidad e institutos."
+  },
+  {
+   "n": 166,
+   "area": "Salud global",
+   "caso": "En un puerto del país se detectan varios casos de una enfermedad respiratoria grave por un virus nuevo en tripulantes de un barco que llegó del extranjero.",
+   "pregunta": "¿Qué instrumento obliga al país a evaluar el evento y notificarlo a la Organización Mundial de la Salud?",
+   "opciones": [
+    "El Convenio Marco para el Control del Tabaco",
+    "El Codex Alimentarius",
+    "El Reglamento Sanitario Internacional"
+   ],
+   "correcta": 2,
+   "explicacion": "El Reglamento Sanitario Internacional obliga a los países a notificar a la OMS, en un plazo de 24 horas tras evaluarlos, los eventos que puedan ser una emergencia de salud pública internacional."
+  },
+  {
+   "n": 167,
+   "area": "Oncología",
+   "caso": "Mujer de 47 años que se palpó un nódulo de 2 cm en el cuadrante superior externo de la mama izquierda. Es duro, irregular, poco móvil y no duele. La mastografía lo clasifica como BI-RADS 5.",
+   "pregunta": "¿Qué estudio confirma el diagnóstico?",
+   "opciones": [
+    "Biopsia con aguja de corte guiada por imagen",
+    "Marcador tumoral CA 15-3",
+    "Gammagrama óseo"
+   ],
+   "correcta": 0,
+   "explicacion": "Una lesión BI-RADS 5 es muy sugestiva de cáncer y requiere confirmación histológica con biopsia con aguja de corte; los marcadores no sirven para diagnosticar."
+  },
+  {
+   "n": 168,
+   "area": "Oncología",
+   "caso": "Hombre de 63 años con cambios en el hábito intestinal desde hace 4 meses, sangre oscura mezclada con las heces, pérdida de 6 kg y anemia por deficiencia de hierro.",
+   "pregunta": "¿Cuál es el estudio diagnóstico de elección?",
+   "opciones": [
+    "Antígeno carcinoembrionario",
+    "Colonoscopia completa con toma de biopsias",
+    "Sangre oculta en heces"
+   ],
+   "correcta": 1,
+   "explicacion": "Ante síntomas de alarma de cáncer colorrectal, la colonoscopia permite ver la lesión, tomar biopsias y revisar todo el colon; el antígeno carcinoembrionario sirve para seguimiento, no para diagnóstico."
+  },
+  {
+   "n": 169,
+   "area": "Salud sexual",
+   "caso": "Mujer de 22 años acude porque hace 30 horas tuvo una relación sexual y se rompió el condón. No desea embarazarse, no usa otro método y su última menstruación fue hace 12 días.",
+   "pregunta": "¿Qué se le debe ofrecer?",
+   "opciones": [
+    "Esperar a la siguiente menstruación y hacer prueba de embarazo",
+    "Misoprostol por vía vaginal",
+    "Levonorgestrel 1.5 mg por vía oral en una sola toma"
+   ],
+   "correcta": 2,
+   "explicacion": "El levonorgestrel es anticoncepción de emergencia eficaz hasta 72 horas después de la relación (mejor entre más pronto); no es abortivo. También es buen momento para orientarla sobre un método regular."
+  },
+  {
+   "n": 170,
+   "area": "Neumología",
+   "caso": "Hombre de 66 años con EPOC que desde hace 3 días tiene más falta de aire, más flema y la flema cambió de blanca a verde. Saturación de 91 % al aire ambiente, sin datos de choque.",
+   "pregunta": "¿Qué hallazgo justifica agregar un antibiótico a su tratamiento?",
+   "opciones": [
+    "El aumento de la disnea junto con más esputo y esputo purulento",
+    "La saturación de 91 %",
+    "Tener más de 65 años"
+   ],
+   "correcta": 0,
+   "explicacion": "En la exacerbación de EPOC se indica antibiótico cuando el esputo se vuelve purulento junto con más disnea o más volumen de esputo (criterios de Anthonisen), o si requiere ventilación."
+  },
+  {
+   "n": 171,
+   "area": "Infectología",
+   "caso": "Hombre de 34 años con diagnóstico reciente de VIH. Su cuenta de linfocitos CD4 es de 150 células/µL. Está asintomático y va a iniciar antirretrovirales.",
+   "pregunta": "¿Qué profilaxis primaria debe recibir?",
+   "opciones": [
+    "Fluconazol diario",
+    "Trimetoprim con sulfametoxazol",
+    "Azitromicina semanal"
+   ],
+   "correcta": 1,
+   "explicacion": "Con CD4 menores de 200 células/µL se indica trimetoprim con sulfametoxazol para prevenir neumonía por Pneumocystis jirovecii (y toxoplasmosis); la azitromicina se reserva para CD4 menores de 50."
+  },
+  {
+   "n": 172,
+   "area": "Urgencias",
+   "caso": "Mujer de 29 años que, minutos después de una picadura de abeja, presenta ronchas en todo el cuerpo, sibilancias, voz ronca y TA de 80/50 mmHg.",
+   "pregunta": "¿Cuál es el tratamiento inicial?",
+   "opciones": [
+    "Adrenalina intramuscular en la cara lateral del muslo",
+    "Hidrocortisona intravenosa",
+    "Clorfenamina por vía oral"
+   ],
+   "correcta": 0,
+   "explicacion": "Es anafilaxia; la adrenalina intramuscular (0.01 mg/kg, máximo 0.5 mg) es el primer y más importante tratamiento. Antihistamínicos y esteroides son complementarios y no la sustituyen."
+  },
+  {
+   "n": 173,
+   "area": "Cirugía",
+   "caso": "Hombre de 52 años con una hernia inguinal derecha conocida que desde hace 8 horas está dura, muy dolorosa y no se puede meter. Tiene vómito, distensión abdominal, la piel encima está enrojecida y presenta fiebre de 38.3 °C.",
+   "pregunta": "¿Cuál es la conducta correcta?",
+   "opciones": [
+    "Reducción manual forzada y alta con faja",
+    "Cirugía de urgencia",
+    "Analgésico y cita programada a la consulta de cirugía"
+   ],
+   "correcta": 1,
+   "explicacion": "Una hernia irreductible con dolor, oclusión intestinal y datos inflamatorios sugiere estrangulación: el intestino puede necrosarse y requiere cirugía urgente; no se debe intentar reducirla a la fuerza."
+  },
+  {
+   "n": 174,
+   "area": "Salud ocupacional",
+   "caso": "Hombre de 38 años que trabaja en una recicladora de baterías de auto. Tiene dolor abdominal tipo cólico, estreñimiento, cansancio, una línea azul grisácea en el borde de las encías y anemia con punteado basófilo en los eritrocitos.",
+   "pregunta": "¿Qué intoxicación es la más probable?",
+   "opciones": [
+    "Por mercurio",
+    "Por arsénico",
+    "Por plomo"
+   ],
+   "correcta": 2,
+   "explicacion": "El saturnismo (intoxicación por plomo) causa cólico, ribete gingival de Burton, anemia con punteado basófilo y neuropatía; es un riesgo típico del reciclaje de baterías."
+  },
+  {
+   "n": 175,
+   "area": "Urología",
+   "caso": "Hombre de 41 años con dolor lumbar derecho tipo cólico que se irradia a la ingle y hematuria microscópica. La tomografía muestra un cálculo de 5 mm en el uréter distal. Sin fiebre, con función renal normal y dolor controlado.",
+   "pregunta": "¿Cuál es el manejo más adecuado?",
+   "opciones": [
+    "Antiinflamatorio no esteroideo y tamsulosina como terapia expulsiva",
+    "Nefrostomía percutánea de urgencia",
+    "Antibiótico intravenoso y ureteroscopia inmediata"
+   ],
+   "correcta": 0,
+   "explicacion": "Un cálculo ureteral distal de 5 mm sin infección ni obstrucción complicada suele expulsarse solo; los AINE controlan el dolor y la tamsulosina facilita su paso."
   }
  ]
 }
