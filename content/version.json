@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "3.5",
+  "actual": "4.0",
   "historial": [
+    {
+      "version": "4.0",
+      "fecha": "11 de diciembre de 2026",
+      "cambios": "Racha de estudio con medallas (estilo Duolingo) y programa \"Invita a un amigo\": cada alumno tiene su código y gana $10 MXN de descuento por cada amigo que se suscriba."
+    },
     {
       "version": "3.5",
       "fecha": "11 de diciembre de 2026",

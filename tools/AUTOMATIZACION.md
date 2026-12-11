@@ -61,3 +61,6 @@ No borrar módulos ni preguntas: corregirlos o agregar. Registrar en el reporte 
 
 ## Recordatorio para el reporte final
 Los cursos nuevos ya salen en el catálogo (lee `content/catalogo.json`), pero la copia en Firestore se actualiza solo cuando un administrador da "Publicar todos" en admin.html: mencionarlo cuando se agregue un curso.
+
+## Racha y referidos (no romper)
+- `assets/js/logros.js` maneja la racha de estudio (localStorage + users/{uid}.racha) y el programa "Invita a un amigo" (código KR + 6 caracteres del uid). Se usa en curso.html, egreso.html, app.html y planes.html; `terminos.js` guarda `?ref=` en localStorage. No quitar ni cambiar el monto ($10 MXN) sin pedido del equipo. La acreditación la hace el webhook en `functions/index.js`.

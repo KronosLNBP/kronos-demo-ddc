@@ -264,6 +264,14 @@
     }
 
     $('comenzar').addEventListener('click', comenzar);
+    $('comenzar').addEventListener('click', function () {
+      // Hacer un examen cuenta para la racha de estudio.
+      Promise.all([import('./assets/js/firebase.js'), import('./assets/js/logros.js')]).then(function (m) {
+        var auth = m[0].auth, L = m[1], hecho = false;
+        var u = auth.onAuthStateChanged(function (user) { if (hecho) return; hecho = true; u(); L.marcarEstudio(user || null); });
+        setTimeout(function () { if (!hecho) { hecho = true; L.marcarEstudio(null); } }, 4000);
+      }).catch(function () {});
+    }, { once: true });
     $('otra').addEventListener('click', function () { mostrar('inicio'); });
 
     fetch('content/egreso.json').then(function (r) { return r.json(); }).then(function (d) {
@@ -277,7 +285,7 @@
     });
   })();
   </script>
-  <script src="assets/js/terminos.js?v=20261211a"></script>
+  <script src="assets/js/terminos.js?v=20261211b"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

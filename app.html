@@ -64,6 +64,18 @@
                 <div id="status-msg" class="hidden mt-3 text-center p-2 rounded-lg text-xs font-medium"></div>
             </section>
 
+            <!-- Racha de estudio -->
+            <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+                <h2 class="text-2xl font-bold text-white mb-4">Tu racha de estudio</h2>
+                <div id="racha-panel"><p class="text-slate-400 text-sm">Cargando tu racha…</p></div>
+            </section>
+
+            <!-- Invita a un amigo -->
+            <section class="bg-gradient-to-br from-slate-900 to-slate-800 border border-teal-500/40 rounded-2xl p-6 shadow-xl">
+                <h2 class="text-2xl font-bold text-white mb-2">Invita a tus amigos y gana descuentos</h2>
+                <div id="referidos-panel"><p class="text-slate-400 text-sm">Cargando tu código…</p></div>
+            </section>
+
             <!-- Curso demo: avance y último examen -->
             <section>
                 <h2 class="text-2xl font-bold text-white mb-4">Curso demo</h2>
@@ -111,6 +123,11 @@
                 misCursos = d.cursosInscritos || [];
                 pintarPlan(d);
                 pintarDemo(d);
+                import('./assets/js/logros.js').then(async (L) => {
+                    const d2 = await L.registrarReferido(user, d).catch(() => d);
+                    L.pintarRacha(document.getElementById('racha-panel'), await L.leerRacha(user));
+                    L.pintarReferidos(document.getElementById('referidos-panel'), user, d2 || d);
+                }).catch(console.warn);
             } catch (e) { console.error('Error al cargar perfil:', e); }
             cargarCursos();
         });
@@ -214,7 +231,7 @@
 
         document.getElementById('logout-btn').addEventListener('click', salir);
     </script>
-  <script src="assets/js/terminos.js?v=20261211a"></script>
+  <script src="assets/js/terminos.js?v=20261211b"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

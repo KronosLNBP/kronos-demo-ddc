@@ -54,7 +54,16 @@
                 <a id="pay-anual" href="#" class="w-full bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-600 hover:to-yellow-600 text-slate-900 py-3 rounded-xl font-bold transition text-center">Pagar suscripción anual</a>
             </div>
         </div>
-        <p class="text-xs text-slate-500 mt-10 text-center max-w-xl">Pago seguro con Stripe. Tu cuenta se activa en cuanto Stripe confirma el pago.</p>
+        <div class="mt-10 w-full max-w-xl bg-slate-900 border border-slate-700 rounded-2xl p-5 text-center">
+            <p class="text-white font-bold">¿Te invitó un amigo?</p>
+            <p class="text-slate-400 text-sm mb-3">Escribe su código antes de pagar y él recibe $10 MXN de descuento.</p>
+            <form id="ref-form" class="flex gap-2 justify-center">
+                <input id="ref-input" maxlength="8" placeholder="KR123ABC" class="bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white font-mono uppercase w-40 text-center focus:outline-none focus:border-teal-400">
+                <button class="bg-teal-400 hover:bg-teal-300 text-slate-900 font-bold px-4 py-2 rounded-lg text-sm">Aplicar</button>
+            </form>
+            <p id="ref-msg" class="text-xs mt-2 text-slate-400"></p>
+        </div>
+        <p class="text-xs text-slate-500 mt-6 text-center max-w-xl">Pago seguro con Stripe. Tu cuenta se activa en cuanto Stripe confirma el pago.</p>
     </main>
 
     <script type="module">
@@ -68,6 +77,23 @@
         };
 
         requireUser(async (user) => {
+            const L = await import('./assets/js/logros.js');
+            let datosRef = {};
+            try { const s0 = await getDoc(doc(db, 'users', user.uid)); datosRef = s0.exists() ? s0.data() : {}; } catch (e) { /* sin red */ }
+            const msg = document.getElementById('ref-msg'), input = document.getElementById('ref-input');
+            datosRef = await L.registrarReferido(user, datosRef).catch(() => datosRef);
+            if (datosRef.referidoPor) { input.value = datosRef.referidoPor; input.disabled = true; msg.textContent = '✅ Código de invitación registrado.'; }
+            document.getElementById('ref-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const c = input.value.trim().toUpperCase();
+                if (!/^KR[A-Z0-9]{6}$/.test(c)) { msg.textContent = 'El código tiene 8 caracteres y empieza con KR.'; return; }
+                if (c === L.codigoDe(user.uid)) { msg.textContent = 'No puedes usar tu propio código.'; return; }
+                if (datosRef.referidoPor) { msg.textContent = 'Ya tienes un código registrado.'; return; }
+                try { localStorage.setItem('kronos_ref', c); } catch (err) { /* sin almacenamiento */ }
+                datosRef = await L.registrarReferido(user, datosRef).catch(() => datosRef);
+                msg.textContent = datosRef.referidoPor ? '✅ Código registrado. ¡Gracias!' : 'No se pudo registrar el código; intenta de nuevo.';
+                if (datosRef.referidoPor) input.disabled = true;
+            });
             try {
                 const snap = await getDoc(doc(db, 'users', user.uid));
                 document.getElementById('nav-user-name').textContent = (snap.exists() && snap.data().nombre) || user.email;
@@ -83,7 +109,7 @@
 
         document.getElementById('logout-btn').addEventListener('click', salir);
     </script>
-  <script src="assets/js/terminos.js?v=20261211a"></script>
+  <script src="assets/js/terminos.js?v=20261211b"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

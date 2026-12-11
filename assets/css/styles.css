@@ -389,3 +389,6 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .versiones li strong { color: var(--accent, #4fd1c5); font-size: 1.1rem; margin-right: 10px; }
 .versiones li span { color: var(--muted); font-size: .85rem; }
 .versiones li p { margin: 6px 0 0; color: var(--muted); line-height: 1.5; }
+
+/* Chip de racha de estudio */
+.racha-chip{display:inline-flex;align-items:center;gap:4px;background:rgba(249,115,22,.15);color:#fdba74;border:1px solid rgba(249,115,22,.45);border-radius:999px;padding:4px 10px;font-weight:800;font-size:.85rem;min-height:30px}
