@@ -1,5 +1,8 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-11 (a pedido de Manuel)
+- Versión 4.1: en Términos y condiciones, nueva sección "Equipo y fuentes de referencia" con las guías e instituciones en las que se basan los cursos (GPC de México, OMS/OPS, GINA, GOLD, AHA/ACC, ADA, Bethesda, ATLS, Guías de Tokio, Sepsis-3, CDC y escalas clínicas), con la aclaración de que no implican respaldo.
+
 ## 2026-12-11 (funciones nuevas, a pedido del equipo)
 - **Racha de estudio con medallas** (estilo Duolingo/TikTok): cada día que el alumno abre un curso o hace un examen de egreso suma a su racha. Aviso "🔥 ¡Llevas 16 días seguidos estudiando! Síguele.", chip 🔥 con los días junto a su nombre en los cursos y panel en "Mi perfil" con los últimos 7 días y 7 medallas/personajes: Estudiante (1 día), Interno (3), Residente (7), Especialista (14), Jefe de servicio (30), Profesor (60) y Leyenda Kronos (100).
 - **Invita a un amigo**: cada alumno tiene un código (KR + 6 caracteres) y una liga para compartir por WhatsApp desde "Mi perfil". Si un amigo se registra con su liga o escribe el código en Planes y se suscribe, quien invitó recibe $10 MXN de saldo a favor en Stripe que se descuenta solo en su siguiente pago. El perfil muestra amigos registrados, suscritos y descuento ganado.

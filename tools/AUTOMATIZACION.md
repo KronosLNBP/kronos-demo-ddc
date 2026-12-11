@@ -45,6 +45,9 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - El 2026-12-10, a petición de Manuel, se agregó a admin.html publicar/actualizar/quitar cada curso por separado y que "Publicar todos" no se detenga si un curso falla. Las tareas automáticas siguen sin tocar admin.html.
 - Al terminar un curso nuevo, el reporte debe recordar a Manuel publicarlo desde admin.html (botón "Publicar" de ese curso o "Publicar todos").
 
+## Fuentes de referencia (créditos)
+- `terminos.html#fuentes` lista el equipo y las guías e instituciones en las que se basan los cursos (pedido de Manuel, 2026-12-11). Cuando un curso nuevo use una guía o institución que no esté en la lista, agregarla en la línea de su curso. Solo fuentes realmente consultadas; nunca inventar nombres de personas.
+
 ## Versión de la plataforma
 - `content/version.json` guarda la versión actual y el historial que se muestra en `terminos.html#versiones`. Entero = cambio grande (nuevas funciones, páginas o secciones); decimal = cambio pequeño (curso nuevo, preguntas de egreso, correcciones). En cada corrida que publique algo, subir la versión (normalmente el decimal: 3.1 → 3.2) y agregar la entrada arriba del historial con fecha y resumen.
 
