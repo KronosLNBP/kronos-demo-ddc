@@ -49,6 +49,16 @@
                     <span>Continuar con Google</span>
                 </button>
                 <p id="auth-msg" class="mt-4 text-center text-sm font-medium hidden"></p>
+
+                <form id="form-correo" class="mt-5" novalidate>
+                    <label for="input-correo" class="block text-xs font-semibold text-slate-400 mb-2">O entra con tu correo: te enviamos un enlace para verificar que eres tú</label>
+                    <div class="flex gap-2">
+                        <input id="input-correo" type="email" autocomplete="email" inputmode="email" placeholder="tucorreo@ejemplo.com" required
+                               class="flex-1 min-w-0 bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-teal-400" style="-webkit-user-select:text;user-select:text">
+                        <button id="btn-correo" type="submit" class="shrink-0 bg-teal-500 hover:bg-teal-400 text-slate-900 font-bold px-4 py-3 rounded-xl text-sm transition">Enviar enlace</button>
+                    </div>
+                    <p id="correo-msg" class="mt-3 text-sm font-medium hidden"></p>
+                </form>
                 <div class="flex items-center my-6 text-slate-600 text-xs"><span class="flex-1 h-px bg-slate-800"></span><span class="px-3">o</span><span class="flex-1 h-px bg-slate-800"></span></div>
                 <a href="curso.html?id=ddc&invitado=1" class="w-full block text-center border border-slate-700 hover:border-teal-400 text-slate-300 hover:text-white py-3 rounded-xl text-sm font-semibold transition">Ver el curso demo sin cuenta</a>
                 <p class="text-xs text-slate-500 text-center mt-2">Como invitado tu avance solo se guarda en este navegador.</p>
@@ -62,14 +72,96 @@
 
     <script type="module">
         import { auth, db } from "./assets/js/firebase.js";
-        import { signInWithPopup, GoogleAuthProvider, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
+        import { signInWithPopup, GoogleAuthProvider, onAuthStateChanged, sendSignInLinkToEmail, isSignInWithEmailLink, signInWithEmailLink } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
         import { doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
 
         // Solo se permite regresar a páginas de este mismo sitio
         const nextRaw = new URLSearchParams(location.search).get('next') || 'catalogo.html';
         const destino = /^[a-z0-9_-]+\.html([?#].*)?$/i.test(nextRaw) ? nextRaw : 'catalogo.html';
 
-        onAuthStateChanged(auth, (user) => { if (user) location.href = destino; });
+        // Mientras se completa el acceso por enlace no se redirige (se crea primero el perfil).
+        let completandoEnlace = false;
+        onAuthStateChanged(auth, (user) => { if (user && !completandoEnlace) location.href = destino; });
+
+        // Crea el perfil del alumno la primera vez que entra (Google o correo).
+        async function asegurarPerfil(user) {
+            const ref = doc(db, 'users', user.uid);
+            const snap = await getDoc(ref);
+            if (!snap.exists()) {
+                await setDoc(ref, {
+                    nombre: user.displayName || '',
+                    email: user.email,
+                    isPremium: false,
+                    cursosInscritos: [],
+                    fechaCreacion: serverTimestamp()
+                });
+            }
+        }
+
+        // ---------- Acceso con enlace por correo (sin contraseña) ----------
+        const CLAVE_CORREO = 'kronos-correo-acceso';
+        const formCorreo = document.getElementById('form-correo');
+        const inputCorreo = document.getElementById('input-correo');
+        const btnCorreo = document.getElementById('btn-correo');
+        const correoMsg = document.getElementById('correo-msg');
+        const aviso = (texto, ok) => { correoMsg.className = 'mt-3 text-sm font-medium ' + (ok ? 'text-green-400' : 'text-red-400'); correoMsg.textContent = texto; };
+        const leerCorreo = () => { try { return localStorage.getItem(CLAVE_CORREO) || ''; } catch (e) { return ''; } };
+        const guardarCorreo = (c) => { try { c ? localStorage.setItem(CLAVE_CORREO, c) : localStorage.removeItem(CLAVE_CORREO); } catch (e) { /* sin almacenamiento */ } };
+        const errorCorreo = (e) => ({
+            'auth/operation-not-allowed': 'El acceso con enlace por correo todavía no está activado. Mientras tanto, entra con Google.',
+            'auth/invalid-email': 'Ese correo no es válido. Revísalo.',
+            'auth/quota-exceeded': 'Se alcanzó el límite de correos de hoy. Intenta más tarde o entra con Google.',
+            'auth/too-many-requests': 'Demasiados intentos. Espera unos minutos.',
+            'auth/invalid-action-code': 'El enlace ya se usó o caducó. Pide uno nuevo.',
+            'auth/expired-action-code': 'El enlace caducó. Pide uno nuevo.',
+            'auth/unauthorized-continue-uri': 'Este dominio aún no está autorizado en Firebase.',
+        }[e && e.code] || 'No se pudo completar. Intenta de nuevo o entra con Google.');
+
+        async function completarEnlace(correo) {
+            completandoEnlace = true;
+            btnCorreo.disabled = true; btnCorreo.textContent = 'Entrando...';
+            try {
+                const { user } = await signInWithEmailLink(auth, correo, location.href);
+                guardarCorreo('');
+                aviso('Correo verificado. Entrando...', true);
+                await asegurarPerfil(user);
+                location.href = destino;
+            } catch (e) {
+                console.error('Error con el enlace:', e);
+                completandoEnlace = false;
+                aviso(e && e.code === 'auth/invalid-email' ? 'Ese correo no coincide con el del enlace. Escribe el correo al que llegó.' : errorCorreo(e), false);
+                btnCorreo.disabled = false; btnCorreo.textContent = 'Confirmar';
+            }
+        }
+
+        const llegoConEnlace = isSignInWithEmailLink(auth, location.href);
+        if (llegoConEnlace) {
+            // El alumno abrió el enlace del correo: completar el acceso.
+            const guardado = leerCorreo();
+            btnCorreo.textContent = 'Confirmar';
+            if (guardado) { inputCorreo.value = guardado; completarEnlace(guardado); }
+            else aviso('Abriste el enlace en otro dispositivo o navegador: escribe tu correo para confirmar que eres tú.', true);
+        }
+
+        formCorreo.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const correo = inputCorreo.value.trim().toLowerCase();
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) { aviso('Escribe un correo válido.', false); return; }
+            if (llegoConEnlace) { completarEnlace(correo); return; }
+            btnCorreo.disabled = true; btnCorreo.textContent = 'Enviando...';
+            try {
+                const vuelta = location.origin + location.pathname + '?next=' + encodeURIComponent(destino);
+                await sendSignInLinkToEmail(auth, correo, { url: vuelta, handleCodeInApp: true });
+                guardarCorreo(correo);
+                aviso('Listo: revisa tu correo (y la carpeta de spam) y toca el enlace para entrar. El enlace caduca en unas horas.', true);
+                btnCorreo.textContent = 'Reenviar';
+            } catch (err) {
+                console.error('Error al enviar el enlace:', err);
+                aviso(errorCorreo(err), false);
+                btnCorreo.textContent = 'Enviar enlace';
+            }
+            btnCorreo.disabled = false;
+        });
 
         const btn = document.getElementById('btn-google');
         const msg = document.getElementById('auth-msg');
@@ -82,17 +174,7 @@
                 const { user } = await signInWithPopup(auth, new GoogleAuthProvider());
                 msg.className = 'mt-4 text-center text-sm font-medium text-green-400';
                 msg.textContent = 'Verificando cuenta...';
-                const ref = doc(db, 'users', user.uid);
-                const snap = await getDoc(ref);
-                if (!snap.exists()) {
-                    await setDoc(ref, {
-                        nombre: user.displayName || '',
-                        email: user.email,
-                        isPremium: false,
-                        cursosInscritos: [],
-                        fechaCreacion: serverTimestamp()
-                    });
-                }
+                await asegurarPerfil(user);
                 location.href = destino;
             } catch (error) {
                 console.error('Error al autenticar:', error);

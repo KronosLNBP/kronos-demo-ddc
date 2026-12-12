@@ -98,6 +98,20 @@
                     <p class="text-slate-400 text-sm animate-pulse">Cargando tus cursos...</p>
                 </div>
             </section>
+            <section id="zona-cuenta" class="border border-red-500/30 bg-red-500/5 rounded-2xl p-6">
+                <h2 class="text-lg font-bold text-red-300 mb-1">Eliminar mi cuenta</h2>
+                <p class="text-sm text-slate-400 mb-4">Borra tu acceso y tus datos personales de KronosMedicine (nombre, correo, institución, cursos y avance). Esta acción no se puede deshacer.</p>
+                <button id="btn-eliminar" class="bg-transparent border border-red-500/60 text-red-300 hover:bg-red-600 hover:text-white px-4 py-3 rounded-lg text-sm font-bold transition">Eliminar mi cuenta</button>
+                <div id="eliminar-confirma" class="hidden mt-4 bg-slate-950 border border-red-500/40 rounded-xl p-4">
+                    <p class="text-sm text-slate-300 mb-3">Para confirmar escribe <b class="text-red-300">ELIMINAR</b>. Después te pediremos volver a confirmar tu identidad.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <input id="input-eliminar" type="text" autocomplete="off" class="flex-1 min-w-[160px] bg-slate-900 border border-slate-700 rounded-lg px-3 py-3 text-sm text-white focus:outline-none focus:border-red-400" style="-webkit-user-select:text;user-select:text" aria-label="Escribe ELIMINAR para confirmar">
+                        <button id="btn-eliminar-ok" class="bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-lg text-sm font-bold disabled:opacity-40" disabled>Eliminar definitivamente</button>
+                        <button id="btn-eliminar-no" class="bg-slate-800 hover:bg-slate-700 text-slate-200 px-4 py-3 rounded-lg text-sm font-bold">Cancelar</button>
+                    </div>
+                </div>
+                <p id="eliminar-msg" class="hidden mt-3 text-sm font-medium"></p>
+            </section>
         </div>
         <div data-terminos></div>
     </main>
@@ -230,6 +244,54 @@
         });
 
         document.getElementById('logout-btn').addEventListener('click', salir);
+
+        // ---------- Eliminar cuenta ----------
+        // Si hay una suscripción vigente no se borra (Stripe seguiría cobrando): primero hay que cancelarla.
+        let perfilActual = {};
+        const $e = (id) => document.getElementById(id);
+        const avisoEliminar = (t, ok) => { const m = $e('eliminar-msg'); m.className = 'mt-3 text-sm font-medium ' + (ok ? 'text-green-400' : 'text-red-300'); m.textContent = t; };
+        const premiumVigente = (d) => { const exp = d.fechaExpiracion ? d.fechaExpiracion.toDate() : null; return !!d.isPremium && (!exp || exp > new Date()); };
+        $e('btn-eliminar').addEventListener('click', async () => {
+            try { const s = await getDoc(doc(db, 'users', currentUser.uid)); perfilActual = s.exists() ? s.data() : {}; } catch (e) { perfilActual = {}; }
+            if (premiumVigente(perfilActual)) {
+                const exp = perfilActual.fechaExpiracion ? perfilActual.fechaExpiracion.toDate().toLocaleDateString('es-MX') : '';
+                const correo = window.KronosContacto ? window.KronosContacto.correo() : 'nuestro correo de contacto';
+                avisoEliminar(`Tienes una suscripción Premium vigente${exp ? ' hasta el ' + exp : ''}. Para que no se te vuelva a cobrar, primero pide la cancelación de tu suscripción escribiendo a ${correo}; cuando esté cancelada podrás eliminar tu cuenta aquí.`, false);
+                return;
+            }
+            $e('eliminar-confirma').classList.remove('hidden'); $e('input-eliminar').focus();
+        });
+        $e('btn-eliminar-no').addEventListener('click', () => { $e('eliminar-confirma').classList.add('hidden'); $e('input-eliminar').value = ''; $e('btn-eliminar-ok').disabled = true; });
+        $e('input-eliminar').addEventListener('input', (ev) => { $e('btn-eliminar-ok').disabled = ev.target.value.trim().toUpperCase() !== 'ELIMINAR'; });
+        $e('btn-eliminar-ok').addEventListener('click', async () => {
+            const b = $e('btn-eliminar-ok'); b.disabled = true; b.textContent = 'Eliminando...';
+            const A = await import('https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js');
+            const F = await import('https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js');
+            const user = currentUser;
+            try {
+                // 1) Confirmar identidad (Firebase exige un inicio de sesión reciente para borrar la cuenta).
+                if ((user.providerData || []).some((p) => p.providerId === 'google.com')) await A.reauthenticateWithPopup(user, new A.GoogleAuthProvider());
+                // 2) Borrar el perfil; si las reglas no permiten borrarlo, se quitan los datos personales.
+                const ref = doc(db, 'users', user.uid);
+                try { await F.deleteDoc(ref); }
+                catch (e) {
+                    await setDoc(ref, { nombre: F.deleteField(), email: F.deleteField(), institucion: F.deleteField(), rol: F.deleteField(),
+                        cursosInscritos: F.deleteField(), progreso: F.deleteField(), cuentaEliminada: true, fechaEliminacion: serverTimestamp() }, { merge: true });
+                }
+                // 3) Borrar el acceso.
+                await A.deleteUser(user);
+                try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* sin almacenamiento */ }
+                avisoEliminar('Tu cuenta se eliminó. Gracias por estudiar con nosotros.', true);
+                setTimeout(() => { location.href = 'index.html'; }, 2500);
+            } catch (e) {
+                console.error('Error al eliminar la cuenta:', e);
+                const t = { 'auth/requires-recent-login': 'Por seguridad, cierra sesión, vuelve a entrar y repite la eliminación en los siguientes 5 minutos.',
+                            'auth/popup-closed-by-user': 'Cerraste la ventana de confirmación. Tu cuenta no se eliminó.',
+                            'auth/user-mismatch': 'Confirmaste con otra cuenta de Google. Usa la misma cuenta con la que entraste.' }[e && e.code];
+                avisoEliminar(t || 'No se pudo eliminar la cuenta. Intenta de nuevo o escríbenos.', false);
+                b.disabled = false; b.textContent = 'Eliminar definitivamente';
+            }
+        });
     </script>
   <script src="assets/js/terminos.js?v=20261211b"></script>
   <script src="assets/js/proteccion.js"></script>

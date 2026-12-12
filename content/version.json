@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "4.1",
+  "actual": "5.0",
   "historial": [
+    {
+      "version": "5.0",
+      "fecha": "11 de diciembre de 2026",
+      "cambios": "Entrar con enlace por correo (sin contraseña) y opción para eliminar tu cuenta desde Mi perfil."
+    },
     {
       "version": "4.1",
       "fecha": "11 de diciembre de 2026",

@@ -48,6 +48,10 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 ## Fuentes de referencia (créditos)
 - `terminos.html#fuentes` lista el equipo y las guías e instituciones en las que se basan los cursos (pedido de Manuel, 2026-12-11). Cuando un curso nuevo use una guía o institución que no esté en la lista, agregarla en la línea de su curso. Solo fuentes realmente consultadas; nunca inventar nombres de personas.
 
+## Acceso y cuenta (pedido de Manuel, 2026-12-11)
+- login.html: Google + "entrar con enlace por correo" (Firebase, proveedor Correo con vínculo sin contraseña; lo activa Manuel en la consola). Apple descartado por costo. Facebook queda pendiente (requiere app de Meta y política de privacidad). SMS solo si pasan al plan Blaze.
+- app.html: "Eliminar mi cuenta". Si hay Premium vigente se bloquea y pide cancelar la suscripción por correo (no se toca Stripe). Pide escribir ELIMINAR y confirmar identidad con Google; intenta borrar users/{uid} y, si las reglas no lo permiten, borra los datos personales y marca cuentaEliminada; luego borra el acceso.
+
 ## Versión de la plataforma
 - `content/version.json` guarda la versión actual y el historial que se muestra en `terminos.html#versiones`. Entero = cambio grande (nuevas funciones, páginas o secciones); decimal = cambio pequeño (curso nuevo, preguntas de egreso, correcciones). En cada corrida que publique algo, subir la versión (normalmente el decimal: 3.1 → 3.2) y agregar la entrada arriba del historial con fecha y resumen.
 
