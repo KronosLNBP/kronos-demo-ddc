@@ -152,7 +152,7 @@ MODULOS = [
   "puntos": [
    "Neumonía intrahospitalaria: aparece ≥ 48 h después del ingreso. Asociada a ventilador (NAV): ≥ 48 h tras la intubación; la ventilación multiplica el riesgo varias veces.",
    "Temprana (< 5 días): gérmenes de la comunidad (neumococo, H. influenzae, S. aureus sensible). Tardía o con factores de riesgo: Pseudomonas aeruginosa, Acinetobacter baumannii, Klebsiella productora de BLEE y S. aureus resistente a meticilina (grupo ESKAPE).",
-   "Diagnóstico: infiltrado nuevo + fiebre, leucocitosis o secreción purulenta y deterioro de la oxigenación; cultivo de secreción traqueal o lavado broncoalveolar antes del antibiótico. Tratamiento empírico con cobertura antipseudomonas (piperacilina-tazobactam, cefepime o meropenem) ± vancomicina o linezolid.",
+   "Diagnóstico: infiltrado nuevo + fiebre, leucocitosis o secreción purulenta y deterioro de la oxigenación; cultivo de secreción traqueal o lavado broncoalveolar antes del antibiótico. Tratamiento empírico con cobertura antipseudomonas (piperacilina-tazobactam, cefepima o meropenem) ± vancomicina o linezolid.",
    "Neumonía por aspiración: alteración del estado de conciencia, disfagia, alcoholismo, EVC. Afecta los segmentos declives: lóbulo inferior derecho de pie y segmento posterior del lóbulo superior o superior del inferior acostado. Flora mixta con anaerobios.",
    "Absceso pulmonar: cavidad con pus y nivel hidroaéreo, casi siempre por aspiración (anaerobios orales: Bacteroides, Prevotella, Fusobacterium). Agudo < 6 semanas. Tratamiento: amoxicilina-clavulanato o clindamicina por semanas; drenaje si no responde o es muy grande (> 6 cm).",
   ],

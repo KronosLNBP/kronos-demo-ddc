@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "5.2",
+  "actual": "5.3",
   "historial": [
+    {
+      "version": "5.3",
+      "fecha": "12 de diciembre de 2026",
+      "cambios": "30 términos nuevos en el glosario (Neumología y Microbiología), correcciones de ortografía y casillas y enlaces más fáciles de tocar en celular."
+    },
     {
       "version": "5.2",
       "fecha": "11 de diciembre de 2026",

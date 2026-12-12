@@ -337,7 +337,7 @@ MODULOS = [
             ("Antiviral de elección para CMV", "Ganciclovir (o valganciclovir oral).")],
   "preguntas": [
    ("Estudiante de 18 años con fiebre, faringitis exudativa, adenopatías cervicales posteriores y esplenomegalia; tras tomar amoxicilina aparece exantema generalizado.", "¿Qué prueba apoya el diagnóstico?", ["Anticuerpos heterófilos", "ASO", "Cultivo faríngeo para S. pyogenes", "VDRL"], 0, "Mononucleosis por VEB: anticuerpos heterófilos y linfocitos atípicos."),
-   ("Hombre de 68 años con dolor urente y vesículas agrupadas en banda en el lado derecho del tórax, de 48 horas de evolución.", "¿Cuál es el tratamiento?", ["Valaciclovir 1 g cada 8 h por 7 días", "Ganciclovir IV", "Esteroide tópico solo", "Esperar a que se costre sin tratar"], 0, "Herpes zóster en las primeras 72 h: valaciclovir, aciclovir o famciclovir."),
+   ("Hombre de 68 años con dolor urente y vesículas agrupadas en banda en el lado derecho del tórax, de 48 horas de evolución.", "¿Cuál es el tratamiento?", ["Valaciclovir 1 g cada 8 h por 7 días", "Ganciclovir IV", "Esteroide tópico solo", "Esperar a que forme costra sin tratar"], 0, "Herpes zóster en las primeras 72 h: valaciclovir, aciclovir o famciclovir."),
    ("Lactante de 10 meses con fiebre de 40 °C por 3 días, sin foco, en buen estado; al desaparecer la fiebre aparece un exantema rosado en el tronco.", "¿Qué virus lo causa?", ["Herpesvirus humano 6", "Sarampión", "Parvovirus B19", "Rubéola"], 0, "Exantema súbito (roséola): fiebre alta que, al ceder, deja un exantema; VHH-6."),
   ]},
  {"titulo": "Rabia, poliomielitis y priones", "corto": "Rabia, polio y priones",
@@ -387,7 +387,7 @@ MODULOS = [
   "objetivos": ["Interpretar los marcadores serológicos de las hepatitis", "Indicar el tratamiento y la prevención de cada una"],
   "temas": ["Hepatitis A y E", "Hepatitis B: marcadores", "Hepatitis B: tratamiento y complicaciones", "Hepatitis C", "Hepatitis D"],
   "puntos": [
-   "Hepatitis A (picornavirus): fecal-oral, incubación 15–50 días, autolimitada, no se cronifica; falla hepática fulminante en < 1 %, más en adultos mayores y hepatopatas. Dx: IgM anti-VHA. Tx de soporte. Prevención: agua segura, higiene de manos y vacuna.",
+   "Hepatitis A (picornavirus): fecal-oral, incubación 15–50 días, autolimitada, no se cronifica; falla hepática fulminante en < 1 %, más en adultos mayores y hepatópatas. Dx: IgM anti-VHA. Tx de soporte. Prevención: agua segura, higiene de manos y vacuna.",
    "Hepatitis E: fecal-oral (agua contaminada), autolimitada; grave en embarazadas (mortalidad alta en el tercer trimestre) y puede cronificarse en inmunosuprimidos.",
    "Hepatitis B (hepadnavirus, ADN): sexual, parenteral y vertical; incubación 30–180 días. HBsAg = infección (> 6 meses = crónica); anti-HBc IgM = infección aguda; HBeAg y ADN-VHB = replicación; anti-HBs aislado = vacunado; anti-HBs + anti-HBc IgG = infección resuelta. La cronicidad es mayor cuanto menor la edad (90 % en recién nacidos, < 5 % en adultos).",
    "Hepatitis B crónica: riesgo de cirrosis y carcinoma hepatocelular (aun sin cirrosis); tamizaje con ultrasonido cada 6 meses en grupos de riesgo. Tratamiento: tenofovir o entecavir (la lamivudina ya no es de elección por resistencia). Hijo de madre HBsAg positiva: vacuna + inmunoglobulina en las primeras 12 horas.",
