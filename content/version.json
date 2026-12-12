@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "5.0",
+  "actual": "5.1",
   "historial": [
+    {
+      "version": "5.1",
+      "fecha": "11 de diciembre de 2026",
+      "cambios": "Historial de versiones más compacto: solo se ve la versión actual y las anteriores en un desplegable."
+    },
     {
       "version": "5.0",
       "fecha": "11 de diciembre de 2026",

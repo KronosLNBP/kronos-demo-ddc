@@ -6,7 +6,7 @@
   <title>Términos y condiciones | KronosMedicine</title>
   <meta name="description" content="Términos y condiciones de uso de los cursos de KronosMedicine.">
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261211b">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261211v">
 </head>
 <body class="landing">
   <header class="topbar">
@@ -16,7 +16,7 @@
   <main class="wrap legal">
     <p class="eyebrow">Legal</p>
     <h1>Términos y condiciones de uso de los cursos</h1>
-    <p class="muted">Última actualización: 10 de diciembre de 2026 · <strong id="versionActual">Versión 5.0</strong> de la plataforma.</p>
+    <p class="muted">Última actualización: 10 de diciembre de 2026 · <strong id="versionActual">Versión 5.1</strong> de la plataforma.</p>
     <p class="muted">Índice: <a href="#versiones">Historial de versiones</a> · <a href="#contacto">Contacto</a> · <a href="#creditos">Créditos académicos</a> · <a href="#fuentes">Fuentes de referencia</a></p>
     <ol class="legal-lista">
       <li><strong>Contenido hecho con inteligencia artificial.</strong> Los resúmenes, flash cards, preguntas, diagramas, podcast, videos y el glosario de KronosMedicine se elaboran con apoyo de herramientas de inteligencia artificial a partir de material de médicos colaboradores y de Guías de Práctica Clínica. Aunque se revisan, pueden contener errores u omisiones.</li>
@@ -33,6 +33,10 @@
 
     <h2 class="h2" id="versiones">Historial de versiones</h2>
     <ul class="versiones" id="versionesLista"><li>Cargando…</li></ul>
+    <details class="versiones-ant" id="versionesAnt" hidden>
+      <summary id="versionesAntTit">Ver versiones anteriores</summary>
+      <ul class="versiones" id="versionesAntLista"></ul>
+    </details>
 
     <h2 class="h2" id="contacto">Contacto</h2>
     <p>KronosMedicine es un producto 100 % digital: no contamos con oficinas físicas y toda la atención es en línea.</p>
@@ -66,9 +70,15 @@
     fetch('content/version.json').then(function (r) { return r.json(); }).then(function (v) {
       var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
       document.getElementById('versionActual').textContent = 'Versión ' + v.actual;
-      document.getElementById('versionesLista').innerHTML = v.historial.map(function (h) {
-        return '<li><strong>' + esc(h.version) + '</strong><span>' + esc(h.fecha) + '</span><p>' + esc(h.cambios) + '</p></li>';
-      }).join('');
+      var item = function (h) { return '<li><strong>' + esc(h.version) + '</strong><span>' + esc(h.fecha) + '</span><p>' + esc(h.cambios) + '</p></li>'; };
+      // Solo la versión más reciente a la vista; las anteriores en un desplegable.
+      document.getElementById('versionesLista').innerHTML = v.historial.slice(0, 1).map(item).join('');
+      var ant = v.historial.slice(1);
+      if (ant.length) {
+        document.getElementById('versionesAntLista').innerHTML = ant.map(item).join('');
+        document.getElementById('versionesAntTit').textContent = 'Ver versiones anteriores (' + ant.length + ')';
+        document.getElementById('versionesAnt').hidden = false;
+      }
     }).catch(function () {});
     (function () { var a = document.getElementById('correoContacto'); var c = window.KronosContacto && window.KronosContacto.correo(); if (a && c) { a.textContent = c; a.href = 'mailto:' + c; } })();
   </script>

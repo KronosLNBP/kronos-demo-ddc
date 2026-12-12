@@ -1,6 +1,7 @@
 # Reporte de cambios de KronosMedicine
 
 ## 2026-12-11 (a pedido de Manuel)
+- Versión 5.1: en Términos solo se muestra la versión actual; las anteriores quedan en un desplegable.
 - Versión 5.0: entrar con enlace por correo en login (falta activar el proveedor en Firebase) y botón "Eliminar mi cuenta" en Mi perfil (bloqueado si hay Premium vigente).
 - Versión 4.1: en Términos y condiciones, nueva sección "Equipo y fuentes de referencia" con las guías e instituciones en las que se basan los cursos (GPC de México, OMS/OPS, GINA, GOLD, AHA/ACC, ADA, Bethesda, ATLS, Guías de Tokio, Sepsis-3, CDC y escalas clínicas), con la aclaración de que no implican respaldo.
 
