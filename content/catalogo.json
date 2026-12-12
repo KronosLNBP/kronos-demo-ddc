@@ -83,6 +83,18 @@
       "horas": 7.8,
       "preguntas": 60,
       "flashcards": 80
+    },
+    {
+      "id": "circulacion",
+      "titulo": "Control de la circulación",
+      "descripcion": "Presión arterial, sistema nervioso autónomo, barorreflejo, quimiorreceptores, renina-angiotensina, ADH, péptidos natriuréticos y endotelio con enfoque clínico y ENARM",
+      "especialidad": "Fisiología",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-circulacion.jpg",
+      "modulos": 19,
+      "horas": 7.4,
+      "preguntas": 57,
+      "flashcards": 76
     }
   ]
 }

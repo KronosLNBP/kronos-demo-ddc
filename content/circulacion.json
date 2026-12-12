@@ -1,0 +1,2469 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "circulacion",
+  "titulo": "Control de la circulación",
+  "subtitulo": "Presión arterial, sistema nervioso autónomo, barorreflejo, quimiorreceptores, renina-angiotensina, ADH, péptidos natriuréticos y endotelio con enfoque clínico y ENARM",
+  "especialidad": "Fisiología",
+  "duracionMin": 444,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "PAM = GC × RVP",
+    "Arteriolas: vasos de resistencia",
+    "Barorreceptores: IX y X",
+    "Angiotensina II",
+    "ADH: V1 y V2",
+    "Péptido natriurético",
+    "Óxido nítrico"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Homeostasis hemodinámica y presión arterial",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Explicar de qué depende la presión arterial media",
+        "Calcular la PAM, el gasto cardiaco y la presión de pulso"
+      ],
+      "temas": [
+        "Gasto cardiaco = volumen latido × frecuencia",
+        "PAM = GC × RVP",
+        "Presión de pulso",
+        "Mecanismos de corto, mediano y largo plazo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Homeostasis hemodinámica y presión arterial",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Presión arterial",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Control de la circulación de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: La fórmula que lo explica todo: gasto cardiaco por resistencia",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Presión arterial",
+          "minutos": 3,
+          "destino": "Presión arterial"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Resistencia vascular y diámetro del vaso",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar los factores que determinan la resistencia vascular",
+        "Distinguir vasos de resistencia y vasos de capacitancia"
+      ],
+      "temas": [
+        "Ley de Poiseuille",
+        "Radio a la cuarta potencia",
+        "Viscosidad y longitud",
+        "Arteriolas y venas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Resistencia vascular y diámetro del vaso",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Resistencia vascular",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Arteriolas: las llaves de paso de la circulación",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Resistencia vascular",
+          "minutos": 3,
+          "destino": "Resistencia vascular"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Presión central, presión periférica y onda de pulso",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar la presión arterial central de la periférica",
+        "Explicar la amplificación y la reflexión de la onda de pulso"
+      ],
+      "temas": [
+        "Presión aórtica y carotídea",
+        "Presión braquial y radial",
+        "Amplificación del pulso",
+        "Rigidez arterial"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Presión central, presión periférica y onda de pulso",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Onda de pulso",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: ¿Por qué la presión del brazo no es la de la aorta?",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Onda de pulso",
+          "minutos": 3,
+          "destino": "Onda de pulso"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Sistema nervioso simpático y la circulación",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la anatomía de la vía simpática cardiovascular",
+        "Relacionar cada receptor adrenérgico con su efecto"
+      ],
+      "temas": [
+        "Columna intermediolateral T1–L2",
+        "Cadena paravertebral y fibras posganglionares",
+        "Noradrenalina y adrenalina",
+        "Receptores α1, β1 y β2"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sistema nervioso simpático y la circulación",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Simpático",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: El simpático: acelerador y vasoconstrictor",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Simpático",
+          "minutos": 3,
+          "destino": "Simpático"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Sistema nervioso parasimpático y el nervio vago",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir el origen craneosacro del parasimpático",
+        "Explicar el control vagal de la frecuencia cardiaca"
+      ],
+      "temas": [
+        "Nervios craneales III, VII, IX y X",
+        "Segmentos sacros S2–S4",
+        "Nervio vago",
+        "Acetilcolina y receptores M2"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sistema nervioso parasimpático y el nervio vago",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Parasimpático",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: El vago: el freno del corazón",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Parasimpático",
+          "minutos": 3,
+          "destino": "Parasimpático"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Centro vasomotor del tallo cerebral",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Ubicar el centro vasomotor y sus zonas",
+        "Explicar cómo integra señales de receptores y centros superiores"
+      ],
+      "temas": [
+        "Sustancia reticular del bulbo y tercio inferior de la protuberancia",
+        "Zona vasoconstrictora y zona vasodilatadora",
+        "Núcleo del tracto solitario",
+        "Control por hipotálamo y corteza"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Centro vasomotor del tallo cerebral",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Centro vasomotor",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: El centro de mando de la presión arterial",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Centro vasomotor",
+          "minutos": 3,
+          "destino": "Centro vasomotor"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Barorreceptores arteriales: el barorreflejo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la vía del barorreflejo arterial",
+        "Predecir la respuesta del barorreflejo ante cambios de presión"
+      ],
+      "temas": [
+        "Seno carotídeo y arco aórtico",
+        "Nervio de Hering (IX) y vago (X)",
+        "Respuesta ante presión alta y baja",
+        "Reajuste en hipertensión crónica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Barorreceptores arteriales: el barorreflejo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Barorreflejo",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Barorreceptores: el amortiguador de cada latido",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Barorreflejo",
+          "minutos": 3,
+          "destino": "Barorreflejo"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Quimiorreceptores y respuesta isquémica del sistema nervioso central",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el papel de los quimiorreceptores en el control de la presión",
+        "Reconocer la respuesta isquémica del SNC y el reflejo de Cushing"
+      ],
+      "temas": [
+        "Cuerpos carotídeos y aórticos",
+        "Hipoxemia, hipercapnia y acidosis",
+        "Respuesta isquémica del SNC",
+        "Tríada de Cushing"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Quimiorreceptores y respuesta isquémica del sistema nervioso central",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Quimiorreceptores",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Cuando falta oxígeno: quimiorreceptores y reflejo de Cushing",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Quimiorreceptores",
+          "minutos": 3,
+          "destino": "Quimiorreceptores"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Reflejos cardiopulmonares de baja presión",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir los receptores de volumen y su respuesta",
+        "Distinguir los reflejos de Bainbridge, Bezold-Jarisch y de los receptores J"
+      ],
+      "temas": [
+        "Receptores auriculares y de venas pulmonares",
+        "Respuesta al aumento y a la disminución de volumen",
+        "Reflejo de Bainbridge",
+        "Receptores J y reflejo de Bezold-Jarisch"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Reflejos cardiopulmonares de baja presión",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Reflejo cardiopulmonar",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Aurículas que miden el volumen",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Reflejo cardiopulmonar",
+          "minutos": 3,
+          "destino": "Reflejo cardiopulmonar"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Reflejos musculares, respiración y reflejo venoarteriolar",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el reflejo presor del ejercicio",
+        "Describir las variaciones de la presión con la respiración y el reflejo venoarteriolar"
+      ],
+      "temas": [
+        "Ergorreceptores y metaborreceptores",
+        "Arritmia sinusal respiratoria",
+        "Ondas de Traube-Hering y de Mayer",
+        "Reflejo venoarteriolar"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Reflejos musculares, respiración y reflejo venoarteriolar",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Otros reflejos",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Ejercicio, respiración y estar de pie",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Otros reflejos",
+          "minutos": 3,
+          "destino": "Otros reflejos"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Sistema renina-angiotensina-aldosterona",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la cascada renina-angiotensina-aldosterona",
+        "Enumerar los efectos de la angiotensina II y su bloqueo farmacológico"
+      ],
+      "temas": [
+        "Células yuxtaglomerulares y estímulos de la renina",
+        "Angiotensinógeno hepático",
+        "Enzima convertidora en el pulmón",
+        "Efectos de la angiotensina II"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sistema renina-angiotensina-aldosterona",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Renina-angiotensina",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: Renina, angiotensina y la sal",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Renina-angiotensina",
+          "minutos": 3,
+          "destino": "Renina-angiotensina"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Aldosterona y equilibrio de sodio y potasio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la secreción y la acción de la aldosterona",
+        "Reconocer el hiperaldosteronismo primario"
+      ],
+      "temas": [
+        "Zona glomerular de la suprarrenal",
+        "Estímulos: potasio y angiotensina II",
+        "Acción en el túbulo colector",
+        "Hiperaldosteronismo primario"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Aldosterona y equilibrio de sodio y potasio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Aldosterona",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Aldosterona: guarda sodio, tira potasio",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Aldosterona",
+          "minutos": 3,
+          "destino": "Aldosterona"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Hormona antidiurética (vasopresina)",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la síntesis, liberación y estímulos de la ADH",
+        "Relacionar sus receptores con sus efectos y con la clínica"
+      ],
+      "temas": [
+        "Núcleos supraóptico y paraventricular",
+        "Osmorreceptores y volumen",
+        "Receptores V1 y V2",
+        "SIADH, diabetes insípida y vasopresina en el choque"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hormona antidiurética (vasopresina)",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: ADH",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: ADH: agua, sed y vasoconstricción",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: ADH",
+          "minutos": 3,
+          "destino": "ADH"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Péptidos natriuréticos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el origen y la acción de los péptidos natriuréticos",
+        "Aplicar el BNP y el NT-proBNP al diagnóstico de insuficiencia cardiaca"
+      ],
+      "temas": [
+        "Péptido natriurético auricular (ANP)",
+        "Péptido natriurético tipo B (BNP)",
+        "Acciones renales y vasculares",
+        "Neprilisina y sacubitrilo-valsartán"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Péptidos natriuréticos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Péptidos natriuréticos",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: El corazón como glándula: péptidos natriuréticos",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Péptidos natriuréticos",
+          "minutos": 3,
+          "destino": "Péptidos natriuréticos"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Endotelio: óxido nítrico, prostaciclina y endotelinas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las sustancias vasoactivas del endotelio",
+        "Relacionar la disfunción endotelial con la enfermedad y con fármacos"
+      ],
+      "temas": [
+        "Óxido nítrico (factor relajante derivado del endotelio)",
+        "Prostaciclina",
+        "Endotelinas 1, 2 y 3",
+        "Disfunción endotelial y fármacos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Endotelio: óxido nítrico, prostaciclina y endotelinas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Endotelio",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: El endotelio no es solo un recubrimiento",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Endotelio",
+          "minutos": 3,
+          "destino": "Endotelio"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Control local del flujo y autorregulación",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la autorregulación del flujo en corazón, cerebro y riñón",
+        "Distinguir los mecanismos metabólico y miogénico"
+      ],
+      "temas": [
+        "Autorregulación: rango de presión",
+        "Teoría metabólica y miogénica",
+        "Hiperemia activa y reactiva",
+        "Particularidades del cerebro, corazón y riñón"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Control local del flujo y autorregulación",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Autorregulación",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Cada órgano decide cuánta sangre recibe",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Autorregulación",
+          "minutos": 3,
+          "destino": "Autorregulación"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Control a largo plazo: riñón y natriuresis por presión",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar por qué el riñón controla la presión a largo plazo",
+        "Relacionar la ingesta de sal con la presión arterial"
+      ],
+      "temas": [
+        "Diuresis y natriuresis por presión",
+        "Volumen extracelular y gasto cardiaco",
+        "Sensibilidad a la sal",
+        "Hipertensión renovascular"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Control a largo plazo: riñón y natriuresis por presión",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Largo plazo",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: El riñón tiene la última palabra",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Largo plazo",
+          "minutos": 3,
+          "destino": "Largo plazo"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Integración: hemorragia, ortostatismo y síncope",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Integrar la respuesta de todos los sistemas ante la hipotensión",
+        "Aplicar la fisiología al choque hipovolémico, la hipotensión ortostática y el síncope"
+      ],
+      "temas": [
+        "Respuesta escalonada a la hemorragia",
+        "Clases de choque hemorrágico",
+        "Hipotensión ortostática",
+        "Síncope vasovagal"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Integración: hemorragia, ortostatismo y síncope",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Integración clínica",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: respuesta a la caída de la presión arterial",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: Todo junto: qué pasa cuando cae la presión",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Integración clínica",
+          "minutos": 3,
+          "destino": "Integración clínica"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "Fármacos que actúan sobre el control de la circulación",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Relacionar cada grupo de antihipertensivos con el mecanismo que bloquea",
+        "Elegir el tratamiento inicial de la hipertensión según las guías"
+      ],
+      "temas": [
+        "Bloqueo del sistema renina-angiotensina",
+        "Diuréticos y calcioantagonistas",
+        "Betabloqueadores y simpaticolíticos centrales",
+        "Tratamiento inicial según guías"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Fármacos que actúan sobre el control de la circulación",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Farmacología",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: Cada antihipertensivo apaga un mecanismo",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Farmacología",
+          "minutos": 3,
+          "destino": "Farmacología"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Homeostasis hemodinámica y presión arterial",
+      "puntos": [
+        "La homeostasis hemodinámica busca que cada tejido reciba el flujo que necesita manteniendo una presión arterial estable. El sistema nervioso autónomo es el regulador rápido; los riñones y las hormonas, los reguladores lentos.",
+        "Gasto cardiaco (GC): sangre que expulsa el ventrículo izquierdo en un minuto. GC = volumen latido × frecuencia cardiaca (≈ 70 mL × 70 lpm ≈ 5 L/min en reposo).",
+        "La presión arterial media (PAM) se obtiene MULTIPLICANDO, no sumando: PAM = GC × resistencia vascular periférica (RVP). Si una baja, la otra debe subir para mantener la presión.",
+        "Cálculo a la cabecera: PAM ≈ presión diastólica + 1/3 de la presión de pulso (sistólica − diastólica). Con 120/80 mmHg, la PAM es ≈ 93 mmHg; una PAM ≥ 65 mmHg es la meta mínima en el choque.",
+        "Los mecanismos actúan por etapas: segundos (barorreflejo, quimiorreceptores), minutos a horas (renina-angiotensina, ADH, desplazamiento de líquido capilar) y días (riñón: natriuresis por presión)."
+      ],
+      "perla": "El mapa dice 'PAM = GC + RVP': es un error. La relación correcta es un producto: PAM = GC × RVP."
+    },
+    {
+      "id": "m2",
+      "titulo": "Resistencia vascular y diámetro del vaso",
+      "puntos": [
+        "La resistencia vascular depende de la viscosidad de la sangre, la longitud del vaso y, sobre todo, de su radio (ley de Poiseuille): la resistencia es inversamente proporcional al radio elevado a la cuarta potencia.",
+        "Por eso el principal ajuste fisiológico es el cambio de diámetro: si el radio de una arteriola se reduce a la mitad, la resistencia aumenta 16 veces y el flujo cae a 1/16.",
+        "Las arteriolas son los vasos de resistencia: su pared con músculo liso abundante e inervación simpática les permite regular la RVP y la mayor caída de presión del circuito ocurre en ellas.",
+        "Las venas son los vasos de capacitancia: contienen alrededor de dos tercios del volumen sanguíneo. La venoconstricción simpática 'exprime' ese reservorio y aumenta el retorno venoso y la precarga.",
+        "La viscosidad aumenta con el hematocrito: en la policitemia sube la resistencia; en la anemia baja y el gasto cardiaco tiende a aumentar (circulación hiperdinámica)."
+      ],
+      "perla": "Radio a la cuarta potencia: un pequeño cambio de diámetro arteriolar produce un gran cambio de resistencia. Arteriolas = resistencia; venas = capacitancia."
+    },
+    {
+      "id": "m3",
+      "titulo": "Presión central, presión periférica y onda de pulso",
+      "puntos": [
+        "Al salir del corazón, la sangre genera una onda de presión que viaja por las arterias mucho más rápido que la propia sangre; es lo que palpamos como pulso.",
+        "Presión central: la de la aorta ascendente y las carótidas. Es la que 'ven' el ventrículo izquierdo (poscarga), las coronarias y el cerebro, por lo que predice mejor el daño a órganos.",
+        "Presión periférica: la que medimos en arterias braquial o radial. Hacia la periferia la sistólica aumenta (amplificación) porque las arterias son más rígidas y se suman ondas reflejadas; la media y la diastólica casi no cambian.",
+        "Con la edad, la hipertensión y la diabetes las arterias se vuelven rígidas: la onda viaja más rápido, la reflexión regresa en sístole y sube la presión sistólica central y la presión de pulso (hipertensión sistólica aislada del adulto mayor).",
+        "La perfusión coronaria ocurre sobre todo en diástole: depende de la presión diastólica aórtica. Una presión de pulso amplia con diastólica baja reduce la perfusión del miocardio."
+      ],
+      "perla": "El brazo sobreestima la sistólica central en jóvenes (amplificación). En el adulto mayor con arterias rígidas la sistólica central se acerca a la braquial."
+    },
+    {
+      "id": "m4",
+      "titulo": "Sistema nervioso simpático y la circulación",
+      "puntos": [
+        "Es el mayor regulador de la circulación: sus neuronas preganglionares salen de la columna intermediolateral de la médula, de T1 a L2 (origen toracolumbar).",
+        "Hacen sinapsis en los ganglios de la cadena paravertebral (simpática); de ahí salen fibras posganglionares hacia el corazón y casi todos los vasos, salvo los capilares.",
+        "El neurotransmisor posganglionar es la noradrenalina; la médula suprarrenal libera además adrenalina a la sangre. Hay un tono simpático basal: si se bloquea, la presión cae.",
+        "Receptores: α1 en arteriolas y venas → vasoconstricción; β1 en el corazón → aumenta frecuencia, contractilidad y conducción, y en el riñón libera renina; β2 en vasos del músculo y bronquios → vasodilatación y broncodilatación.",
+        "Efecto global de la activación: más frecuencia y fuerza de contracción, vasoconstricción arteriolar (más RVP) y venosa (más retorno venoso), con aumento de la presión arterial."
+      ],
+      "perla": "α1 = constriñe vasos; β1 = corazón y renina; β2 = dilata vasos musculares y bronquios. Origen simpático: T1–L2."
+    },
+    {
+      "id": "m5",
+      "titulo": "Sistema nervioso parasimpático y el nervio vago",
+      "puntos": [
+        "El parasimpático tiene origen craneosacro: nervios craneales III (oculomotor), VII (facial), IX (glosofaríngeo) y X (vago), y segmentos sacros S2 a S4. (Corrección: el nervio VI y S1 no llevan fibras parasimpáticas.)",
+        "Cerca del 75 % de las fibras parasimpáticas viajan en el nervio vago; es el que controla al corazón. Sus ganglios están cerca o dentro del órgano, por lo que las fibras posganglionares son cortas.",
+        "El vago libera acetilcolina sobre receptores muscarínicos M2 del nodo sinusal y del nodo auriculoventricular: baja la frecuencia y enlentece la conducción AV; su efecto sobre la contractilidad ventricular es pequeño.",
+        "En reposo predomina el tono vagal: el nodo sinusal sin inervación late a unos 100 lpm, pero la frecuencia normal es de 60–80 lpm. El vago es el principal regulador de la frecuencia cardiaca en reposo.",
+        "A diferencia del simpático, el parasimpático casi no inerva los vasos sistémicos, así que su papel directo sobre la resistencia vascular es mínimo."
+      ],
+      "perla": "La atropina bloquea los receptores M2 y quita el freno vagal: es el primer fármaco en la bradicardia sinusal sintomática."
+    },
+    {
+      "id": "m6",
+      "titulo": "Centro vasomotor del tallo cerebral",
+      "puntos": [
+        "El centro vasomotor está en la sustancia reticular del bulbo raquídeo y el tercio inferior de la protuberancia. Desde ahí se regula de forma automática la presión arterial.",
+        "Zona vasoconstrictora (bulbo rostral ventrolateral): mantiene el tono simpático y excita el corazón. Zona vasodilatadora (bulbo caudal): inhibe a la anterior y baja el tono simpático.",
+        "Área sensitiva: el núcleo del tracto solitario recibe las señales de barorreceptores y quimiorreceptores por los nervios IX y X y ajusta la respuesta.",
+        "Las porciones laterales excitan al corazón (simpático); la porción medial, a través del núcleo dorsal del vago y del núcleo ambiguo, lo frena (vagal).",
+        "Hipotálamo, sistema límbico y corteza modulan al centro vasomotor: explican la taquicardia por emoción o miedo y el desmayo vasovagal."
+      ],
+      "perla": "Bulbo = centro vasomotor. El núcleo del tracto solitario es la 'puerta de entrada' de barorreceptores y quimiorreceptores."
+    },
+    {
+      "id": "m7",
+      "titulo": "Barorreceptores arteriales: el barorreflejo",
+      "puntos": [
+        "Los barorreceptores de alta presión son terminaciones sensibles al estiramiento en el seno carotídeo y en el arco aórtico.",
+        "El seno carotídeo envía señales por el nervio de Hering, rama del glosofaríngeo (IX); el arco aórtico, por el vago (X). (Corrección: no ambos por el glosofaríngeo.)",
+        "Si la presión sube, disparan más: se inhibe el simpático y se activa el vago → bajan la frecuencia, la contractilidad y la RVP, y aumenta la capacitancia venosa. Si la presión baja, ocurre lo contrario.",
+        "Funcionan mejor entre 60 y 180 mmHg y amortiguan cambios rápidos (al pararse, al toser). En horas a días se reajustan al nuevo nivel, por eso no controlan la hipertensión crónica.",
+        "Aplicación clínica: el masaje del seno carotídeo aumenta el tono vagal y puede frenar una taquicardia supraventricular; en el adulto mayor con hipersensibilidad del seno puede causar síncope."
+      ],
+      "perla": "Seno carotídeo → Hering → IX. Arco aórtico → X. Presión alta → bradicardia y vasodilatación refleja."
+    },
+    {
+      "id": "m8",
+      "titulo": "Quimiorreceptores y respuesta isquémica del sistema nervioso central",
+      "puntos": [
+        "Los quimiorreceptores periféricos están en los cuerpos carotídeos y aórticos; tienen un flujo sanguíneo muy alto y detectan baja PaO2, alta PaCO2 y pH bajo.",
+        "Viajan junto con los barorreceptores (IX y X) al centro vasomotor y estimulan la respiración y el simpático, lo que eleva la presión arterial.",
+        "No participan mucho en condiciones normales: se activan con fuerza cuando la PAM cae por debajo de unos 80 mmHg, como refuerzo del barorreflejo en hemorragia o choque.",
+        "Respuesta isquémica del SNC: si el flujo al tallo cerebral cae mucho (PAM < 60 mmHg), la acumulación de CO2 activa con intensidad máxima el centro vasomotor; es la 'última línea de defensa'.",
+        "Reflejo de Cushing: con hipertensión intracraneal, el cerebro se vuelve isquémico y responde con hipertensión, bradicardia (refleja, por barorreceptores) y respiración irregular. Indica herniación inminente."
+      ],
+      "perla": "Tríada de Cushing = hipertensión + bradicardia + respiración irregular: hipertensión intracraneal grave, urgencia neuroquirúrgica."
+    },
+    {
+      "id": "m9",
+      "titulo": "Reflejos cardiopulmonares de baja presión",
+      "puntos": [
+        "Los receptores de baja presión están en las aurículas, la unión con las venas cavas y pulmonares y la arteria pulmonar. Detectan el estiramiento por volumen, no la presión arterial.",
+        "Si aumenta el volumen: se inhibe el simpático renal (más filtrado y diuresis), se INHIBE la ADH y se libera péptido natriurético auricular. Resultado: se elimina el exceso de agua y sodio.",
+        "Si disminuye el volumen (hemorragia, deshidratación): vasoconstricción, aumento de resistencias, menor capacitancia venosa y liberación de ADH y renina.",
+        "Reflejo de Bainbridge: el estiramiento de la aurícula derecha por más retorno venoso aumenta la frecuencia cardiaca, para que el corazón no se sobrecargue.",
+        "Receptores J (fibras C pulmonares, yuxtacapilares): responden a congestión y edema pulmonar y producen respiración rápida y superficial y sensación de disnea. El reflejo de Bezold-Jarisch (fibras C ventriculares) causa bradicardia e hipotensión, típico del IAM inferior."
+      ],
+      "perla": "Volumen alto → menos ADH + más péptido natriurético → diuresis. (El mapa dice que el reflejo 'inhibe la ADH y el factor natriurético': solo inhibe la ADH; al natriurético lo aumenta.)"
+    },
+    {
+      "id": "m10",
+      "titulo": "Reflejos musculares, respiración y reflejo venoarteriolar",
+      "puntos": [
+        "Ergorreceptores: fibras nerviosas finas del músculo (mecanorreceptores y metaborreceptores, en gran parte amielínicas) que detectan contracción y acumulación de metabolitos en el ejercicio y aumentan la presión, la FC y la ventilación.",
+        "En la inspiración se inhiben las neuronas vagales del núcleo ambiguo y la frecuencia cardiaca sube; en la espiración baja. Es la arritmia sinusal respiratoria, normal en niños y jóvenes.",
+        "Ondas de Traube-Hering: oscilaciones de la presión arterial sincronizadas con la respiración. Ondas de Mayer: oscilaciones más lentas (≈ cada 10 s) por la propia oscilación del barorreflejo.",
+        "Reflejo venoarteriolar: al ponerse de pie, cuando la presión venosa de las piernas supera unos 25 mmHg, un reflejo local de axón contrae las arteriolas de piel, músculo y tejido adiposo y reduce su flujo cerca de un 40–50 %.",
+        "Ese reflejo limita la filtración capilar y el edema al estar de pie; se altera en la neuropatía diabética y en la insuficiencia venosa crónica."
+      ],
+      "perla": "La arritmia sinusal respiratoria (FC sube al inspirar) es normal; no la confundas con una arritmia patológica."
+    },
+    {
+      "id": "m11",
+      "titulo": "Sistema renina-angiotensina-aldosterona",
+      "puntos": [
+        "La renina se produce en las células yuxtaglomerulares de la arteriola aferente. Se libera por baja perfusión renal, poco cloruro de sodio en la mácula densa y estimulación simpática β1.",
+        "La renina actúa sobre el angiotensinógeno (fabricado en el hígado) y lo convierte en angiotensina I. (Corrección: es la renina, no una 'angiotensinasa'; las angiotensinasas degradan a la angiotensina II.)",
+        "La enzima convertidora de angiotensina (ECA), abundante en el endotelio pulmonar, transforma la angiotensina I en angiotensina II; también degrada la bradicinina (por eso los IECA causan tos y angioedema).",
+        "La angiotensina II es la hormona más importante del sistema: vasoconstricción arteriolar potente, liberación de aldosterona, reabsorción de sodio en el túbulo proximal, liberación de ADH, sed y aumento del tono simpático.",
+        "Bloqueo: IECA (enalapril, captopril), ARA II (losartán, telmisartán) y antagonistas de aldosterona. Están contraindicados en el embarazo y en la estenosis bilateral de arterias renales."
+      ],
+      "perla": "Renina = enzima limitante (riñón). ECA = pulmón. Angiotensina II = vasoconstrictor y estimula aldosterona, ADH y sed."
+    },
+    {
+      "id": "m12",
+      "titulo": "Aldosterona y equilibrio de sodio y potasio",
+      "puntos": [
+        "La aldosterona se produce en la zona glomerular de la corteza suprarrenal. Sus estímulos principales son el potasio sérico alto y la angiotensina II; la ACTH tiene un efecto menor.",
+        "Actúa en el túbulo colector cortical (células principales): reabsorbe sodio y, con él, agua; secreta potasio e hidrogeniones. Así expande el volumen extracelular.",
+        "El exceso de aldosterona produce hipertensión, hipopotasemia y alcalosis metabólica; el déficit (enfermedad de Addison) produce hiponatremia, hiperpotasemia e hipotensión.",
+        "Hiperaldosteronismo primario (adenoma o hiperplasia suprarrenal): causa endocrina más frecuente de hipertensión secundaria. Tamizaje con el cociente aldosterona/renina: aldosterona alta con renina suprimida.",
+        "La espironolactona y la eplerenona bloquean su receptor: sirven en hipertensión resistente, hiperaldosteronismo e insuficiencia cardiaca; vigilar hiperpotasemia."
+      ],
+      "perla": "Hipertensión + hipopotasemia espontánea = piensa en hiperaldosteronismo primario y pide el cociente aldosterona/renina."
+    },
+    {
+      "id": "m13",
+      "titulo": "Hormona antidiurética (vasopresina)",
+      "puntos": [
+        "La ADH se sintetiza en los núcleos supraóptico y paraventricular del hipotálamo y se almacena y libera en la neurohipófisis. (Corrección: la hipófisis no la fabrica, solo la libera.)",
+        "Estímulo principal: aumento de la osmolaridad plasmática (sodio extracelular alto), detectado por osmorreceptores hipotalámicos; basta un aumento de 1–2 %. También la estimulan la hipovolemia o hipotensión importantes, el dolor, la náusea y la angiotensina II.",
+        "Receptores V2 en el túbulo colector: insertan acuaporina 2 y reabsorben agua libre (orina concentrada). Receptores V1 en el músculo liso vascular: vasoconstricción.",
+        "Junto con la ADH, la hiperosmolaridad estimula la sed en el hipotálamo; ambos mecanismos corrigen el sodio alto.",
+        "Clínica: exceso de ADH (SIADH) → hiponatremia con orina concentrada; déficit o resistencia (diabetes insípida) → poliuria con orina diluida. En el choque séptico la vasopresina se usa como segundo vasopresor junto a la norepinefrina."
+      ],
+      "perla": "La ADH se fabrica en el hipotálamo y se libera en la neurohipófisis. V2 = agua (riñón); V1 = vasoconstricción."
+    },
+    {
+      "id": "m14",
+      "titulo": "Péptidos natriuréticos",
+      "puntos": [
+        "El péptido natriurético auricular (ANP) se libera de las aurículas cuando se distienden por exceso de volumen; el tipo B (BNP, antes llamado 'cerebral') se libera sobre todo de los ventrículos por estiramiento.",
+        "Producen natriuresis y diuresis (aumentan el filtrado y reducen la reabsorción de sodio), vasodilatación, y frenan la renina, la aldosterona, la ADH y el simpático: son el contrapeso del sistema renina-angiotensina.",
+        "En la insuficiencia cardiaca el BNP y el NT-proBNP aumentan; un valor normal hace poco probable la insuficiencia cardiaca como causa de disnea (alto valor predictivo negativo).",
+        "Se elevan también en la enfermedad renal, la edad avanzada, la fibrilación auricular y el TEP; la obesidad los disminuye.",
+        "La neprilisina degrada los péptidos natriuréticos. El sacubitrilo la inhibe; combinado con valsartán (nunca con un IECA, por riesgo de angioedema) reduce la mortalidad en la insuficiencia cardiaca con FEVI reducida."
+      ],
+      "perla": "BNP o NT-proBNP normal en un paciente con disnea prácticamente descarta insuficiencia cardiaca. Con sacubitrilo-valsartán, usa NT-proBNP (el BNP sube por el fármaco)."
+    },
+    {
+      "id": "m15",
+      "titulo": "Endotelio: óxido nítrico, prostaciclina y endotelinas",
+      "puntos": [
+        "Las células endoteliales recubren todos los vasos y modulan el tono vascular y la presión arterial liberando sustancias vasodilatadoras (óxido nítrico, prostaciclina) y vasoconstrictoras (endotelinas).",
+        "El óxido nítrico (NO), antes llamado factor relajante derivado del endotelio, se forma a partir de L-arginina por la sintasa de NO; difunde al músculo liso, aumenta el GMPc y lo relaja. Lo estimulan el roce del flujo (estrés de cizallamiento) y la acetilcolina.",
+        "La prostaciclina (PGI2) dilata e inhibe la agregación plaquetaria; el tromboxano A2 de las plaquetas hace lo contrario.",
+        "Hay tres endotelinas (ET-1, ET-2 y ET-3); la ET-1 es uno de los vasoconstrictores más potentes conocidos y potencia los efectos de la angiotensina II. Se eleva en hipertensión pulmonar e insuficiencia cardiaca.",
+        "Fármacos: los nitratos liberan NO; el sildenafil prolonga su efecto al inhibir la fosfodiesterasa 5 (nunca combinarlos: hipotensión grave); el bosentán bloquea a la endotelina en la hipertensión arterial pulmonar."
+      ],
+      "perla": "Nitratos + sildenafil = hipotensión profunda: ambos aumentan el GMPc. Pregunta siempre por inhibidores de PDE5 antes de dar nitroglicerina."
+    },
+    {
+      "id": "m16",
+      "titulo": "Control local del flujo y autorregulación",
+      "puntos": [
+        "Autorregulación: capacidad de un órgano de mantener su flujo casi constante aunque cambie la presión arterial, dentro de un rango (aprox. PAM de 60–150 mmHg). Es muy eficaz en cerebro, corazón y riñón.",
+        "Mecanismo miogénico: si sube la presión, el músculo liso arteriolar se estira y se contrae, y así evita el exceso de flujo. Mecanismo metabólico: la acumulación de adenosina, CO2, H+, K+ y la falta de O2 dilatan las arteriolas.",
+        "Corazón: la adenosina es el principal vasodilatador metabólico coronario. Cerebro: el CO2 es el principal regulador; la hiperventilación (CO2 bajo) produce vasoconstricción cerebral. Riñón: retroalimentación tubuloglomerular desde la mácula densa.",
+        "Hiperemia activa: más flujo cuando aumenta la actividad del tejido (músculo en ejercicio). Hiperemia reactiva: flujo aumentado tras liberar una oclusión temporal.",
+        "En la hipertensión crónica la curva de autorregulación cerebral se desplaza a la derecha: bajar la presión demasiado rápido puede causar isquemia cerebral."
+      ],
+      "perla": "En una urgencia hipertensiva no bajes la presión de golpe: la autorregulación cerebral del hipertenso crónico está desplazada a presiones más altas."
+    },
+    {
+      "id": "m17",
+      "titulo": "Control a largo plazo: riñón y natriuresis por presión",
+      "puntos": [
+        "Natriuresis por presión: si la presión arterial sube, el riñón elimina más sodio y agua; si baja, los retiene. Este mecanismo, con ganancia prácticamente infinita, fija la presión a largo plazo.",
+        "La presión se estabiliza donde la eliminación renal de sal y agua iguala la ingesta. Para que exista hipertensión crónica, la curva de función renal tiene que desplazarse a presiones más altas.",
+        "Más sal → más volumen extracelular → más retorno venoso y gasto cardiaco → autorregulación de los tejidos que aumenta la resistencia → hipertensión mantenida.",
+        "Las personas sensibles a la sal (adultos mayores, afrodescendientes, enfermedad renal) elevan más la presión con la ingesta de sodio. La OMS recomienda menos de 5 g de sal al día.",
+        "Hipertensión renovascular: la estenosis de una arteria renal baja la perfusión, aumenta la renina y la presión. Sospéchala en hipertensión de inicio brusco, resistente o con soplo abdominal."
+      ],
+      "perla": "A corto plazo manda el sistema nervioso; a largo plazo manda el riñón. Ninguna hipertensión crónica existe sin un riñón que 'acepte' presiones altas."
+    },
+    {
+      "id": "m18",
+      "titulo": "Integración: hemorragia, ortostatismo y síncope",
+      "puntos": [
+        "Ante una hemorragia: en segundos, barorreflejo (taquicardia, vasoconstricción); en minutos, quimiorreceptores y paso de líquido intersticial al capilar; en horas, renina-angiotensina-aldosterona, ADH y sed; en días, el riñón y la médula ósea reponen volumen y eritrocitos.",
+        "Por esa compensación, en un adulto la presión arterial suele mantenerse hasta perder alrededor del 30 % de la volemia; la taquicardia y la presión de pulso estrecha aparecen antes que la hipotensión (ATLS).",
+        "Hipotensión ortostática: caída de la sistólica ≥ 20 mmHg o de la diastólica ≥ 10 mmHg en los 3 minutos de ponerse de pie. Causas: hipovolemia, fármacos (diuréticos, alfabloqueadores) y disautonomía (diabetes, Parkinson).",
+        "Síncope vasovagal (reflejo): tras estar de pie mucho tiempo, dolor o emoción, cae el tono simpático y sube el vagal → hipotensión y bradicardia. Hay pródromo (calor, náusea, sudoración) y recuperación rápida.",
+        "Tratamiento del síncope reflejo: educación, evitar desencadenantes, hidratación y maniobras de contrapresión (cruzar piernas, apretar los puños)."
+      ],
+      "perla": "La hipotensión es un signo TARDÍO del choque hemorrágico: busca antes la taquicardia, la presión de pulso estrecha y el llenado capilar lento."
+    },
+    {
+      "id": "m19",
+      "titulo": "Fármacos que actúan sobre el control de la circulación",
+      "puntos": [
+        "IECA y ARA II bloquean la angiotensina II: bajan la presión, protegen el riñón con proteinuria y el corazón. Nunca se combinan entre sí; están contraindicados en el embarazo.",
+        "Los calcioantagonistas dihidropiridínicos (amlodipino) dilatan las arteriolas al bloquear la entrada de calcio al músculo liso; su efecto adverso típico es el edema de tobillos.",
+        "Los diuréticos tiazídicos (clortalidona, hidroclorotiazida) reducen el volumen al inicio y la resistencia después; vigilar hipopotasemia, hiponatremia e hiperuricemia.",
+        "Betabloqueadores: reducen la frecuencia, el gasto y la renina; se prefieren cuando hay cardiopatía isquémica, insuficiencia cardiaca o arritmias. Simpaticolíticos centrales (agonistas α2: clonidina, metildopa): reducen la salida simpática del centro vasomotor; la metildopa es de elección en el embarazo junto con nifedipino y labetalol.",
+        "Guías actuales (GPC de México, ESC/ESH): iniciar en la mayoría con dos fármacos en una sola tableta (IECA o ARA II + calcioantagonista o tiazida) y meta habitual < 130/80 mmHg si se tolera."
+      ],
+      "perla": "Embarazo: metildopa, labetalol o nifedipino. Nunca IECA ni ARA II (fetotoxicidad)."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Control de la circulación de un vistazo",
+      "imagen": "assets/img/infografias/circulacion-infografia.svg",
+      "alt": "Infografía de Control de la circulación: control nervioso, reflejos, hormonas y endotelio"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: respuesta a la caída de la presión arterial",
+      "imagen": "assets/img/infografias/circulacion-algoritmo.svg",
+      "alt": "Secuencia de mecanismos que corrigen una caída de la presión arterial, de segundos a días"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Presión arterial",
+      "frente": "Fórmula de la presión arterial media",
+      "reverso": "PAM = gasto cardiaco × resistencia vascular periférica."
+    },
+    {
+      "tema": "Presión arterial",
+      "frente": "Fórmula del gasto cardiaco",
+      "reverso": "Volumen latido × frecuencia cardiaca."
+    },
+    {
+      "tema": "Presión arterial",
+      "frente": "PAM aproximada con 120/80 mmHg",
+      "reverso": "≈ 93 mmHg (80 + 40/3)."
+    },
+    {
+      "tema": "Presión arterial",
+      "frente": "Meta mínima de PAM en el choque",
+      "reverso": "≥ 65 mmHg."
+    },
+    {
+      "tema": "Resistencia vascular",
+      "frente": "Factor que más influye en la resistencia vascular",
+      "reverso": "El radio del vaso (a la cuarta potencia)."
+    },
+    {
+      "tema": "Resistencia vascular",
+      "frente": "Vasos de resistencia",
+      "reverso": "Arteriolas."
+    },
+    {
+      "tema": "Resistencia vascular",
+      "frente": "Vasos de capacitancia",
+      "reverso": "Venas (contienen ≈ 2/3 de la volemia)."
+    },
+    {
+      "tema": "Resistencia vascular",
+      "frente": "Efecto de reducir a la mitad el radio de un vaso",
+      "reverso": "La resistencia aumenta 16 veces."
+    },
+    {
+      "tema": "Onda de pulso",
+      "frente": "Presión que determina la poscarga del ventrículo izquierdo",
+      "reverso": "La presión arterial central (aórtica)."
+    },
+    {
+      "tema": "Onda de pulso",
+      "frente": "¿En qué fase se perfunden sobre todo las coronarias?",
+      "reverso": "En la diástole."
+    },
+    {
+      "tema": "Onda de pulso",
+      "frente": "Efecto de la rigidez arterial sobre la presión de pulso",
+      "reverso": "La aumenta (sube la sistólica y baja la diastólica)."
+    },
+    {
+      "tema": "Onda de pulso",
+      "frente": "Fenómeno por el que la sistólica es mayor en la radial que en la aorta",
+      "reverso": "Amplificación de la onda de pulso."
+    },
+    {
+      "tema": "Simpático",
+      "frente": "Segmentos medulares del origen simpático",
+      "reverso": "T1 a L2 (columna intermediolateral)."
+    },
+    {
+      "tema": "Simpático",
+      "frente": "Neurotransmisor posganglionar simpático en los vasos",
+      "reverso": "Noradrenalina."
+    },
+    {
+      "tema": "Simpático",
+      "frente": "Receptor adrenérgico que libera renina",
+      "reverso": "β1 de las células yuxtaglomerulares."
+    },
+    {
+      "tema": "Simpático",
+      "frente": "Receptor responsable de la vasoconstricción arteriolar",
+      "reverso": "α1."
+    },
+    {
+      "tema": "Parasimpático",
+      "frente": "Nervios craneales con fibras parasimpáticas",
+      "reverso": "III, VII, IX y X."
+    },
+    {
+      "tema": "Parasimpático",
+      "frente": "Segmentos sacros del parasimpático",
+      "reverso": "S2 a S4."
+    },
+    {
+      "tema": "Parasimpático",
+      "frente": "Porcentaje de fibras parasimpáticas en el vago",
+      "reverso": "≈ 75 %."
+    },
+    {
+      "tema": "Parasimpático",
+      "frente": "Receptor sobre el que actúa el vago en el nodo sinusal",
+      "reverso": "Muscarínico M2 (acetilcolina)."
+    },
+    {
+      "tema": "Centro vasomotor",
+      "frente": "Localización del centro vasomotor",
+      "reverso": "Sustancia reticular del bulbo y tercio inferior de la protuberancia."
+    },
+    {
+      "tema": "Centro vasomotor",
+      "frente": "Núcleo que recibe a los barorreceptores",
+      "reverso": "Núcleo del tracto solitario."
+    },
+    {
+      "tema": "Centro vasomotor",
+      "frente": "Función de la zona vasoconstrictora (lateral)",
+      "reverso": "Mantener el tono simpático y excitar el corazón."
+    },
+    {
+      "tema": "Centro vasomotor",
+      "frente": "Núcleos de origen de las fibras vagales cardiacas",
+      "reverso": "Núcleo dorsal del vago y núcleo ambiguo."
+    },
+    {
+      "tema": "Barorreflejo",
+      "frente": "Nervio aferente del seno carotídeo",
+      "reverso": "Nervio de Hering, rama del glosofaríngeo (IX)."
+    },
+    {
+      "tema": "Barorreflejo",
+      "frente": "Nervio aferente del arco aórtico",
+      "reverso": "Vago (X)."
+    },
+    {
+      "tema": "Barorreflejo",
+      "frente": "Respuesta del barorreflejo al subir la presión",
+      "reverso": "Menos simpático y más vagal: baja FC, contractilidad y RVP."
+    },
+    {
+      "tema": "Barorreflejo",
+      "frente": "¿Por qué el barorreflejo no corrige la hipertensión crónica?",
+      "reverso": "Se reajusta al nuevo nivel de presión en horas a días."
+    },
+    {
+      "tema": "Quimiorreceptores",
+      "frente": "Estímulos de los quimiorreceptores periféricos",
+      "reverso": "PaO2 baja, PaCO2 alta y pH bajo."
+    },
+    {
+      "tema": "Quimiorreceptores",
+      "frente": "PAM a partir de la cual se activan con fuerza los quimiorreceptores",
+      "reverso": "Por debajo de ≈ 80 mmHg."
+    },
+    {
+      "tema": "Quimiorreceptores",
+      "frente": "Tríada de Cushing",
+      "reverso": "Hipertensión, bradicardia y respiración irregular."
+    },
+    {
+      "tema": "Quimiorreceptores",
+      "frente": "Estímulo principal de la respuesta isquémica del SNC",
+      "reverso": "Acumulación de CO2 en el centro vasomotor."
+    },
+    {
+      "tema": "Reflejo cardiopulmonar",
+      "frente": "Efecto del aumento de volumen auricular sobre la ADH",
+      "reverso": "La inhibe."
+    },
+    {
+      "tema": "Reflejo cardiopulmonar",
+      "frente": "Reflejo que aumenta la FC al distenderse la aurícula derecha",
+      "reverso": "Reflejo de Bainbridge."
+    },
+    {
+      "tema": "Reflejo cardiopulmonar",
+      "frente": "Receptores pulmonares que se activan en el edema pulmonar",
+      "reverso": "Receptores J (fibras C yuxtacapilares)."
+    },
+    {
+      "tema": "Reflejo cardiopulmonar",
+      "frente": "Reflejo que causa bradicardia e hipotensión en el IAM inferior",
+      "reverso": "Reflejo de Bezold-Jarisch."
+    },
+    {
+      "tema": "Otros reflejos",
+      "frente": "Receptores musculares que elevan la presión durante el ejercicio",
+      "reverso": "Ergorreceptores (mecanorreceptores y metaborreceptores)."
+    },
+    {
+      "tema": "Otros reflejos",
+      "frente": "Arritmia sinusal respiratoria",
+      "reverso": "La FC aumenta en la inspiración y baja en la espiración; es normal."
+    },
+    {
+      "tema": "Otros reflejos",
+      "frente": "Presión venosa que activa el reflejo venoarteriolar",
+      "reverso": "Más de ≈ 25 mmHg (al ponerse de pie)."
+    },
+    {
+      "tema": "Otros reflejos",
+      "frente": "Oscilaciones de la presión sincronizadas con la respiración",
+      "reverso": "Ondas de Traube-Hering."
+    },
+    {
+      "tema": "Renina-angiotensina",
+      "frente": "Sitio de producción de la renina",
+      "reverso": "Células yuxtaglomerulares de la arteriola aferente."
+    },
+    {
+      "tema": "Renina-angiotensina",
+      "frente": "Órgano que produce el angiotensinógeno",
+      "reverso": "El hígado."
+    },
+    {
+      "tema": "Renina-angiotensina",
+      "frente": "Dónde se convierte sobre todo la angiotensina I en II",
+      "reverso": "En el endotelio pulmonar, por la ECA."
+    },
+    {
+      "tema": "Renina-angiotensina",
+      "frente": "Por qué los IECA causan tos",
+      "reverso": "Porque la ECA degrada la bradicinina y esta se acumula."
+    },
+    {
+      "tema": "Aldosterona",
+      "frente": "Capa suprarrenal que produce aldosterona",
+      "reverso": "Zona glomerular."
+    },
+    {
+      "tema": "Aldosterona",
+      "frente": "Dos estímulos principales de la aldosterona",
+      "reverso": "Potasio alto y angiotensina II."
+    },
+    {
+      "tema": "Aldosterona",
+      "frente": "Efecto renal de la aldosterona",
+      "reverso": "Reabsorbe sodio y secreta potasio e hidrogeniones en el túbulo colector."
+    },
+    {
+      "tema": "Aldosterona",
+      "frente": "Prueba de tamizaje del hiperaldosteronismo primario",
+      "reverso": "Cociente aldosterona/renina."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Núcleos que sintetizan la ADH",
+      "reverso": "Supraóptico y paraventricular del hipotálamo."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Estímulo más sensible para liberar ADH",
+      "reverso": "Aumento de la osmolaridad plasmática (1–2 %)."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Receptor de la ADH en el túbulo colector",
+      "reverso": "V2 (acuaporina 2)."
+    },
+    {
+      "tema": "ADH",
+      "frente": "Uso de la vasopresina en el choque séptico",
+      "reverso": "Segundo vasopresor, junto a la norepinefrina."
+    },
+    {
+      "tema": "Péptidos natriuréticos",
+      "frente": "Estímulo de liberación del péptido natriurético auricular",
+      "reverso": "Distensión de las aurículas por exceso de volumen."
+    },
+    {
+      "tema": "Péptidos natriuréticos",
+      "frente": "Hormonas que inhiben los péptidos natriuréticos",
+      "reverso": "Renina, aldosterona y ADH."
+    },
+    {
+      "tema": "Péptidos natriuréticos",
+      "frente": "Enzima que degrada los péptidos natriuréticos",
+      "reverso": "Neprilisina."
+    },
+    {
+      "tema": "Péptidos natriuréticos",
+      "frente": "Fármaco que no debe combinarse con sacubitrilo",
+      "reverso": "Un IECA (riesgo de angioedema)."
+    },
+    {
+      "tema": "Endotelio",
+      "frente": "Nombre antiguo del óxido nítrico",
+      "reverso": "Factor relajante derivado del endotelio."
+    },
+    {
+      "tema": "Endotelio",
+      "frente": "Segundo mensajero del óxido nítrico en el músculo liso",
+      "reverso": "GMPc."
+    },
+    {
+      "tema": "Endotelio",
+      "frente": "Vasoconstrictor endotelial más potente",
+      "reverso": "Endotelina-1."
+    },
+    {
+      "tema": "Endotelio",
+      "frente": "Fármaco que bloquea receptores de endotelina",
+      "reverso": "Bosentán (hipertensión arterial pulmonar)."
+    },
+    {
+      "tema": "Autorregulación",
+      "frente": "Rango aproximado de PAM con autorregulación",
+      "reverso": "≈ 60–150 mmHg."
+    },
+    {
+      "tema": "Autorregulación",
+      "frente": "Principal vasodilatador metabólico coronario",
+      "reverso": "Adenosina."
+    },
+    {
+      "tema": "Autorregulación",
+      "frente": "Principal regulador del flujo cerebral",
+      "reverso": "La PaCO2 (CO2 alto dilata, bajo constriñe)."
+    },
+    {
+      "tema": "Autorregulación",
+      "frente": "Mecanismo autorregulador del riñón ligado a la mácula densa",
+      "reverso": "Retroalimentación tubuloglomerular."
+    },
+    {
+      "tema": "Largo plazo",
+      "frente": "Mecanismo que fija la presión arterial a largo plazo",
+      "reverso": "La natriuresis por presión renal."
+    },
+    {
+      "tema": "Largo plazo",
+      "frente": "Recomendación de la OMS de consumo de sal",
+      "reverso": "Menos de 5 g al día."
+    },
+    {
+      "tema": "Largo plazo",
+      "frente": "Mecanismo de la hipertensión renovascular",
+      "reverso": "Baja perfusión renal → aumento de renina y angiotensina II."
+    },
+    {
+      "tema": "Largo plazo",
+      "frente": "Efecto de la sal en el volumen extracelular",
+      "reverso": "Lo aumenta, junto con el gasto cardiaco."
+    },
+    {
+      "tema": "Integración clínica",
+      "frente": "Definición de hipotensión ortostática",
+      "reverso": "Caída de sistólica ≥ 20 o diastólica ≥ 10 mmHg en 3 min de pie."
+    },
+    {
+      "tema": "Integración clínica",
+      "frente": "Pérdida de volemia a partir de la cual suele aparecer hipotensión",
+      "reverso": "≈ 30 % (choque clase III)."
+    },
+    {
+      "tema": "Integración clínica",
+      "frente": "Mecanismo del síncope vasovagal",
+      "reverso": "Caída brusca del simpático con aumento del tono vagal."
+    },
+    {
+      "tema": "Integración clínica",
+      "frente": "Maniobras útiles en el pródromo del síncope reflejo",
+      "reverso": "Contrapresión: cruzar piernas, apretar puños."
+    },
+    {
+      "tema": "Farmacología",
+      "frente": "Efecto adverso típico del amlodipino",
+      "reverso": "Edema de tobillos."
+    },
+    {
+      "tema": "Farmacología",
+      "frente": "Antihipertensivos contraindicados en el embarazo",
+      "reverso": "IECA y ARA II."
+    },
+    {
+      "tema": "Farmacología",
+      "frente": "Mecanismo de la clonidina y la metildopa",
+      "reverso": "Agonistas α2 centrales: reducen la salida simpática."
+    },
+    {
+      "tema": "Farmacología",
+      "frente": "Tratamiento inicial preferido de la hipertensión en la mayoría de los pacientes",
+      "reverso": "Combinación de dos fármacos en una tableta (IECA/ARA II + calcioantagonista o tiazida)."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "La fórmula que lo explica todo: gasto cardiaco por resistencia",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Arteriolas: las llaves de paso de la circulación",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "¿Por qué la presión del brazo no es la de la aorta?",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "El simpático: acelerador y vasoconstrictor",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "El vago: el freno del corazón",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "El centro de mando de la presión arterial",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Barorreceptores: el amortiguador de cada latido",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Cuando falta oxígeno: quimiorreceptores y reflejo de Cushing",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Aurículas que miden el volumen",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Ejercicio, respiración y estar de pie",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "Renina, angiotensina y la sal",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Aldosterona: guarda sodio, tira potasio",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "ADH: agua, sed y vasoconstricción",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "El corazón como glándula: péptidos natriuréticos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "El endotelio no es solo un recubrimiento",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Cada órgano decide cuánta sangre recibe",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "El riñón tiene la última palabra",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "Todo junto: qué pasa cuando cae la presión",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "Cada antihipertensivo apaga un mecanismo",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Presión arterial",
+        "modulo": "m1",
+        "caso": "Paciente con TA de 150/90 mmHg en consulta.",
+        "pregunta": "¿Cuál es su presión arterial media aproximada?",
+        "opciones": [
+          "120 mmHg",
+          "100 mmHg",
+          "110 mmHg",
+          "130 mmHg"
+        ],
+        "correcta": 2,
+        "explicacion": "PAM ≈ 90 + (60/3) = 110 mmHg."
+      },
+      {
+        "tema": "Presión arterial",
+        "modulo": "m1",
+        "caso": "En un paciente con sepsis la resistencia vascular periférica cae a la mitad y el gasto cardiaco no cambia.",
+        "pregunta": "¿Qué ocurre con la presión arterial media?",
+        "opciones": [
+          "No cambia",
+          "Se duplica",
+          "Disminuye a la mitad",
+          "Aumenta ligeramente"
+        ],
+        "correcta": 2,
+        "explicacion": "La PAM es el producto de GC y RVP; si la RVP baja a la mitad sin compensación, la PAM también."
+      },
+      {
+        "tema": "Presión arterial",
+        "modulo": "m1",
+        "caso": "Un atleta tiene volumen latido de 100 mL y frecuencia cardiaca de 50 lpm.",
+        "pregunta": "¿Cuál es su gasto cardiaco?",
+        "opciones": [
+          "5 L/min",
+          "2.5 L/min",
+          "10 L/min",
+          "150 mL/min"
+        ],
+        "correcta": 0,
+        "explicacion": "GC = 100 mL × 50 lpm = 5000 mL/min = 5 L/min."
+      },
+      {
+        "tema": "Resistencia vascular",
+        "modulo": "m2",
+        "caso": "En un experimento, el radio de una arteriola disminuye a la mitad sin otros cambios.",
+        "pregunta": "¿Cuánto aumenta su resistencia?",
+        "opciones": [
+          "16 veces",
+          "2 veces",
+          "4 veces",
+          "8 veces"
+        ],
+        "correcta": 0,
+        "explicacion": "La resistencia es inversamente proporcional a r⁴: (1/2)⁴ = 1/16, así que aumenta 16 veces."
+      },
+      {
+        "tema": "Resistencia vascular",
+        "modulo": "m2",
+        "caso": "Paciente con policitemia vera y hematocrito de 62 %.",
+        "pregunta": "¿Qué cambio hemodinámico se espera por la viscosidad?",
+        "opciones": [
+          "Aumento de la resistencia vascular",
+          "Disminución de la resistencia vascular",
+          "Aumento de la capacitancia venosa",
+          "Ningún cambio en la resistencia"
+        ],
+        "correcta": 0,
+        "explicacion": "Más hematocrito significa más viscosidad y más resistencia al flujo."
+      },
+      {
+        "tema": "Resistencia vascular",
+        "modulo": "m2",
+        "caso": "Durante una hemorragia el simpático contrae las venas.",
+        "pregunta": "¿Cuál es el principal beneficio de esa venoconstricción?",
+        "opciones": [
+          "Disminuir la poscarga",
+          "Reducir la frecuencia cardiaca",
+          "Aumentar el retorno venoso y la precarga",
+          "Aumentar la filtración capilar"
+        ],
+        "correcta": 2,
+        "explicacion": "Las venas son un reservorio; al contraerse desplazan sangre hacia el corazón."
+      },
+      {
+        "tema": "Onda de pulso",
+        "modulo": "m3",
+        "caso": "Hombre de 78 años con TA de 172/68 mmHg, sin otros hallazgos.",
+        "pregunta": "¿Cuál es el mecanismo principal de su hipertensión?",
+        "opciones": [
+          "Aumento del gasto cardiaco por hipertiroidismo",
+          "Vasoconstricción arteriolar por feocromocitoma",
+          "Rigidez de las grandes arterias",
+          "Hipervolemia por insuficiencia renal"
+        ],
+        "correcta": 2,
+        "explicacion": "La hipertensión sistólica aislada con presión de pulso amplia en el adulto mayor se debe a la rigidez aórtica."
+      },
+      {
+        "tema": "Onda de pulso",
+        "modulo": "m3",
+        "caso": "Joven de 20 años con TA braquial de 130/70 mmHg.",
+        "pregunta": "¿Cómo será su presión sistólica aórtica respecto a la braquial?",
+        "opciones": [
+          "Mayor",
+          "Igual",
+          "Menor",
+          "Imposible de estimar"
+        ],
+        "correcta": 2,
+        "explicacion": "En jóvenes la amplificación hace que la sistólica periférica sea mayor que la central."
+      },
+      {
+        "tema": "Onda de pulso",
+        "modulo": "m3",
+        "caso": "Paciente con insuficiencia aórtica grave: TA 160/40 mmHg y angina de esfuerzo sin lesiones coronarias.",
+        "pregunta": "¿Qué explica mejor su angina?",
+        "opciones": [
+          "Espasmo coronario",
+          "Aumento de la presión diastólica",
+          "Bradicardia extrema",
+          "Presión diastólica aórtica baja que reduce la perfusión coronaria"
+        ],
+        "correcta": 3,
+        "explicacion": "Las coronarias se llenan en diástole; una diastólica muy baja disminuye el flujo coronario."
+      },
+      {
+        "tema": "Simpático",
+        "modulo": "m4",
+        "caso": "Un paciente recibe un bloqueador β1 selectivo.",
+        "pregunta": "¿Qué efecto se espera?",
+        "opciones": [
+          "Menor frecuencia cardiaca y menor liberación de renina",
+          "Vasodilatación por bloqueo α1",
+          "Broncodilatación",
+          "Aumento de la contractilidad"
+        ],
+        "correcta": 0,
+        "explicacion": "El bloqueo β1 reduce frecuencia, contractilidad y secreción de renina."
+      },
+      {
+        "tema": "Simpático",
+        "modulo": "m4",
+        "caso": "Lesión medular completa a nivel de C5 en un hombre de 25 años, con hipotensión y bradicardia.",
+        "pregunta": "¿Por qué ocurre este cuadro?",
+        "opciones": [
+          "Se pierde la salida simpática toracolumbar mientras el vago queda intacto",
+          "Hay pérdida de volumen por hemorragia",
+          "Se destruye el núcleo del vago",
+          "Aumenta la liberación de catecolaminas"
+        ],
+        "correcta": 0,
+        "explicacion": "En el choque neurogénico se interrumpe el simpático (T1–L2) y predomina el tono vagal."
+      },
+      {
+        "tema": "Simpático",
+        "modulo": "m4",
+        "caso": "Se administra fenilefrina a un paciente hipotenso.",
+        "pregunta": "¿Sobre qué receptor actúa para subir la presión?",
+        "opciones": [
+          "β1",
+          "β2",
+          "M2",
+          "α1"
+        ],
+        "correcta": 3,
+        "explicacion": "La fenilefrina es agonista α1: produce vasoconstricción y aumenta la RVP."
+      },
+      {
+        "tema": "Parasimpático",
+        "modulo": "m5",
+        "caso": "Paciente con FC de 38 lpm, mareo y TA de 82/50 mmHg tras un IAM inferior.",
+        "pregunta": "¿Cuál es el fármaco inicial?",
+        "opciones": [
+          "Atropina",
+          "Adenosina",
+          "Metoprolol",
+          "Amiodarona"
+        ],
+        "correcta": 0,
+        "explicacion": "La bradicardia sintomática por tono vagal responde a atropina, antagonista muscarínico."
+      },
+      {
+        "tema": "Parasimpático",
+        "modulo": "m5",
+        "caso": "Trasplante cardiaco reciente: el corazón está denervado.",
+        "pregunta": "¿Qué frecuencia cardiaca en reposo es esperable?",
+        "opciones": [
+          "Alrededor de 100 lpm",
+          "Alrededor de 50 lpm",
+          "Alrededor de 70 lpm",
+          "Más de 150 lpm"
+        ],
+        "correcta": 0,
+        "explicacion": "Sin tono vagal, el nodo sinusal late a su frecuencia intrínseca, cercana a 100 lpm."
+      },
+      {
+        "tema": "Parasimpático",
+        "modulo": "m5",
+        "caso": "Un estudiante afirma que el nervio motor ocular externo (VI) lleva fibras parasimpáticas.",
+        "pregunta": "¿Qué nervios craneales sí las llevan?",
+        "opciones": [
+          "III, VII, IX y X",
+          "III, VI, IX y X",
+          "V, VII, IX y X",
+          "Solo el X"
+        ],
+        "correcta": 0,
+        "explicacion": "El parasimpático craneal viaja en III, VII, IX y X; el VI es solo motor."
+      },
+      {
+        "tema": "Centro vasomotor",
+        "modulo": "m6",
+        "caso": "EVC del bulbo raquídeo con inestabilidad grave de la presión arterial.",
+        "pregunta": "¿Qué estructura lesionada lo explica?",
+        "opciones": [
+          "Centro vasomotor",
+          "Hipotálamo anterior",
+          "Corteza motora",
+          "Cerebelo"
+        ],
+        "correcta": 0,
+        "explicacion": "El centro vasomotor está en el bulbo y la protuberancia inferior."
+      },
+      {
+        "tema": "Centro vasomotor",
+        "modulo": "m6",
+        "caso": "Las señales de los barorreceptores carotídeos llegan al tallo cerebral.",
+        "pregunta": "¿En qué núcleo hacen la primera sinapsis?",
+        "opciones": [
+          "Núcleo ambiguo",
+          "Núcleo rojo",
+          "Núcleo supraóptico",
+          "Núcleo del tracto solitario"
+        ],
+        "correcta": 3,
+        "explicacion": "El núcleo del tracto solitario es el área sensitiva del centro vasomotor."
+      },
+      {
+        "tema": "Centro vasomotor",
+        "modulo": "m6",
+        "caso": "Una estudiante se pone muy pálida y su pulso sube al presentar un examen oral.",
+        "pregunta": "¿Qué estructura inicia esta respuesta sobre el centro vasomotor?",
+        "opciones": [
+          "Hipotálamo y sistema límbico",
+          "Médula espinal sacra",
+          "Ganglios basales",
+          "Nervio frénico"
+        ],
+        "correcta": 0,
+        "explicacion": "Las emociones actúan a través del hipotálamo y el sistema límbico sobre el centro vasomotor."
+      },
+      {
+        "tema": "Barorreflejo",
+        "modulo": "m7",
+        "caso": "Joven con taquicardia supraventricular estable de 190 lpm.",
+        "pregunta": "¿Qué maniobra aprovecha el barorreflejo para intentar revertirla?",
+        "opciones": [
+          "Presión ocular prolongada",
+          "Elevación pasiva de piernas en posición sentada",
+          "Hiperventilación",
+          "Masaje del seno carotídeo"
+        ],
+        "correcta": 3,
+        "explicacion": "El masaje carotídeo simula presión alta y aumenta el tono vagal sobre el nodo AV."
+      },
+      {
+        "tema": "Barorreflejo",
+        "modulo": "m7",
+        "caso": "Se administra fenilefrina IV y la presión sube de forma brusca.",
+        "pregunta": "¿Qué cambio reflejo de la frecuencia cardiaca se espera?",
+        "opciones": [
+          "Bradicardia",
+          "Taquicardia",
+          "Ningún cambio",
+          "Fibrilación auricular"
+        ],
+        "correcta": 0,
+        "explicacion": "La presión alta estimula a los barorreceptores, que aumentan el tono vagal y bajan la FC."
+      },
+      {
+        "tema": "Barorreflejo",
+        "modulo": "m7",
+        "caso": "Un alumno dice que el seno carotídeo y el arco aórtico se inervan por el glosofaríngeo.",
+        "pregunta": "¿Cuál es la inervación correcta?",
+        "opciones": [
+          "Seno carotídeo por IX (nervio de Hering) y arco aórtico por X",
+          "Ambos por el X",
+          "Ambos por el IX",
+          "Seno carotídeo por X y arco aórtico por IX"
+        ],
+        "correcta": 0,
+        "explicacion": "El seno carotídeo usa la rama de Hering del glosofaríngeo; el arco aórtico, el vago."
+      },
+      {
+        "tema": "Quimiorreceptores",
+        "modulo": "m8",
+        "caso": "Hombre con TCE grave, Glasgow 6, TA 190/100 mmHg, FC 48 lpm y respiración irregular.",
+        "pregunta": "¿Qué indica este cuadro?",
+        "opciones": [
+          "Choque neurogénico",
+          "Crisis hipertensiva esencial",
+          "Sobredosis de betabloqueador",
+          "Hipertensión intracraneal con riesgo de herniación (reflejo de Cushing)"
+        ],
+        "correcta": 3,
+        "explicacion": "La tríada de Cushing refleja isquemia del tallo por hipertensión intracraneal."
+      },
+      {
+        "tema": "Quimiorreceptores",
+        "modulo": "m8",
+        "caso": "Paciente con hemorragia y PAM de 70 mmHg.",
+        "pregunta": "¿Qué receptores se suman al barorreflejo para estimular el simpático?",
+        "opciones": [
+          "Receptores J pulmonares",
+          "Quimiorreceptores carotídeos y aórticos",
+          "Osmorreceptores hipotalámicos",
+          "Receptores auriculares de volumen"
+        ],
+        "correcta": 1,
+        "explicacion": "Con PAM menor de 80 mmHg el flujo a los cuerpos carotídeos cae y se activan los quimiorreceptores."
+      },
+      {
+        "tema": "Quimiorreceptores",
+        "modulo": "m8",
+        "caso": "Paciente con EPOC e hipoxemia crónica.",
+        "pregunta": "¿Dónde están los receptores que detectan la baja PaO2 y estimulan la ventilación?",
+        "opciones": [
+          "Seno carotídeo",
+          "Aurículas",
+          "Cuerpos carotídeos y aórticos",
+          "Mácula densa"
+        ],
+        "correcta": 2,
+        "explicacion": "Los cuerpos carotídeos y aórticos son los quimiorreceptores periféricos sensibles a la hipoxemia."
+      },
+      {
+        "tema": "Reflejo cardiopulmonar",
+        "modulo": "m9",
+        "caso": "Paciente que recibe 3 L de solución salina en 2 horas.",
+        "pregunta": "¿Qué respuesta de los receptores auriculares se espera?",
+        "opciones": [
+          "Aumento de ADH y de renina",
+          "Vasoconstricción renal",
+          "Disminución de la diuresis",
+          "Inhibición de ADH y aumento del péptido natriurético auricular"
+        ],
+        "correcta": 3,
+        "explicacion": "La distensión auricular favorece la eliminación de agua y sodio."
+      },
+      {
+        "tema": "Reflejo cardiopulmonar",
+        "modulo": "m9",
+        "caso": "Hombre con IAM inferior que desarrolla FC de 45 lpm y TA de 80/50 mmHg.",
+        "pregunta": "¿Qué reflejo explica este hallazgo?",
+        "opciones": [
+          "Bainbridge",
+          "Bezold-Jarisch",
+          "Cushing",
+          "Hering-Breuer"
+        ],
+        "correcta": 1,
+        "explicacion": "La activación de fibras C de la cara inferior del ventrículo produce bradicardia e hipotensión."
+      },
+      {
+        "tema": "Reflejo cardiopulmonar",
+        "modulo": "m9",
+        "caso": "Paciente con edema agudo pulmonar, taquipnea superficial y disnea intensa.",
+        "pregunta": "¿Qué receptores participan en la taquipnea?",
+        "opciones": [
+          "Barorreceptores aórticos",
+          "Osmorreceptores",
+          "Receptores J pulmonares",
+          "Quimiorreceptores centrales exclusivamente"
+        ],
+        "correcta": 2,
+        "explicacion": "Los receptores J yuxtacapilares se activan con la congestión intersticial."
+      },
+      {
+        "tema": "Otros reflejos",
+        "modulo": "m10",
+        "caso": "ECG de un niño sano de 8 años: ritmo sinusal cuya frecuencia sube al inspirar y baja al espirar.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "Holter de 24 h y referir a cardiología",
+          "Iniciar betabloqueador",
+          "Colocar marcapasos",
+          "Tranquilizar: es arritmia sinusal respiratoria normal"
+        ],
+        "correcta": 3,
+        "explicacion": "La variación de la FC con la respiración es fisiológica, sobre todo en niños."
+      },
+      {
+        "tema": "Otros reflejos",
+        "modulo": "m10",
+        "caso": "Paciente con neuropatía diabética y edema en piernas al estar de pie mucho tiempo.",
+        "pregunta": "¿Qué mecanismo local protector está alterado?",
+        "opciones": [
+          "Reflejo de Bainbridge",
+          "Reflejo venoarteriolar",
+          "Reflejo de Cushing",
+          "Reflejo de Hering-Breuer"
+        ],
+        "correcta": 1,
+        "explicacion": "El reflejo venoarteriolar reduce el flujo y la filtración capilar en bipedestación; falla en la neuropatía."
+      },
+      {
+        "tema": "Otros reflejos",
+        "modulo": "m10",
+        "caso": "Durante una carrera, la presión sistólica de un atleta sube de 120 a 170 mmHg.",
+        "pregunta": "¿Qué receptores contribuyen a este reflejo presor?",
+        "opciones": [
+          "Receptores J",
+          "Ergorreceptores musculares",
+          "Osmorreceptores",
+          "Barorreceptores de baja presión"
+        ],
+        "correcta": 1,
+        "explicacion": "Las fibras sensitivas del músculo activo estimulan el simpático durante el ejercicio."
+      },
+      {
+        "tema": "Renina-angiotensina",
+        "modulo": "m11",
+        "caso": "Mujer de 32 años con hipertensión que inicia enalapril y a las semanas presenta tos seca persistente.",
+        "pregunta": "¿Qué mecanismo explica la tos?",
+        "opciones": [
+          "Bloqueo de receptores β2",
+          "Acumulación de bradicinina",
+          "Exceso de angiotensina II",
+          "Hipopotasemia"
+        ],
+        "correcta": 1,
+        "explicacion": "La ECA degrada la bradicinina; al inhibirla, la bradicinina se acumula. Se cambia a un ARA II."
+      },
+      {
+        "tema": "Renina-angiotensina",
+        "modulo": "m11",
+        "caso": "Hombre hipertenso con estenosis bilateral de arterias renales al que se le inicia captopril; a la semana la creatinina sube de 1.0 a 2.4 mg/dL.",
+        "pregunta": "¿Por qué ocurrió?",
+        "opciones": [
+          "Nefritis intersticial alérgica",
+          "Necrosis tubular por hipotensión",
+          "La filtración dependía de la vasoconstricción de la arteriola eferente por angiotensina II",
+          "Obstrucción urinaria"
+        ],
+        "correcta": 2,
+        "explicacion": "Con estenosis bilateral la angiotensina II sostiene la filtración; al bloquearla, cae el filtrado."
+      },
+      {
+        "tema": "Renina-angiotensina",
+        "modulo": "m11",
+        "caso": "En un examen se pregunta qué enzima convierte el angiotensinógeno en angiotensina I.",
+        "pregunta": "¿Cuál es la respuesta correcta?",
+        "opciones": [
+          "Enzima convertidora de angiotensina",
+          "Renina",
+          "Angiotensinasa",
+          "Neprilisina"
+        ],
+        "correcta": 1,
+        "explicacion": "La renina actúa sobre el angiotensinógeno; la ECA convierte la angiotensina I en II."
+      },
+      {
+        "tema": "Aldosterona",
+        "modulo": "m12",
+        "caso": "Mujer de 40 años con TA de 168/102 mmHg pese a tres fármacos, K 2.9 mEq/L y alcalosis metabólica.",
+        "pregunta": "¿Qué estudio inicial solicitas?",
+        "opciones": [
+          "Cociente aldosterona/renina",
+          "Metanefrinas urinarias",
+          "Cortisol libre urinario",
+          "Ultrasonido Doppler renal"
+        ],
+        "correcta": 0,
+        "explicacion": "Hipertensión resistente con hipopotasemia sugiere hiperaldosteronismo primario."
+      },
+      {
+        "tema": "Aldosterona",
+        "modulo": "m12",
+        "caso": "Paciente con insuficiencia cardiaca que recibe espironolactona y enalapril.",
+        "pregunta": "¿Qué alteración de laboratorio debes vigilar?",
+        "opciones": [
+          "Hipopotasemia",
+          "Hipercalcemia",
+          "Hiperpotasemia",
+          "Hipoglucemia"
+        ],
+        "correcta": 2,
+        "explicacion": "Ambos fármacos reducen la acción de la aldosterona y retienen potasio."
+      },
+      {
+        "tema": "Aldosterona",
+        "modulo": "m12",
+        "caso": "Hombre con hiperpigmentación, hipotensión, Na 126 y K 6.1 mEq/L.",
+        "pregunta": "¿Qué déficit hormonal explica el potasio alto?",
+        "opciones": [
+          "De ADH",
+          "De péptido natriurético",
+          "De renina por tumor",
+          "De aldosterona por insuficiencia suprarrenal primaria"
+        ],
+        "correcta": 3,
+        "explicacion": "En la enfermedad de Addison falta aldosterona: se pierde sodio y se retiene potasio."
+      },
+      {
+        "tema": "ADH",
+        "modulo": "m13",
+        "caso": "Hombre con cáncer pulmonar de células pequeñas, euvolémico, Na 122 mEq/L, osmolaridad urinaria 520 mOsm/kg.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Secreción inapropiada de ADH",
+          "Diabetes insípida central",
+          "Insuficiencia suprarrenal",
+          "Polidipsia primaria"
+        ],
+        "correcta": 0,
+        "explicacion": "Hiponatremia euvolémica con orina inapropiadamente concentrada sugiere SIADH."
+      },
+      {
+        "tema": "ADH",
+        "modulo": "m13",
+        "caso": "Tras una cirugía de hipófisis, un paciente orina 6 L al día con orina muy diluida y sodio alto.",
+        "pregunta": "¿Qué ocurrió?",
+        "opciones": [
+          "SIADH",
+          "Hiperaldosteronismo",
+          "Diabetes insípida central por falta de ADH",
+          "Necrosis tubular aguda"
+        ],
+        "correcta": 2,
+        "explicacion": "La lesión del eje hipotálamo-neurohipófisis impide la liberación de ADH."
+      },
+      {
+        "tema": "ADH",
+        "modulo": "m13",
+        "caso": "Paciente con choque séptico y PAM de 58 mmHg pese a norepinefrina a dosis moderadas.",
+        "pregunta": "¿Qué vasopresor se agrega de acuerdo con las guías de sepsis?",
+        "opciones": [
+          "Dopamina",
+          "Isoproterenol",
+          "Nitroprusiato",
+          "Vasopresina"
+        ],
+        "correcta": 3,
+        "explicacion": "Surviving Sepsis recomienda añadir vasopresina cuando la norepinefrina no alcanza la meta."
+      },
+      {
+        "tema": "Péptidos natriuréticos",
+        "modulo": "m14",
+        "caso": "Hombre de 70 años con disnea; NT-proBNP de 60 pg/mL (normal).",
+        "pregunta": "¿Qué conclusión es más correcta?",
+        "opciones": [
+          "La insuficiencia cardiaca es poco probable como causa de la disnea",
+          "Confirma insuficiencia cardiaca",
+          "Indica TEP",
+          "Indica obesidad mórbida"
+        ],
+        "correcta": 0,
+        "explicacion": "Un péptido natriurético normal tiene alto valor predictivo negativo para insuficiencia cardiaca."
+      },
+      {
+        "tema": "Péptidos natriuréticos",
+        "modulo": "m14",
+        "caso": "Paciente con insuficiencia cardiaca, FEVI 30 %, que toma enalapril y se va a iniciar sacubitrilo-valsartán.",
+        "pregunta": "¿Qué debe hacerse?",
+        "opciones": [
+          "Suspender el enalapril 36 horas antes",
+          "Iniciarlos juntos",
+          "Aumentar la dosis de enalapril",
+          "Suspender el betabloqueador"
+        ],
+        "correcta": 0,
+        "explicacion": "Combinar un IECA con un inhibidor de neprilisina aumenta el riesgo de angioedema; se deja un intervalo de 36 h."
+      },
+      {
+        "tema": "Péptidos natriuréticos",
+        "modulo": "m14",
+        "caso": "Se infunde solución salina y se distienden las aurículas.",
+        "pregunta": "¿Qué efecto tiene el péptido natriurético liberado?",
+        "opciones": [
+          "Natriuresis y disminución de renina y aldosterona",
+          "Retención de sodio",
+          "Vasoconstricción renal",
+          "Aumento de ADH"
+        ],
+        "correcta": 0,
+        "explicacion": "El ANP elimina sodio y agua y frena el sistema renina-angiotensina-aldosterona."
+      },
+      {
+        "tema": "Endotelio",
+        "modulo": "m15",
+        "caso": "Hombre de 58 años con dolor torácico isquémico que tomó sildenafil hace 6 horas.",
+        "pregunta": "¿Qué fármaco está contraindicado?",
+        "opciones": [
+          "Aspirina",
+          "Morfina",
+          "Nitroglicerina",
+          "Clopidogrel"
+        ],
+        "correcta": 2,
+        "explicacion": "Los nitratos con inhibidores de PDE5 causan hipotensión grave por exceso de GMPc."
+      },
+      {
+        "tema": "Endotelio",
+        "modulo": "m15",
+        "caso": "Mujer de 35 años con hipertensión arterial pulmonar idiopática.",
+        "pregunta": "¿Qué fármaco actúa bloqueando a la endotelina?",
+        "opciones": [
+          "Losartán",
+          "Nifedipino",
+          "Bosentán",
+          "Furosemida"
+        ],
+        "correcta": 2,
+        "explicacion": "El bosentán es antagonista de receptores de endotelina."
+      },
+      {
+        "tema": "Endotelio",
+        "modulo": "m15",
+        "caso": "Un aumento del flujo sanguíneo roza la pared de una arteria.",
+        "pregunta": "¿Qué sustancia libera el endotelio para dilatar el vaso?",
+        "opciones": [
+          "Endotelina-1",
+          "Tromboxano A2",
+          "Óxido nítrico",
+          "Angiotensina II"
+        ],
+        "correcta": 2,
+        "explicacion": "El estrés de cizallamiento estimula la sintasa de óxido nítrico endotelial."
+      },
+      {
+        "tema": "Autorregulación",
+        "modulo": "m16",
+        "caso": "Paciente con TCE que se hiperventila de forma transitoria para bajar la presión intracraneal.",
+        "pregunta": "¿Qué mecanismo lo explica?",
+        "opciones": [
+          "La hipercapnia produce vasoconstricción",
+          "Aumenta la adenosina cerebral",
+          "Se activa la retroalimentación tubuloglomerular",
+          "La hipocapnia produce vasoconstricción cerebral"
+        ],
+        "correcta": 3,
+        "explicacion": "El CO2 bajo contrae las arteriolas cerebrales y reduce el volumen sanguíneo intracraneal."
+      },
+      {
+        "tema": "Autorregulación",
+        "modulo": "m16",
+        "caso": "Hipertenso crónico con TA de 220/120 mmHg sin daño agudo a órganos; se le baja a 110/70 en 30 minutos y presenta confusión.",
+        "pregunta": "¿Qué explica el deterioro?",
+        "opciones": [
+          "Isquemia cerebral por curva de autorregulación desplazada a la derecha",
+          "Encefalopatía hipertensiva por persistencia de la crisis",
+          "Hipoglucemia",
+          "Hemorragia subaracnoidea"
+        ],
+        "correcta": 0,
+        "explicacion": "En el hipertenso crónico el cerebro necesita presiones más altas para mantener su flujo."
+      },
+      {
+        "tema": "Autorregulación",
+        "modulo": "m16",
+        "caso": "Durante el ejercicio aumenta el flujo coronario.",
+        "pregunta": "¿Qué metabolito es el principal responsable?",
+        "opciones": [
+          "Angiotensina II",
+          "Endotelina",
+          "Adenosina",
+          "Noradrenalina"
+        ],
+        "correcta": 2,
+        "explicacion": "La adenosina derivada del consumo de ATP dilata las arteriolas coronarias."
+      },
+      {
+        "tema": "Largo plazo",
+        "modulo": "m17",
+        "caso": "Mujer de 28 años con hipertensión de inicio reciente, resistente a tres fármacos y soplo abdominal.",
+        "pregunta": "¿Qué causa debes sospechar?",
+        "opciones": [
+          "Hipertensión esencial",
+          "Coartación aórtica",
+          "Hipotiroidismo",
+          "Displasia fibromuscular de la arteria renal"
+        ],
+        "correcta": 3,
+        "explicacion": "En mujeres jóvenes la displasia fibromuscular es la causa típica de hipertensión renovascular."
+      },
+      {
+        "tema": "Largo plazo",
+        "modulo": "m17",
+        "caso": "Paciente hipertenso que consume 12 g de sal al día.",
+        "pregunta": "¿Cuál es la recomendación de la OMS?",
+        "opciones": [
+          "Reducir a menos de 5 g al día",
+          "Reducir a menos de 10 g al día",
+          "Eliminar por completo la sal",
+          "No es necesario cambiar la ingesta"
+        ],
+        "correcta": 0,
+        "explicacion": "La OMS recomienda menos de 5 g de sal al día (≈ 2 g de sodio)."
+      },
+      {
+        "tema": "Largo plazo",
+        "modulo": "m17",
+        "caso": "Se administra una carga grande de sal a una persona con riñones sanos.",
+        "pregunta": "¿Qué mecanismo regresa la presión a lo normal en días?",
+        "opciones": [
+          "Reflejo de Bainbridge",
+          "Natriuresis por presión",
+          "Barorreflejo exclusivamente",
+          "Reflejo de Cushing"
+        ],
+        "correcta": 1,
+        "explicacion": "El riñón elimina el exceso de sodio y agua hasta normalizar el volumen y la presión."
+      },
+      {
+        "tema": "Integración clínica",
+        "modulo": "m18",
+        "caso": "Hombre de 30 años apuñalado: FC 125 lpm, TA 110/88 mmHg, llenado capilar lento y ansiedad.",
+        "pregunta": "¿Qué indica su presión de pulso estrecha?",
+        "opciones": [
+          "Ausencia de choque",
+          "Vasoconstricción compensadora con choque hemorrágico en curso",
+          "Choque neurogénico",
+          "Taponamiento descartado"
+        ],
+        "correcta": 1,
+        "explicacion": "La vasoconstricción eleva la diastólica y estrecha la presión de pulso antes de que caiga la sistólica."
+      },
+      {
+        "tema": "Integración clínica",
+        "modulo": "m18",
+        "caso": "Adulto mayor diabético con mareo al ponerse de pie: TA acostado 140/80, a los 3 minutos de pie 112/72 mmHg, sin cambio de FC.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Hipotensión ortostática neurogénica",
+          "Síncope vasovagal",
+          "Hipotensión ortostática por hipovolemia",
+          "Respuesta normal"
+        ],
+        "correcta": 0,
+        "explicacion": "Cae la sistólica 28 mmHg sin taquicardia compensadora: disautonomía (neuropatía autonómica diabética)."
+      },
+      {
+        "tema": "Integración clínica",
+        "modulo": "m18",
+        "caso": "Joven que se desmaya tras estar de pie 40 minutos en una ceremonia, con calor y náusea previos y recuperación en segundos.",
+        "pregunta": "¿Qué mecanismo explica el evento?",
+        "opciones": [
+          "Arritmia ventricular",
+          "Crisis convulsiva",
+          "Reflejo vasovagal: caída del simpático y aumento del vagal",
+          "Hipoglucemia"
+        ],
+        "correcta": 2,
+        "explicacion": "El pródromo autonómico y la recuperación rápida en bipedestación prolongada son típicos del síncope reflejo."
+      },
+      {
+        "tema": "Farmacología",
+        "modulo": "m19",
+        "caso": "Embarazada de 24 semanas con TA de 152/98 mmHg en dos tomas, sin proteinuria.",
+        "pregunta": "¿Qué antihipertensivo es adecuado?",
+        "opciones": [
+          "Enalapril",
+          "Losartán",
+          "Metildopa",
+          "Espironolactona"
+        ],
+        "correcta": 2,
+        "explicacion": "La metildopa (o labetalol o nifedipino) es segura en el embarazo; IECA y ARA II están contraindicados."
+      },
+      {
+        "tema": "Farmacología",
+        "modulo": "m19",
+        "caso": "Paciente con hipertensión y diabetes con albuminuria de 350 mg/g.",
+        "pregunta": "¿Qué grupo de fármacos ofrece protección renal adicional?",
+        "opciones": [
+          "Betabloqueadores",
+          "Alfabloqueadores",
+          "Diuréticos de asa",
+          "IECA o ARA II"
+        ],
+        "correcta": 3,
+        "explicacion": "Bloquear la angiotensina II reduce la presión intraglomerular y la albuminuria."
+      },
+      {
+        "tema": "Farmacología",
+        "modulo": "m19",
+        "caso": "Hombre que inició amlodipino 10 mg y consulta por edema maleolar sin disnea.",
+        "pregunta": "¿Cuál es la causa más probable?",
+        "opciones": [
+          "Insuficiencia cardiaca",
+          "Síndrome nefrótico",
+          "Vasodilatación arteriolar con aumento de presión capilar",
+          "Trombosis venosa profunda"
+        ],
+        "correcta": 2,
+        "explicacion": "Las dihidropiridinas dilatan más la arteriola que la vénula y aumentan la filtración capilar."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/circulacion_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/circulacion_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/circulacion_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/circulacion_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/circulacion_hoja.pdf"
+      }
+    ]
+  }
+}

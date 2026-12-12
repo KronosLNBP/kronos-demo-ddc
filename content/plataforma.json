@@ -199,10 +199,17 @@
       "id": "circulacion",
       "titulo": "Control de la circulación",
       "especialidad": "Fisiología",
-      "horas": "—",
-      "recursos": [],
-      "disponible": false,
-      "fecha": "viernes 11 de diciembre"
+      "horas": 7.4,
+      "recursos": [
+        "19 módulos",
+        "Podcast",
+        "Infografía",
+        "76 flash cards",
+        "Banco de 57 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
     },
     {
       "id": "metabolismo",

@@ -38,7 +38,7 @@
       var quitarAcentos = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
       var t = new URLSearchParams(location.search).get('t');
       // Ícono por categoría
-      var ICONOS = { 'Anatomía': '🫁', 'Clínica': '🩺', 'Especialidades': '👨‍⚕️', 'Estudios': '🔬', 'Exploración': '👂', 'Farmacología': '💊', 'Formación médica': '🎓', 'Laboratorio': '🧪', 'Microbiología': '🦠', 'Patología': '🧫', 'Procedimientos': '🏥', 'Conceptos': '💡' };
+      var ICONOS = { 'Anatomía': '🫁', 'Clínica': '🩺', 'Especialidades': '👨‍⚕️', 'Estudios': '🔬', 'Exploración': '👂', 'Farmacología': '💊', 'Formación médica': '🎓', 'Laboratorio': '🧪', 'Microbiología': '🦠', 'Patología': '🧫', 'Procedimientos': '🏥', 'Conceptos': '💡', 'Fisiología': '❤️' };
       var icono = function (c) { return ICONOS[c] || '📘'; };
       var cat = '';
       fetch('content/glosario.json').then(function (r) { return r.json(); }).then(function (d) {

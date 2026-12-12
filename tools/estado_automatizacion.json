@@ -1,11 +1,6 @@
 {
  "lucid_pendientes": [
   {
-   "id": "circulacion",
-   "titulo": "Control de la circulación",
-   "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"
-  },
-  {
    "id": "metabolismo",
    "titulo": "Regulación del metabolismo",
    "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
@@ -45,13 +40,18 @@
   {
    "id": "microbiologia",
    "lucid": "d3637942-a0c8-4f9e-9eca-2ca20d5b3929"
+  },
+  {
+   "id": "circulacion",
+   "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"
   }
  ],
  "egreso_preguntas": 175,
- "ultima_corrida": "2026-12-10",
+ "ultima_corrida": "2026-12-11",
  "glosario_cursos": [
   "cardiologia",
-  "endocrinologia"
+  "endocrinologia",
+  "circulacion"
  ],
  "ultima_mejora_nocturna": "2026-12-11"
 }

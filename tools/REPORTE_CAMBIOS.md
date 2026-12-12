@@ -1,5 +1,14 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-11 (automática, viernes)
+- Revisión de la página: 51 vistas revisadas (inicio, catálogo, egreso, planes, glosario, términos, nosotros, login, app, shorts, aula y las 5 rutas de los 8 cursos) sin errores locales, enlaces o imágenes rotas, `undefined`/`NaN` ni JSON inválido. Protección de contenido presente en las 8 páginas de alumnos. No hubo nada que corregir.
+- Curso nuevo: Control de la circulación (Fisiología; 19 módulos, 76 flash cards, 57 preguntas, ~7.4 h), desde el mapa de Lucid "CONTROL DE LA CIRCULACION", con infografía, diagrama de flujo "Respuesta a la caída de la presión arterial", PDFs y portada. Ya no aparece como "Próximamente".
+- Errores del mapa corregidos: PAM = GC × RVP (el mapa decía "GC + RVP" y confundía la PAM con el gasto cardiaco); parasimpático = NC III, VII, IX y X + S2–S4 (no VI ni S1); el seno carotídeo va por el nervio de Hering (IX) y el arco aórtico por el vago (no ambos por el glosofaríngeo); la renina, no la "angiotensinasa", convierte el angiotensinógeno; la ADH se sintetiza en el hipotálamo y se libera en la neurohipófisis; el reflejo cardiopulmonar inhibe la ADH pero aumenta el péptido natriurético. Se omitió la relación "colon irritable–hipertensión", que no está establecida.
+- Glosario: 28 términos nuevos de Control de la circulación (108 en total), en la categoría nueva "Fisiología": barorreceptor, barorreflejo, quimiorreceptor, gasto cardiaco, presión arterial media, resistencia vascular, arteriola, simpático, parasimpático, nervio vago, centro vasomotor, renina, angiotensina II, aldosterona, vasopresina, péptido natriurético, óxido nítrico, endotelio, endotelina, autorregulación, vasoconstricción, vasodilatación, natriuresis, osmolaridad, hipotensión ortostática, reflejo de Cushing, poscarga y precarga.
+- Fuentes de referencia: se agregaron las guías de hipertensión de la ESC/ESH, de insuficiencia cardiaca de la ESC y AHA/ACC/HFSA y la recomendación de sal de la OMS.
+- Versión 5.2.
+- Pendiente: dar "Publicar todos" (o "Publicar" en Control de la circulación) en admin.html para copiar el curso a Firestore.
+
 ## 2026-12-11 (a pedido de Manuel)
 - Versión 5.1: en Términos solo se muestra la versión actual; las anteriores quedan en un desplegable.
 - Versión 5.0: entrar con enlace por correo en login (falta activar el proveedor en Firebase) y botón "Eliminar mi cuenta" en Mi perfil (bloqueado si hay Premium vigente).

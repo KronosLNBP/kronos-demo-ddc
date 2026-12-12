@@ -2,12 +2,6 @@
   "_nota": "Cursos en preparación que se muestran como 'Próximamente' en el catálogo y en inicio. Al publicar un curso, quitarlo de aquí.",
   "cursos": [
     {
-      "id": "circulacion",
-      "titulo": "Control de la circulación",
-      "especialidad": "Fisiología",
-      "fecha": "viernes 11 de diciembre"
-    },
-    {
       "id": "metabolismo",
       "titulo": "Regulación del metabolismo",
       "especialidad": "Fisiología",

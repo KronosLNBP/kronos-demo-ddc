@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "5.1",
+  "actual": "5.2",
   "historial": [
+    {
+      "version": "5.2",
+      "fecha": "11 de diciembre de 2026",
+      "cambios": "Curso nuevo: Control de la circulación (19 módulos, 76 flash cards y 57 preguntas) y 28 términos nuevos en el glosario."
+    },
     {
       "version": "5.1",
       "fecha": "11 de diciembre de 2026",

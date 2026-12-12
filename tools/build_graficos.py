@@ -76,6 +76,15 @@ FLUJOS = {
         ("Ceftriaxona + vancomicina (+ ampicilina si > 50 años o inmunosupresión)", 'box', None),
         ("Ajustar con Gram y cultivo · profilaxis a contactos de meningococo", 'end', None),
     ]),
+    'circulacion': ("Respuesta a la caída de la presión arterial", [
+        ("Cae la presión arterial (hemorragia, deshidratación o ponerse de pie)", 'box', None),
+        ("Barorreceptores carotídeos (IX) y aórticos (X) disparan menos → núcleo del tracto solitario", 'act', None),
+        ("Segundos: más simpático y menos vagal → taquicardia, más contractilidad, vasoconstricción arteriolar y venosa", 'box', None),
+        ("¿Se recupera la presión?", 'dec', "Sí: los barorreceptores regresan a su frecuencia basal"),
+        ("Minutos: quimiorreceptores (PAM < 80 mmHg) y respuesta isquémica del SNC (PAM < 60 mmHg)", 'box', None),
+        ("Horas: renina → angiotensina II → aldosterona · ADH · sed", 'box', None),
+        ("Días: el riñón retiene sodio y agua hasta normalizar el volumen (natriuresis por presión)", 'end', None),
+    ]),
 }
 
 
