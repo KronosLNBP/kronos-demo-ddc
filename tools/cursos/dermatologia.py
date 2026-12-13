@@ -334,7 +334,7 @@ MODULOS = [
         "preguntas": [
             ("Joven de 19 años con manchas hipocrómicas con descamación fina en tronco que aparecieron en verano.", "¿Qué hallazgo esperas en el KOH?", ["Espagueti con albóndigas", "Hifas tabicadas largas", "Ácaros", "Cocos en racimo"], 0, "Pitiriasis versicolor por Malassezia."),
             ("Paciente con pitiriasis versicolor limitada al tronco.", "¿Cuál es el tratamiento inicial?", ["Sulfuro de selenio o ketoconazol tópico", "Griseofulvina 3 meses", "Esteroide tópico", "Antibiótico oral"], 0, "Los tópicos son de primera línea en formas limitadas."),
-            ("Tras tratar correctamente una pitiriasis versicolor, persisten manchas claras sin descamación.", "¿Qué explica esto?", ["La repigmentación tarda meses", "Falla del tratamiento", "Vitíligo asociado obligatorio", "Lepra"], 0, "La hipopigmentación residual mejora lentamente aunque la infección ya se resolvió."),
+            ("Tras tratar correctamente una pitiriasis versicolor, persisten manchas claras sin descamación.", "¿Qué explica esto?", ["La repigmentación tarda meses", "Falla del tratamiento", "Vitiligo asociado obligatorio", "Lepra"], 0, "La hipopigmentación residual mejora lentamente aunque la infección ya se resolvió."),
         ],
     },
     {
