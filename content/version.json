@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.2",
+  "actual": "6.3",
   "historial": [
+    {
+      "version": "6.3",
+      "fecha": "14 de diciembre de 2026",
+      "cambios": "Modo gym: la advertencia usa «velocidad 7» y «velocidad 10», como aparece en el tablero de las caminadoras."
+    },
     {
       "version": "6.2",
       "fecha": "14 de diciembre de 2026",

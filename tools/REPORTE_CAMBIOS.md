@@ -1,6 +1,7 @@
 # Reporte de cambios de KronosMedicine
 
 ## 2026-12-14 (a pedido de Manuel)
+- Versión 6.3: advertencia del modo gym con "velocidad 7" y "velocidad 10" como en el tablero de las caminadoras (Smart Fit).
 - Versión 6.2: el modo gym muestra cada vez una advertencia de seguridad antes de empezar (7 km/h o más: no tocar la pantalla y usar voz; más de 10 km/h: mejor no usar el curso).
 - Versión 6.1: Videos 3D con 5 a la vista, "Ver menos" para regresar (también en formatos) y 7 videos nuevos después de Melanoma (riñones, alvéolos, microcirculación ×2, diagramas y exámenes ×2). Los de anatomía también aparecen dentro de su curso.
 - Versión 6.0: modo gym en los cursos (flash cards a pantalla completa, letras y botones grandes, avance automático, voz opcional, pantalla encendida); inicio simplificado (menú corto, una acción principal, 4 formatos y 4 videos con "Ver más", "Lista de cursos" y próximos cursos en una línea, sin la invitación final repetida); "Iniciar sesión" y "Regístrate gratis" por separado (login.html?modo=registro); cifras de los cursos en inicio actualizadas.
