@@ -24,13 +24,22 @@ function init(data) {
         <span class="muted">${esc(s.texto)}</span>
       </span>
     </button>`).join('');
-  // Menos es más: se muestran 4 y el resto con "Ver más".
+  // Menos es más: se muestran unos cuantos y el resto con "Ver más" / "Ver menos".
   const recortar = (cont, sel, boton, n) => {
     const items = [...document.getElementById(cont).querySelectorAll(sel)];
     if (items.length <= n) return;
-    items.slice(n).forEach((el) => { el.hidden = true; });
-    const b = document.getElementById(boton); b.hidden = false;
-    b.addEventListener('click', () => { items.forEach((el) => { el.hidden = false; }); b.hidden = true; });
+    const b = document.getElementById(boton), txtMas = b.textContent;
+    let abierto = false;
+    const pintar = () => {
+      items.slice(n).forEach((el) => { el.hidden = !abierto; });
+      b.textContent = abierto ? 'Ver menos' : txtMas;
+      b.setAttribute('aria-expanded', String(abierto));
+    };
+    b.hidden = false; pintar();
+    b.addEventListener('click', () => {
+      abierto = !abierto; pintar();
+      if (!abierto) document.getElementById(cont).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   };
   recortar('features', '.feature', 'masFeatures', 4);
   $('features').addEventListener('click', (e) => {
@@ -44,13 +53,13 @@ function init(data) {
       <span class="play">▶</span>
       <span class="v3d-txt"><small>${esc(v.especialidad)}</small><strong>${esc(v.titulo)}</strong></span>
     </button>`).join('');
-  recortar('v3d', '.v3d', 'masV3d', 4);
+  recortar('v3d', '.v3d', 'masV3d', 5);
   $('v3d').addEventListener('click', (e) => {
     const b = e.target.closest('.v3d');
     if (!b) return;
     const v = v3d[Number(b.dataset.i)];
     abrirModal({ video: v.video, poster: v.poster, icono: v.especialidad, titulo: v.titulo,
-      texto: v.curso === 'ddc' ? 'Forma parte del curso demo gratuito.' : 'Forma parte del curso completo para miembros Premium.', curso: v.curso });
+      texto: v.texto || (v.curso === 'ddc' ? 'Forma parte del curso demo gratuito.' : 'Forma parte del curso completo para miembros Premium.'), curso: v.curso || (v.texto ? 'ddc' : undefined) });
   });
 
   // Lista de cursos: los disponibles en tarjetas; los que vienen, en una sola línea.

@@ -324,6 +324,62 @@
       "curso": "dermatologia",
       "video": "assets/videos/3d/3d-melanoma.mp4",
       "poster": "assets/img/posters/3d-melanoma.jpg"
+    },
+    {
+      "id": "kronos-rinones",
+      "titulo": "En los riñones",
+      "especialidad": "Fisiología",
+      "video": "assets/videos/intro-rinones.mp4",
+      "poster": "assets/img/posters/intro-rinones.jpg",
+      "curso": "circulacion"
+    },
+    {
+      "id": "kronos-alveolos",
+      "titulo": "En los alvéolos",
+      "especialidad": "Neumología",
+      "video": "assets/videos/intro-alveolos.mp4",
+      "poster": "assets/img/posters/intro-alveolos.jpg",
+      "curso": "neumologia"
+    },
+    {
+      "id": "kronos-microcirculacion",
+      "titulo": "En la microcirculación",
+      "especialidad": "Fisiología",
+      "video": "assets/videos/intro-microcirculacion.mp4",
+      "poster": "assets/img/posters/intro-microcirculacion.jpg",
+      "curso": "circulacion"
+    },
+    {
+      "id": "kronos-microcirculacion-2",
+      "titulo": "En la microcirculación (versión 2)",
+      "especialidad": "Fisiología",
+      "video": "assets/videos/intro-microcirculacion-2.mp4",
+      "poster": "assets/img/posters/intro-microcirculacion-2.jpg",
+      "curso": "circulacion"
+    },
+    {
+      "id": "kronos-diagramas",
+      "titulo": "Los diagramas ordenan",
+      "especialidad": "Cómo estudiar en Kronos",
+      "video": "assets/videos/intro-diagramas.mp4",
+      "poster": "assets/img/posters/intro-diagramas.jpg",
+      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo."
+    },
+    {
+      "id": "kronos-examenes",
+      "titulo": "Exámenes cronometrados",
+      "especialidad": "Cómo estudiar en Kronos",
+      "video": "assets/videos/intro-examenes.mp4",
+      "poster": "assets/img/posters/intro-examenes.jpg",
+      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo."
+    },
+    {
+      "id": "kronos-examenes-2",
+      "titulo": "Los exámenes cronometrados",
+      "especialidad": "Cómo estudiar en Kronos",
+      "video": "assets/videos/intro-examenes-2.mp4",
+      "poster": "assets/img/posters/intro-examenes-2.jpg",
+      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo."
     }
   ]
 }
