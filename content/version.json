@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "5.4",
+  "actual": "5.5",
   "historial": [
+    {
+      "version": "5.5",
+      "fecha": "14 de diciembre de 2026",
+      "cambios": "30 términos nuevos en el glosario (Alergología y Displasia del desarrollo de la cadera), dato corregido sobre rinitis alérgica y asma, y áreas táctiles de 44 px en el índice de Términos y en \"Volver al inicio\" de login."
+    },
     {
       "version": "5.4",
       "fecha": "13 de diciembre de 2026",

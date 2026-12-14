@@ -345,6 +345,8 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
   .footer a:not(.kt-red) { min-width: 44px; justify-content: center; }
   .check { padding: 10px; margin: -10px; }
   .check input { top: 0; left: 0; width: 100%; height: 100%; }
+  /* 2026-12-14: índice de términos y "Volver al inicio" de login con área táctil de 44 px */
+  .indice a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 /* Pie de página: redes sociales y sitio */
