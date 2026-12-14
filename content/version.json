@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.1",
+  "actual": "6.2",
   "historial": [
+    {
+      "version": "6.2",
+      "fecha": "14 de diciembre de 2026",
+      "cambios": "Modo gym: advertencia de seguridad antes de empezar (a 7 km/h o más no tocar la pantalla; a más de 10 km/h mejor no usar el curso)."
+    },
     {
       "version": "6.1",
       "fecha": "14 de diciembre de 2026",

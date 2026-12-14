@@ -433,3 +433,14 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .gym-ajustes select { min-height: 44px; border-radius: 10px; background: #141b33; color: #fff; border: 1px solid #2a3563; padding: 0 10px; font-size: 1rem; max-width: 46vw; }
 .gym-voz input { width: 24px; height: 24px; }
 @media (max-height: 560px) { .gym-btn { width: 64px; height: 64px; } .gym-btn.grande { width: 76px; height: 76px; } .gym-ajustes { font-size: .9rem; } }
+
+/* Modo gym: advertencia de seguridad */
+.gym-aviso { flex: 1; overflow: auto; max-width: 640px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.gym-aviso[hidden], .gym [hidden] { display: none !important; }
+.gym-aviso-ico { font-size: 3rem; margin: 0; text-align: center; }
+.gym-aviso h3 { margin: 0; text-align: center; font-size: clamp(1.6rem, 6vw, 2.2rem); color: #f6ad55; }
+.gym-aviso ul { margin: 0; padding-left: 22px; display: grid; gap: 12px; font-size: clamp(1.05rem, 4vw, 1.3rem); line-height: 1.45; color: #e8ecf8; }
+.gym-aviso strong { color: #fff; }
+.gym-aviso-voz { justify-content: center; font-size: 1.1rem; min-height: 48px; display: flex; align-items: center; gap: 10px; }
+.gym-aviso-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.gym-aviso-btns .btn { min-height: 56px; font-size: 1.1rem; padding: 0 26px; }

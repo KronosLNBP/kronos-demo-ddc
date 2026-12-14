@@ -62,7 +62,7 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - Psicología: contenido educativo, sin diagnósticos ni consejos personales; incluir cuándo buscar ayuda profesional y la Línea de la Vida (800 911 2000) verificada con fuente oficial antes de publicarla.
 
 ## Modo gym
-- `curso.html` tiene un modo gym (botón "🏋️ Modo gym" en Inicio del curso y en Flash cards): flash cards a pantalla completa con letras grandes, avance automático, lectura en voz alta opcional y pantalla encendida. Funciona con las flash cards de cualquier curso, sin pasos extra.
+- `curso.html` tiene un modo gym (botón "🏋️ Modo gym" en Inicio del curso y en Flash cards): flash cards a pantalla completa con letras grandes, avance automático, lectura en voz alta opcional y pantalla encendida. Funciona con las flash cards de cualquier curso, sin pasos extra. Antes de empezar muestra siempre una advertencia de seguridad (pedido de Manuel): no quitarla ni hacerla opcional.
 
 ## Cursos "Próximamente"
 - `content/proximamente.json` lista los cursos pendientes con su fecha estimada; el catálogo los muestra como "Próximamente" y la página de inicio también (entradas con `"disponible": false` en `plataforma.json`). Si cambia el calendario, actualizar las fechas.

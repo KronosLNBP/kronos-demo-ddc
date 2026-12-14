@@ -554,11 +554,25 @@ function setupGym() {
     g.mazo = barajar(DATA.flashcards.filter((c) => !tema || c.tema === tema));
     g.i = 0; g.fase = 0;
   }
+  // Las partes del modo gym que se ocultan mientras se muestra la advertencia de seguridad.
+  const partesGym = () => ['.gym-top', '.gym-tarjeta', '.gym-barra', '.gym-controles', '.gym-ajustes'].map((s) => document.querySelector('#gym ' + s));
   function abrir() {
+    // Primero la advertencia de seguridad, cada vez.
+    clearTimeout(g.t); if (hayVoz) speechSynthesis.cancel();
+    $('gym').hidden = false; document.body.classList.add('no-scroll');
+    partesGym().forEach((el) => { el.hidden = true; });
+    $('gymAviso').hidden = false;
+    if (!hayVoz) $('gymAvisoVoz').closest('label').hidden = true;
+    $('gymAvisoVoz').checked = $('gymVoz').checked;
+    $('gymEmpezar').focus();
+  }
+  function empezar() {
+    $('gymVoz').checked = $('gymAvisoVoz').checked; guardarPrefs();
+    $('gymAviso').hidden = true;
+    partesGym().forEach((el) => { el.hidden = false; });
     g.dur = Number($('gymTiempo').value) * 1000; g.voz = $('gymVoz').checked;
     cargarMazo();
-    if (!g.mazo.length) return;
-    $('gym').hidden = false; document.body.classList.add('no-scroll');
+    if (!g.mazo.length) { cerrar(); return; }
     pantallaEncendida();
     pausar(false);
     $('gymPausa').focus();
@@ -571,6 +585,8 @@ function setupGym() {
 
   document.querySelectorAll('.gym-abrir').forEach((b) => b.addEventListener('click', abrir));
   $('gymCerrar').addEventListener('click', cerrar);
+  $('gymEmpezar').addEventListener('click', empezar);
+  $('gymNoEmpezar').addEventListener('click', cerrar);
   $('gymSig').addEventListener('click', siguiente);
   $('gymAnt').addEventListener('click', anterior);
   $('gymPausa').addEventListener('click', () => pausar());
@@ -580,6 +596,8 @@ function setupGym() {
   $('gymFiltro').addEventListener('change', () => { cargarMazo(); pintar(); });
   document.addEventListener('keydown', (e) => {
     if ($('gym').hidden) return;
+    if (e.key === 'Escape') { cerrar(); return; }
+    if (!$('gymAviso').hidden) return;
     if (e.key === 'Escape') cerrar();
     else if (e.key === ' ') { e.preventDefault(); pausar(); }
     else if (e.key === 'ArrowRight') siguiente();
