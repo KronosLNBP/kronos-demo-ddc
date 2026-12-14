@@ -1,5 +1,9 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-14 (a pedido de Manuel)
+- Versión 6.0: modo gym en los cursos (flash cards a pantalla completa, letras y botones grandes, avance automático, voz opcional, pantalla encendida); inicio simplificado (menú corto, una acción principal, 4 formatos y 4 videos con "Ver más", "Lista de cursos" y próximos cursos en una línea, sin la invitación final repetida); "Iniciar sesión" y "Regístrate gratis" por separado (login.html?modo=registro); cifras de los cursos en inicio actualizadas.
+- Programados los cursos sin mapa: Medicina básica (experimental, obligatorio, lunes 21). Medicina deportiva y Psicología esperan la aprobación de Manuel.
+
 ## 2026-12-14 (mejora nocturna, lunes)
 - Ortografía: revisión de los 9 cursos, egreso (175 casos), el glosario y las páginas de alumnos (acentos, palabras repetidas, signos de apertura, espacios y erratas comunes). Sin errores de ortografía que corregir. Contenido médico: en Alergología (resumen de rinitis alérgica) decía que la rinitis "se asocia a asma en cerca del 60 %"; se corrigió a que hasta 40 % de quienes tienen rinitis alérgica tienen asma y la mayoría de los asmáticos tiene rinitis (ARIA/GINA). También en `tools/cursos/alergologia.py`, curso reconstruido.
 - Glosario: 30 términos nuevos (198 en total). Con esto los 9 cursos ya están en el glosario. Alergología (15): hipersensibilidad, IgE, mastocito, histamina, inmunocomplejo, atopia, urticaria, angioedema, rinorrea, eosinófilo, prueba cutánea (prick test), inmunoterapia, triptasa, adrenalina (epinefrina) y antihistamínico. Displasia del desarrollo de la cadera (15): acetábulo, cabeza femoral, luxación, subluxación, maniobra de Barlow, maniobra de Ortolani, signo de Galeazzi, abducción, oligohidramnios, presentación pélvica, arnés de Pavlik, necrosis avascular, índice acetabular, osteotomía y marcha de Trendelenburg. Sin categorías nuevas. Los 30 salen subrayados en sus cursos y abren su definición.

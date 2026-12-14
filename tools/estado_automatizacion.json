@@ -59,5 +59,29 @@
   "alergologia",
   "ddc"
  ],
- "ultima_mejora_nocturna": "2026-12-14"
+ "ultima_mejora_nocturna": "2026-12-14",
+ "cursos_sin_mapa": [
+  {
+   "id": "medicina-basica",
+   "titulo": "Medicina básica",
+   "aprobado": true,
+   "experimental": true,
+   "fecha": "lunes 21 de diciembre",
+   "nota": "Curso experimental de introducción para quien va a estudiar medicina o algo relacionado: qué es la medicina y cómo se estudia, terminología médica, niveles de organización del cuerpo, anatomía y fisiología básicas por aparatos y sistemas, signos vitales, historia clínica y exploración física, bioseguridad e higiene de manos, primeros auxilios y RCP básica, farmacología básica, ética, el sistema de salud en México y cómo leer una guía de práctica clínica. Obligatorio, pedido por Manuel (2026-12-14)."
+  },
+  {
+   "id": "medicina-deportiva",
+   "titulo": "Medicina deportiva",
+   "aprobado": false,
+   "experimental": true,
+   "nota": "Solo si Manuel aprueba Medicina básica y luego da el visto bueno a este curso."
+  },
+  {
+   "id": "psicologia",
+   "titulo": "Psicología",
+   "aprobado": false,
+   "experimental": true,
+   "nota": "Solo si Manuel aprueba Medicina básica y luego da el visto bueno a este curso."
+  }
+ ]
 }

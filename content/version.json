@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "5.5",
+  "actual": "6.0",
   "historial": [
+    {
+      "version": "6.0",
+      "fecha": "14 de diciembre de 2026",
+      "cambios": "Modo gym para repasar flash cards en la caminadora, la bici o las escaleras; página de inicio más simple con «Lista de cursos»; botones separados para registrarse e iniciar sesión; Medicina básica (experimental) en camino."
+    },
     {
       "version": "5.5",
       "fecha": "14 de diciembre de 2026",

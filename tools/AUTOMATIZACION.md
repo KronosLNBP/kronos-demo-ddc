@@ -55,6 +55,15 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 ## Versión de la plataforma
 - `content/version.json` guarda la versión actual y el historial que se muestra en `terminos.html#versiones`. Entero = cambio grande (nuevas funciones, páginas o secciones); decimal = cambio pequeño (curso nuevo, preguntas de egreso, correcciones). En cada corrida que publique algo, subir la versión (normalmente el decimal: 3.1 → 3.2) y agregar la entrada arriba del historial con fecha y resumen.
 
+## Cursos sin mapa de Lucid (pedido de Manuel, 2026-12-14)
+- Cuando `lucid_pendientes` quede vacío, el siguiente día de curso (L/Mi/V) se toma el primer elemento de `cursos_sin_mapa` en `estado_automatizacion.json` que tenga `"aprobado": true`. Se construye con el mismo formato y reglas (14–20 módulos, GPC y fuentes reconocidas, palabras propias), sin mapa de Lucid, y se marca como experimental: en el título del catálogo y de "Próximamente" se agrega "(experimental)" y en el subtítulo se aclara que es un curso de introducción.
+- Primero va **Medicina básica** (obligatorio, introducción para quien va a estudiar medicina o algo relacionado; ver su `nota`). **Medicina deportiva** y **Psicología** tienen `"aprobado": false`: NO hacerlos hasta que Manuel los apruebe (él cambiará el valor o lo pedirá en el chat).
+- Al terminar un curso sin mapa, quitarlo de `cursos_sin_mapa` y anotarlo en `cursos_hechos_sin_mapa`.
+- Psicología: contenido educativo, sin diagnósticos ni consejos personales; incluir cuándo buscar ayuda profesional y la Línea de la Vida (800 911 2000) verificada con fuente oficial antes de publicarla.
+
+## Modo gym
+- `curso.html` tiene un modo gym (botón "🏋️ Modo gym" en Inicio del curso y en Flash cards): flash cards a pantalla completa con letras grandes, avance automático, lectura en voz alta opcional y pantalla encendida. Funciona con las flash cards de cualquier curso, sin pasos extra.
+
 ## Cursos "Próximamente"
 - `content/proximamente.json` lista los cursos pendientes con su fecha estimada; el catálogo los muestra como "Próximamente" y la página de inicio también (entradas con `"disponible": false` en `plataforma.json`). Si cambia el calendario, actualizar las fechas.
 

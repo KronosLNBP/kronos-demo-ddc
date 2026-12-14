@@ -402,3 +402,34 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .versiones-ant { margin: -18px 0 30px; }
 .versiones-ant summary { cursor: pointer; color: var(--accent, #4fd1c5); font-weight: 700; padding: 12px 0; min-height: 44px; box-sizing: border-box; }
 .versiones-ant .versiones { margin-top: 6px; }
+
+/* Inicio simplificado */
+.ver-mas { margin-top: 18px; }
+.feature[hidden], .v3d[hidden] { display: none !important; }
+.proximos { margin-top: 22px; color: var(--muted); line-height: 1.7; }
+.proximos strong { color: var(--text, #e8ecf8); }
+
+/* Modo gym */
+.gym-invita { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 18px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gym { position: fixed; inset: 0; z-index: 200; background: #000; color: #fff; display: flex; flex-direction: column; padding: max(14px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); gap: 14px; }
+.gym[hidden] { display: none; }
+.gym-top { display: flex; align-items: center; gap: 12px; font-weight: 800; }
+.gym-tema { flex: 1; min-width: 0; color: #4fd1c5; font-size: clamp(1rem, 3.5vw, 1.4rem); text-transform: uppercase; letter-spacing: .05em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gym-cuenta { color: #9aa4c7; font-size: clamp(1rem, 3.5vw, 1.4rem); }
+.gym-x { width: 56px; height: 56px; border-radius: 50%; border: 0; background: #1c2547; color: #fff; font-size: 1.5rem; cursor: pointer; flex: none; }
+.gym-tarjeta { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 4vh; text-align: center; cursor: pointer; overflow: auto; }
+.gym-frente { font-size: clamp(1.9rem, 7vw, 4rem); font-weight: 800; line-height: 1.2; margin: 0; }
+.gym-reverso { font-size: clamp(1.7rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.25; margin: 0; color: #4fd1c5; visibility: hidden; }
+.gym-tarjeta.volteada .gym-frente { font-size: clamp(1.2rem, 4vw, 2rem); color: #9aa4c7; font-weight: 700; }
+.gym-tarjeta.volteada .gym-reverso { visibility: visible; }
+.gym-barra { height: 10px; border-radius: 99px; background: #1c2547; overflow: hidden; flex: none; }
+.gym-barra span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #7c8cff, #4fd1c5); }
+.gym-controles { display: flex; justify-content: center; align-items: center; gap: 18px; flex: none; }
+.gym-btn { width: 84px; height: 84px; border-radius: 50%; border: 0; background: #1c2547; color: #fff; font-size: 2rem; cursor: pointer; }
+.gym-btn.grande { width: 104px; height: 104px; background: #4fd1c5; color: #000; font-size: 2.2rem; }
+.gym-ajustes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px; color: #cfd6f0; font-size: 1rem; flex: none; }
+.gym-ajustes label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.gym-ajustes select { min-height: 44px; border-radius: 10px; background: #141b33; color: #fff; border: 1px solid #2a3563; padding: 0 10px; font-size: 1rem; max-width: 46vw; }
+.gym-voz input { width: 24px; height: 24px; }
+@media (max-height: 560px) { .gym-btn { width: 64px; height: 64px; } .gym-btn.grande { width: 76px; height: 76px; } .gym-ajustes { font-size: .9rem; } }

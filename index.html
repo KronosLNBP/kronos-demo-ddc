@@ -12,13 +12,11 @@
   <header class="topbar">
     <a class="brand" href="./"><img src="assets/img/logo.png" alt="" class="brand-logo"><b>Kronos<span>Medicine</span></b></a>
     <nav class="toplinks" id="toplinks">
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#videos-3d">Videos 3D</a>
       <a href="#cursos">Cursos</a>
       <a href="egreso.html">Examen de egreso</a>
       <a href="planes.html">Planes</a>
       <a href="login.html" id="navSesion">Iniciar sesión</a>
-      <a href="curso.html?id=ddc" class="btn sm" id="navCta">Ver curso demo</a>
+      <a href="login.html?modo=registro" class="btn sm" id="navCta">Regístrate gratis</a>
     </nav>
     <button class="burger only-mobile" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
   </header>
@@ -30,8 +28,8 @@
         <h1>Lo que te toma días de lectura, <span class="grad">resumido para estudiarlo en horas</span>.</h1>
         <p class="lead">Más de 30 médicos editores y 20 ingenieros convirtieron los temas de la licenciatura de Médico Cirujano en resúmenes, diagramas de flujo, flash cards, exámenes, clases y podcast. Para el pase de visita, la sesión clínica, tu examen profesional y el ENARM.</p>
         <div class="cta">
-          <a class="btn" href="curso.html?id=ddc">Probar el curso demo</a>
-          <a class="btn ghost" href="#como-funciona">Cómo funciona</a>
+          <a class="btn" href="login.html?modo=registro" id="heroCta">Regístrate gratis</a>
+          <a class="btn ghost" href="#cursos">Ver la lista de cursos</a>
         </div>
         <ul class="stats">
           <li><strong>+30</strong><span>médicos editores</span></li>
@@ -47,6 +45,7 @@
       <h2>Un formato para cada momento del día</h2>
       <p class="lead narrow">Toca cualquier sección para que la Dra. Torres te explique cómo usarla.</p>
       <div class="feature-grid" id="features"></div>
+      <p class="center ver-mas"><button class="btn ghost sm" id="masFeatures" hidden>Ver los demás formatos</button></p>
     </section>
 
     <section class="wrap" id="videos-3d">
@@ -54,19 +53,16 @@
       <h2>Videos 3D de menos de un minuto</h2>
       <p class="lead narrow">Fisiopatología en video vertical: ideal para repasar en el celular antes de tu guardia.</p>
       <div class="v3d-grid" id="v3d"></div>
+      <p class="center ver-mas"><button class="btn ghost sm" id="masV3d" hidden>Ver más videos</button></p>
     </section>
 
     <section class="wrap" id="cursos">
-      <p class="eyebrow">Cursos</p>
-      <h2>Empieza por el curso demo</h2>
+      <p class="eyebrow">Empieza por el curso demo</p>
+      <h2>Lista de cursos</h2>
       <div class="course-grid" id="catalogo"></div>
+      <p class="proximos" id="proximos" hidden></p>
     </section>
 
-    <section class="wrap final-cta">
-      <h2>Deja de desvelarte para preparar un tema.</h2>
-      <p class="lead">Estudia con video, podcast y flash cards mientras te arreglas, vas en el transporte o estás en el gym.</p>
-      <a class="btn" href="curso.html?id=ddc">Entrar al curso demo</a>
-    </section>
   </main>
 
   <footer class="footer wrap">
@@ -87,7 +83,7 @@
     </div>
   </div>
 
-  <script src="assets/js/landing.js?v=20261210e"></script>
+  <script src="assets/js/landing.js?v=20261214a"></script>
   <script type="module">
     // Si ya hay sesión iniciada, mostrar el nombre del usuario en lugar de "Iniciar sesión".
     import { auth, db } from "./assets/js/firebase.js";
@@ -111,9 +107,11 @@
       if (pie) { pie.textContent = 'Mi perfil'; pie.href = 'app.html'; }
       const cta = document.getElementById('navCta');
       if (cta) { cta.textContent = 'Mis cursos'; cta.href = 'catalogo.html'; }
+      const hero = document.getElementById('heroCta');
+      if (hero) { hero.textContent = 'Ir a mis cursos'; hero.href = 'catalogo.html'; }
     });
   </script>
-  <script src="assets/js/terminos.js?v=20261211b"></script>
+  <script src="assets/js/terminos.js?v=20261214a"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

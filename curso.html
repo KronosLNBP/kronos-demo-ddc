@@ -25,6 +25,35 @@
   </header>
 
   <div class="scrim" id="scrim" hidden></div>
+
+  <!-- Modo gym: flash cards a pantalla completa, letras grandes, avance automático y lectura en voz alta -->
+  <div class="gym" id="gym" hidden role="dialog" aria-modal="true" aria-labelledby="gymTitulo">
+    <div class="gym-top">
+      <span class="gym-tema" id="gymTema"></span>
+      <span class="gym-cuenta" id="gymCuenta"></span>
+      <button class="gym-x" id="gymCerrar" aria-label="Salir del modo gym">✕</button>
+    </div>
+    <h2 class="sr-only" id="gymTitulo">Modo gym</h2>
+    <div class="gym-tarjeta" id="gymTarjeta" aria-live="polite">
+      <p class="gym-frente" id="gymFrente"></p>
+      <p class="gym-reverso" id="gymReverso"></p>
+    </div>
+    <div class="gym-barra"><span id="gymBarra"></span></div>
+    <div class="gym-controles">
+      <button class="gym-btn" id="gymAnt" aria-label="Tarjeta anterior">◀</button>
+      <button class="gym-btn grande" id="gymPausa" aria-label="Pausar">❚❚</button>
+      <button class="gym-btn" id="gymSig" aria-label="Siguiente tarjeta">▶</button>
+    </div>
+    <div class="gym-ajustes">
+      <label>Tiempo por tarjeta
+        <select id="gymTiempo"><option value="8">8 s</option><option value="12" selected>12 s</option><option value="20">20 s</option><option value="30">30 s</option></select>
+      </label>
+      <label class="gym-voz"><input type="checkbox" id="gymVoz"> 🔊 Leer en voz alta</label>
+      <label>Tema
+        <select id="gymFiltro"></select>
+      </label>
+    </div>
+  </div>
   <nav class="drawer" id="drawer" aria-label="Secciones del curso">
     <a class="back" href="catalogo.html">← Volver al catálogo</a>
     <p class="drawer-title" id="drawerTitulo"></p>
@@ -57,6 +86,7 @@
       <div class="cta">
         <a class="btn" href="#clases">Empezar la ruta de estudio</a>
         <a class="btn ghost" href="#examenes">Ir directo al examen</a>
+        <button class="btn ghost gym-abrir" type="button">🏋️ Modo gym</button>
       </div>
     </section>
 
@@ -74,6 +104,7 @@
 
     <!-- 6. Flash cards -->
     <section class="panel" data-panel="flashcards">
+      <p class="gym-invita"><button class="btn gym-abrir" type="button">🏋️ Repasar en modo gym</button> <span class="muted">Letras grandes y avance automático para la caminadora, la bici o las escaleras.</span></p>
       <div class="filters" id="filtros"></div>
       <div class="card-wrap">
         <div class="flashcard" id="card" tabindex="0" aria-live="polite">
@@ -132,8 +163,8 @@
     <div data-terminos></div>
   </main>
 
-  <script src="assets/js/glosario.js?v=20261210e"></script>
-  <script src="assets/js/curso.js?v=20261210e"></script>
+  <script src="assets/js/glosario.js?v=20261214a"></script>
+  <script src="assets/js/curso.js?v=20261214a"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {
@@ -195,7 +226,7 @@
     if (window.KRONOS_INVITADO) import('./assets/js/logros.js').then((L) => L.marcarEstudio(null)).catch(console.warn);
     if (!window.KRONOS_INVITADO) document.getElementById('salir').addEventListener('click', salir);
   </script>
-  <script src="assets/js/terminos.js?v=20261211b"></script>
+  <script src="assets/js/terminos.js?v=20261214a"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

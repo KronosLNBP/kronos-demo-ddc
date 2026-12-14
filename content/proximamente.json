@@ -18,6 +18,12 @@
       "titulo": "Fundamentos de la investigación",
       "especialidad": "Metodología",
       "fecha": "viernes 18 de diciembre"
+    },
+    {
+      "id": "medicina-basica",
+      "titulo": "Medicina básica (experimental)",
+      "especialidad": "Introducción a la medicina",
+      "fecha": "lunes 21 de diciembre"
     }
   ]
 }

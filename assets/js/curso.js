@@ -63,6 +63,7 @@ function init(data) {
   renderInfografias();
   renderDescargas();
   setupFlashcards();
+  setupGym();
   setupExamen();
   setupDrawer();
   actualizarAvance();
@@ -473,4 +474,117 @@ function setupExamen() {
     delete $('terminar').dataset.confirm; $('terminar').textContent = 'Terminar y calificar';
     terminar(false);
   });
+}
+
+
+/* ---------- Modo gym ----------
+   Flash cards a pantalla completa para caminadora, bici o escaleras: letras grandes, botones grandes,
+   avance automático (pregunta → respuesta → siguiente), lectura en voz alta opcional y pantalla encendida. */
+function setupGym() {
+  const g = {
+    mazo: [], i: 0, fase: 0, pausa: false, t: null, inicio: 0, dur: 12000, wake: null,
+    voz: false,
+  };
+  let prefs = {};
+  try { prefs = JSON.parse(localStorage.getItem('kronos-gym') || '{}'); } catch (e) { prefs = {}; }
+  const guardarPrefs = () => { try { localStorage.setItem('kronos-gym', JSON.stringify({ tiempo: $('gymTiempo').value, voz: $('gymVoz').checked })); } catch (e) { /* sin almacenamiento */ } };
+  if (prefs.tiempo) $('gymTiempo').value = prefs.tiempo;
+  const hayVoz = 'speechSynthesis' in window;
+  if (!hayVoz) $('gymVoz').closest('label').hidden = true;
+  else $('gymVoz').checked = !!prefs.voz;
+
+  const temas = [...new Set(DATA.flashcards.map((c) => c.tema))];
+  $('gymFiltro').innerHTML = ['<option value="">Todos los temas</option>', ...temas.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`)].join('');
+
+  const barajar = (a) => { a = [...a]; for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
+  const hablar = (texto, alTerminar) => {
+    if (!g.voz || !hayVoz) return false;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(texto);
+    u.lang = 'es-MX'; u.rate = 1;
+    const v = speechSynthesis.getVoices().find((x) => /^es(-|_)MX/i.test(x.lang)) || speechSynthesis.getVoices().find((x) => /^es/i.test(x.lang));
+    if (v) u.voice = v;
+    u.onend = alTerminar;
+    speechSynthesis.speak(u);
+    return true;
+  };
+  const pantallaEncendida = async () => {
+    try { if ('wakeLock' in navigator && !g.wake) { g.wake = await navigator.wakeLock.request('screen'); g.wake.addEventListener('release', () => { g.wake = null; }); } } catch (e) { /* no disponible */ }
+  };
+
+  function pintar() {
+    clearTimeout(g.t);
+    const c = g.mazo[g.i];
+    if (!c) return;
+    $('gymTema').textContent = c.tema;
+    $('gymCuenta').textContent = `${g.i + 1} / ${g.mazo.length}`;
+    $('gymFrente').textContent = c.frente;
+    $('gymReverso').textContent = c.reverso;
+    $('gymTarjeta').classList.toggle('volteada', g.fase === 1);
+    animarBarra();
+    if (g.pausa) return;
+    const mitad = g.dur / 2;
+    if (g.fase === 0) {
+      // Pregunta: se lee (si la voz está activa) y luego se muestra la respuesta.
+      const leyendo = hablar(c.frente, () => { if (!g.pausa && g.fase === 0) g.t = setTimeout(voltear, 1200); });
+      if (!leyendo) g.t = setTimeout(voltear, mitad);
+    } else {
+      const leyendo = hablar('Respuesta: ' + c.reverso, () => { if (!g.pausa && g.fase === 1) g.t = setTimeout(siguiente, 1500); });
+      if (!leyendo) g.t = setTimeout(siguiente, mitad);
+    }
+  }
+  function animarBarra() {
+    const b = $('gymBarra');
+    b.style.transition = 'none'; b.style.width = g.fase === 0 ? '0%' : '50%';
+    if (g.pausa || g.voz) return;
+    requestAnimationFrame(() => requestAnimationFrame(() => { b.style.transition = `width ${g.dur / 2000}s linear`; b.style.width = g.fase === 0 ? '50%' : '100%'; }));
+  }
+  const voltear = () => { g.fase = 1; pintar(); };
+  const siguiente = () => { g.fase = 0; g.i = (g.i + 1) % g.mazo.length; if (g.i === 0) g.mazo = barajar(g.mazo); pintar(); };
+  const anterior = () => { g.fase = 0; g.i = (g.i - 1 + g.mazo.length) % g.mazo.length; pintar(); };
+  const pausar = (valor) => {
+    g.pausa = valor === undefined ? !g.pausa : valor;
+    $('gymPausa').textContent = g.pausa ? '▶' : '❚❚';
+    $('gymPausa').setAttribute('aria-label', g.pausa ? 'Continuar' : 'Pausar');
+    if (g.pausa) { clearTimeout(g.t); if (hayVoz) speechSynthesis.cancel(); }
+    pintar();
+  };
+  function cargarMazo() {
+    const tema = $('gymFiltro').value;
+    g.mazo = barajar(DATA.flashcards.filter((c) => !tema || c.tema === tema));
+    g.i = 0; g.fase = 0;
+  }
+  function abrir() {
+    g.dur = Number($('gymTiempo').value) * 1000; g.voz = $('gymVoz').checked;
+    cargarMazo();
+    if (!g.mazo.length) return;
+    $('gym').hidden = false; document.body.classList.add('no-scroll');
+    pantallaEncendida();
+    pausar(false);
+    $('gymPausa').focus();
+  }
+  function cerrar() {
+    clearTimeout(g.t); if (hayVoz) speechSynthesis.cancel();
+    $('gym').hidden = true; document.body.classList.remove('no-scroll');
+    if (g.wake) { g.wake.release().catch(() => {}); g.wake = null; }
+  }
+
+  document.querySelectorAll('.gym-abrir').forEach((b) => b.addEventListener('click', abrir));
+  $('gymCerrar').addEventListener('click', cerrar);
+  $('gymSig').addEventListener('click', siguiente);
+  $('gymAnt').addEventListener('click', anterior);
+  $('gymPausa').addEventListener('click', () => pausar());
+  $('gymTarjeta').addEventListener('click', () => { if (g.fase === 0) voltear(); else siguiente(); });
+  $('gymTiempo').addEventListener('change', () => { g.dur = Number($('gymTiempo').value) * 1000; guardarPrefs(); pintar(); });
+  $('gymVoz').addEventListener('change', () => { g.voz = $('gymVoz').checked; guardarPrefs(); if (!g.voz && hayVoz) speechSynthesis.cancel(); pintar(); });
+  $('gymFiltro').addEventListener('change', () => { cargarMazo(); pintar(); });
+  document.addEventListener('keydown', (e) => {
+    if ($('gym').hidden) return;
+    if (e.key === 'Escape') cerrar();
+    else if (e.key === ' ') { e.preventDefault(); pausar(); }
+    else if (e.key === 'ArrowRight') siguiente();
+    else if (e.key === 'ArrowLeft') anterior();
+  });
+  // Al regresar a la pestaña, volver a pedir que la pantalla no se apague.
+  document.addEventListener('visibilitychange', () => { if (!$('gym').hidden && document.visibilityState === 'visible') pantallaEncendida(); });
 }

@@ -24,6 +24,15 @@ function init(data) {
         <span class="muted">${esc(s.texto)}</span>
       </span>
     </button>`).join('');
+  // Menos es más: se muestran 4 y el resto con "Ver más".
+  const recortar = (cont, sel, boton, n) => {
+    const items = [...document.getElementById(cont).querySelectorAll(sel)];
+    if (items.length <= n) return;
+    items.slice(n).forEach((el) => { el.hidden = true; });
+    const b = document.getElementById(boton); b.hidden = false;
+    b.addEventListener('click', () => { items.forEach((el) => { el.hidden = false; }); b.hidden = true; });
+  };
+  recortar('features', '.feature', 'masFeatures', 4);
   $('features').addEventListener('click', (e) => {
     const b = e.target.closest('.feature');
     if (b) abrirModal(data.secciones[Number(b.dataset.i)]);
@@ -35,6 +44,7 @@ function init(data) {
       <span class="play">▶</span>
       <span class="v3d-txt"><small>${esc(v.especialidad)}</small><strong>${esc(v.titulo)}</strong></span>
     </button>`).join('');
+  recortar('v3d', '.v3d', 'masV3d', 4);
   $('v3d').addEventListener('click', (e) => {
     const b = e.target.closest('.v3d');
     if (!b) return;
@@ -43,7 +53,13 @@ function init(data) {
       texto: v.curso === 'ddc' ? 'Forma parte del curso demo gratuito.' : 'Forma parte del curso completo para miembros Premium.', curso: v.curso });
   });
 
-  $('catalogo').innerHTML = data.cursos.map((c) => c.disponible ? `
+  // Lista de cursos: los disponibles en tarjetas; los que vienen, en una sola línea.
+  const proximos = data.cursos.filter((c) => !c.disponible);
+  if (proximos.length && $('proximos')) {
+    $('proximos').innerHTML = `<strong>Próximamente:</strong> ${proximos.map((c) => esc(c.titulo) + (c.fecha ? ` <span class="muted">(${esc(c.fecha)})</span>` : '')).join(' · ')}`;
+    $('proximos').hidden = false;
+  }
+  $('catalogo').innerHTML = data.cursos.filter((c) => c.disponible).map((c) => c.disponible ? `
     <a class="course-card" href="curso.html?id=${esc(c.id)}">
       <span class="badge ${c.premium ? '' : 'ok'}">${c.premium ? 'Premium' : 'Demo gratis'}</span>
       <h3>${esc(c.titulo)}</h3>

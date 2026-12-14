@@ -94,9 +94,10 @@
       "horas": 1.9,
       "recursos": [
         "4 módulos",
+        "Podcast",
+        "Infografía",
         "28 flash cards",
         "Banco de 20 preguntas",
-        "Infografía",
         "PDF imprimibles"
       ],
       "disponible": true,
@@ -109,9 +110,10 @@
       "horas": 7.8,
       "recursos": [
         "20 módulos",
+        "Podcast",
+        "Infografía",
         "80 flash cards",
         "Banco de 60 preguntas",
-        "Infografía",
         "PDF imprimibles"
       ],
       "disponible": true,
@@ -121,12 +123,13 @@
       "id": "cirugia",
       "titulo": "Cirugía General",
       "especialidad": "Cirugía General",
-      "horas": 6.2,
+      "horas": 9.6,
       "recursos": [
-        "16 módulos",
-        "64 flash cards",
-        "Banco de 48 preguntas",
+        "25 módulos",
+        "Podcast",
         "Infografía",
+        "100 flash cards",
+        "Banco de 75 preguntas",
         "PDF imprimibles"
       ],
       "disponible": true,
@@ -136,12 +139,13 @@
       "id": "dermatologia",
       "titulo": "Dermatología",
       "especialidad": "Dermatología",
-      "horas": 7.7,
+      "horas": 9.6,
       "recursos": [
-        "20 módulos",
-        "80 flash cards",
-        "Banco de 60 preguntas",
+        "25 módulos",
+        "Podcast",
         "Infografía",
+        "100 flash cards",
+        "Banco de 75 preguntas",
         "PDF imprimibles"
       ],
       "disponible": true,
@@ -237,6 +241,15 @@
       "recursos": [],
       "disponible": false,
       "fecha": "viernes 18 de diciembre"
+    },
+    {
+      "id": "medicina-basica",
+      "titulo": "Medicina básica (experimental)",
+      "especialidad": "Introducción a la medicina",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false,
+      "fecha": "lunes 21 de diciembre"
     }
   ],
   "videos3d": [
