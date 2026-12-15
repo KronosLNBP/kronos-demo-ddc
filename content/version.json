@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.7",
+  "actual": "6.8",
   "historial": [
+    {
+      "version": "6.8",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "Curso nuevo experimental: Historia de la medicina (14 módulos, 56 flash cards, 42 preguntas, línea del tiempo) y 24 términos de historia en el glosario."
+    },
     {
       "version": "6.7",
       "fecha": "15 de diciembre de 2026",

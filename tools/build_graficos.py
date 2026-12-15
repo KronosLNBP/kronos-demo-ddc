@@ -94,6 +94,17 @@ FLUJOS = {
         ("Agregar glucosa al 5–10 % sin suspender la insulina IV", 'box', None),
         ("Resuelta: cetonas < 0.6 mmol/L y pH ≥ 7.3 o HCO₃ ≥ 18 → insulina basal SC 1–2 h antes de retirar la IV", 'end', None),
     ]),
+    'historia-medicina': ("Línea del tiempo de la medicina", [
+        ("Prehistoria: trepanación · Egipto: papiros Edwin Smith y Ebers", 'box', None),
+        ("Siglo V a. C.: Hipócrates, causas naturales y cuatro humores", 'box', None),
+        ("Siglo II: Galeno · Siglos X–XI: Al-Razi y Avicena", 'box', None),
+        ("1524 Hospital de Jesús · 1552 Códice de la Cruz-Badiano", 'act', None),
+        ("1543 Vesalio: anatomía moderna · 1628 Harvey: circulación", 'box', None),
+        ("1796 Jenner: vacuna · 1847 Semmelweis: lavado de manos", 'box', None),
+        ("1846 anestesia · 1867 Lister · 1882 Koch · 1895 rayos X", 'box', None),
+        ("1928 penicilina · 1943 IMSS · 1953 ADN · 1980 viruela erradicada", 'act', None),
+        ("1947 Núremberg · 1990s medicina basada en evidencia · 2003 genoma humano", 'end', None),
+    ]),
 }
 
 

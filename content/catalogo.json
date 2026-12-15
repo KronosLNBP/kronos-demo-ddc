@@ -107,6 +107,18 @@
       "horas": 7.4,
       "preguntas": 57,
       "flashcards": 76
+    },
+    {
+      "id": "historia-medicina",
+      "titulo": "Historia de la medicina (experimental)",
+      "descripcion": "Curso experimental de introducción: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
+      "especialidad": "Humanidades médicas",
+      "nivel": "CURSO EXPERIMENTAL",
+      "poster": "assets/img/posters/curso-historia-medicina.jpg",
+      "modulos": 14,
+      "horas": 5.5,
+      "preguntas": 42,
+      "flashcards": 56
     }
   ]
 }

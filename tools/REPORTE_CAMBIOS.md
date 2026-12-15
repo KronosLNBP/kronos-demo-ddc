@@ -9,6 +9,7 @@
 - Pendiente: en login.html el enlace "Políticas de Privacidad" sigue apuntando a "#" (falta el texto de la política).
 
 ## 2026-12-15 (a pedido de Manuel)
+- Versión 6.8: curso experimental a pedido "Historia de la medicina" (14 módulos, 56 flash cards, 42 preguntas, ~5.5 h, línea del tiempo, PDFs) y 24 términos de glosario en la categoría Historia de la medicina. No mueve el orden base. Pendiente: publicarlo en admin.html.
 - Medicina deportiva y Psicología (experimentales, sin mapa) quedan como cursos a pedido: se hacen cuando Manuel lo ordene, sin mover el orden base; aparecen en "Próximamente" con fecha por confirmar.
 - Versión 6.6: Términos con texto justificado; pagos y facturación con Stripe (factura por correo de contacto). Pendiente para el final (cuando estén todos los cursos): agregar el equipo de trabajo en Nosotros.
 - Versión 6.5: la advertencia del modo gym queda solo con dos reglas (velocidad mayor a 7: no tocar la pantalla; velocidad 10 o más: concentrarse en correr) y enlace a las recomendaciones completas, que pasan a Términos y condiciones (#gym), incluido el programa Cardio (sujetar la barra siempre, hasta velocidad 7). Video "La circulación sistémica" en Videos 3D y en el curso Control de la circulación.

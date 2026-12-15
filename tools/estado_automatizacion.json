@@ -85,5 +85,14 @@
    "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
    "a_pedido": true
   }
+ ],
+ "cursos_hechos_sin_mapa": [
+  {
+   "id": "historia-medicina",
+   "titulo": "Historia de la medicina",
+   "experimental": true,
+   "a_pedido": true,
+   "fecha": "2026-12-15"
+  }
  ]
 }

@@ -1,0 +1,1860 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "historia-medicina",
+  "titulo": "Historia de la medicina",
+  "subtitulo": "Curso experimental de introducción: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
+  "especialidad": "Humanidades médicas",
+  "duracionMin": 331,
+  "nivel": "Introducción · curso experimental",
+  "palabrasClave": [
+    "Hipócrates y los humores",
+    "Galeno",
+    "Vesalio 1543",
+    "Harvey 1628",
+    "Jenner y la vacuna",
+    "Teoría microbiana",
+    "Penicilina 1928"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "La medicina en la prehistoria y las primeras civilizaciones",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Describir las prácticas curativas más antiguas",
+        "Reconocer los aportes de Mesopotamia y Egipto"
+      ],
+      "temas": [
+        "Trepanación",
+        "Medicina mágico-religiosa",
+        "Mesopotamia y el Código de Hammurabi",
+        "Papiros médicos de Egipto"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: La medicina en la prehistoria y las primeras civilizaciones",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Primeras civilizaciones",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Historia de la medicina de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: Cráneos perforados, papiros y leyes: así empezó la medicina",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Primeras civilizaciones",
+          "minutos": 3,
+          "destino": "Primeras civilizaciones"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "La medicina en la India y en China",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar los textos y conceptos básicos de la medicina india y china",
+        "Valorar sus aportes quirúrgicos y terapéuticos"
+      ],
+      "temas": [
+        "Ayurveda",
+        "Sushruta y la cirugía",
+        "Medicina tradicional china",
+        "Acupuntura y herbolaria"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: La medicina en la India y en China",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: India y China",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Ayurveda, Sushruta y acupuntura",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: India y China",
+          "minutos": 3,
+          "destino": "India y China"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Grecia: Hipócrates y el nacimiento de la medicina racional",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el cambio de la medicina mágica a la racional",
+        "Describir la teoría humoral y el juramento hipocrático"
+      ],
+      "temas": [
+        "Asclepio y los templos",
+        "Hipócrates de Cos",
+        "Teoría de los cuatro humores",
+        "Juramento hipocrático"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Grecia: Hipócrates y el nacimiento de la medicina racional",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hipócrates",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: El padre de la medicina y los cuatro humores",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hipócrates",
+          "minutos": 3,
+          "destino": "Hipócrates"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Roma: Galeno y la medicina del Imperio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir los aportes y errores de Galeno",
+        "Reconocer la salud pública romana"
+      ],
+      "temas": [
+        "Galeno de Pérgamo",
+        "Anatomía en animales",
+        "Valetudinaria",
+        "Acueductos e higiene pública"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Roma: Galeno y la medicina del Imperio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Galeno",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: El médico de los gladiadores que dominó 1 300 años",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Galeno",
+          "minutos": 3,
+          "destino": "Galeno"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Edad Media: medicina islámica, monasterios y universidades",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer el papel de la medicina islámica en conservar y ampliar el saber",
+        "Describir los hospitales y escuelas medievales"
+      ],
+      "temas": [
+        "Al-Razi",
+        "Avicena y el Canon",
+        "Bimaristanes",
+        "Monasterios y la Escuela de Salerno",
+        "Peste negra y cuarentena"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Edad Media: medicina islámica, monasterios y universidades",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Edad Media",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: Avicena, Al-Razi y los primeros hospitales",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Edad Media",
+          "minutos": 3,
+          "destino": "Edad Media"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "La medicina en el México prehispánico y virreinal",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la medicina mexica y sus aportes",
+        "Reconocer las primeras instituciones médicas de la Nueva España"
+      ],
+      "temas": [
+        "El ticitl y la medicina mexica",
+        "Herbolaria y el Códice de la Cruz-Badiano",
+        "Temazcal",
+        "Hospital de Jesús y la Real Universidad",
+        "Expedición Balmis"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: La medicina en el México prehispánico y virreinal",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: México antiguo",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: Ticitl, herbolaria y el primer hospital de América",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: México antiguo",
+          "minutos": 3,
+          "destino": "México antiguo"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Renacimiento y siglo XVII: anatomía, circulación y microscopio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar cómo Vesalio y Harvey cambiaron la medicina",
+        "Reconocer el inicio de la microscopía"
+      ],
+      "temas": [
+        "Vesalio y la Fabrica",
+        "Ambroise Paré",
+        "Paracelso",
+        "Harvey y la circulación",
+        "Leeuwenhoek y Malpighi"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Renacimiento y siglo XVII: anatomía, circulación y microscopio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Renacimiento",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Vesalio, Harvey y el primer vistazo a los microbios",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Renacimiento",
+          "minutos": 3,
+          "destino": "Renacimiento"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Siglo XVIII: la primera vacuna y la clínica científica",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el origen de la vacunación",
+        "Reconocer el nacimiento de la anatomía patológica y del ensayo clínico"
+      ],
+      "temas": [
+        "Variolización",
+        "Edward Jenner",
+        "Morgagni y la anatomía patológica",
+        "James Lind y el escorbuto"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Siglo XVIII: la primera vacuna y la clínica científica",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Siglo XVIII",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Jenner, las vacas y el primer ensayo clínico",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Siglo XVIII",
+          "minutos": 3,
+          "destino": "Siglo XVIII"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Siglo XIX: microbios, higiene y antisepsia",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la teoría microbiana de la enfermedad",
+        "Reconocer a Semmelweis, Snow, Pasteur, Koch y Lister"
+      ],
+      "temas": [
+        "Semmelweis y el lavado de manos",
+        "John Snow y el cólera",
+        "Pasteur",
+        "Koch y sus postulados",
+        "Lister y la antisepsia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Siglo XIX: microbios, higiene y antisepsia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Teoría microbiana",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Lavarse las manos salvó millones de vidas",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Teoría microbiana",
+          "minutos": 3,
+          "destino": "Teoría microbiana"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Siglo XIX: estetoscopio, anestesia y rayos X",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer los inventos que transformaron el diagnóstico",
+        "Explicar el inicio de la anestesia quirúrgica"
+      ],
+      "temas": [
+        "Laennec y el estetoscopio",
+        "Anestesia con éter y cloroformo",
+        "Florence Nightingale",
+        "Röntgen y los rayos X"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Siglo XIX: estetoscopio, anestesia y rayos X",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Anestesia y rayos X",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Operar sin dolor y ver dentro del cuerpo",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Anestesia y rayos X",
+          "minutos": 3,
+          "destino": "Anestesia y rayos X"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Siglo XX: antibióticos, insulina, ADN y vacunas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar los grandes descubrimientos médicos del siglo XX",
+        "Reconocer el trabajo en equipo detrás de ellos"
+      ],
+      "temas": [
+        "Penicilina",
+        "Insulina",
+        "Estructura del ADN",
+        "Vacunas contra la polio",
+        "Erradicación de la viruela"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Siglo XX: antibióticos, insulina, ADN y vacunas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Siglo XX",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: El siglo que cambió la esperanza de vida",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Siglo XX",
+          "minutos": 3,
+          "destino": "Siglo XX"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "La medicina en el México moderno",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la formación del sistema de salud mexicano",
+        "Reconocer aportes de médicos y científicos mexicanos"
+      ],
+      "temas": [
+        "Instituciones de 1943",
+        "Institutos Nacionales de Salud",
+        "ISSSTE",
+        "Luis Miramontes y la noretisterona"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: La medicina en el México moderno",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: México moderno",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: IMSS, institutos nacionales y la píldora mexicana",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: México moderno",
+          "minutos": 3,
+          "destino": "México moderno"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Bioética: los derechos del paciente en la historia",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar por qué surgieron los códigos de ética en investigación",
+        "Aplicar los principios básicos de la bioética"
+      ],
+      "temas": [
+        "Código de Núremberg",
+        "Declaración de Helsinki",
+        "Estudio Tuskegee e Informe Belmont",
+        "Principios de la bioética",
+        "Consentimiento informado"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Bioética: los derechos del paciente en la historia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Bioética",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: De Núremberg al consentimiento informado",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Bioética",
+          "minutos": 3,
+          "destino": "Bioética"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "La medicina de hoy y del futuro",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Explicar qué es la medicina basada en evidencia",
+        "Reconocer los avances y retos actuales"
+      ],
+      "temas": [
+        "Medicina basada en evidencia",
+        "Ensayos clínicos y guías de práctica clínica",
+        "Proyecto Genoma Humano",
+        "Pandemias recientes",
+        "Inteligencia artificial en medicina"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: La medicina de hoy y del futuro",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Medicina actual",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Evidencia, genoma e inteligencia artificial",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Medicina actual",
+          "minutos": 3,
+          "destino": "Medicina actual"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "La medicina en la prehistoria y las primeras civilizaciones",
+      "puntos": [
+        "En la prehistoria la enfermedad se explicaba por causas sobrenaturales (espíritus, castigos, hechizos) y la curación combinaba rituales con remedios de plantas, minerales y animales.",
+        "La trepanación (perforar el cráneo) es una de las cirugías más antiguas: se han encontrado cráneos de miles de años con bordes cicatrizados, prueba de que muchas personas sobrevivieron al procedimiento.",
+        "En Mesopotamia convivían el asu (que usaba remedios) y el ashipu (que hacía conjuros). El Código de Hammurabi (hacia 1750 a. C.) fijaba pagos y castigos para el médico según el resultado de la cirugía: una de las primeras regulaciones de la práctica médica.",
+        "Egipto dejó papiros médicos: el papiro Edwin Smith describe heridas y traumatismos de forma ordenada (examen, diagnóstico y tratamiento) y el papiro Ebers reúne cientos de recetas y remedios.",
+        "Imhotep, arquitecto y sabio egipcio, fue venerado más tarde como dios de la medicina. Los egipcios conocían la sutura, el vendaje y el uso de miel en las heridas."
+      ],
+      "perla": "Trepanación = cirugía más antigua conocida. Papiro Edwin Smith = traumatismos; papiro Ebers = recetas. Hammurabi = primera regulación del médico."
+    },
+    {
+      "id": "m2",
+      "titulo": "La medicina en la India y en China",
+      "puntos": [
+        "El Ayurveda (ciencia de la vida) es la medicina tradicional de la India: explica la salud como equilibrio de tres doshas y usa dieta, plantas, masajes y hábitos de vida.",
+        "Sushruta, cirujano de la India antigua, describió en el Sushruta Samhita cientos de instrumentos y procedimientos, entre ellos la reconstrucción de la nariz con un colgajo de piel de la frente: un antecedente de la cirugía plástica.",
+        "La medicina china se basa en el equilibrio del yin y el yang y en la circulación de la energía (qi) por canales o meridianos. Su texto clásico es el Huangdi Neijing (Canon interno del Emperador Amarillo).",
+        "La acupuntura (agujas en puntos específicos), la moxibustión y una herbolaria muy extensa son sus terapias principales; el pulso y la lengua eran claves en el diagnóstico.",
+        "Hoy algunas de estas prácticas se estudian con métodos científicos: unas tienen evidencia para usos concretos y otras no; la medicina actual exige demostrar eficacia y seguridad."
+      ],
+      "perla": "Sushruta = rinoplastia con colgajo de la frente (cirugía plástica antigua). Huangdi Neijing = texto clásico de la medicina china."
+    },
+    {
+      "id": "m3",
+      "titulo": "Grecia: Hipócrates y el nacimiento de la medicina racional",
+      "puntos": [
+        "Antes de Hipócrates, los enfermos acudían a los templos de Asclepio (dios de la medicina) a dormir esperando una curación. El bastón con una serpiente de Asclepio sigue siendo símbolo de la medicina.",
+        "Hipócrates de Cos (siglo V a. C.) es llamado padre de la medicina porque buscó causas naturales de la enfermedad (dieta, clima, ambiente) y no sobrenaturales, y basó la práctica en la observación del paciente.",
+        "Teoría humoral: la salud era el equilibrio de cuatro humores (sangre, flema, bilis amarilla y bilis negra); la enfermedad, su desequilibrio. Esta idea dominó la medicina occidental unos dos mil años y justificó sangrías y purgas.",
+        "Los escritos atribuidos a él forman el Corpus hippocraticum: descripciones clínicas, pronóstico, aforismos y la idea de la fuerza curativa de la naturaleza.",
+        "El juramento hipocrático compromete al médico a buscar el bien del paciente, no dañar y guardar el secreto. Hoy se usan versiones actualizadas, como la Declaración de Ginebra de la Asociación Médica Mundial."
+      ],
+      "perla": "Hipócrates = causas naturales y observación. Cuatro humores: sangre, flema, bilis amarilla y bilis negra. El símbolo correcto de la medicina es el bastón de Asclepio (una serpiente)."
+    },
+    {
+      "id": "m4",
+      "titulo": "Roma: Galeno y la medicina del Imperio",
+      "puntos": [
+        "Galeno de Pérgamo (siglo II d. C.) atendió gladiadores y emperadores romanos. Escribió muchísimo y su autoridad se mantuvo casi sin discusión por unos 1 300 años.",
+        "Hizo experimentos: demostró que las arterias llevan sangre (no aire) y que cortar ciertos nervios producía parálisis o pérdida de la voz.",
+        "Como en Roma no se permitía disecar cadáveres humanos, estudió anatomía en monos, cerdos y otros animales; por eso varios de sus datos sobre el cuerpo humano eran erróneos (por ejemplo, poros entre los ventrículos del corazón).",
+        "Roma destacó en salud pública: acueductos, baños, drenaje (la Cloaca Máxima) y los valetudinaria, hospitales militares para atender a soldados.",
+        "Galeno mantuvo y amplió la teoría humoral. Sus errores se corrigieron hasta el Renacimiento, cuando se volvió a disecar cuerpos humanos."
+      ],
+      "perla": "Galeno: gran experimentador, pero anatomía basada en animales; su autoridad duró hasta Vesalio. Roma: acueductos, drenaje y hospitales militares."
+    },
+    {
+      "id": "m5",
+      "titulo": "Edad Media: medicina islámica, monasterios y universidades",
+      "puntos": [
+        "Mientras en Europa se perdía buena parte del saber antiguo, el mundo islámico tradujo y conservó los textos griegos y los amplió.",
+        "Al-Razi (Rhazes) describió por primera vez con claridad la diferencia entre viruela y sarampión. Avicena (Ibn Sina) escribió el Canon de medicina, libro de texto en universidades europeas durante siglos.",
+        "Los bimaristanes eran hospitales islámicos con salas separadas por enfermedad, farmacia y enseñanza. En Europa los monasterios cuidaban enfermos y cultivaban plantas medicinales.",
+        "La Escuela de Salerno (Italia) fue una de las primeras escuelas de medicina de Europa; después surgieron las facultades de medicina en universidades como Bolonia, Montpellier y París.",
+        "La peste negra (siglo XIV) mató a una enorme parte de la población europea. De esa época viene la cuarentena: aislar barcos y personas 40 días antes de dejarlos entrar a la ciudad."
+      ],
+      "perla": "Al-Razi distinguió viruela de sarampión. Avicena = Canon de medicina. La palabra cuarentena viene de los 40 días de aislamiento durante la peste."
+    },
+    {
+      "id": "m6",
+      "titulo": "La medicina en el México prehispánico y virreinal",
+      "puntos": [
+        "En la medicina mexica el ticitl (médico) combinaba conocimiento práctico y ritual: trataba fracturas con entablillado, lavaba heridas y usaba una herbolaria muy amplia; el temazcal (baño de vapor) se usaba para la higiene y la recuperación, por ejemplo después del parto.",
+        "El Códice de la Cruz-Badiano (1552) es el primer libro de herbolaria de América: lo escribió en náhuatl el médico indígena Martín de la Cruz y lo tradujo al latín Juan Badiano, en el Colegio de Santa Cruz de Tlatelolco. Regresó a México en 1990.",
+        "El Hospital de Jesús, fundado en la Ciudad de México en 1524, es considerado el hospital más antiguo de América continental que sigue funcionando.",
+        "La enseñanza formal de la medicina en la Nueva España empezó en la Real y Pontificia Universidad de México, con cátedras de medicina desde finales del siglo XVI.",
+        "La Real Expedición Filantrópica de la Vacuna (expedición Balmis, 1803–1806) llevó la vacuna contra la viruela a América y Asia usando niños que la transmitían brazo a brazo; llegó a la Nueva España en 1804."
+      ],
+      "perla": "Códice de la Cruz-Badiano (1552) = primer herbario de América. Hospital de Jesús (1524) = hospital más antiguo de América continental en funciones. Balmis trajo la vacuna en 1804."
+    },
+    {
+      "id": "m7",
+      "titulo": "Renacimiento y siglo XVII: anatomía, circulación y microscopio",
+      "puntos": [
+        "Andrés Vesalio publicó De humani corporis fabrica (1543), atlas de anatomía basado en disecciones humanas que corrigió muchos errores de Galeno: nace la anatomía moderna.",
+        "Ambroise Paré, cirujano militar francés, dejó de echar aceite hirviendo en las heridas por arma de fuego y usó ligaduras en lugar de cauterizar los vasos tras las amputaciones.",
+        "Paracelso rechazó la autoridad de los antiguos, defendió la observación y el uso de sustancias químicas como medicamentos; se le atribuye la idea de que 'la dosis hace el veneno'.",
+        "William Harvey demostró en 1628 que la sangre circula en circuito cerrado impulsada por el corazón; Marcello Malpighi vio después los capilares que unen arterias y venas.",
+        "Antoni van Leeuwenhoek, con microscopios hechos por él, observó por primera vez microorganismos ('animálculos') y espermatozoides en el siglo XVII."
+      ],
+      "perla": "Vesalio (1543) = anatomía moderna. Harvey (1628) = circulación de la sangre. Malpighi = capilares. Leeuwenhoek = primeros microorganismos vistos."
+    },
+    {
+      "id": "m8",
+      "titulo": "Siglo XVIII: la primera vacuna y la clínica científica",
+      "puntos": [
+        "Antes de la vacuna existía la variolización: inocular material de una persona con viruela leve para proteger; funcionaba, pero podía causar la enfermedad grave.",
+        "En 1796 Edward Jenner inoculó a un niño con material de viruela de las vacas (cowpox) y demostró que quedaba protegido contra la viruela. La palabra vacuna viene de vaca.",
+        "Giovanni Battista Morgagni (1761) relacionó lo que encontraba en las autopsias con los síntomas que el paciente había tenido en vida: nace la anatomía patológica (la enfermedad tiene un sitio en el cuerpo).",
+        "James Lind (1747) comparó varios tratamientos en marineros con escorbuto y encontró que solo los que comían naranjas y limones mejoraban: se le considera uno de los primeros ensayos clínicos controlados.",
+        "Hoy sabemos que el escorbuto se debe a la falta de vitamina C y que la viruela fue la primera enfermedad humana erradicada gracias a la vacunación."
+      ],
+      "perla": "Jenner (1796) = primera vacuna (viruela). Morgagni (1761) = anatomía patológica. Lind (1747) = ensayo clínico del escorbuto con cítricos."
+    },
+    {
+      "id": "m9",
+      "titulo": "Siglo XIX: microbios, higiene y antisepsia",
+      "puntos": [
+        "Ignaz Semmelweis (Viena, 1847) observó que la fiebre puerperal era mucho más frecuente en la sala atendida por médicos que venían de hacer autopsias; al lavarse las manos con solución clorada, la mortalidad bajó muchísimo. En su tiempo fue rechazado.",
+        "John Snow (Londres, 1854) mapeó los casos de cólera y los relacionó con una bomba de agua de Broad Street; al retirar la manija, los casos disminuyeron. Es un fundador de la epidemiología.",
+        "Louis Pasteur demostró que los microorganismos causan la fermentación y muchas enfermedades, desarrolló la pasteurización y la vacuna contra la rabia (1885).",
+        "Robert Koch identificó el bacilo de la tuberculosis (1882) y el del cólera, y formuló sus postulados para probar que un microbio causa una enfermedad.",
+        "Joseph Lister (1867) aplicó las ideas de Pasteur a la cirugía: usó ácido carbólico (fenol) para desinfectar heridas e instrumentos (antisepsia) y redujo las infecciones posoperatorias. Después vendría la asepsia: evitar que los microbios lleguen al campo quirúrgico."
+      ],
+      "perla": "Semmelweis = lavado de manos. Snow = mapa del cólera (epidemiología). Pasteur = teoría microbiana y rabia. Koch = bacilo de la TB (1882). Lister = antisepsia con fenol."
+    },
+    {
+      "id": "m10",
+      "titulo": "Siglo XIX: estetoscopio, anestesia y rayos X",
+      "puntos": [
+        "René Laennec inventó el estetoscopio (1816), primero un simple tubo de madera, y describió los ruidos del pulmón y del corazón: nace la auscultación moderna.",
+        "En 1846 William Morton hizo una demostración pública de anestesia con éter en el Hospital General de Massachusetts; poco después James Simpson usó cloroformo. Operar sin dolor permitió cirugías más largas y cuidadosas.",
+        "Florence Nightingale organizó la enfermería durante la guerra de Crimea, mejoró la higiene de los hospitales, usó estadísticas para demostrarlo y fundó la enfermería profesional.",
+        "Wilhelm Röntgen descubrió los rayos X en 1895; la primera radiografía famosa es la mano de su esposa. Por primera vez se podía ver dentro del cuerpo sin abrirlo.",
+        "A finales del siglo XIX también se adoptaron los guantes de hule en cirugía (William Halsted) y la medicina se volvió cada vez más científica."
+      ],
+      "perla": "Laennec (1816) = estetoscopio. Morton (1846) = éter, inicio de la anestesia. Röntgen (1895) = rayos X. Nightingale = enfermería profesional."
+    },
+    {
+      "id": "m11",
+      "titulo": "Siglo XX: antibióticos, insulina, ADN y vacunas",
+      "puntos": [
+        "Alexander Fleming descubrió en 1928 que el hongo Penicillium inhibía el crecimiento de bacterias; Howard Florey y Ernst Chain lograron producir penicilina como medicamento en los años cuarenta. Comenzó la era de los antibióticos.",
+        "Frederick Banting y Charles Best aislaron la insulina en 1921; en 1922 se trató por primera vez a un niño con diabetes tipo 1, que antes era una enfermedad mortal.",
+        "En 1953 James Watson y Francis Crick describieron la doble hélice del ADN, apoyados en las imágenes de difracción de rayos X obtenidas por Rosalind Franklin.",
+        "Jonas Salk creó la vacuna inactivada contra la poliomielitis (1955) y Albert Sabin la vacuna oral. Gracias a la vacunación, la polio casi ha desaparecido del mundo.",
+        "La OMS declaró erradicada la viruela en 1980: la primera enfermedad humana eliminada de la Tierra. También llegaron los trasplantes (riñón en 1954, corazón en 1967)."
+      ],
+      "perla": "Fleming (1928) penicilina; Banting y Best (1921) insulina; Watson, Crick y Franklin (1953) ADN; Salk (1955) polio; viruela erradicada en 1980."
+    },
+    {
+      "id": "m12",
+      "titulo": "La medicina en el México moderno",
+      "puntos": [
+        "1943 fue un año clave: se creó el Instituto Mexicano del Seguro Social (IMSS), se formó la Secretaría de Salubridad y Asistencia y se inauguró el Hospital Infantil de México.",
+        "En 1944 Ignacio Chávez fundó el Instituto Nacional de Cardiología, uno de los primeros institutos de cardiología del mundo; después surgieron otros Institutos Nacionales de Salud dedicados a la atención, la enseñanza y la investigación.",
+        "En 1959 se creó el ISSSTE para los trabajadores del Estado. Así quedó la base del sistema de salud: seguridad social (IMSS, ISSSTE) y servicios para la población sin seguridad social.",
+        "En 1951 el químico mexicano Luis Ernesto Miramontes sintetizó la noretisterona, uno de los primeros progestágenos usados en los anticonceptivos orales.",
+        "La Facultad de Medicina de la UNAM, heredera de la Real Universidad, y las grandes campañas de vacunación del país forman parte de esta historia."
+      ],
+      "perla": "1943: IMSS, Secretaría de Salubridad y Asistencia e Hospital Infantil de México. 1944: Instituto Nacional de Cardiología (Ignacio Chávez). 1951: Miramontes y la noretisterona."
+    },
+    {
+      "id": "m13",
+      "titulo": "Bioética: los derechos del paciente en la historia",
+      "puntos": [
+        "Tras los experimentos de los médicos nazis, el Código de Núremberg (1947) estableció que el consentimiento voluntario de la persona es absolutamente esencial en la investigación con humanos.",
+        "La Declaración de Helsinki (1964), de la Asociación Médica Mundial, guía la investigación médica en seres humanos y se actualiza periódicamente.",
+        "El estudio Tuskegee (Estados Unidos, 1932–1972) dejó sin tratamiento a hombres afroamericanos con sífilis aun cuando ya existía la penicilina. Su escándalo llevó al Informe Belmont (1979): respeto por las personas, beneficencia y justicia.",
+        "Los cuatro principios de la bioética clínica son autonomía, beneficencia, no maleficencia y justicia.",
+        "El consentimiento informado exige explicar al paciente su diagnóstico, opciones, riesgos y beneficios con palabras claras, y respetar su decisión. En México lo regula la NOM-004-SSA3-2012 del expediente clínico."
+      ],
+      "perla": "Núremberg (1947) = consentimiento voluntario. Helsinki (1964) = investigación médica. Belmont (1979) = respeto, beneficencia, justicia. Bioética clínica: autonomía, beneficencia, no maleficencia y justicia."
+    },
+    {
+      "id": "m14",
+      "titulo": "La medicina de hoy y del futuro",
+      "puntos": [
+        "La medicina basada en evidencia (término difundido a inicios de los años noventa) propone decidir con la mejor evidencia científica disponible, la experiencia clínica y los valores del paciente. La Colaboración Cochrane (1993) reúne revisiones sistemáticas.",
+        "Las guías de práctica clínica (en México, las del CENETEC) resumen esa evidencia en recomendaciones; por eso los cursos de KronosMedicine se basan en ellas.",
+        "El Proyecto Genoma Humano terminó de secuenciar el genoma en 2003; abrió la puerta a la medicina genómica y a tratamientos dirigidos.",
+        "Las pandemias recientes, como la de COVID-19, mostraron la importancia de la vigilancia epidemiológica, la ciencia abierta y las vacunas desarrolladas con tecnologías nuevas (por ejemplo, ARN mensajero).",
+        "La inteligencia artificial ya ayuda a leer imágenes, organizar información y estudiar, pero no reemplaza el juicio clínico ni la responsabilidad del médico: es una herramienta, igual que esta plataforma."
+      ],
+      "perla": "Medicina basada en evidencia = mejor evidencia + experiencia clínica + valores del paciente. Genoma humano completo en 2003. La IA apoya, no sustituye al médico."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Historia de la medicina de un vistazo",
+      "imagen": "assets/img/infografias/historia-medicina-infografia.svg",
+      "alt": "Infografía de Historia de la medicina: de la Antigüedad a la medicina moderna"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama: línea del tiempo de la medicina",
+      "imagen": "assets/img/infografias/historia-medicina-algoritmo.svg",
+      "alt": "Línea del tiempo con los grandes hitos de la medicina"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Primeras civilizaciones",
+      "frente": "Cirugía más antigua de la que hay evidencia",
+      "reverso": "La trepanación del cráneo."
+    },
+    {
+      "tema": "Primeras civilizaciones",
+      "frente": "Papiro egipcio dedicado a heridas y traumatismos",
+      "reverso": "Papiro Edwin Smith."
+    },
+    {
+      "tema": "Primeras civilizaciones",
+      "frente": "Documento de Mesopotamia que regulaba pagos y castigos al médico",
+      "reverso": "Código de Hammurabi (hacia 1750 a. C.)."
+    },
+    {
+      "tema": "Primeras civilizaciones",
+      "frente": "Sabio egipcio venerado después como dios de la medicina",
+      "reverso": "Imhotep."
+    },
+    {
+      "tema": "India y China",
+      "frente": "Significado de Ayurveda",
+      "reverso": "Ciencia (o conocimiento) de la vida."
+    },
+    {
+      "tema": "India y China",
+      "frente": "Cirujano indio que describió la reconstrucción de la nariz",
+      "reverso": "Sushruta (Sushruta Samhita)."
+    },
+    {
+      "tema": "India y China",
+      "frente": "Texto clásico de la medicina tradicional china",
+      "reverso": "Huangdi Neijing (Canon interno del Emperador Amarillo)."
+    },
+    {
+      "tema": "India y China",
+      "frente": "Concepto chino de energía que circula por los meridianos",
+      "reverso": "Qi."
+    },
+    {
+      "tema": "Hipócrates",
+      "frente": "Por qué se llama a Hipócrates padre de la medicina",
+      "reverso": "Buscó causas naturales de la enfermedad y se basó en la observación clínica."
+    },
+    {
+      "tema": "Hipócrates",
+      "frente": "Los cuatro humores",
+      "reverso": "Sangre, flema, bilis amarilla y bilis negra."
+    },
+    {
+      "tema": "Hipócrates",
+      "frente": "Dios griego de la medicina",
+      "reverso": "Asclepio."
+    },
+    {
+      "tema": "Hipócrates",
+      "frente": "Versión moderna del juramento médico",
+      "reverso": "Declaración de Ginebra (Asociación Médica Mundial)."
+    },
+    {
+      "tema": "Galeno",
+      "frente": "Por qué la anatomía de Galeno tenía errores",
+      "reverso": "Disecaba animales (monos, cerdos), no cuerpos humanos."
+    },
+    {
+      "tema": "Galeno",
+      "frente": "Qué demostró Galeno sobre las arterias",
+      "reverso": "Que contienen sangre, no aire."
+    },
+    {
+      "tema": "Galeno",
+      "frente": "Hospitales militares romanos",
+      "reverso": "Valetudinaria."
+    },
+    {
+      "tema": "Galeno",
+      "frente": "Aportes de Roma a la salud pública",
+      "reverso": "Acueductos, baños públicos y drenaje."
+    },
+    {
+      "tema": "Edad Media",
+      "frente": "Médico que distinguió viruela de sarampión",
+      "reverso": "Al-Razi (Rhazes)."
+    },
+    {
+      "tema": "Edad Media",
+      "frente": "Libro de Avicena usado en universidades europeas por siglos",
+      "reverso": "El Canon de medicina."
+    },
+    {
+      "tema": "Edad Media",
+      "frente": "Hospitales del mundo islámico medieval",
+      "reverso": "Bimaristanes."
+    },
+    {
+      "tema": "Edad Media",
+      "frente": "Origen de la palabra cuarentena",
+      "reverso": "Los 40 días de aislamiento impuestos durante la peste."
+    },
+    {
+      "tema": "México antiguo",
+      "frente": "Nombre del médico en la cultura mexica",
+      "reverso": "Ticitl."
+    },
+    {
+      "tema": "México antiguo",
+      "frente": "Primer libro de herbolaria de América",
+      "reverso": "Códice de la Cruz-Badiano (1552)."
+    },
+    {
+      "tema": "México antiguo",
+      "frente": "Hospital más antiguo de América continental que sigue funcionando",
+      "reverso": "Hospital de Jesús, Ciudad de México (1524)."
+    },
+    {
+      "tema": "México antiguo",
+      "frente": "Expedición que trajo la vacuna de la viruela a la Nueva España",
+      "reverso": "Expedición Balmis (llegó en 1804)."
+    },
+    {
+      "tema": "Renacimiento",
+      "frente": "Obra de Vesalio y año",
+      "reverso": "De humani corporis fabrica, 1543."
+    },
+    {
+      "tema": "Renacimiento",
+      "frente": "Qué demostró William Harvey en 1628",
+      "reverso": "La circulación de la sangre en circuito cerrado impulsada por el corazón."
+    },
+    {
+      "tema": "Renacimiento",
+      "frente": "Quién vio los capilares",
+      "reverso": "Marcello Malpighi."
+    },
+    {
+      "tema": "Renacimiento",
+      "frente": "Primera persona en observar microorganismos",
+      "reverso": "Antoni van Leeuwenhoek."
+    },
+    {
+      "tema": "Siglo XVIII",
+      "frente": "Origen de la palabra vacuna",
+      "reverso": "De vaca: Jenner usó la viruela de las vacas (cowpox)."
+    },
+    {
+      "tema": "Siglo XVIII",
+      "frente": "Año de la vacuna de Jenner",
+      "reverso": "1796."
+    },
+    {
+      "tema": "Siglo XVIII",
+      "frente": "Qué fundó Morgagni",
+      "reverso": "La anatomía patológica: relacionar lesiones de la autopsia con los síntomas."
+    },
+    {
+      "tema": "Siglo XVIII",
+      "frente": "Qué demostró James Lind",
+      "reverso": "Que los cítricos curaban el escorbuto, comparando tratamientos en marineros."
+    },
+    {
+      "tema": "Teoría microbiana",
+      "frente": "Qué demostró Semmelweis",
+      "reverso": "Que lavarse las manos reducía la fiebre puerperal."
+    },
+    {
+      "tema": "Teoría microbiana",
+      "frente": "Por qué John Snow es padre de la epidemiología",
+      "reverso": "Relacionó el cólera con una fuente de agua mapeando los casos (1854)."
+    },
+    {
+      "tema": "Teoría microbiana",
+      "frente": "Microbio que descubrió Koch en 1882",
+      "reverso": "Mycobacterium tuberculosis."
+    },
+    {
+      "tema": "Teoría microbiana",
+      "frente": "Diferencia entre antisepsia y asepsia",
+      "reverso": "Antisepsia: destruir microbios en heridas e instrumentos. Asepsia: evitar que lleguen."
+    },
+    {
+      "tema": "Anestesia y rayos X",
+      "frente": "Inventor del estetoscopio",
+      "reverso": "René Laennec (1816)."
+    },
+    {
+      "tema": "Anestesia y rayos X",
+      "frente": "Año de la primera demostración pública de anestesia con éter",
+      "reverso": "1846 (William Morton)."
+    },
+    {
+      "tema": "Anestesia y rayos X",
+      "frente": "Quién descubrió los rayos X y cuándo",
+      "reverso": "Wilhelm Röntgen, 1895."
+    },
+    {
+      "tema": "Anestesia y rayos X",
+      "frente": "Fundadora de la enfermería profesional",
+      "reverso": "Florence Nightingale."
+    },
+    {
+      "tema": "Siglo XX",
+      "frente": "Quién descubrió la penicilina y cuándo",
+      "reverso": "Alexander Fleming, 1928."
+    },
+    {
+      "tema": "Siglo XX",
+      "frente": "Quiénes aislaron la insulina",
+      "reverso": "Frederick Banting y Charles Best (1921)."
+    },
+    {
+      "tema": "Siglo XX",
+      "frente": "Científica cuyas imágenes fueron clave para descubrir la estructura del ADN",
+      "reverso": "Rosalind Franklin."
+    },
+    {
+      "tema": "Siglo XX",
+      "frente": "Primera enfermedad humana erradicada y año",
+      "reverso": "La viruela, declarada erradicada por la OMS en 1980."
+    },
+    {
+      "tema": "México moderno",
+      "frente": "Año de creación del IMSS",
+      "reverso": "1943."
+    },
+    {
+      "tema": "México moderno",
+      "frente": "Fundador del Instituto Nacional de Cardiología",
+      "reverso": "Ignacio Chávez (1944)."
+    },
+    {
+      "tema": "México moderno",
+      "frente": "Año de creación del ISSSTE",
+      "reverso": "1959."
+    },
+    {
+      "tema": "México moderno",
+      "frente": "Aporte de Luis Miramontes",
+      "reverso": "Sintetizó la noretisterona (1951), base de los primeros anticonceptivos orales."
+    },
+    {
+      "tema": "Bioética",
+      "frente": "Documento que surgió tras los juicios a médicos nazis",
+      "reverso": "Código de Núremberg (1947)."
+    },
+    {
+      "tema": "Bioética",
+      "frente": "Organización que emite la Declaración de Helsinki",
+      "reverso": "La Asociación Médica Mundial (1964)."
+    },
+    {
+      "tema": "Bioética",
+      "frente": "Principios del Informe Belmont",
+      "reverso": "Respeto por las personas, beneficencia y justicia."
+    },
+    {
+      "tema": "Bioética",
+      "frente": "Los cuatro principios de la bioética clínica",
+      "reverso": "Autonomía, beneficencia, no maleficencia y justicia."
+    },
+    {
+      "tema": "Medicina actual",
+      "frente": "Tres componentes de la medicina basada en evidencia",
+      "reverso": "Mejor evidencia disponible, experiencia clínica y valores del paciente."
+    },
+    {
+      "tema": "Medicina actual",
+      "frente": "Organización que reúne revisiones sistemáticas desde 1993",
+      "reverso": "La Colaboración Cochrane."
+    },
+    {
+      "tema": "Medicina actual",
+      "frente": "Año en que se completó el Proyecto Genoma Humano",
+      "reverso": "2003."
+    },
+    {
+      "tema": "Medicina actual",
+      "frente": "Institución que publica las Guías de Práctica Clínica en México",
+      "reverso": "El CENETEC (Secretaría de Salud)."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "Cráneos perforados, papiros y leyes: así empezó la medicina",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Ayurveda, Sushruta y acupuntura",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "El padre de la medicina y los cuatro humores",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "El médico de los gladiadores que dominó 1 300 años",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "Avicena, Al-Razi y los primeros hospitales",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "Ticitl, herbolaria y el primer hospital de América",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Vesalio, Harvey y el primer vistazo a los microbios",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Jenner, las vacas y el primer ensayo clínico",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Lavarse las manos salvó millones de vidas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Operar sin dolor y ver dentro del cuerpo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "El siglo que cambió la esperanza de vida",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "IMSS, institutos nacionales y la píldora mexicana",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "De Núremberg al consentimiento informado",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Evidencia, genoma e inteligencia artificial",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Primeras civilizaciones",
+        "modulo": "m1",
+        "caso": "Un arqueólogo encuentra un cráneo neolítico con un orificio de bordes redondeados y hueso nuevo alrededor.",
+        "pregunta": "¿Qué indica el hueso cicatrizado?",
+        "opciones": [
+          "Que el orificio se hizo después de la muerte",
+          "Que fue una herida de batalla mortal",
+          "Que la persona sobrevivió a una trepanación",
+          "Que el cráneo se dañó al excavarlo"
+        ],
+        "correcta": 2,
+        "explicacion": "El crecimiento de hueso nuevo en el borde demuestra que la persona vivió tiempo después del procedimiento."
+      },
+      {
+        "tema": "Primeras civilizaciones",
+        "modulo": "m1",
+        "caso": "En una clase se lee un papiro egipcio que describe casos de heridas de cabeza con examen, diagnóstico y tratamiento.",
+        "pregunta": "¿De qué papiro se trata?",
+        "opciones": [
+          "Papiro Ebers",
+          "Código de Hammurabi",
+          "Corpus hippocraticum",
+          "Papiro Edwin Smith"
+        ],
+        "correcta": 3,
+        "explicacion": "El papiro Edwin Smith es el texto quirúrgico egipcio centrado en traumatismos."
+      },
+      {
+        "tema": "Primeras civilizaciones",
+        "modulo": "m1",
+        "caso": "Una ley antigua establecía que el médico recibía un pago si la operación salía bien y un castigo si el paciente moría.",
+        "pregunta": "¿A qué documento corresponde?",
+        "opciones": [
+          "Juramento hipocrático",
+          "Código de Hammurabi",
+          "Código de Núremberg",
+          "Canon de Avicena"
+        ],
+        "correcta": 1,
+        "explicacion": "El Código de Hammurabi reguló honorarios y castigos de los médicos en Mesopotamia."
+      },
+      {
+        "tema": "India y China",
+        "modulo": "m2",
+        "caso": "Un cirujano plástico explica que una técnica para reconstruir la nariz con piel de la frente tiene más de dos mil años.",
+        "pregunta": "¿A qué tradición médica se atribuye?",
+        "opciones": [
+          "A Egipto, con Imhotep",
+          "A Grecia, con Hipócrates",
+          "A la India, con Sushruta",
+          "A Roma, con Galeno"
+        ],
+        "correcta": 2,
+        "explicacion": "Sushruta describió la rinoplastia con colgajo frontal en la India antigua."
+      },
+      {
+        "tema": "India y China",
+        "modulo": "m2",
+        "caso": "Un médico tradicional diagnostica por el pulso y la lengua y explica la enfermedad como un desequilibrio entre yin y yang.",
+        "pregunta": "¿Qué sistema médico aplica?",
+        "opciones": [
+          "Ayurveda",
+          "Medicina hipocrática",
+          "Medicina tradicional china",
+          "Medicina mexica"
+        ],
+        "correcta": 2,
+        "explicacion": "Yin, yang, qi, pulso y lengua son pilares de la medicina tradicional china."
+      },
+      {
+        "tema": "India y China",
+        "modulo": "m2",
+        "caso": "Un estudiante pregunta qué se necesita para que una terapia tradicional se use en la medicina actual.",
+        "pregunta": "¿Cuál es la respuesta correcta?",
+        "opciones": [
+          "Demostrar eficacia y seguridad con estudios científicos",
+          "Que tenga más de mil años de antigüedad",
+          "Que la usen muchas personas",
+          "Que venga de un texto clásico"
+        ],
+        "correcta": 0,
+        "explicacion": "La antigüedad o la popularidad no prueban eficacia; se requieren estudios."
+      },
+      {
+        "tema": "Hipócrates",
+        "modulo": "m3",
+        "caso": "Un médico griego atribuye una fiebre al clima, al agua y a la dieta del enfermo, y no al castigo de los dioses.",
+        "pregunta": "¿Qué escuela representa?",
+        "opciones": [
+          "La medicina de los templos de Asclepio",
+          "La medicina hipocrática",
+          "La medicina mesopotámica",
+          "La alquimia de Paracelso"
+        ],
+        "correcta": 1,
+        "explicacion": "La escuela hipocrática buscó causas naturales de la enfermedad."
+      },
+      {
+        "tema": "Hipócrates",
+        "modulo": "m3",
+        "caso": "Durante siglos se hicieron sangrías para 'equilibrar' al paciente.",
+        "pregunta": "¿Qué teoría las justificaba?",
+        "opciones": [
+          "La teoría de los cuatro humores",
+          "La teoría microbiana",
+          "La teoría celular",
+          "La circulación de la sangre"
+        ],
+        "correcta": 0,
+        "explicacion": "La teoría humoral sostenía que el exceso de un humor causaba la enfermedad."
+      },
+      {
+        "tema": "Hipócrates",
+        "modulo": "m3",
+        "caso": "En una ceremonia de graduación los nuevos médicos prometen respetar la vida, no dañar y guardar el secreto profesional.",
+        "pregunta": "¿Cuál es el origen histórico de esta promesa?",
+        "opciones": [
+          "El Código de Hammurabi",
+          "El Informe Belmont",
+          "El Canon de Avicena",
+          "El juramento hipocrático"
+        ],
+        "correcta": 3,
+        "explicacion": "El juramento hipocrático es la base histórica de las promesas éticas de los médicos."
+      },
+      {
+        "tema": "Galeno",
+        "modulo": "m4",
+        "caso": "Un anatomista del Renacimiento encuentra que el tabique entre los ventrículos del corazón humano no tiene poros, como afirmaba un autor antiguo.",
+        "pregunta": "¿A quién corregía?",
+        "opciones": [
+          "A Galeno",
+          "A Hipócrates",
+          "A Avicena",
+          "A Harvey"
+        ],
+        "correcta": 0,
+        "explicacion": "Galeno describió poros interventriculares a partir de su anatomía en animales."
+      },
+      {
+        "tema": "Galeno",
+        "modulo": "m4",
+        "caso": "Un historiador explica que un médico romano dominó la enseñanza médica durante más de un milenio.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Celso",
+          "Galeno de Pérgamo",
+          "Asclepio",
+          "Paracelso"
+        ],
+        "correcta": 1,
+        "explicacion": "La autoridad de Galeno se mantuvo hasta el Renacimiento."
+      },
+      {
+        "tema": "Galeno",
+        "modulo": "m4",
+        "caso": "En las fronteras del Imperio había edificios para atender a los soldados heridos o enfermos.",
+        "pregunta": "¿Cómo se llamaban?",
+        "opciones": [
+          "Valetudinaria",
+          "Asclepeiones",
+          "Bimaristanes",
+          "Lazaretos"
+        ],
+        "correcta": 0,
+        "explicacion": "Los valetudinaria fueron los hospitales militares romanos."
+      },
+      {
+        "tema": "Edad Media",
+        "modulo": "m5",
+        "caso": "Un médico persa del siglo X escribe un tratado que separa dos enfermedades eruptivas de la infancia que antes se confundían.",
+        "pregunta": "¿Quién fue y cuáles eran?",
+        "opciones": [
+          "Avicena; peste y lepra",
+          "Al-Razi; viruela y sarampión",
+          "Galeno; varicela y rubéola",
+          "Hipócrates; tifo y cólera"
+        ],
+        "correcta": 1,
+        "explicacion": "Al-Razi describió la diferencia entre viruela y sarampión."
+      },
+      {
+        "tema": "Edad Media",
+        "modulo": "m5",
+        "caso": "Una universidad europea del siglo XV usa como libro de texto principal una obra escrita en árabe y traducida al latín.",
+        "pregunta": "¿Cuál es la obra más probable?",
+        "opciones": [
+          "De humani corporis fabrica",
+          "El Canon de medicina de Avicena",
+          "El papiro Ebers",
+          "El Huangdi Neijing"
+        ],
+        "correcta": 1,
+        "explicacion": "El Canon de Avicena fue texto universitario en Europa durante siglos."
+      },
+      {
+        "tema": "Edad Media",
+        "modulo": "m5",
+        "caso": "En un puerto medieval los barcos sospechosos de traer peste deben esperar 40 días antes de desembarcar.",
+        "pregunta": "¿Qué medida es?",
+        "opciones": [
+          "Vacunación",
+          "Antisepsia",
+          "Sangría",
+          "Cuarentena"
+        ],
+        "correcta": 3,
+        "explicacion": "La cuarentena nació como aislamiento de 40 días durante las epidemias de peste."
+      },
+      {
+        "tema": "México antiguo",
+        "modulo": "m6",
+        "caso": "Un documento de 1552 describe en náhuatl y latín cientos de plantas medicinales mexicanas.",
+        "pregunta": "¿De cuál se trata?",
+        "opciones": [
+          "Códice Mendoza",
+          "Códice de la Cruz-Badiano",
+          "Papiro Ebers",
+          "Canon de Avicena"
+        ],
+        "correcta": 1,
+        "explicacion": "El Códice de la Cruz-Badiano es el primer herbario de América, escrito por Martín de la Cruz y traducido por Juan Badiano."
+      },
+      {
+        "tema": "México antiguo",
+        "modulo": "m6",
+        "caso": "Unos turistas visitan en el Centro Histórico de la CDMX un hospital fundado en 1524 que aún atiende pacientes.",
+        "pregunta": "¿Qué hospital es?",
+        "opciones": [
+          "Hospital de Jesús",
+          "Hospital General de México",
+          "Hospital Infantil de México",
+          "Instituto Nacional de Cardiología"
+        ],
+        "correcta": 0,
+        "explicacion": "El Hospital de Jesús (1524) es el más antiguo de América continental en funciones."
+      },
+      {
+        "tema": "México antiguo",
+        "modulo": "m6",
+        "caso": "A principios del siglo XIX se trajo una vacuna a América usando niños que la pasaban de brazo a brazo durante el viaje.",
+        "pregunta": "¿Contra qué enfermedad era?",
+        "opciones": [
+          "Rabia",
+          "Viruela",
+          "Poliomielitis",
+          "Sarampión"
+        ],
+        "correcta": 1,
+        "explicacion": "La expedición Balmis llevó la vacuna antivariólica a América y Asia."
+      },
+      {
+        "tema": "Renacimiento",
+        "modulo": "m7",
+        "caso": "Un libro de 1543 con grabados basados en disecciones humanas corrige afirmaciones aceptadas durante siglos.",
+        "pregunta": "¿Qué libro y autor son?",
+        "opciones": [
+          "De humani corporis fabrica, de Vesalio",
+          "De motu cordis, de Harvey",
+          "El Canon, de Avicena",
+          "Micrographia, de Hooke"
+        ],
+        "correcta": 0,
+        "explicacion": "Vesalio fundó la anatomía moderna con la Fabrica."
+      },
+      {
+        "tema": "Renacimiento",
+        "modulo": "m7",
+        "caso": "Un médico inglés calcula cuánta sangre bombea el corazón y concluye que debe circular y regresar, no producirse continuamente.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "William Harvey",
+          "Galeno",
+          "Andrés Vesalio",
+          "Edward Jenner"
+        ],
+        "correcta": 0,
+        "explicacion": "Harvey describió la circulación de la sangre en 1628."
+      },
+      {
+        "tema": "Renacimiento",
+        "modulo": "m7",
+        "caso": "Un cirujano de guerra del siglo XVI usa hilos para ligar los vasos tras una amputación en lugar de hierro candente.",
+        "pregunta": "¿Quién introdujo esta práctica?",
+        "opciones": [
+          "Paracelso",
+          "Ambroise Paré",
+          "Joseph Lister",
+          "John Hunter"
+        ],
+        "correcta": 1,
+        "explicacion": "Paré popularizó las ligaduras vasculares y abandonó el aceite hirviendo."
+      },
+      {
+        "tema": "Siglo XVIII",
+        "modulo": "m8",
+        "caso": "Un médico rural observa que las ordeñadoras que se contagiaban de una enfermedad leve de las vacas no enfermaban de viruela, y lo prueba inoculando a un niño.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Louis Pasteur",
+          "Robert Koch",
+          "Edward Jenner",
+          "Jonas Salk"
+        ],
+        "correcta": 2,
+        "explicacion": "Jenner desarrolló la vacuna antivariólica en 1796."
+      },
+      {
+        "tema": "Siglo XVIII",
+        "modulo": "m8",
+        "caso": "Un cirujano naval divide marineros con escorbuto en grupos con distintos tratamientos; solo mejoran los que reciben cítricos.",
+        "pregunta": "¿Por qué es importante este experimento?",
+        "opciones": [
+          "Descubrió la penicilina",
+          "Inventó la anestesia",
+          "Demostró la circulación de la sangre",
+          "Es uno de los primeros ensayos clínicos controlados"
+        ],
+        "correcta": 3,
+        "explicacion": "Lind comparó grupos con tratamientos distintos: base del ensayo clínico."
+      },
+      {
+        "tema": "Siglo XVIII",
+        "modulo": "m8",
+        "caso": "Un anatomista italiano publica cientos de autopsias relacionando lo que encontró en los órganos con los síntomas de cada paciente.",
+        "pregunta": "¿Qué disciplina inició?",
+        "opciones": [
+          "La microbiología",
+          "La farmacología",
+          "La anatomía patológica",
+          "La epidemiología"
+        ],
+        "correcta": 2,
+        "explicacion": "Morgagni fundó la anatomía patológica en 1761."
+      },
+      {
+        "tema": "Teoría microbiana",
+        "modulo": "m9",
+        "caso": "En un hospital de Viena una sala atendida por estudiantes de medicina tiene muchas más muertes por fiebre puerperal que la atendida por parteras.",
+        "pregunta": "¿Qué medida bajó la mortalidad?",
+        "opciones": [
+          "Lavarse las manos con solución clorada",
+          "Ventilar la sala",
+          "Dar sangrías",
+          "Separar a las pacientes por edad"
+        ],
+        "correcta": 0,
+        "explicacion": "Semmelweis relacionó la fiebre puerperal con las manos contaminadas por autopsias."
+      },
+      {
+        "tema": "Teoría microbiana",
+        "modulo": "m9",
+        "caso": "Un médico marca en un mapa de Londres cada caso de cólera y ve que se concentran alrededor de una bomba de agua.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Robert Koch",
+          "Joseph Lister",
+          "John Snow",
+          "Edward Jenner"
+        ],
+        "correcta": 2,
+        "explicacion": "John Snow investigó el brote de Broad Street en 1854."
+      },
+      {
+        "tema": "Teoría microbiana",
+        "modulo": "m9",
+        "caso": "Un cirujano británico empieza a desinfectar heridas e instrumentos con ácido carbólico y bajan las infecciones.",
+        "pregunta": "¿Qué concepto introdujo?",
+        "opciones": [
+          "Anestesia",
+          "Antisepsia",
+          "Vacunación",
+          "Cuarentena"
+        ],
+        "correcta": 1,
+        "explicacion": "Lister introdujo la antisepsia quirúrgica con fenol en 1867."
+      },
+      {
+        "tema": "Anestesia y rayos X",
+        "modulo": "m10",
+        "caso": "Un médico francés, para no acercar el oído al pecho de una paciente, enrolla un papel y descubre que escucha mejor el corazón.",
+        "pregunta": "¿Qué instrumento nació así?",
+        "opciones": [
+          "El esfigmomanómetro",
+          "El termómetro clínico",
+          "El estetoscopio",
+          "El oftalmoscopio"
+        ],
+        "correcta": 2,
+        "explicacion": "Laennec inventó el estetoscopio en 1816."
+      },
+      {
+        "tema": "Anestesia y rayos X",
+        "modulo": "m10",
+        "caso": "En 1846, en Boston, un paciente es operado de un tumor del cuello sin sentir dolor frente a un auditorio de médicos.",
+        "pregunta": "¿Qué se usó?",
+        "opciones": [
+          "Morfina",
+          "Cocaína",
+          "Cloroformo",
+          "Éter"
+        ],
+        "correcta": 3,
+        "explicacion": "Morton demostró la anestesia con éter en 1846."
+      },
+      {
+        "tema": "Anestesia y rayos X",
+        "modulo": "m10",
+        "caso": "Un físico alemán observa en 1895 una radiación que atraviesa la piel y deja ver los huesos.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Marie Curie",
+          "Wilhelm Röntgen",
+          "Robert Koch",
+          "Louis Pasteur"
+        ],
+        "correcta": 1,
+        "explicacion": "Röntgen descubrió los rayos X en 1895."
+      },
+      {
+        "tema": "Siglo XX",
+        "modulo": "m11",
+        "caso": "Un bacteriólogo regresa de vacaciones y encuentra que un moho contaminó una placa y alrededor no crecieron estafilococos.",
+        "pregunta": "¿Qué descubrió?",
+        "opciones": [
+          "La estreptomicina",
+          "La insulina",
+          "La penicilina",
+          "La vacuna de la rabia"
+        ],
+        "correcta": 2,
+        "explicacion": "Fleming descubrió la penicilina en 1928."
+      },
+      {
+        "tema": "Siglo XX",
+        "modulo": "m11",
+        "caso": "Antes de 1922 un niño con diabetes tipo 1 tenía muy pocas probabilidades de sobrevivir.",
+        "pregunta": "¿Qué descubrimiento lo cambió?",
+        "opciones": [
+          "El aislamiento de la insulina",
+          "La metformina",
+          "Los rayos X",
+          "La penicilina"
+        ],
+        "correcta": 0,
+        "explicacion": "Banting y Best aislaron la insulina; en 1922 se trató al primer paciente."
+      },
+      {
+        "tema": "Siglo XX",
+        "modulo": "m11",
+        "caso": "La OMS anuncia en 1980 que una enfermedad ya no existe en ningún lugar del mundo.",
+        "pregunta": "¿Cuál fue?",
+        "opciones": [
+          "Poliomielitis",
+          "Sarampión",
+          "Tuberculosis",
+          "Viruela"
+        ],
+        "correcta": 3,
+        "explicacion": "La viruela es la única enfermedad humana erradicada hasta ahora."
+      },
+      {
+        "tema": "México moderno",
+        "modulo": "m12",
+        "caso": "Un estudiante investiga en qué año se crearon el IMSS, la Secretaría de Salubridad y Asistencia y el Hospital Infantil de México.",
+        "pregunta": "¿Qué año fue?",
+        "opciones": [
+          "1910",
+          "1943",
+          "1959",
+          "1980"
+        ],
+        "correcta": 1,
+        "explicacion": "Las tres instituciones surgieron en 1943."
+      },
+      {
+        "tema": "México moderno",
+        "modulo": "m12",
+        "caso": "Un químico mexicano de 26 años sintetiza en 1951 un compuesto clave para la primera píldora anticonceptiva.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Ignacio Chávez",
+          "Mario Molina",
+          "Luis Ernesto Miramontes",
+          "Federico Gómez"
+        ],
+        "correcta": 2,
+        "explicacion": "Miramontes sintetizó la noretisterona en 1951."
+      },
+      {
+        "tema": "México moderno",
+        "modulo": "m12",
+        "caso": "Un cardiólogo mexicano funda en 1944 un instituto dedicado a la atención, la enseñanza y la investigación de las enfermedades del corazón.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Luis Miramontes",
+          "Ignacio Chávez",
+          "Salvador Zubirán",
+          "Federico Gómez"
+        ],
+        "correcta": 1,
+        "explicacion": "Ignacio Chávez fundó el Instituto Nacional de Cardiología en 1944."
+      },
+      {
+        "tema": "Bioética",
+        "modulo": "m13",
+        "caso": "Un investigador quiere probar un medicamento nuevo sin explicar a los participantes los riesgos.",
+        "pregunta": "¿Qué principio histórico viola directamente?",
+        "opciones": [
+          "La teoría humoral",
+          "Los postulados de Koch",
+          "El consentimiento voluntario e informado (Núremberg)",
+          "La cuarentena"
+        ],
+        "correcta": 2,
+        "explicacion": "Desde Núremberg, el consentimiento voluntario es esencial en la investigación."
+      },
+      {
+        "tema": "Bioética",
+        "modulo": "m13",
+        "caso": "Un paciente adulto, informado y consciente, rechaza una cirugía recomendada.",
+        "pregunta": "¿Qué principio de la bioética obliga a respetar su decisión?",
+        "opciones": [
+          "Beneficencia",
+          "Justicia",
+          "No maleficencia",
+          "Autonomía"
+        ],
+        "correcta": 3,
+        "explicacion": "La autonomía reconoce el derecho del paciente capaz a decidir."
+      },
+      {
+        "tema": "Bioética",
+        "modulo": "m13",
+        "caso": "Un estudio dejó durante décadas sin penicilina a hombres con sífilis para observar la evolución de la enfermedad.",
+        "pregunta": "¿Qué documento surgió como respuesta en Estados Unidos?",
+        "opciones": [
+          "El juramento hipocrático",
+          "El Código de Hammurabi",
+          "La Declaración de Alma-Ata",
+          "El Informe Belmont"
+        ],
+        "correcta": 3,
+        "explicacion": "El escándalo de Tuskegee llevó al Informe Belmont en 1979."
+      },
+      {
+        "tema": "Medicina actual",
+        "modulo": "m14",
+        "caso": "Un médico elige un tratamiento combinando un metaanálisis reciente, su experiencia y lo que prefiere el paciente.",
+        "pregunta": "¿Qué enfoque aplica?",
+        "opciones": [
+          "Teoría humoral",
+          "Medicina basada en evidencia",
+          "Medicina defensiva",
+          "Medicina empírica sin estudios"
+        ],
+        "correcta": 1,
+        "explicacion": "La medicina basada en evidencia integra evidencia, experiencia y valores del paciente."
+      },
+      {
+        "tema": "Medicina actual",
+        "modulo": "m14",
+        "caso": "Un estudiante busca en México un documento oficial con recomendaciones de diagnóstico y tratamiento basadas en evidencia.",
+        "pregunta": "¿Qué debe consultar?",
+        "opciones": [
+          "El Código de Hammurabi",
+          "Un foro de internet",
+          "El Canon de Avicena",
+          "Una Guía de Práctica Clínica del CENETEC"
+        ],
+        "correcta": 3,
+        "explicacion": "Las GPC del CENETEC son la referencia oficial en México."
+      },
+      {
+        "tema": "Medicina actual",
+        "modulo": "m14",
+        "caso": "Una herramienta de inteligencia artificial sugiere un diagnóstico en una radiografía.",
+        "pregunta": "¿Cuál es el uso correcto?",
+        "opciones": [
+          "Usarla como apoyo y que el médico confirme y decida",
+          "Aceptar el resultado sin revisarlo",
+          "Sustituir al médico en todos los casos",
+          "Ignorarla siempre"
+        ],
+        "correcta": 0,
+        "explicacion": "La IA es una herramienta de apoyo; la decisión y la responsabilidad son del médico."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/historia-medicina_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/historia-medicina_infografia.pdf"
+      },
+      {
+        "titulo": "Línea del tiempo (PDF)",
+        "archivo": "assets/descargas/historia-medicina_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/historia-medicina_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/historia-medicina_hoja.pdf"
+      }
+    ]
+  }
+}

@@ -1,233 +1,2562 @@
 {
   "_nota": "Glosario de KronosMedicine. Cada término se marca automáticamente en resúmenes, flash cards y explicaciones de los cursos; al tocarlo se abre glosario.html con su definición. 'formas' son las palabras exactas que se buscan en el texto (sin importar mayúsculas). Definiciones en lenguaje sencillo, escritas por Kronos.",
   "terminos": [
-    {"id": "alveolo", "termino": "Alvéolo", "categoria": "Anatomía", "formas": ["alvéolo", "alvéolos", "alveolo", "alveolos", "alveolar", "alveolares"], "definicion": "Saco de aire microscópico al final de los bronquios, rodeado de capilares. Ahí el oxígeno pasa del aire a la sangre y el dióxido de carbono sale de la sangre al aire. Cada pulmón tiene cientos de millones."},
-    {"id": "otorrinolaringologo", "termino": "Otorrinolaringólogo", "categoria": "Especialidades", "formas": ["otorrinolaringólogo", "otorrinolaringóloga", "otorrinolaringología", "otorrino"], "definicion": "Médico especialista en enfermedades del oído, la nariz, los senos paranasales, la garganta y la laringe, así como de algunas cirugías de cabeza y cuello."},
-    {"id": "anafilaxia", "termino": "Anafilaxia", "categoria": "Clínica", "formas": ["anafilaxia", "anafiláctico", "anafiláctica"], "definicion": "Reacción alérgica grave y súbita que afecta varios órganos a la vez (piel, respiración, presión arterial). Puede poner en riesgo la vida y se trata primero con adrenalina intramuscular."},
-    {"id": "antibiotico", "termino": "Antibiótico", "categoria": "Farmacología", "formas": ["antibiótico", "antibióticos"], "definicion": "Medicamento que mata bacterias o frena su crecimiento. No sirve contra virus. Usarlo sin necesidad favorece que las bacterias se vuelvan resistentes."},
-    {"id": "arritmia", "termino": "Arritmia", "categoria": "Clínica", "formas": ["arritmia", "arritmias"], "definicion": "Alteración del ritmo del corazón: late demasiado rápido, demasiado lento o de forma irregular."},
-    {"id": "ascitis", "termino": "Ascitis", "categoria": "Clínica", "formas": ["ascitis"], "definicion": "Acumulación de líquido dentro del abdomen, entre las capas del peritoneo. Es frecuente en la cirrosis."},
-    {"id": "auscultacion", "termino": "Auscultación", "categoria": "Exploración", "formas": ["auscultación", "auscultar"], "definicion": "Parte de la exploración física en la que el médico escucha los sonidos del corazón, los pulmones o el abdomen, casi siempre con estetoscopio."},
-    {"id": "bacteria", "termino": "Bacteria", "categoria": "Microbiología", "formas": ["bacteria", "bacterias", "bacteriano", "bacteriana"], "definicion": "Microorganismo de una sola célula, sin núcleo. Muchas viven en el cuerpo sin causar daño; otras producen infecciones que se tratan con antibióticos."},
-    {"id": "biopsia", "termino": "Biopsia", "categoria": "Estudios", "formas": ["biopsia", "biopsias"], "definicion": "Toma de una pequeña muestra de tejido para estudiarla al microscopio y llegar a un diagnóstico, por ejemplo, saber si una lesión es cáncer."},
-    {"id": "bronquio", "termino": "Bronquio", "categoria": "Anatomía", "formas": ["bronquio", "bronquios", "bronquial", "bronquiales"], "definicion": "Cada uno de los tubos que llevan el aire de la tráquea a los pulmones. Se ramifican en tubos cada vez más pequeños (bronquiolos) hasta llegar a los alvéolos."},
-    {"id": "capilar", "termino": "Capilar", "categoria": "Anatomía", "formas": ["capilar", "capilares"], "definicion": "El vaso sanguíneo más delgado del cuerpo. Su pared es tan fina que deja pasar oxígeno, nutrientes y desechos entre la sangre y los tejidos."},
-    {"id": "cianosis", "termino": "Cianosis", "categoria": "Clínica", "formas": ["cianosis"], "definicion": "Color azulado de la piel, los labios o las uñas por falta de oxígeno en la sangre."},
-    {"id": "cirrosis", "termino": "Cirrosis", "categoria": "Clínica", "formas": ["cirrosis"], "definicion": "Daño crónico del hígado en el que el tejido sano se reemplaza por cicatriz y el órgano deja de funcionar bien. Puede deberse a alcohol, hepatitis virales o hígado graso."},
-    {"id": "crepitante", "termino": "Estertores crepitantes", "categoria": "Exploración", "formas": ["crepitantes", "estertores"], "definicion": "Ruidos finos, como de pelo frotado junto al oído, que se escuchan en los pulmones cuando hay líquido o secreciones en los alvéolos, por ejemplo en la neumonía."},
-    {"id": "diaforesis", "termino": "Diaforesis", "categoria": "Clínica", "formas": ["diaforesis"], "definicion": "Sudoración abundante."},
-    {"id": "disnea", "termino": "Disnea", "categoria": "Clínica", "formas": ["disnea"], "definicion": "Sensación de falta de aire o dificultad para respirar."},
-    {"id": "edema", "termino": "Edema", "categoria": "Clínica", "formas": ["edema", "edemas"], "definicion": "Hinchazón por acumulación de líquido en los tejidos, como en piernas, párpados o pulmones."},
-    {"id": "electrocardiograma", "termino": "Electrocardiograma (ECG)", "categoria": "Estudios", "formas": ["electrocardiograma", "ECG"], "definicion": "Estudio que registra la actividad eléctrica del corazón con electrodos en la piel. Sirve para detectar infartos, arritmias y otras alteraciones."},
-    {"id": "endocarditis", "termino": "Endocarditis", "categoria": "Clínica", "formas": ["endocarditis"], "definicion": "Infección de la capa interna del corazón, casi siempre de las válvulas. Causa fiebre, soplos nuevos y puede soltar émbolos a otros órganos."},
-    {"id": "enarm", "termino": "ENARM", "categoria": "Formación médica", "formas": ["ENARM"], "definicion": "Examen Nacional para Aspirantes a Residencias Médicas de México. Es el examen que presentan los médicos generales para entrar a una especialidad."},
-    {"id": "espirometria", "termino": "Espirometría", "categoria": "Estudios", "formas": ["espirometría"], "definicion": "Prueba de soplido que mide cuánto aire saca una persona y qué tan rápido. Sirve para diagnosticar asma y EPOC."},
-    {"id": "esplenomegalia", "termino": "Esplenomegalia", "categoria": "Clínica", "formas": ["esplenomegalia", "hepatoesplenomegalia"], "definicion": "Crecimiento del bazo. Cuando crecen el hígado y el bazo a la vez se llama hepatoesplenomegalia."},
-    {"id": "etiologia", "termino": "Etiología", "categoria": "Conceptos", "formas": ["etiología", "etiológico", "etiológica"], "definicion": "La causa de una enfermedad. 'Agente etiológico' es el microorganismo o factor que la provoca."},
-    {"id": "exantema", "termino": "Exantema", "categoria": "Clínica", "formas": ["exantema", "exantemas", "exantemática", "exantemáticas"], "definicion": "Erupción o manchas en la piel que aparecen de forma extensa, típica de enfermedades como sarampión, varicela o dengue."},
-    {"id": "fisiopatologia", "termino": "Fisiopatología", "categoria": "Conceptos", "formas": ["fisiopatología"], "definicion": "Estudio de cómo se alteran las funciones normales del cuerpo para producir una enfermedad y sus síntomas."},
-    {"id": "gasometria", "termino": "Gasometría", "categoria": "Estudios", "formas": ["gasometría"], "definicion": "Análisis de sangre (casi siempre arterial) que mide oxígeno, dióxido de carbono y acidez. Indica qué tan bien respira y se oxigena el paciente."},
-    {"id": "gpc", "termino": "Guía de Práctica Clínica (GPC)", "categoria": "Formación médica", "formas": ["GPC"], "definicion": "Documento oficial con recomendaciones basadas en evidencia para diagnosticar y tratar una enfermedad. En México las publica el sector salud (CENETEC)."},
-    {"id": "granuloma", "termino": "Granuloma", "categoria": "Patología", "formas": ["granuloma", "granulomas"], "definicion": "Acumulación organizada de células de defensa que intenta encerrar algo que el cuerpo no puede eliminar, como el bacilo de la tuberculosis."},
-    {"id": "hematuria", "termino": "Hematuria", "categoria": "Clínica", "formas": ["hematuria"], "definicion": "Presencia de sangre en la orina, visible o solo al microscopio."},
-    {"id": "hemoptisis", "termino": "Hemoptisis", "categoria": "Clínica", "formas": ["hemoptisis"], "definicion": "Expulsión de sangre con la tos, que viene de los pulmones o los bronquios."},
-    {"id": "hipoxemia", "termino": "Hipoxemia", "categoria": "Clínica", "formas": ["hipoxemia"], "definicion": "Nivel bajo de oxígeno en la sangre arterial."},
-    {"id": "ictericia", "termino": "Ictericia", "categoria": "Clínica", "formas": ["ictericia"], "definicion": "Color amarillo de la piel y de la parte blanca de los ojos por exceso de bilirrubina. Aparece en enfermedades del hígado, de la vía biliar o por destrucción de glóbulos rojos."},
-    {"id": "infarto", "termino": "Infarto", "categoria": "Clínica", "formas": ["infarto", "infartos", "IAM"], "definicion": "Muerte de una parte de un tejido porque dejó de recibir sangre. El infarto agudo de miocardio (IAM) afecta al músculo del corazón."},
-    {"id": "intubacion", "termino": "Intubación", "categoria": "Procedimientos", "formas": ["intubación", "intubado", "intubada"], "definicion": "Colocación de un tubo por la boca hasta la tráquea para asegurar la vía aérea y conectar al paciente a un ventilador."},
-    {"id": "leucocito", "termino": "Leucocito", "categoria": "Laboratorio", "formas": ["leucocito", "leucocitos", "leucocitosis", "leucopenia"], "definicion": "Glóbulo blanco: célula de defensa de la sangre. Leucocitosis es tenerlos altos (frecuente en infecciones) y leucopenia tenerlos bajos."},
-    {"id": "lcr", "termino": "Líquido cefalorraquídeo (LCR)", "categoria": "Anatomía", "formas": ["LCR", "líquido cefalorraquídeo"], "definicion": "Líquido transparente que rodea y protege el cerebro y la médula espinal. Se obtiene por punción lumbar para estudiar infecciones como la meningitis."},
-    {"id": "meningitis", "termino": "Meningitis", "categoria": "Clínica", "formas": ["meningitis"], "definicion": "Inflamación de las meninges, las membranas que cubren el cerebro y la médula, casi siempre por infección. La bacteriana es una urgencia."},
-    {"id": "metabolismo", "termino": "Metabolismo", "categoria": "Conceptos", "formas": ["metabolismo"], "definicion": "Conjunto de reacciones químicas del cuerpo para obtener energía de los alimentos y fabricar lo que necesita."},
-    {"id": "microbiota", "termino": "Microbiota", "categoria": "Microbiología", "formas": ["microbiota"], "definicion": "Conjunto de bacterias, virus y hongos que viven de forma normal en un lugar del cuerpo, como el intestino o la piel, y que ayudan a la salud."},
-    {"id": "miocardio", "termino": "Miocardio", "categoria": "Anatomía", "formas": ["miocardio", "miocárdico", "miocárdica"], "definicion": "El músculo del corazón, que se contrae para bombear la sangre."},
-    {"id": "neumonia", "termino": "Neumonía", "categoria": "Clínica", "formas": ["neumonía", "neumonías"], "definicion": "Infección de los pulmones que llena los alvéolos de pus y líquido. Causa fiebre, tos y dificultad para respirar."},
-    {"id": "neumotorax", "termino": "Neumotórax", "categoria": "Clínica", "formas": ["neumotórax"], "definicion": "Entrada de aire entre el pulmón y la pared del tórax, lo que hace que el pulmón se colapse total o parcialmente."},
-    {"id": "patognomonico", "termino": "Patognomónico", "categoria": "Conceptos", "formas": ["patognomónico", "patognomónica", "patognomónicas"], "definicion": "Signo o síntoma tan característico que, si aparece, confirma por sí solo una enfermedad."},
-    {"id": "pleura", "termino": "Pleura", "categoria": "Anatomía", "formas": ["pleura", "pleural", "pleurales"], "definicion": "Doble membrana que cubre los pulmones y el interior del tórax. El derrame pleural es líquido acumulado entre sus dos capas."},
-    {"id": "profilaxis", "termino": "Profilaxis", "categoria": "Conceptos", "formas": ["profilaxis"], "definicion": "Medida o medicamento que se da para prevenir una enfermedad antes de que aparezca."},
-    {"id": "sepsis", "termino": "Sepsis", "categoria": "Clínica", "formas": ["sepsis", "séptico", "séptica"], "definicion": "Respuesta descontrolada del cuerpo a una infección que daña sus propios órganos. Es una urgencia; el choque séptico es su forma más grave."},
-    {"id": "signo", "termino": "Signo y síntoma", "categoria": "Conceptos", "formas": ["síntoma", "síntomas"], "definicion": "Síntoma es lo que el paciente siente y cuenta (dolor, náusea). Signo es lo que el médico encuentra al explorar o medir (fiebre, soplo, presión alta)."},
-    {"id": "soplo", "termino": "Soplo", "categoria": "Exploración", "formas": ["soplo", "soplos"], "definicion": "Sonido anormal que se escucha en el corazón cuando la sangre pasa con turbulencia, por ejemplo por una válvula estrecha o que no cierra bien."},
-    {"id": "taquicardia", "termino": "Taquicardia", "categoria": "Clínica", "formas": ["taquicardia", "bradicardia"], "definicion": "Taquicardia: frecuencia cardiaca mayor a 100 latidos por minuto en un adulto en reposo. Bradicardia: menor a 60."},
-    {"id": "virus", "termino": "Virus", "categoria": "Microbiología", "formas": ["virus", "viral", "virales"], "definicion": "Agente infeccioso mucho más pequeño que una bacteria que solo puede multiplicarse dentro de las células. Los antibióticos no sirven contra los virus."},
-    {"id": "aterosclerosis", "termino": "Aterosclerosis", "categoria": "Clínica", "formas": ["aterosclerosis"], "definicion": "Endurecimiento y estrechamiento de las arterias por placas de grasa, colesterol y células inflamatorias que se acumulan en su pared. Es la causa principal del infarto y de la angina."},
-    {"id": "troponina", "termino": "Troponina", "categoria": "Laboratorio", "formas": ["troponina", "troponinas"], "definicion": "Proteína propia de las células del músculo del corazón (troponina cardiaca I o T). Si sube en la sangre, indica que hay daño al miocardio, por ejemplo en un infarto."},
-    {"id": "angina", "termino": "Angina de pecho", "categoria": "Clínica", "formas": ["angina de pecho", "angina", "anginas"], "definicion": "Dolor u opresión en el pecho que aparece cuando el corazón no recibe suficiente sangre con oxígeno. Suele desencadenarse con el esfuerzo y ceder con reposo o nitroglicerina."},
-    {"id": "isquemia", "termino": "Isquemia", "categoria": "Clínica", "formas": ["isquemia", "isquémico", "isquémica", "isquémicos", "isquémicas"], "definicion": "Falta de riego sanguíneo en una parte del cuerpo, que deja a sus células sin oxígeno suficiente. Si dura mucho, el tejido muere (infarto)."},
-    {"id": "fibrilacion", "termino": "Fibrilación", "categoria": "Clínica", "formas": ["fibrilación auricular", "fibrilación ventricular", "fibrilación"], "definicion": "Contracción desordenada y muy rápida de las fibras del corazón. En las aurículas produce un pulso irregular y riesgo de coágulos; en los ventrículos detiene el bombeo y es un paro cardiaco."},
-    {"id": "anticoagulante", "termino": "Anticoagulante", "categoria": "Farmacología", "formas": ["anticoagulante", "anticoagulantes", "anticoagulación", "anticoagular"], "definicion": "Medicamento que hace que la sangre tarde más en formar coágulos, como la warfarina, la heparina o el apixabán. Previene trombos y embolias, pero aumenta el riesgo de sangrado."},
-    {"id": "ecocardiograma", "termino": "Ecocardiograma", "categoria": "Estudios", "formas": ["ecocardiograma", "ecocardiográfica", "ecocardiográfico"], "definicion": "Ultrasonido del corazón. Muestra en tiempo real el tamaño de sus cavidades, cómo se mueven las válvulas y qué tan bien bombea."},
-    {"id": "taponamiento", "termino": "Taponamiento cardiaco", "categoria": "Clínica", "formas": ["taponamiento cardiaco", "taponamiento"], "definicion": "Acumulación rápida de líquido o sangre en el saco que rodea al corazón, que lo aprieta y no lo deja llenarse. Es una urgencia que se trata drenando el líquido."},
-    {"id": "pericardio", "termino": "Pericardio", "categoria": "Anatomía", "formas": ["pericardio", "pericárdico", "pericárdica", "pericarditis", "pericardiocentesis"], "definicion": "Saco de dos capas que envuelve al corazón. Su inflamación se llama pericarditis y la punción para sacar líquido de él, pericardiocentesis."},
-    {"id": "estenosis", "termino": "Estenosis", "categoria": "Conceptos", "formas": ["estenosis"], "definicion": "Estrechamiento anormal de un conducto o de una válvula, que dificulta el paso de sangre, aire u otro contenido. Por ejemplo, la estenosis aórtica obliga al corazón a hacer más fuerza."},
-    {"id": "diseccion-aortica", "termino": "Disección aórtica", "categoria": "Clínica", "formas": ["disección aórtica", "disección"], "definicion": "Desgarro de la capa interna de la aorta por donde se mete la sangre y separa las capas de su pared. Causa dolor intenso y súbito, como desgarrante, y pone en riesgo la vida."},
-    {"id": "marcapasos", "termino": "Marcapasos", "categoria": "Procedimientos", "formas": ["marcapasos"], "definicion": "Pequeño aparato que se coloca bajo la piel y envía impulsos eléctricos al corazón para que lata a una frecuencia adecuada cuando su sistema eléctrico falla."},
-    {"id": "trombolisis", "termino": "Trombólisis", "categoria": "Procedimientos", "formas": ["trombólisis", "fibrinólisis", "trombolítico", "trombolíticos"], "definicion": "Tratamiento con medicamentos que disuelven un coágulo ya formado dentro de un vaso, como la alteplasa. Se usa en algunos infartos y en el evento vascular cerebral isquémico."},
-    {"id": "betabloqueador", "termino": "Betabloqueador", "categoria": "Farmacología", "formas": ["betabloqueador", "betabloqueadores"], "definicion": "Medicamento que bloquea el efecto de la adrenalina en el corazón: baja la frecuencia cardiaca y la presión. Ejemplos: metoprolol, bisoprolol y propranolol."},
-    {"id": "sincope", "termino": "Síncope", "categoria": "Clínica", "formas": ["síncope", "síncopes"], "definicion": "Pérdida breve del conocimiento por falta momentánea de sangre al cerebro, con recuperación espontánea y completa. Coloquialmente, un desmayo."},
-    {"id": "hipotiroidismo", "termino": "Hipotiroidismo", "categoria": "Clínica", "formas": ["hipotiroidismo"], "definicion": "Falta de hormona tiroidea. Todo el cuerpo se vuelve lento: cansancio, frío, aumento de peso, estreñimiento y piel seca. Se trata con levotiroxina."},
-    {"id": "hipertiroidismo", "termino": "Hipertiroidismo", "categoria": "Clínica", "formas": ["hipertiroidismo", "tirotoxicosis"], "definicion": "Exceso de hormona tiroidea que acelera el cuerpo: pérdida de peso, palpitaciones, calor, temblor y nerviosismo. La causa más común es la enfermedad de Graves."},
-    {"id": "bocio", "termino": "Bocio", "categoria": "Clínica", "formas": ["bocio"], "definicion": "Crecimiento de la glándula tiroides que se nota como un abultamiento al frente del cuello. Puede existir con la tiroides funcionando normal, alta o baja."},
-    {"id": "tsh", "termino": "TSH", "categoria": "Laboratorio", "formas": ["TSH"], "definicion": "Hormona que fabrica la hipófisis para ordenarle a la tiroides que trabaje. Es el mejor estudio inicial: sube en el hipotiroidismo y baja en el hipertiroidismo."},
-    {"id": "hipofisis", "termino": "Hipófisis", "categoria": "Anatomía", "formas": ["hipófisis", "hipofisario", "hipofisaria", "hipofisarios", "hipofisarias"], "definicion": "Glándula del tamaño de un chícharo en la base del cerebro que controla a otras glándulas (tiroides, suprarrenales, gónadas) y produce hormonas como la prolactina y la del crecimiento."},
-    {"id": "adenoma", "termino": "Adenoma", "categoria": "Patología", "formas": ["adenoma", "adenomas", "macroadenoma", "macroadenomas", "microadenoma", "microadenomas"], "definicion": "Tumor benigno que nace de una glándula. Puede fabricar hormonas de más o, si es grande, comprimir lo que tiene alrededor. Microadenoma mide menos de 1 cm y macroadenoma, 1 cm o más."},
-    {"id": "cetoacidosis", "termino": "Cetoacidosis diabética", "categoria": "Clínica", "formas": ["cetoacidosis diabética", "cetoacidosis"], "definicion": "Complicación grave de la diabetes por falta de insulina: el cuerpo quema grasa, produce cetonas y la sangre se vuelve ácida. Da vómito, dolor abdominal, respiración profunda y deshidratación."},
-    {"id": "hba1c", "termino": "Hemoglobina glucosilada (HbA1c)", "categoria": "Laboratorio", "formas": ["HbA1c", "hemoglobina glucosilada"], "definicion": "Estudio de sangre que refleja el promedio de glucosa de los últimos 2 a 3 meses. Sirve para diagnosticar diabetes (6.5 % o más) y para ver si el tratamiento funciona."},
-    {"id": "hipoglucemia", "termino": "Hipoglucemia", "categoria": "Clínica", "formas": ["hipoglucemia", "hipoglucemias"], "definicion": "Glucosa en sangre demasiado baja (menos de 70 mg/dL). Da sudor, temblor, hambre y confusión; si es grave, convulsiones o pérdida del conocimiento."},
-    {"id": "acantosis", "termino": "Acantosis nigricans", "categoria": "Clínica", "formas": ["acantosis nigricans", "acantosis"], "definicion": "Piel oscura, gruesa y aterciopelada en el cuello, las axilas o los pliegues. Es una señal visible de resistencia a la insulina."},
-    {"id": "sindrome-metabolico", "termino": "Síndrome metabólico", "categoria": "Clínica", "formas": ["síndrome metabólico"], "definicion": "Conjunto de alteraciones que suelen aparecer juntas: cintura grande, presión alta, glucosa alta, triglicéridos altos y colesterol HDL bajo. Aumenta el riesgo de diabetes y de enfermedad del corazón."},
-    {"id": "osteoporosis", "termino": "Osteoporosis", "categoria": "Clínica", "formas": ["osteoporosis"], "definicion": "Enfermedad en la que los huesos pierden masa y se vuelven frágiles, por lo que se fracturan con golpes leves (cadera, vértebras, muñeca). Es más común en mujeres después de la menopausia."},
-    {"id": "cortisol", "termino": "Cortisol", "categoria": "Conceptos", "formas": ["cortisol", "hipercortisolismo"], "definicion": "Hormona del estrés que fabrican las glándulas suprarrenales. Sube la glucosa y la presión y controla la inflamación; su exceso causa el síndrome de Cushing y su falta, la enfermedad de Addison."},
-    {"id": "cushing", "termino": "Síndrome de Cushing", "categoria": "Clínica", "formas": ["síndrome de Cushing", "Cushing"], "definicion": "Exceso prolongado de cortisol, muchas veces por tomar corticoides. Da cara redonda, joroba de grasa en la nuca, estrías moradas, obesidad del tronco, hipertensión y glucosa alta."},
-    {"id": "feocromocitoma", "termino": "Feocromocitoma", "categoria": "Clínica", "formas": ["feocromocitoma", "feocromocitomas"], "definicion": "Tumor, casi siempre de la glándula suprarrenal, que libera adrenalina en exceso. Da crisis de dolor de cabeza, sudoración, palpitaciones y presión muy alta."},
-    {"id": "barorreceptor", "termino": "Barorreceptor", "categoria": "Fisiología", "formas": ["barorreceptor", "barorreceptores"], "definicion": "Sensor de estiramiento en la pared de la carótida y la aorta que avisa al cerebro si la presión arterial sube o baja, para corregirla en segundos."},
-    {"id": "barorreflejo", "termino": "Barorreflejo", "categoria": "Fisiología", "formas": ["barorreflejo", "barorreflejos"], "definicion": "Respuesta automática que usa a los barorreceptores para ajustar la frecuencia del corazón y el calibre de los vasos y mantener estable la presión."},
-    {"id": "quimiorreceptor", "termino": "Quimiorreceptor", "categoria": "Fisiología", "formas": ["quimiorreceptor", "quimiorreceptores"], "definicion": "Sensor que detecta poco oxígeno, mucho dióxido de carbono o sangre ácida y estimula la respiración y la presión arterial."},
-    {"id": "gasto-cardiaco", "termino": "Gasto cardiaco", "categoria": "Fisiología", "formas": ["gasto cardiaco", "gasto cardíaco"], "definicion": "Cantidad de sangre que bombea el corazón en un minuto. En reposo son unos 5 litros."},
-    {"id": "presion-arterial-media", "termino": "Presión arterial media", "categoria": "Fisiología", "formas": ["presión arterial media", "PAM"], "definicion": "Presión promedio que empuja la sangre durante todo el ciclo cardiaco. Se calcula como la diastólica más un tercio de la diferencia entre sistólica y diastólica."},
-    {"id": "resistencia-vascular", "termino": "Resistencia vascular periférica", "categoria": "Fisiología", "formas": ["resistencia vascular periférica", "resistencia vascular", "RVP"], "definicion": "Oposición que ponen los vasos, sobre todo las arteriolas, al paso de la sangre. Cuanto más estrechos, mayor resistencia y mayor presión."},
-    {"id": "arteriola", "termino": "Arteriola", "categoria": "Anatomía", "formas": ["arteriola", "arteriolas"], "definicion": "Arteria muy pequeña con músculo en su pared que se abre o se cierra para regular cuánta sangre llega a los tejidos."},
-    {"id": "simpatico", "termino": "Sistema nervioso simpático", "categoria": "Fisiología", "formas": ["simpático", "simpática", "sistema nervioso simpático"], "definicion": "Parte del sistema nervioso automático que prepara al cuerpo para el esfuerzo o el peligro: acelera el corazón y contrae los vasos."},
-    {"id": "parasimpatico", "termino": "Sistema nervioso parasimpático", "categoria": "Fisiología", "formas": ["parasimpático", "parasimpática", "sistema nervioso parasimpático"], "definicion": "Parte del sistema nervioso automático que favorece el reposo y la digestión; frena el corazón, sobre todo a través del nervio vago."},
-    {"id": "nervio-vago", "termino": "Nervio vago", "categoria": "Anatomía", "formas": ["nervio vago", "vago", "vagal"], "definicion": "Décimo nervio craneal. Lleva la mayor parte de las fibras parasimpáticas y es el principal freno de la frecuencia cardiaca."},
-    {"id": "centro-vasomotor", "termino": "Centro vasomotor", "categoria": "Anatomía", "formas": ["centro vasomotor"], "definicion": "Grupo de neuronas en el bulbo raquídeo que recibe información de los sensores de presión y ordena subir o bajar la presión arterial."},
-    {"id": "renina", "termino": "Renina", "categoria": "Fisiología", "formas": ["renina"], "definicion": "Enzima que libera el riñón cuando le llega poca sangre o poco sodio. Pone en marcha la producción de angiotensina."},
-    {"id": "angiotensina", "termino": "Angiotensina II", "categoria": "Fisiología", "formas": ["angiotensina II", "angiotensina"], "definicion": "Hormona que contrae los vasos, hace que se retenga sal y agua y da sed. Es la responsable de muchas formas de presión alta."},
-    {"id": "aldosterona", "termino": "Aldosterona", "categoria": "Fisiología", "formas": ["aldosterona"], "definicion": "Hormona de la glándula suprarrenal que hace que el riñón guarde sodio y agua y elimine potasio."},
-    {"id": "vasopresina", "termino": "Hormona antidiurética (vasopresina)", "categoria": "Fisiología", "formas": ["vasopresina", "hormona antidiurética", "ADH"], "definicion": "Hormona del hipotálamo que se libera en la hipófisis y hace que el riñón ahorre agua; en dosis altas contrae los vasos."},
-    {"id": "peptido-natriuretico", "termino": "Péptido natriurético", "categoria": "Fisiología", "formas": ["péptido natriurético", "péptidos natriuréticos", "BNP", "NT-proBNP"], "definicion": "Hormona que libera el corazón cuando se estira por exceso de líquido. Hace que el riñón elimine sal y agua; se mide en sangre para detectar insuficiencia cardiaca."},
-    {"id": "oxido-nitrico", "termino": "Óxido nítrico", "categoria": "Fisiología", "formas": ["óxido nítrico"], "definicion": "Gas que fabrica el recubrimiento interno de los vasos para relajarlos y dilatarlos."},
-    {"id": "endotelio", "termino": "Endotelio", "categoria": "Anatomía", "formas": ["endotelio", "endotelial", "endoteliales"], "definicion": "Capa delgada de células que recubre por dentro todos los vasos sanguíneos y regula su calibre y la coagulación."},
-    {"id": "endotelina", "termino": "Endotelina", "categoria": "Fisiología", "formas": ["endotelina", "endotelinas"], "definicion": "Sustancia del endotelio que contrae los vasos con mucha fuerza; está elevada en la hipertensión pulmonar."},
-    {"id": "autorregulacion", "termino": "Autorregulación del flujo", "categoria": "Fisiología", "formas": ["autorregulación"], "definicion": "Capacidad de órganos como el cerebro, el corazón y el riñón de mantener constante la sangre que reciben aunque cambie la presión arterial."},
-    {"id": "vasoconstriccion", "termino": "Vasoconstricción", "categoria": "Fisiología", "formas": ["vasoconstricción", "vasoconstrictor", "vasoconstrictores"], "definicion": "Estrechamiento de un vaso sanguíneo por contracción de su músculo; aumenta la presión y reduce el flujo."},
-    {"id": "vasodilatacion", "termino": "Vasodilatación", "categoria": "Fisiología", "formas": ["vasodilatación", "vasodilatador", "vasodilatadores"], "definicion": "Ensanchamiento de un vaso sanguíneo por relajación de su músculo; baja la presión y aumenta el flujo."},
-    {"id": "natriuresis", "termino": "Natriuresis", "categoria": "Fisiología", "formas": ["natriuresis"], "definicion": "Eliminación de sodio por la orina. Al eliminar sodio también se elimina agua."},
-    {"id": "osmolaridad", "termino": "Osmolaridad", "categoria": "Laboratorio", "formas": ["osmolaridad"], "definicion": "Medida de cuántas partículas disueltas (sobre todo sodio) hay en un líquido. Si sube, el cuerpo siente sed y ahorra agua."},
-    {"id": "hipotension-ortostatica", "termino": "Hipotensión ortostática", "categoria": "Clínica", "formas": ["hipotensión ortostática"], "definicion": "Caída importante de la presión arterial al ponerse de pie, que causa mareo o desmayo."},
-    {"id": "reflejo-cushing", "termino": "Reflejo de Cushing", "categoria": "Clínica", "formas": ["reflejo de Cushing", "tríada de Cushing"], "definicion": "Presión alta, pulso lento y respiración irregular que aparecen cuando aumenta mucho la presión dentro del cráneo. Es una urgencia."},
-    {"id": "poscarga", "termino": "Poscarga", "categoria": "Fisiología", "formas": ["poscarga"], "definicion": "Fuerza contra la que el ventrículo tiene que empujar para sacar la sangre; depende sobre todo de la presión en la aorta."},
-    {"id": "precarga", "termino": "Precarga", "categoria": "Fisiología", "formas": ["precarga"], "definicion": "Grado de llenado y estiramiento del ventrículo antes de contraerse; depende de la sangre que regresa por las venas."},
-    {"id": "asma", "termino": "Asma", "categoria": "Clínica", "formas": ["asma", "asmática", "asmático", "asmáticas", "asmáticos"], "definicion": "Enfermedad crónica en la que los bronquios se inflaman y se cierran por momentos, lo que causa tos, silbidos en el pecho y falta de aire. Las crisis suelen desencadenarse con alérgenos, infecciones, frío o ejercicio, y se controlan con medicamentos inhalados."},
-    {"id": "epoc", "termino": "EPOC", "categoria": "Clínica", "formas": ["EPOC"], "definicion": "Siglas de enfermedad pulmonar obstructiva crónica. El aire queda atrapado en los pulmones porque los bronquios se estrechan y los alvéolos se dañan de forma permanente, casi siempre por fumar o por respirar humo de leña. Causa falta de aire que empeora con los años."},
-    {"id": "broncodilatador", "termino": "Broncodilatador", "categoria": "Farmacología", "formas": ["broncodilatador", "broncodilatadores", "broncodilatadora", "broncodilatadoras"], "definicion": "Medicamento que relaja el músculo que rodea los bronquios para que se abran y pase mejor el aire. Casi siempre se usa inhalado, por ejemplo el salbutamol en una crisis de asma."},
-    {"id": "atelectasia", "termino": "Atelectasia", "categoria": "Patología", "formas": ["atelectasia", "atelectasias"], "definicion": "Colapso de una parte del pulmón: los alvéolos se quedan sin aire y se aplastan. Puede deberse a un tapón de moco, a algo que obstruye el bronquio o a que la persona respira muy superficial, por ejemplo después de una cirugía."},
-    {"id": "derrame-pleural", "termino": "Derrame pleural", "categoria": "Clínica", "formas": ["derrame pleural", "derrames pleurales"], "definicion": "Acumulación de líquido entre las dos capas de la pleura, que envuelven al pulmón. Si es abundante, aprieta el pulmón y causa falta de aire; se busca su causa analizando una muestra del líquido."},
-    {"id": "empiema", "termino": "Empiema", "categoria": "Clínica", "formas": ["empiema", "empiemas"], "definicion": "Pus acumulado dentro de una cavidad del cuerpo, sobre todo en el espacio pleural, casi siempre como complicación de una neumonía. Además de antibióticos, suele necesitar que se drene con una sonda."},
-    {"id": "tromboembolia-pulmonar", "termino": "Tromboembolia pulmonar", "categoria": "Clínica", "formas": ["tromboembolia pulmonar", "tromboembolias pulmonares"], "definicion": "Bloqueo de una arteria del pulmón por un coágulo que casi siempre se formó en las venas de las piernas y viajó con la sangre. Causa falta de aire repentina y dolor en el pecho, y puede ser mortal si no se trata rápido."},
-    {"id": "dimero-d", "termino": "Dímero D", "categoria": "Laboratorio", "formas": ["dímero D", "dímero-D"], "definicion": "Fragmento que queda en la sangre cuando el cuerpo deshace un coágulo. Si sale normal, ayuda a descartar una trombosis o una tromboembolia; si sale alto no la confirma, porque también sube con infecciones, cirugías, embarazo o la edad."},
-    {"id": "bronquiectasia", "termino": "Bronquiectasia", "categoria": "Patología", "formas": ["bronquiectasia", "bronquiectasias"], "definicion": "Ensanchamiento permanente de algunos bronquios, que quedan dañados y no limpian bien el moco. Por eso la persona tiene tos con flemas casi a diario e infecciones respiratorias que se repiten."},
-    {"id": "enfisema", "termino": "Enfisema", "categoria": "Patología", "formas": ["enfisema", "enfisematoso", "enfisematosa"], "definicion": "Destrucción de las paredes de los alvéolos, que se unen en bolsas de aire más grandes y menos útiles. El pulmón pierde elasticidad y le cuesta sacar el aire; el tabaco es la causa principal."},
-    {"id": "sibilancia", "termino": "Sibilancia", "categoria": "Exploración", "formas": ["sibilancia", "sibilancias"], "definicion": "Silbido agudo que se escucha al respirar, sobre todo al sacar el aire, cuando los bronquios están estrechos. Es típico del asma y de la EPOC."},
-    {"id": "hipercapnia", "termino": "Hipercapnia", "categoria": "Fisiología", "formas": ["hipercapnia", "hipercápnica", "hipercápnico"], "definicion": "Exceso de dióxido de carbono en la sangre porque los pulmones no lo eliminan bien. Puede dar dolor de cabeza, somnolencia y confusión; se mide con una gasometría."},
-    {"id": "toracocentesis", "termino": "Toracocentesis", "categoria": "Procedimientos", "formas": ["toracocentesis"], "definicion": "Procedimiento en el que se introduce una aguja entre las costillas para sacar líquido acumulado alrededor del pulmón. Sirve para analizar el líquido y para aliviar la falta de aire."},
-    {"id": "exudado", "termino": "Exudado", "categoria": "Laboratorio", "formas": ["exudado", "exudados", "exudativo", "exudativa"], "definicion": "Líquido rico en proteínas y células que sale de los vasos cuando hay inflamación, infección o cáncer. Se distingue del trasudado, que es un líquido más claro y pobre en proteínas que se acumula por problemas de presión, como en la insuficiencia cardiaca."},
-    {"id": "estridor", "termino": "Estridor", "categoria": "Exploración", "formas": ["estridor"], "definicion": "Sonido agudo y áspero al meter el aire, que indica que la vía aérea alta (laringe o tráquea) está estrecha. En un niño o adulto con estridor hay que actuar rápido porque la vía aérea puede cerrarse."},
-    {"id": "tincion-gram", "termino": "Tinción de Gram", "categoria": "Laboratorio", "formas": ["tinción de Gram", "Gram", "grampositivo", "grampositivos", "grampositiva", "grampositivas", "gramnegativo", "gramnegativos", "gramnegativa", "gramnegativas"], "definicion": "Técnica de laboratorio que pinta las bacterias para verlas al microscopio. Las que se tiñen de morado son grampositivas (pared gruesa) y las que quedan rosas son gramnegativas (pared delgada con una capa externa); esto orienta qué antibiótico usar."},
-    {"id": "bacilo", "termino": "Bacilo", "categoria": "Microbiología", "formas": ["bacilo", "bacilos"], "definicion": "Bacteria con forma de bastón alargado. Por ejemplo, la que causa la tuberculosis y la Escherichia coli son bacilos."},
-    {"id": "coco", "termino": "Coco", "categoria": "Microbiología", "formas": ["coco", "cocos"], "definicion": "Bacteria de forma redonda. Según cómo se agrupa, puede verse en racimos, como el estafilococo, o en cadenas, como el estreptococo."},
-    {"id": "espora", "termino": "Espora", "categoria": "Microbiología", "formas": ["espora", "esporas"], "definicion": "Forma de resistencia que producen algunas bacterias y hongos. Aguanta calor, sequedad y desinfectantes durante mucho tiempo y, cuando encuentra condiciones favorables, vuelve a activarse; así sobreviven por ejemplo el tétanos y el botulismo en la tierra."},
-    {"id": "toxina", "termino": "Toxina", "categoria": "Microbiología", "formas": ["toxina", "toxinas", "exotoxina", "exotoxinas"], "definicion": "Sustancia dañina que fabrica un microorganismo. Algunas enfermedades, como el tétanos, el botulismo o la difteria, se deben sobre todo a la toxina y no a la bacteria en sí."},
-    {"id": "endotoxina", "termino": "Endotoxina", "categoria": "Microbiología", "formas": ["endotoxina", "endotoxinas"], "definicion": "Molécula que forma parte de la capa externa de las bacterias gramnegativas y se libera cuando estas mueren. En la sangre provoca fiebre, baja de presión y puede desencadenar un choque séptico."},
-    {"id": "zoonosis", "termino": "Zoonosis", "categoria": "Clínica", "formas": ["zoonosis", "zoonótica", "zoonóticas", "zoonótico", "zoonóticos"], "definicion": "Infección que pasa de los animales a las personas, por mordedura, contacto, alimentos o picaduras de insectos. La rabia, la brucelosis y la leptospirosis son ejemplos."},
-    {"id": "periodo-incubacion", "termino": "Periodo de incubación", "categoria": "Conceptos", "formas": ["periodo de incubación", "período de incubación", "incubación"], "definicion": "Tiempo que pasa desde que una persona se contagia hasta que aparecen los primeros síntomas. Conocerlo ayuda a sospechar la infección y a decidir cuánto tiempo vigilar a quienes tuvieron contacto."},
-    {"id": "parasito", "termino": "Parásito", "categoria": "Microbiología", "formas": ["parásito", "parásitos", "parasitario", "parasitaria", "parasitarios", "parasitarias"], "definicion": "Ser vivo que vive dentro o encima de otro y se alimenta a su costa, haciéndole daño. En medicina incluye protozoarios (de una sola célula, como la amiba), gusanos como la lombriz o la tenia, y algunos insectos como los piojos."},
-    {"id": "plasmido", "termino": "Plásmido", "categoria": "Microbiología", "formas": ["plásmido", "plásmidos"], "definicion": "Pequeño círculo de material genético que las bacterias tienen aparte de su cromosoma. Pueden pasárselo entre ellas, y así se contagian genes de resistencia a antibióticos o de toxinas."},
-    {"id": "anaerobio", "termino": "Anaerobio", "categoria": "Microbiología", "formas": ["anaerobio", "anaerobios", "anaerobia", "anaerobias"], "definicion": "Microorganismo que vive sin oxígeno; para muchos el oxígeno incluso es dañino. Suelen causar abscesos e infecciones en zonas con poco aire, como el intestino o heridas profundas. Lo contrario es aerobio, que necesita oxígeno."},
-    {"id": "virulencia", "termino": "Virulencia", "categoria": "Microbiología", "formas": ["virulencia"], "definicion": "Qué tan capaz es un microorganismo de causar enfermedad grave. Depende de sus factores de virulencia, como la cápsula, las toxinas o las sustancias que le ayudan a pegarse a los tejidos."},
-    {"id": "antigeno", "termino": "Antígeno", "categoria": "Laboratorio", "formas": ["antígeno", "antígenos"], "definicion": "Cualquier molécula que el sistema inmunitario reconoce como extraña, por ejemplo una proteína de un virus. Detectar antígenos en sangre u otras muestras sirve para diagnosticar infecciones."},
-    {"id": "anticuerpo", "termino": "Anticuerpo", "categoria": "Laboratorio", "formas": ["anticuerpo", "anticuerpos"], "definicion": "Proteína que fabrica el sistema inmunitario para unirse a un antígeno específico y ayudar a eliminarlo. Medirlos indica si alguien tiene o tuvo una infección, o si respondió a una vacuna."},
-    {"id": "antibiograma", "termino": "Antibiograma", "categoria": "Laboratorio", "formas": ["antibiograma", "antibiogramas"], "definicion": "Prueba que, tras cultivar la bacteria de una muestra, muestra a qué antibióticos es sensible y a cuáles es resistente. Permite elegir el tratamiento más eficaz."},
-    {"id": "colecistitis", "termino": "Colecistitis", "categoria": "Clínica", "formas": ["colecistitis"], "definicion": "Inflamación de la vesícula biliar, casi siempre porque un cálculo tapa su salida. Causa dolor en la parte alta derecha del abdomen, fiebre y náusea; suele tratarse quitando la vesícula (colecistectomía)."},
-    {"id": "colelitiasis", "termino": "Colelitiasis", "categoria": "Clínica", "formas": ["colelitiasis"], "definicion": "Presencia de cálculos (piedras) dentro de la vesícula biliar. Muchas personas no tienen síntomas; otras presentan cólicos después de comer grasa."},
-    {"id": "colangitis", "termino": "Colangitis", "categoria": "Clínica", "formas": ["colangitis"], "definicion": "Infección de las vías biliares, generalmente porque un cálculo las obstruye y la bilis se estanca. Se sospecha con fiebre, ictericia y dolor abdominal, y es una urgencia que requiere drenar la vía biliar."},
-    {"id": "coledocolitiasis", "termino": "Coledocolitiasis", "categoria": "Clínica", "formas": ["coledocolitiasis"], "definicion": "Cálculo atorado en el colédoco, el conducto que lleva la bilis al intestino. Puede causar ictericia, colangitis o pancreatitis."},
-    {"id": "diverticulitis", "termino": "Diverticulitis", "categoria": "Clínica", "formas": ["diverticulitis", "diverticulosis"], "definicion": "Los divertículos son pequeñas bolsas que se forman en la pared del colon (diverticulosis). Cuando una se inflama o infecta se llama diverticulitis y produce dolor, casi siempre en la parte baja izquierda del abdomen."},
-    {"id": "volvulo", "termino": "Vólvulo", "categoria": "Clínica", "formas": ["vólvulo", "vólvulos", "volvulo"], "definicion": "Torsión de un segmento del intestino sobre su propio eje, que lo obstruye y puede cortarle la sangre. En el colon ocurre sobre todo en el sigmoides de personas mayores."},
-    {"id": "fistula", "termino": "Fístula", "categoria": "Patología", "formas": ["fístula", "fístulas", "fistula", "fistulas"], "definicion": "Conducto anormal que comunica dos órganos o un órgano con la piel. Por ejemplo, la fístula perianal une el interior del ano con la piel cercana y suele aparecer después de un absceso."},
-    {"id": "hernia-estrangulada", "termino": "Hernia encarcelada y estrangulada", "categoria": "Clínica", "formas": ["estrangulada", "estranguladas", "estrangulación", "encarcelada", "encarceladas"], "definicion": "Una hernia está encarcelada cuando su contenido queda atrapado y ya no se puede regresar. Si además se interrumpe su circulación está estrangulada: el intestino puede morir, por lo que es una urgencia quirúrgica."},
-    {"id": "claudicacion", "termino": "Claudicación intermitente", "categoria": "Clínica", "formas": ["claudicación", "claudicación intermitente", "claudicacion"], "definicion": "Dolor o calambre en las piernas al caminar que se quita con unos minutos de reposo. Es la señal típica de que las arterias de las piernas están estrechas y no llevan suficiente sangre al músculo."},
-    {"id": "indice-tobillo-brazo", "termino": "Índice tobillo-brazo", "categoria": "Exploración", "formas": ["índice tobillo-brazo", "indice tobillo-brazo", "ITB"], "definicion": "Cociente entre la presión arterial medida en el tobillo y la del brazo. Lo normal es alrededor de 1; un valor bajo (menor de 0.9) indica enfermedad arterial periférica."},
-    {"id": "peritonitis", "termino": "Peritonitis", "categoria": "Clínica", "formas": ["peritonitis"], "definicion": "Inflamación del peritoneo, la membrana que recubre por dentro el abdomen, por infección o por salida de contenido intestinal. Da dolor intenso, abdomen rígido y suele requerir cirugía urgente."},
-    {"id": "ileo", "termino": "Íleo", "categoria": "Clínica", "formas": ["íleo", "íleo paralítico", "ileo"], "definicion": "Detención del avance normal del contenido intestinal porque el intestino deja de moverse, sin que haya algo que lo tape. Es frecuente después de una cirugía abdominal. No confundir con íleon, la última parte del intestino delgado."},
-    {"id": "choque", "termino": "Choque", "categoria": "Clínica", "formas": ["choque", "choques", "estado de choque"], "definicion": "Falla de la circulación en la que los órganos no reciben suficiente oxígeno. Puede deberse a pérdida de sangre, infección grave, falla del corazón o alergia; sin tratamiento rápido es mortal."},
-    {"id": "escala-glasgow", "termino": "Escala de coma de Glasgow", "categoria": "Exploración", "formas": ["escala de coma de Glasgow", "escala de Glasgow", "Glasgow"], "definicion": "Puntuación de 3 a 15 que mide el nivel de conciencia según cómo abre los ojos, cómo habla y cómo se mueve el paciente. Un puntaje de 8 o menos indica un coma y la necesidad de proteger la vía aérea."},
-    {"id": "fast", "termino": "FAST (ultrasonido en trauma)", "categoria": "Estudios", "formas": ["FAST", "eFAST"], "definicion": "Ultrasonido rápido que se hace en la sala de urgencias a un paciente lesionado para buscar sangre libre en el abdomen, alrededor del corazón o en el tórax. Ayuda a decidir en minutos si necesita cirugía."},
-    {"id": "macula", "termino": "Mácula (lesión de la piel)", "categoria": "Lesiones de la piel", "formas": ["máculas", "macular"], "definicion": "Mancha plana de la piel, de color distinto al resto, que no se siente al tocarla porque no sobresale. Las pecas son un ejemplo."},
-    {"id": "papula", "termino": "Pápula", "categoria": "Lesiones de la piel", "formas": ["pápula", "pápulas", "papula", "papulas", "papular"], "definicion": "Lesión de la piel pequeña (menor de 1 cm), sólida y elevada, que se siente al pasar el dedo. Puede ser roja, del color de la piel u oscura."},
-    {"id": "pustula", "termino": "Pústula", "categoria": "Lesiones de la piel", "formas": ["pústula", "pústulas", "pustula", "pustulas", "pustular"], "definicion": "Pequeña elevación de la piel llena de pus, de color blanco o amarillento. Es típica del acné y de algunas infecciones."},
-    {"id": "comedon", "termino": "Comedón", "categoria": "Lesiones de la piel", "formas": ["comedón", "comedones", "comedónico", "comedónica"], "definicion": "Poro tapado por grasa y células muertas, lesión inicial del acné. Puede ser abierto (punto negro) o cerrado (punto blanco)."},
-    {"id": "prurito", "termino": "Prurito", "categoria": "Clínica", "formas": ["prurito", "pruriginoso", "pruriginosa", "pruriginosos", "pruriginosas"], "definicion": "Término médico para la comezón: sensación en la piel que provoca ganas de rascarse. Es el síntoma principal de muchas enfermedades de la piel, como la dermatitis atópica o la sarna."},
-    {"id": "eritema", "termino": "Eritema", "categoria": "Lesiones de la piel", "formas": ["eritema", "eritematoso", "eritematosa", "eritematosos", "eritematosas"], "definicion": "Enrojecimiento de la piel porque se dilatan los vasos sanguíneos, por ejemplo por inflamación, infección o sol. Al apretarlo suele palidecer."},
-    {"id": "liquenificacion", "termino": "Liquenificación", "categoria": "Lesiones de la piel", "formas": ["liquenificación", "liquenificada", "liquenificadas", "liquenifica"], "definicion": "Engrosamiento de la piel, que se ve más marcada y áspera, por rascarse o frotarse durante mucho tiempo. Es frecuente en la dermatitis atópica crónica."},
-    {"id": "signo-nikolsky", "termino": "Signo de Nikolsky", "categoria": "Exploración", "formas": ["signo de Nikolsky", "Nikolsky"], "definicion": "Se considera positivo cuando, al frotar con el dedo piel de aspecto sano, la capa superficial se desprende o se forma una ampolla. Indica que las células de la epidermis han perdido su unión, como en el pénfigo o la necrólisis epidérmica tóxica."},
-    {"id": "dermatoscopia", "termino": "Dermatoscopia", "categoria": "Estudios", "formas": ["dermatoscopia", "dermatoscopía", "dermatoscopio"], "definicion": "Revisión de la piel con una lupa especial con luz que deja ver estructuras que no se distinguen a simple vista. Se usa para decidir si un lunar parece benigno o sospechoso de cáncer."},
-    {"id": "indice-breslow", "termino": "Índice de Breslow", "categoria": "Patología", "formas": ["índice de Breslow", "Breslow"], "definicion": "Medida, en milímetros, de qué tan profundo ha crecido un melanoma dentro de la piel, tomada en la biopsia. Entre más profundo, mayor riesgo de que se haya diseminado."},
-    {"id": "isotretinoina", "termino": "Isotretinoína", "categoria": "Farmacología", "formas": ["isotretinoína", "isotretinoina"], "definicion": "Medicamento derivado de la vitamina A que se toma para el acné grave o resistente. Reduce mucho la producción de grasa de la piel, pero causa malformaciones en el embarazo, por lo que exige anticoncepción segura."},
-    {"id": "fenomeno-koebner", "termino": "Fenómeno de Koebner", "categoria": "Exploración", "formas": ["fenómeno de Koebner", "Koebner"], "definicion": "Aparición de lesiones de una enfermedad de la piel justo sobre una zona lastimada, como un rasguño o una cicatriz. Es característico de la psoriasis, el liquen plano y el vitiligo."},
-    {"id": "stevens-johnson", "termino": "Síndrome de Stevens-Johnson", "categoria": "Clínica", "formas": ["síndrome de Stevens-Johnson", "Stevens-Johnson"], "definicion": "Reacción grave, casi siempre a un medicamento, en la que la piel y las mucosas se llenan de ampollas y se desprenden. Es una urgencia; la forma más extensa se llama necrólisis epidérmica tóxica."},
-    {"id": "telangiectasia", "termino": "Telangiectasia", "categoria": "Lesiones de la piel", "formas": ["telangiectasia", "telangiectasias"], "definicion": "Pequeños vasos sanguíneos dilatados que se ven en la piel como líneas rojas finas o arañitas. Aparecen, por ejemplo, en la rosácea, en el carcinoma basocelular o por daño solar."},
-    {"id": "melanocito", "termino": "Melanocito", "categoria": "Anatomía", "formas": ["melanocito", "melanocitos"], "definicion": "Célula de la piel que fabrica la melanina, el pigmento que le da color y protege del sol. De ella se originan los lunares y el melanoma; en el vitiligo estas células se pierden."},
-    {"id": "hipersensibilidad", "termino": "Hipersensibilidad", "categoria": "Clínica", "formas": ["hipersensibilidad"], "definicion": "Respuesta del sistema inmune exagerada o dirigida contra algo que normalmente es inofensivo, y que termina dañando al propio cuerpo. Se clasifica en cuatro tipos (I a IV) según el mecanismo que la produce."},
-    {"id": "ige", "termino": "IgE (inmunoglobulina E)", "categoria": "Laboratorio", "formas": ["IgE", "inmunoglobulina E"], "definicion": "Tipo de anticuerpo que participa en las alergias. Se pega a la superficie de mastocitos y basófilos y, cuando reconoce al alérgeno, hace que liberen histamina en minutos."},
-    {"id": "mastocito", "termino": "Mastocito", "categoria": "Fisiología", "formas": ["mastocito", "mastocitos"], "definicion": "Célula del sistema inmune que vive en la piel, las vías respiratorias y el intestino. Guarda gránulos con histamina y otras sustancias que suelta de golpe durante una reacción alérgica."},
-    {"id": "histamina", "termino": "Histamina", "categoria": "Fisiología", "formas": ["histamina"], "definicion": "Sustancia que liberan mastocitos y basófilos en una alergia. Dilata los vasos y los hace más permeables, por lo que causa comezón, ronchas, hinchazón, moco y estrechamiento de los bronquios."},
-    {"id": "inmunocomplejo", "termino": "Inmunocomplejo", "categoria": "Patología", "formas": ["inmunocomplejo", "inmunocomplejos"], "definicion": "Unión de un anticuerpo con el antígeno que reconoce. Si se acumula en vasos, riñón o articulaciones, activa la inflamación y produce la hipersensibilidad tipo III."},
-    {"id": "atopia", "termino": "Atopia", "categoria": "Clínica", "formas": ["atopia", "atópica", "atópico", "atópicas"], "definicion": "Tendencia, muchas veces heredada, a producir IgE contra sustancias comunes del ambiente. Las personas atópicas suelen tener rinitis alérgica, asma o dermatitis atópica."},
-    {"id": "urticaria", "termino": "Urticaria", "categoria": "Lesiones de la piel", "formas": ["urticaria"], "definicion": "Aparición de ronchas rojas, elevadas y con mucha comezón que cambian de lugar y desaparecen en menos de 24 horas sin dejar marca. Si dura menos de 6 semanas es aguda; si dura más, crónica."},
-    {"id": "angioedema", "termino": "Angioedema", "categoria": "Clínica", "formas": ["angioedema"], "definicion": "Hinchazón de las capas profundas de la piel o de las mucosas, por ejemplo en labios, párpados o lengua. Suele doler o arder más que picar y puede comprometer la vía aérea."},
-    {"id": "rinorrea", "termino": "Rinorrea", "categoria": "Clínica", "formas": ["rinorrea"], "definicion": "Salida de moco o líquido por la nariz; lo que coloquialmente se llama \"escurrimiento nasal\". Es hialina cuando es transparente, como en la rinitis alérgica."},
-    {"id": "eosinofilo", "termino": "Eosinófilo", "categoria": "Laboratorio", "formas": ["eosinófilo", "eosinófilos"], "definicion": "Glóbulo blanco que aumenta en las alergias y en las infecciones por parásitos. Encontrar muchos en el moco nasal apoya el diagnóstico de rinitis alérgica."},
-    {"id": "prick-test", "termino": "Prueba cutánea (prick test)", "categoria": "Estudios", "formas": ["prick test", "prick", "pruebas cutáneas"], "definicion": "Prueba de alergia en la que se coloca una gota de cada alérgeno sobre la piel del antebrazo y se pica levemente. Si aparece una roncha en unos 15 minutos, la persona está sensibilizada a esa sustancia."},
-    {"id": "inmunoterapia", "termino": "Inmunoterapia con alérgenos", "categoria": "Procedimientos", "formas": ["inmunoterapia"], "definicion": "Tratamiento que aplica dosis pequeñas y crecientes del alérgeno, por inyección o bajo la lengua, durante años. Enseña al sistema inmune a tolerarlo y es el único que cambia la evolución natural de la alergia."},
-    {"id": "triptasa", "termino": "Triptasa", "categoria": "Laboratorio", "formas": ["triptasa"], "definicion": "Enzima que liberan los mastocitos al activarse. Medirla en sangre en las primeras horas ayuda a confirmar que una reacción fue anafilaxia."},
-    {"id": "adrenalina", "termino": "Adrenalina (epinefrina)", "categoria": "Farmacología", "formas": ["adrenalina", "epinefrina"], "definicion": "Hormona y medicamento que contrae los vasos, sube la presión y abre los bronquios. Inyectada en el músculo del muslo es el tratamiento de primera línea de la anafilaxia."},
-    {"id": "antihistaminico", "termino": "Antihistamínico", "categoria": "Farmacología", "formas": ["antihistamínico", "antihistamínicos"], "definicion": "Medicamento que bloquea los receptores de la histamina y alivia comezón, ronchas, estornudos y moco. Los de segunda generación (como la loratadina) dan menos sueño que los de primera."},
-    {"id": "acetabulo", "termino": "Acetábulo", "categoria": "Anatomía", "formas": ["acetábulo"], "definicion": "Hueco en forma de copa de la pelvis donde encaja la cabeza del fémur para formar la cadera. En la displasia es poco profundo y no sostiene bien la cabeza femoral."},
-    {"id": "cabeza-femoral", "termino": "Cabeza femoral", "categoria": "Anatomía", "formas": ["cabeza femoral"], "definicion": "Extremo superior y redondeado del fémur que se acomoda dentro del acetábulo. Su correcta posición desde bebé estimula que la cadera se forme bien."},
-    {"id": "luxacion", "termino": "Luxación", "categoria": "Clínica", "formas": ["luxación", "luxada", "luxadas", "luxable"], "definicion": "Salida completa de un hueso de su articulación, de modo que las superficies dejan de tocarse. Una cadera luxable está en su lugar en reposo, pero se puede sacar con una maniobra."},
-    {"id": "subluxacion", "termino": "Subluxación", "categoria": "Clínica", "formas": ["subluxación", "subluxada", "subluxable"], "definicion": "Desplazamiento parcial de un hueso dentro de su articulación: las superficies siguen en contacto, pero no están bien centradas."},
-    {"id": "maniobra-barlow", "termino": "Maniobra de Barlow", "categoria": "Exploración", "formas": ["Barlow"], "definicion": "Exploración del recién nacido en la que se junta la pierna hacia la línea media y se empuja suavemente hacia atrás. Si la cadera se sale, es inestable (luxable)."},
-    {"id": "maniobra-ortolani", "termino": "Maniobra de Ortolani", "categoria": "Exploración", "formas": ["Ortolani"], "definicion": "Exploración del recién nacido en la que se separa la pierna y se empuja el trocánter hacia arriba. Si se siente un \"clunk\" al regresar la cabeza femoral a su lugar, la cadera estaba luxada."},
-    {"id": "signo-galeazzi", "termino": "Signo de Galeazzi", "categoria": "Exploración", "formas": ["signo de Galeazzi", "Galeazzi"], "definicion": "Con el niño boca arriba, caderas y rodillas dobladas y pies juntos, una rodilla queda más baja que la otra. Indica que el fémur de ese lado se ve más corto, como pasa en la cadera luxada."},
-    {"id": "abduccion", "termino": "Abducción", "categoria": "Anatomía", "formas": ["abducción", "abduce"], "definicion": "Movimiento que separa una extremidad de la línea media del cuerpo, como abrir las piernas. Su contrario es la aducción, que la acerca."},
-    {"id": "oligohidramnios", "termino": "Oligohidramnios", "categoria": "Clínica", "formas": ["oligohidramnios"], "definicion": "Cantidad de líquido amniótico menor a la normal durante el embarazo. Deja poco espacio al bebé para moverse y aumenta el riesgo de displasia de cadera y de pie zambo."},
-    {"id": "presentacion-pelvica", "termino": "Presentación pélvica", "categoria": "Clínica", "formas": ["presentación pélvica"], "definicion": "Posición del bebé dentro del útero con las nalgas o los pies hacia abajo en lugar de la cabeza. Es uno de los factores de riesgo más fuertes de displasia de cadera."},
-    {"id": "arnes-pavlik", "termino": "Arnés de Pavlik", "categoria": "Procedimientos", "formas": ["arnés de Pavlik", "Pavlik"], "definicion": "Arnés de tela con tirantes que mantiene las caderas del bebé dobladas y separadas, para que la cabeza femoral se quede dentro del acetábulo. Es el tratamiento de primera elección antes de los 6 meses."},
-    {"id": "necrosis-avascular", "termino": "Necrosis avascular", "categoria": "Patología", "formas": ["necrosis avascular"], "definicion": "Muerte de una parte del hueso porque le deja de llegar sangre. En la cadera puede deformar la cabeza femoral y es la complicación más temida del tratamiento de la displasia."},
-    {"id": "indice-acetabular", "termino": "Índice acetabular", "categoria": "Estudios", "formas": ["índice acetabular"], "definicion": "Ángulo que se mide en la radiografía de pelvis para ver qué tan inclinado o poco profundo es el acetábulo. Al nacer debe ser menor de 30° y disminuye con la edad."},
-    {"id": "osteotomia", "termino": "Osteotomía", "categoria": "Procedimientos", "formas": ["osteotomía", "osteotomías"], "definicion": "Cirugía en la que se corta un hueso para cambiar su forma, ángulo o longitud. En la displasia de cadera se hace en la pelvis o el fémur para cubrir mejor la cabeza femoral."},
-    {"id": "marcha-trendelenburg", "termino": "Marcha de Trendelenburg", "categoria": "Exploración", "formas": ["Trendelenburg"], "definicion": "Forma de caminar en la que, al apoyarse sobre la pierna afectada, la pelvis cae hacia el lado contrario porque los músculos abductores de la cadera están débiles."},
-    {"id": "tiroglobulina", "termino": "Tiroglobulina", "categoria": "Fisiología", "formas": ["tiroglobulina"], "definicion": "Proteína grande que fabrica la tiroides y guarda dentro del coloide. Sobre ella se forman las hormonas tiroideas, que quedan almacenadas ahí hasta que se necesitan."},
-    {"id": "coloide-tiroideo", "termino": "Coloide", "categoria": "Anatomía", "formas": ["coloide"], "definicion": "Material espeso que llena el centro de cada folículo de la tiroides. Funciona como bodega de la tiroglobulina y de las hormonas tiroideas ya formadas."},
-    {"id": "tirocito", "termino": "Tirocito", "categoria": "Anatomía", "formas": ["tirocito", "tirocitos", "células foliculares"], "definicion": "Célula de la tiroides que forma la pared de los folículos. Atrapa yodo de la sangre y produce las hormonas T4 y T3."},
-    {"id": "peroxidasa-tiroidea", "termino": "Peroxidasa tiroidea (TPO)", "categoria": "Fisiología", "formas": ["peroxidasa tiroidea", "TPO"], "definicion": "Enzima de la tiroides que activa el yodo y lo pega a la tiroglobulina para formar las hormonas. Medicamentos como el metimazol la bloquean, y en la tiroiditis de Hashimoto el cuerpo produce anticuerpos contra ella."},
-    {"id": "desyodasa", "termino": "Desyodasa", "categoria": "Fisiología", "formas": ["desyodasa", "desyodasas", "desyodación"], "definicion": "Enzima que le quita un átomo de yodo a las hormonas tiroideas. Según el tipo, convierte la T4 en T3 activa o la inactiva."},
-    {"id": "tbg", "termino": "Globulina fijadora de tiroxina (TBG)", "categoria": "Laboratorio", "formas": ["globulina fijadora de tiroxina", "TBG"], "definicion": "Proteína de la sangre que transporta la mayor parte de las hormonas tiroideas. Aumenta en el embarazo, por eso ahí se mide la T4 libre y no la total."},
-    {"id": "trh", "termino": "TRH", "categoria": "Fisiología", "formas": ["TRH", "hormona liberadora de tirotropina"], "definicion": "Hormona que produce el hipotálamo para ordenar a la hipófisis que libere TSH. También estimula la liberación de prolactina."},
-    {"id": "tamiz-neonatal", "termino": "Tamiz neonatal", "categoria": "Estudios", "formas": ["tamiz neonatal"], "definicion": "Prueba que se hace a todos los recién nacidos con unas gotas de sangre del talón, idealmente entre el tercer y quinto día de vida. Detecta a tiempo enfermedades como el hipotiroidismo congénito."},
-    {"id": "cretinismo", "termino": "Cretinismo", "categoria": "Patología", "formas": ["cretinismo"], "definicion": "Daño permanente en el desarrollo del cerebro y del cuerpo por falta de hormona tiroidea desde el embarazo o los primeros meses de vida. Se previene con yodo en la dieta y con el tamiz neonatal."},
-    {"id": "prolactina", "termino": "Prolactina", "categoria": "Fisiología", "formas": ["prolactina", "hiperprolactinemia"], "definicion": "Hormona de la hipófisis que estimula la producción de leche. Cuando está alta fuera del embarazo puede causar salida de leche por el pezón, falta de menstruación e infertilidad."},
-    {"id": "dopamina", "termino": "Dopamina", "categoria": "Fisiología", "formas": ["dopamina", "dopaminérgico", "dopaminérgicos"], "definicion": "Sustancia química del sistema nervioso que, entre otras funciones, frena todo el tiempo la liberación de prolactina en la hipófisis."},
-    {"id": "cabergolina", "termino": "Cabergolina", "categoria": "Farmacología", "formas": ["cabergolina"], "definicion": "Medicamento que imita a la dopamina. Baja la prolactina y reduce el tamaño de los prolactinomas."},
-    {"id": "islote-langerhans", "termino": "Islote de Langerhans", "categoria": "Anatomía", "formas": ["islotes de Langerhans", "islote de Langerhans", "islotes"], "definicion": "Pequeños grupos de células dentro del páncreas que producen hormonas como la insulina y el glucagón. Son apenas 1 a 2 % del órgano."},
-    {"id": "glucagon", "termino": "Glucagón", "categoria": "Fisiología", "formas": ["glucagón"], "definicion": "Hormona del páncreas que sube la glucosa en la sangre cuando bajas de energía: hace que el hígado suelte su glucosa guardada y fabrique glucosa nueva."},
-    {"id": "peptido-c", "termino": "Péptido C", "categoria": "Laboratorio", "formas": ["péptido C"], "definicion": "Fragmento que se separa de la insulina cuando el páncreas la produce. Medirlo sirve para saber cuánta insulina fabrica el propio cuerpo, porque la insulina inyectada no lo trae."},
-    {"id": "glucocinasa", "termino": "Glucocinasa", "categoria": "Fisiología", "formas": ["glucocinasa"], "definicion": "Enzima del hígado y del páncreas que atrapa la glucosa dentro de la célula. En el páncreas funciona como un sensor que decide cuánta insulina liberar."},
-    {"id": "glut4", "termino": "GLUT4", "categoria": "Fisiología", "formas": ["GLUT4", "GLUT 4"], "definicion": "Puerta para la glucosa en las células del músculo y la grasa. La insulina y el ejercicio la llevan a la superficie de la célula para que la glucosa pueda entrar."},
-    {"id": "incretina", "termino": "Incretina", "categoria": "Fisiología", "formas": ["incretina", "incretinas"], "definicion": "Hormonas del intestino (como GLP-1 y GIP) que se liberan al comer y ayudan al páncreas a soltar más insulina. Varios medicamentos para la diabetes y la obesidad se basan en ellas."},
-    {"id": "gluconeogenesis", "termino": "Gluconeogénesis", "categoria": "Fisiología", "formas": ["gluconeogénesis"], "definicion": "Fabricación de glucosa nueva, sobre todo en el hígado, a partir de piezas que no son azúcar, como el lactato, algunos aminoácidos y el glicerol. Es clave durante el ayuno."},
-    {"id": "glucogeno", "termino": "Glucógeno", "categoria": "Fisiología", "formas": ["glucógeno", "glucogenólisis"], "definicion": "Forma en que el cuerpo guarda la glucosa en el hígado y el músculo. Cuando se necesita energía se rompe para liberar glucosa (glucogenólisis)."},
-    {"id": "lipolisis", "termino": "Lipólisis", "categoria": "Fisiología", "formas": ["lipólisis"], "definicion": "Proceso en el que la grasa guardada en el tejido adiposo se rompe en ácidos grasos y glicerol para usarse como combustible."},
-    {"id": "cuerpos-cetonicos", "termino": "Cuerpos cetónicos", "categoria": "Fisiología", "formas": ["cuerpos cetónicos", "cetonas", "cetogénesis"], "definicion": "Combustibles que fabrica el hígado a partir de la grasa cuando falta insulina o en el ayuno prolongado. En exceso vuelven ácida la sangre, como en la cetoacidosis diabética."},
-    {"id": "lipoproteina", "termino": "Lipoproteína", "categoria": "Fisiología", "formas": ["lipoproteína", "lipoproteínas", "quilomicrones", "quilomicrón", "VLDL"], "definicion": "Partícula que transporta grasas (colesterol y triglicéridos) por la sangre, porque la grasa sola no se mezcla con el agua. Ejemplos: quilomicrones, VLDL, LDL y HDL."},
-    {"id": "apolipoproteina", "termino": "Apolipoproteína", "categoria": "Fisiología", "formas": ["apolipoproteína", "apolipoproteínas"], "definicion": "Proteína que forma parte de las lipoproteínas: les da estructura, sirve de llave para entrar a las células y activa enzimas que procesan la grasa."},
-    {"id": "grasa-parda", "termino": "Grasa parda", "categoria": "Anatomía", "formas": ["grasa parda", "tejido adiposo pardo"], "definicion": "Tipo de grasa con muchas mitocondrias que quema energía para producir calor. Abunda en los recién nacidos y ayuda a mantener la temperatura sin tiritar."},
-    {"id": "adipocina", "termino": "Adipocina", "categoria": "Fisiología", "formas": ["adipocina", "adipocinas", "adiponectina", "leptina"], "definicion": "Hormonas y señales que libera el tejido graso, como la leptina (saciedad) y la adiponectina (mejora la acción de la insulina). Muestran que la grasa funciona como un órgano endocrino."},
-    {"id": "resistencia-insulina", "termino": "Resistencia a la insulina", "categoria": "Clínica", "formas": ["resistencia a la insulina"], "definicion": "Situación en la que las células responden menos a la insulina, por lo que el páncreas tiene que producir más para mantener normal la glucosa. Se relaciona con obesidad abdominal y antecede a la diabetes tipo 2."},
-    {"id": "lipotoxicidad", "termino": "Lipotoxicidad", "categoria": "Patología", "formas": ["lipotoxicidad"], "definicion": "Daño que causa la grasa cuando se acumula fuera del tejido adiposo, por ejemplo en el músculo, el hígado o el páncreas. Empeora la resistencia a la insulina."},
-    {"id": "respiracion-kussmaul", "termino": "Respiración de Kussmaul", "categoria": "Exploración", "formas": ["Kussmaul"], "definicion": "Respiración profunda y rápida con la que el cuerpo intenta eliminar ácido a través del dióxido de carbono. Es típica de la cetoacidosis diabética."},
-    {"id": "lipohipertrofia", "termino": "Lipohipertrofia", "categoria": "Clínica", "formas": ["lipohipertrofia"], "definicion": "Bulto blando bajo la piel que se forma al inyectar insulina siempre en el mismo sitio. La insulina se absorbe de forma irregular ahí; se evita rotando los sitios."}
+    {
+      "id": "alveolo",
+      "termino": "Alvéolo",
+      "categoria": "Anatomía",
+      "formas": [
+        "alvéolo",
+        "alvéolos",
+        "alveolo",
+        "alveolos",
+        "alveolar",
+        "alveolares"
+      ],
+      "definicion": "Saco de aire microscópico al final de los bronquios, rodeado de capilares. Ahí el oxígeno pasa del aire a la sangre y el dióxido de carbono sale de la sangre al aire. Cada pulmón tiene cientos de millones."
+    },
+    {
+      "id": "otorrinolaringologo",
+      "termino": "Otorrinolaringólogo",
+      "categoria": "Especialidades",
+      "formas": [
+        "otorrinolaringólogo",
+        "otorrinolaringóloga",
+        "otorrinolaringología",
+        "otorrino"
+      ],
+      "definicion": "Médico especialista en enfermedades del oído, la nariz, los senos paranasales, la garganta y la laringe, así como de algunas cirugías de cabeza y cuello."
+    },
+    {
+      "id": "anafilaxia",
+      "termino": "Anafilaxia",
+      "categoria": "Clínica",
+      "formas": [
+        "anafilaxia",
+        "anafiláctico",
+        "anafiláctica"
+      ],
+      "definicion": "Reacción alérgica grave y súbita que afecta varios órganos a la vez (piel, respiración, presión arterial). Puede poner en riesgo la vida y se trata primero con adrenalina intramuscular."
+    },
+    {
+      "id": "antibiotico",
+      "termino": "Antibiótico",
+      "categoria": "Farmacología",
+      "formas": [
+        "antibiótico",
+        "antibióticos"
+      ],
+      "definicion": "Medicamento que mata bacterias o frena su crecimiento. No sirve contra virus. Usarlo sin necesidad favorece que las bacterias se vuelvan resistentes."
+    },
+    {
+      "id": "arritmia",
+      "termino": "Arritmia",
+      "categoria": "Clínica",
+      "formas": [
+        "arritmia",
+        "arritmias"
+      ],
+      "definicion": "Alteración del ritmo del corazón: late demasiado rápido, demasiado lento o de forma irregular."
+    },
+    {
+      "id": "ascitis",
+      "termino": "Ascitis",
+      "categoria": "Clínica",
+      "formas": [
+        "ascitis"
+      ],
+      "definicion": "Acumulación de líquido dentro del abdomen, entre las capas del peritoneo. Es frecuente en la cirrosis."
+    },
+    {
+      "id": "auscultacion",
+      "termino": "Auscultación",
+      "categoria": "Exploración",
+      "formas": [
+        "auscultación",
+        "auscultar"
+      ],
+      "definicion": "Parte de la exploración física en la que el médico escucha los sonidos del corazón, los pulmones o el abdomen, casi siempre con estetoscopio."
+    },
+    {
+      "id": "bacteria",
+      "termino": "Bacteria",
+      "categoria": "Microbiología",
+      "formas": [
+        "bacteria",
+        "bacterias",
+        "bacteriano",
+        "bacteriana"
+      ],
+      "definicion": "Microorganismo de una sola célula, sin núcleo. Muchas viven en el cuerpo sin causar daño; otras producen infecciones que se tratan con antibióticos."
+    },
+    {
+      "id": "biopsia",
+      "termino": "Biopsia",
+      "categoria": "Estudios",
+      "formas": [
+        "biopsia",
+        "biopsias"
+      ],
+      "definicion": "Toma de una pequeña muestra de tejido para estudiarla al microscopio y llegar a un diagnóstico, por ejemplo, saber si una lesión es cáncer."
+    },
+    {
+      "id": "bronquio",
+      "termino": "Bronquio",
+      "categoria": "Anatomía",
+      "formas": [
+        "bronquio",
+        "bronquios",
+        "bronquial",
+        "bronquiales"
+      ],
+      "definicion": "Cada uno de los tubos que llevan el aire de la tráquea a los pulmones. Se ramifican en tubos cada vez más pequeños (bronquiolos) hasta llegar a los alvéolos."
+    },
+    {
+      "id": "capilar",
+      "termino": "Capilar",
+      "categoria": "Anatomía",
+      "formas": [
+        "capilar",
+        "capilares"
+      ],
+      "definicion": "El vaso sanguíneo más delgado del cuerpo. Su pared es tan fina que deja pasar oxígeno, nutrientes y desechos entre la sangre y los tejidos."
+    },
+    {
+      "id": "cianosis",
+      "termino": "Cianosis",
+      "categoria": "Clínica",
+      "formas": [
+        "cianosis"
+      ],
+      "definicion": "Color azulado de la piel, los labios o las uñas por falta de oxígeno en la sangre."
+    },
+    {
+      "id": "cirrosis",
+      "termino": "Cirrosis",
+      "categoria": "Clínica",
+      "formas": [
+        "cirrosis"
+      ],
+      "definicion": "Daño crónico del hígado en el que el tejido sano se reemplaza por cicatriz y el órgano deja de funcionar bien. Puede deberse a alcohol, hepatitis virales o hígado graso."
+    },
+    {
+      "id": "crepitante",
+      "termino": "Estertores crepitantes",
+      "categoria": "Exploración",
+      "formas": [
+        "crepitantes",
+        "estertores"
+      ],
+      "definicion": "Ruidos finos, como de pelo frotado junto al oído, que se escuchan en los pulmones cuando hay líquido o secreciones en los alvéolos, por ejemplo en la neumonía."
+    },
+    {
+      "id": "diaforesis",
+      "termino": "Diaforesis",
+      "categoria": "Clínica",
+      "formas": [
+        "diaforesis"
+      ],
+      "definicion": "Sudoración abundante."
+    },
+    {
+      "id": "disnea",
+      "termino": "Disnea",
+      "categoria": "Clínica",
+      "formas": [
+        "disnea"
+      ],
+      "definicion": "Sensación de falta de aire o dificultad para respirar."
+    },
+    {
+      "id": "edema",
+      "termino": "Edema",
+      "categoria": "Clínica",
+      "formas": [
+        "edema",
+        "edemas"
+      ],
+      "definicion": "Hinchazón por acumulación de líquido en los tejidos, como en piernas, párpados o pulmones."
+    },
+    {
+      "id": "electrocardiograma",
+      "termino": "Electrocardiograma (ECG)",
+      "categoria": "Estudios",
+      "formas": [
+        "electrocardiograma",
+        "ECG"
+      ],
+      "definicion": "Estudio que registra la actividad eléctrica del corazón con electrodos en la piel. Sirve para detectar infartos, arritmias y otras alteraciones."
+    },
+    {
+      "id": "endocarditis",
+      "termino": "Endocarditis",
+      "categoria": "Clínica",
+      "formas": [
+        "endocarditis"
+      ],
+      "definicion": "Infección de la capa interna del corazón, casi siempre de las válvulas. Causa fiebre, soplos nuevos y puede soltar émbolos a otros órganos."
+    },
+    {
+      "id": "enarm",
+      "termino": "ENARM",
+      "categoria": "Formación médica",
+      "formas": [
+        "ENARM"
+      ],
+      "definicion": "Examen Nacional para Aspirantes a Residencias Médicas de México. Es el examen que presentan los médicos generales para entrar a una especialidad."
+    },
+    {
+      "id": "espirometria",
+      "termino": "Espirometría",
+      "categoria": "Estudios",
+      "formas": [
+        "espirometría"
+      ],
+      "definicion": "Prueba de soplido que mide cuánto aire saca una persona y qué tan rápido. Sirve para diagnosticar asma y EPOC."
+    },
+    {
+      "id": "esplenomegalia",
+      "termino": "Esplenomegalia",
+      "categoria": "Clínica",
+      "formas": [
+        "esplenomegalia",
+        "hepatoesplenomegalia"
+      ],
+      "definicion": "Crecimiento del bazo. Cuando crecen el hígado y el bazo a la vez se llama hepatoesplenomegalia."
+    },
+    {
+      "id": "etiologia",
+      "termino": "Etiología",
+      "categoria": "Conceptos",
+      "formas": [
+        "etiología",
+        "etiológico",
+        "etiológica"
+      ],
+      "definicion": "La causa de una enfermedad. 'Agente etiológico' es el microorganismo o factor que la provoca."
+    },
+    {
+      "id": "exantema",
+      "termino": "Exantema",
+      "categoria": "Clínica",
+      "formas": [
+        "exantema",
+        "exantemas",
+        "exantemática",
+        "exantemáticas"
+      ],
+      "definicion": "Erupción o manchas en la piel que aparecen de forma extensa, típica de enfermedades como sarampión, varicela o dengue."
+    },
+    {
+      "id": "fisiopatologia",
+      "termino": "Fisiopatología",
+      "categoria": "Conceptos",
+      "formas": [
+        "fisiopatología"
+      ],
+      "definicion": "Estudio de cómo se alteran las funciones normales del cuerpo para producir una enfermedad y sus síntomas."
+    },
+    {
+      "id": "gasometria",
+      "termino": "Gasometría",
+      "categoria": "Estudios",
+      "formas": [
+        "gasometría"
+      ],
+      "definicion": "Análisis de sangre (casi siempre arterial) que mide oxígeno, dióxido de carbono y acidez. Indica qué tan bien respira y se oxigena el paciente."
+    },
+    {
+      "id": "gpc",
+      "termino": "Guía de Práctica Clínica (GPC)",
+      "categoria": "Formación médica",
+      "formas": [
+        "GPC"
+      ],
+      "definicion": "Documento oficial con recomendaciones basadas en evidencia para diagnosticar y tratar una enfermedad. En México las publica el sector salud (CENETEC)."
+    },
+    {
+      "id": "granuloma",
+      "termino": "Granuloma",
+      "categoria": "Patología",
+      "formas": [
+        "granuloma",
+        "granulomas"
+      ],
+      "definicion": "Acumulación organizada de células de defensa que intenta encerrar algo que el cuerpo no puede eliminar, como el bacilo de la tuberculosis."
+    },
+    {
+      "id": "hematuria",
+      "termino": "Hematuria",
+      "categoria": "Clínica",
+      "formas": [
+        "hematuria"
+      ],
+      "definicion": "Presencia de sangre en la orina, visible o solo al microscopio."
+    },
+    {
+      "id": "hemoptisis",
+      "termino": "Hemoptisis",
+      "categoria": "Clínica",
+      "formas": [
+        "hemoptisis"
+      ],
+      "definicion": "Expulsión de sangre con la tos, que viene de los pulmones o los bronquios."
+    },
+    {
+      "id": "hipoxemia",
+      "termino": "Hipoxemia",
+      "categoria": "Clínica",
+      "formas": [
+        "hipoxemia"
+      ],
+      "definicion": "Nivel bajo de oxígeno en la sangre arterial."
+    },
+    {
+      "id": "ictericia",
+      "termino": "Ictericia",
+      "categoria": "Clínica",
+      "formas": [
+        "ictericia"
+      ],
+      "definicion": "Color amarillo de la piel y de la parte blanca de los ojos por exceso de bilirrubina. Aparece en enfermedades del hígado, de la vía biliar o por destrucción de glóbulos rojos."
+    },
+    {
+      "id": "infarto",
+      "termino": "Infarto",
+      "categoria": "Clínica",
+      "formas": [
+        "infarto",
+        "infartos",
+        "IAM"
+      ],
+      "definicion": "Muerte de una parte de un tejido porque dejó de recibir sangre. El infarto agudo de miocardio (IAM) afecta al músculo del corazón."
+    },
+    {
+      "id": "intubacion",
+      "termino": "Intubación",
+      "categoria": "Procedimientos",
+      "formas": [
+        "intubación",
+        "intubado",
+        "intubada"
+      ],
+      "definicion": "Colocación de un tubo por la boca hasta la tráquea para asegurar la vía aérea y conectar al paciente a un ventilador."
+    },
+    {
+      "id": "leucocito",
+      "termino": "Leucocito",
+      "categoria": "Laboratorio",
+      "formas": [
+        "leucocito",
+        "leucocitos",
+        "leucocitosis",
+        "leucopenia"
+      ],
+      "definicion": "Glóbulo blanco: célula de defensa de la sangre. Leucocitosis es tenerlos altos (frecuente en infecciones) y leucopenia tenerlos bajos."
+    },
+    {
+      "id": "lcr",
+      "termino": "Líquido cefalorraquídeo (LCR)",
+      "categoria": "Anatomía",
+      "formas": [
+        "LCR",
+        "líquido cefalorraquídeo"
+      ],
+      "definicion": "Líquido transparente que rodea y protege el cerebro y la médula espinal. Se obtiene por punción lumbar para estudiar infecciones como la meningitis."
+    },
+    {
+      "id": "meningitis",
+      "termino": "Meningitis",
+      "categoria": "Clínica",
+      "formas": [
+        "meningitis"
+      ],
+      "definicion": "Inflamación de las meninges, las membranas que cubren el cerebro y la médula, casi siempre por infección. La bacteriana es una urgencia."
+    },
+    {
+      "id": "metabolismo",
+      "termino": "Metabolismo",
+      "categoria": "Conceptos",
+      "formas": [
+        "metabolismo"
+      ],
+      "definicion": "Conjunto de reacciones químicas del cuerpo para obtener energía de los alimentos y fabricar lo que necesita."
+    },
+    {
+      "id": "microbiota",
+      "termino": "Microbiota",
+      "categoria": "Microbiología",
+      "formas": [
+        "microbiota"
+      ],
+      "definicion": "Conjunto de bacterias, virus y hongos que viven de forma normal en un lugar del cuerpo, como el intestino o la piel, y que ayudan a la salud."
+    },
+    {
+      "id": "miocardio",
+      "termino": "Miocardio",
+      "categoria": "Anatomía",
+      "formas": [
+        "miocardio",
+        "miocárdico",
+        "miocárdica"
+      ],
+      "definicion": "El músculo del corazón, que se contrae para bombear la sangre."
+    },
+    {
+      "id": "neumonia",
+      "termino": "Neumonía",
+      "categoria": "Clínica",
+      "formas": [
+        "neumonía",
+        "neumonías"
+      ],
+      "definicion": "Infección de los pulmones que llena los alvéolos de pus y líquido. Causa fiebre, tos y dificultad para respirar."
+    },
+    {
+      "id": "neumotorax",
+      "termino": "Neumotórax",
+      "categoria": "Clínica",
+      "formas": [
+        "neumotórax"
+      ],
+      "definicion": "Entrada de aire entre el pulmón y la pared del tórax, lo que hace que el pulmón se colapse total o parcialmente."
+    },
+    {
+      "id": "patognomonico",
+      "termino": "Patognomónico",
+      "categoria": "Conceptos",
+      "formas": [
+        "patognomónico",
+        "patognomónica",
+        "patognomónicas"
+      ],
+      "definicion": "Signo o síntoma tan característico que, si aparece, confirma por sí solo una enfermedad."
+    },
+    {
+      "id": "pleura",
+      "termino": "Pleura",
+      "categoria": "Anatomía",
+      "formas": [
+        "pleura",
+        "pleural",
+        "pleurales"
+      ],
+      "definicion": "Doble membrana que cubre los pulmones y el interior del tórax. El derrame pleural es líquido acumulado entre sus dos capas."
+    },
+    {
+      "id": "profilaxis",
+      "termino": "Profilaxis",
+      "categoria": "Conceptos",
+      "formas": [
+        "profilaxis"
+      ],
+      "definicion": "Medida o medicamento que se da para prevenir una enfermedad antes de que aparezca."
+    },
+    {
+      "id": "sepsis",
+      "termino": "Sepsis",
+      "categoria": "Clínica",
+      "formas": [
+        "sepsis",
+        "séptico",
+        "séptica"
+      ],
+      "definicion": "Respuesta descontrolada del cuerpo a una infección que daña sus propios órganos. Es una urgencia; el choque séptico es su forma más grave."
+    },
+    {
+      "id": "signo",
+      "termino": "Signo y síntoma",
+      "categoria": "Conceptos",
+      "formas": [
+        "síntoma",
+        "síntomas"
+      ],
+      "definicion": "Síntoma es lo que el paciente siente y cuenta (dolor, náusea). Signo es lo que el médico encuentra al explorar o medir (fiebre, soplo, presión alta)."
+    },
+    {
+      "id": "soplo",
+      "termino": "Soplo",
+      "categoria": "Exploración",
+      "formas": [
+        "soplo",
+        "soplos"
+      ],
+      "definicion": "Sonido anormal que se escucha en el corazón cuando la sangre pasa con turbulencia, por ejemplo por una válvula estrecha o que no cierra bien."
+    },
+    {
+      "id": "taquicardia",
+      "termino": "Taquicardia",
+      "categoria": "Clínica",
+      "formas": [
+        "taquicardia",
+        "bradicardia"
+      ],
+      "definicion": "Taquicardia: frecuencia cardiaca mayor a 100 latidos por minuto en un adulto en reposo. Bradicardia: menor a 60."
+    },
+    {
+      "id": "virus",
+      "termino": "Virus",
+      "categoria": "Microbiología",
+      "formas": [
+        "virus",
+        "viral",
+        "virales"
+      ],
+      "definicion": "Agente infeccioso mucho más pequeño que una bacteria que solo puede multiplicarse dentro de las células. Los antibióticos no sirven contra los virus."
+    },
+    {
+      "id": "aterosclerosis",
+      "termino": "Aterosclerosis",
+      "categoria": "Clínica",
+      "formas": [
+        "aterosclerosis"
+      ],
+      "definicion": "Endurecimiento y estrechamiento de las arterias por placas de grasa, colesterol y células inflamatorias que se acumulan en su pared. Es la causa principal del infarto y de la angina."
+    },
+    {
+      "id": "troponina",
+      "termino": "Troponina",
+      "categoria": "Laboratorio",
+      "formas": [
+        "troponina",
+        "troponinas"
+      ],
+      "definicion": "Proteína propia de las células del músculo del corazón (troponina cardiaca I o T). Si sube en la sangre, indica que hay daño al miocardio, por ejemplo en un infarto."
+    },
+    {
+      "id": "angina",
+      "termino": "Angina de pecho",
+      "categoria": "Clínica",
+      "formas": [
+        "angina de pecho",
+        "angina",
+        "anginas"
+      ],
+      "definicion": "Dolor u opresión en el pecho que aparece cuando el corazón no recibe suficiente sangre con oxígeno. Suele desencadenarse con el esfuerzo y ceder con reposo o nitroglicerina."
+    },
+    {
+      "id": "isquemia",
+      "termino": "Isquemia",
+      "categoria": "Clínica",
+      "formas": [
+        "isquemia",
+        "isquémico",
+        "isquémica",
+        "isquémicos",
+        "isquémicas"
+      ],
+      "definicion": "Falta de riego sanguíneo en una parte del cuerpo, que deja a sus células sin oxígeno suficiente. Si dura mucho, el tejido muere (infarto)."
+    },
+    {
+      "id": "fibrilacion",
+      "termino": "Fibrilación",
+      "categoria": "Clínica",
+      "formas": [
+        "fibrilación auricular",
+        "fibrilación ventricular",
+        "fibrilación"
+      ],
+      "definicion": "Contracción desordenada y muy rápida de las fibras del corazón. En las aurículas produce un pulso irregular y riesgo de coágulos; en los ventrículos detiene el bombeo y es un paro cardiaco."
+    },
+    {
+      "id": "anticoagulante",
+      "termino": "Anticoagulante",
+      "categoria": "Farmacología",
+      "formas": [
+        "anticoagulante",
+        "anticoagulantes",
+        "anticoagulación",
+        "anticoagular"
+      ],
+      "definicion": "Medicamento que hace que la sangre tarde más en formar coágulos, como la warfarina, la heparina o el apixabán. Previene trombos y embolias, pero aumenta el riesgo de sangrado."
+    },
+    {
+      "id": "ecocardiograma",
+      "termino": "Ecocardiograma",
+      "categoria": "Estudios",
+      "formas": [
+        "ecocardiograma",
+        "ecocardiográfica",
+        "ecocardiográfico"
+      ],
+      "definicion": "Ultrasonido del corazón. Muestra en tiempo real el tamaño de sus cavidades, cómo se mueven las válvulas y qué tan bien bombea."
+    },
+    {
+      "id": "taponamiento",
+      "termino": "Taponamiento cardiaco",
+      "categoria": "Clínica",
+      "formas": [
+        "taponamiento cardiaco",
+        "taponamiento"
+      ],
+      "definicion": "Acumulación rápida de líquido o sangre en el saco que rodea al corazón, que lo aprieta y no lo deja llenarse. Es una urgencia que se trata drenando el líquido."
+    },
+    {
+      "id": "pericardio",
+      "termino": "Pericardio",
+      "categoria": "Anatomía",
+      "formas": [
+        "pericardio",
+        "pericárdico",
+        "pericárdica",
+        "pericarditis",
+        "pericardiocentesis"
+      ],
+      "definicion": "Saco de dos capas que envuelve al corazón. Su inflamación se llama pericarditis y la punción para sacar líquido de él, pericardiocentesis."
+    },
+    {
+      "id": "estenosis",
+      "termino": "Estenosis",
+      "categoria": "Conceptos",
+      "formas": [
+        "estenosis"
+      ],
+      "definicion": "Estrechamiento anormal de un conducto o de una válvula, que dificulta el paso de sangre, aire u otro contenido. Por ejemplo, la estenosis aórtica obliga al corazón a hacer más fuerza."
+    },
+    {
+      "id": "diseccion-aortica",
+      "termino": "Disección aórtica",
+      "categoria": "Clínica",
+      "formas": [
+        "disección aórtica",
+        "disección"
+      ],
+      "definicion": "Desgarro de la capa interna de la aorta por donde se mete la sangre y separa las capas de su pared. Causa dolor intenso y súbito, como desgarrante, y pone en riesgo la vida."
+    },
+    {
+      "id": "marcapasos",
+      "termino": "Marcapasos",
+      "categoria": "Procedimientos",
+      "formas": [
+        "marcapasos"
+      ],
+      "definicion": "Pequeño aparato que se coloca bajo la piel y envía impulsos eléctricos al corazón para que lata a una frecuencia adecuada cuando su sistema eléctrico falla."
+    },
+    {
+      "id": "trombolisis",
+      "termino": "Trombólisis",
+      "categoria": "Procedimientos",
+      "formas": [
+        "trombólisis",
+        "fibrinólisis",
+        "trombolítico",
+        "trombolíticos"
+      ],
+      "definicion": "Tratamiento con medicamentos que disuelven un coágulo ya formado dentro de un vaso, como la alteplasa. Se usa en algunos infartos y en el evento vascular cerebral isquémico."
+    },
+    {
+      "id": "betabloqueador",
+      "termino": "Betabloqueador",
+      "categoria": "Farmacología",
+      "formas": [
+        "betabloqueador",
+        "betabloqueadores"
+      ],
+      "definicion": "Medicamento que bloquea el efecto de la adrenalina en el corazón: baja la frecuencia cardiaca y la presión. Ejemplos: metoprolol, bisoprolol y propranolol."
+    },
+    {
+      "id": "sincope",
+      "termino": "Síncope",
+      "categoria": "Clínica",
+      "formas": [
+        "síncope",
+        "síncopes"
+      ],
+      "definicion": "Pérdida breve del conocimiento por falta momentánea de sangre al cerebro, con recuperación espontánea y completa. Coloquialmente, un desmayo."
+    },
+    {
+      "id": "hipotiroidismo",
+      "termino": "Hipotiroidismo",
+      "categoria": "Clínica",
+      "formas": [
+        "hipotiroidismo"
+      ],
+      "definicion": "Falta de hormona tiroidea. Todo el cuerpo se vuelve lento: cansancio, frío, aumento de peso, estreñimiento y piel seca. Se trata con levotiroxina."
+    },
+    {
+      "id": "hipertiroidismo",
+      "termino": "Hipertiroidismo",
+      "categoria": "Clínica",
+      "formas": [
+        "hipertiroidismo",
+        "tirotoxicosis"
+      ],
+      "definicion": "Exceso de hormona tiroidea que acelera el cuerpo: pérdida de peso, palpitaciones, calor, temblor y nerviosismo. La causa más común es la enfermedad de Graves."
+    },
+    {
+      "id": "bocio",
+      "termino": "Bocio",
+      "categoria": "Clínica",
+      "formas": [
+        "bocio"
+      ],
+      "definicion": "Crecimiento de la glándula tiroides que se nota como un abultamiento al frente del cuello. Puede existir con la tiroides funcionando normal, alta o baja."
+    },
+    {
+      "id": "tsh",
+      "termino": "TSH",
+      "categoria": "Laboratorio",
+      "formas": [
+        "TSH"
+      ],
+      "definicion": "Hormona que fabrica la hipófisis para ordenarle a la tiroides que trabaje. Es el mejor estudio inicial: sube en el hipotiroidismo y baja en el hipertiroidismo."
+    },
+    {
+      "id": "hipofisis",
+      "termino": "Hipófisis",
+      "categoria": "Anatomía",
+      "formas": [
+        "hipófisis",
+        "hipofisario",
+        "hipofisaria",
+        "hipofisarios",
+        "hipofisarias"
+      ],
+      "definicion": "Glándula del tamaño de un chícharo en la base del cerebro que controla a otras glándulas (tiroides, suprarrenales, gónadas) y produce hormonas como la prolactina y la del crecimiento."
+    },
+    {
+      "id": "adenoma",
+      "termino": "Adenoma",
+      "categoria": "Patología",
+      "formas": [
+        "adenoma",
+        "adenomas",
+        "macroadenoma",
+        "macroadenomas",
+        "microadenoma",
+        "microadenomas"
+      ],
+      "definicion": "Tumor benigno que nace de una glándula. Puede fabricar hormonas de más o, si es grande, comprimir lo que tiene alrededor. Microadenoma mide menos de 1 cm y macroadenoma, 1 cm o más."
+    },
+    {
+      "id": "cetoacidosis",
+      "termino": "Cetoacidosis diabética",
+      "categoria": "Clínica",
+      "formas": [
+        "cetoacidosis diabética",
+        "cetoacidosis"
+      ],
+      "definicion": "Complicación grave de la diabetes por falta de insulina: el cuerpo quema grasa, produce cetonas y la sangre se vuelve ácida. Da vómito, dolor abdominal, respiración profunda y deshidratación."
+    },
+    {
+      "id": "hba1c",
+      "termino": "Hemoglobina glucosilada (HbA1c)",
+      "categoria": "Laboratorio",
+      "formas": [
+        "HbA1c",
+        "hemoglobina glucosilada"
+      ],
+      "definicion": "Estudio de sangre que refleja el promedio de glucosa de los últimos 2 a 3 meses. Sirve para diagnosticar diabetes (6.5 % o más) y para ver si el tratamiento funciona."
+    },
+    {
+      "id": "hipoglucemia",
+      "termino": "Hipoglucemia",
+      "categoria": "Clínica",
+      "formas": [
+        "hipoglucemia",
+        "hipoglucemias"
+      ],
+      "definicion": "Glucosa en sangre demasiado baja (menos de 70 mg/dL). Da sudor, temblor, hambre y confusión; si es grave, convulsiones o pérdida del conocimiento."
+    },
+    {
+      "id": "acantosis",
+      "termino": "Acantosis nigricans",
+      "categoria": "Clínica",
+      "formas": [
+        "acantosis nigricans",
+        "acantosis"
+      ],
+      "definicion": "Piel oscura, gruesa y aterciopelada en el cuello, las axilas o los pliegues. Es una señal visible de resistencia a la insulina."
+    },
+    {
+      "id": "sindrome-metabolico",
+      "termino": "Síndrome metabólico",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome metabólico"
+      ],
+      "definicion": "Conjunto de alteraciones que suelen aparecer juntas: cintura grande, presión alta, glucosa alta, triglicéridos altos y colesterol HDL bajo. Aumenta el riesgo de diabetes y de enfermedad del corazón."
+    },
+    {
+      "id": "osteoporosis",
+      "termino": "Osteoporosis",
+      "categoria": "Clínica",
+      "formas": [
+        "osteoporosis"
+      ],
+      "definicion": "Enfermedad en la que los huesos pierden masa y se vuelven frágiles, por lo que se fracturan con golpes leves (cadera, vértebras, muñeca). Es más común en mujeres después de la menopausia."
+    },
+    {
+      "id": "cortisol",
+      "termino": "Cortisol",
+      "categoria": "Conceptos",
+      "formas": [
+        "cortisol",
+        "hipercortisolismo"
+      ],
+      "definicion": "Hormona del estrés que fabrican las glándulas suprarrenales. Sube la glucosa y la presión y controla la inflamación; su exceso causa el síndrome de Cushing y su falta, la enfermedad de Addison."
+    },
+    {
+      "id": "cushing",
+      "termino": "Síndrome de Cushing",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Cushing",
+        "Cushing"
+      ],
+      "definicion": "Exceso prolongado de cortisol, muchas veces por tomar corticoides. Da cara redonda, joroba de grasa en la nuca, estrías moradas, obesidad del tronco, hipertensión y glucosa alta."
+    },
+    {
+      "id": "feocromocitoma",
+      "termino": "Feocromocitoma",
+      "categoria": "Clínica",
+      "formas": [
+        "feocromocitoma",
+        "feocromocitomas"
+      ],
+      "definicion": "Tumor, casi siempre de la glándula suprarrenal, que libera adrenalina en exceso. Da crisis de dolor de cabeza, sudoración, palpitaciones y presión muy alta."
+    },
+    {
+      "id": "barorreceptor",
+      "termino": "Barorreceptor",
+      "categoria": "Fisiología",
+      "formas": [
+        "barorreceptor",
+        "barorreceptores"
+      ],
+      "definicion": "Sensor de estiramiento en la pared de la carótida y la aorta que avisa al cerebro si la presión arterial sube o baja, para corregirla en segundos."
+    },
+    {
+      "id": "barorreflejo",
+      "termino": "Barorreflejo",
+      "categoria": "Fisiología",
+      "formas": [
+        "barorreflejo",
+        "barorreflejos"
+      ],
+      "definicion": "Respuesta automática que usa a los barorreceptores para ajustar la frecuencia del corazón y el calibre de los vasos y mantener estable la presión."
+    },
+    {
+      "id": "quimiorreceptor",
+      "termino": "Quimiorreceptor",
+      "categoria": "Fisiología",
+      "formas": [
+        "quimiorreceptor",
+        "quimiorreceptores"
+      ],
+      "definicion": "Sensor que detecta poco oxígeno, mucho dióxido de carbono o sangre ácida y estimula la respiración y la presión arterial."
+    },
+    {
+      "id": "gasto-cardiaco",
+      "termino": "Gasto cardiaco",
+      "categoria": "Fisiología",
+      "formas": [
+        "gasto cardiaco",
+        "gasto cardíaco"
+      ],
+      "definicion": "Cantidad de sangre que bombea el corazón en un minuto. En reposo son unos 5 litros."
+    },
+    {
+      "id": "presion-arterial-media",
+      "termino": "Presión arterial media",
+      "categoria": "Fisiología",
+      "formas": [
+        "presión arterial media",
+        "PAM"
+      ],
+      "definicion": "Presión promedio que empuja la sangre durante todo el ciclo cardiaco. Se calcula como la diastólica más un tercio de la diferencia entre sistólica y diastólica."
+    },
+    {
+      "id": "resistencia-vascular",
+      "termino": "Resistencia vascular periférica",
+      "categoria": "Fisiología",
+      "formas": [
+        "resistencia vascular periférica",
+        "resistencia vascular",
+        "RVP"
+      ],
+      "definicion": "Oposición que ponen los vasos, sobre todo las arteriolas, al paso de la sangre. Cuanto más estrechos, mayor resistencia y mayor presión."
+    },
+    {
+      "id": "arteriola",
+      "termino": "Arteriola",
+      "categoria": "Anatomía",
+      "formas": [
+        "arteriola",
+        "arteriolas"
+      ],
+      "definicion": "Arteria muy pequeña con músculo en su pared que se abre o se cierra para regular cuánta sangre llega a los tejidos."
+    },
+    {
+      "id": "simpatico",
+      "termino": "Sistema nervioso simpático",
+      "categoria": "Fisiología",
+      "formas": [
+        "simpático",
+        "simpática",
+        "sistema nervioso simpático"
+      ],
+      "definicion": "Parte del sistema nervioso automático que prepara al cuerpo para el esfuerzo o el peligro: acelera el corazón y contrae los vasos."
+    },
+    {
+      "id": "parasimpatico",
+      "termino": "Sistema nervioso parasimpático",
+      "categoria": "Fisiología",
+      "formas": [
+        "parasimpático",
+        "parasimpática",
+        "sistema nervioso parasimpático"
+      ],
+      "definicion": "Parte del sistema nervioso automático que favorece el reposo y la digestión; frena el corazón, sobre todo a través del nervio vago."
+    },
+    {
+      "id": "nervio-vago",
+      "termino": "Nervio vago",
+      "categoria": "Anatomía",
+      "formas": [
+        "nervio vago",
+        "vago",
+        "vagal"
+      ],
+      "definicion": "Décimo nervio craneal. Lleva la mayor parte de las fibras parasimpáticas y es el principal freno de la frecuencia cardiaca."
+    },
+    {
+      "id": "centro-vasomotor",
+      "termino": "Centro vasomotor",
+      "categoria": "Anatomía",
+      "formas": [
+        "centro vasomotor"
+      ],
+      "definicion": "Grupo de neuronas en el bulbo raquídeo que recibe información de los sensores de presión y ordena subir o bajar la presión arterial."
+    },
+    {
+      "id": "renina",
+      "termino": "Renina",
+      "categoria": "Fisiología",
+      "formas": [
+        "renina"
+      ],
+      "definicion": "Enzima que libera el riñón cuando le llega poca sangre o poco sodio. Pone en marcha la producción de angiotensina."
+    },
+    {
+      "id": "angiotensina",
+      "termino": "Angiotensina II",
+      "categoria": "Fisiología",
+      "formas": [
+        "angiotensina II",
+        "angiotensina"
+      ],
+      "definicion": "Hormona que contrae los vasos, hace que se retenga sal y agua y da sed. Es la responsable de muchas formas de presión alta."
+    },
+    {
+      "id": "aldosterona",
+      "termino": "Aldosterona",
+      "categoria": "Fisiología",
+      "formas": [
+        "aldosterona"
+      ],
+      "definicion": "Hormona de la glándula suprarrenal que hace que el riñón guarde sodio y agua y elimine potasio."
+    },
+    {
+      "id": "vasopresina",
+      "termino": "Hormona antidiurética (vasopresina)",
+      "categoria": "Fisiología",
+      "formas": [
+        "vasopresina",
+        "hormona antidiurética",
+        "ADH"
+      ],
+      "definicion": "Hormona del hipotálamo que se libera en la hipófisis y hace que el riñón ahorre agua; en dosis altas contrae los vasos."
+    },
+    {
+      "id": "peptido-natriuretico",
+      "termino": "Péptido natriurético",
+      "categoria": "Fisiología",
+      "formas": [
+        "péptido natriurético",
+        "péptidos natriuréticos",
+        "BNP",
+        "NT-proBNP"
+      ],
+      "definicion": "Hormona que libera el corazón cuando se estira por exceso de líquido. Hace que el riñón elimine sal y agua; se mide en sangre para detectar insuficiencia cardiaca."
+    },
+    {
+      "id": "oxido-nitrico",
+      "termino": "Óxido nítrico",
+      "categoria": "Fisiología",
+      "formas": [
+        "óxido nítrico"
+      ],
+      "definicion": "Gas que fabrica el recubrimiento interno de los vasos para relajarlos y dilatarlos."
+    },
+    {
+      "id": "endotelio",
+      "termino": "Endotelio",
+      "categoria": "Anatomía",
+      "formas": [
+        "endotelio",
+        "endotelial",
+        "endoteliales"
+      ],
+      "definicion": "Capa delgada de células que recubre por dentro todos los vasos sanguíneos y regula su calibre y la coagulación."
+    },
+    {
+      "id": "endotelina",
+      "termino": "Endotelina",
+      "categoria": "Fisiología",
+      "formas": [
+        "endotelina",
+        "endotelinas"
+      ],
+      "definicion": "Sustancia del endotelio que contrae los vasos con mucha fuerza; está elevada en la hipertensión pulmonar."
+    },
+    {
+      "id": "autorregulacion",
+      "termino": "Autorregulación del flujo",
+      "categoria": "Fisiología",
+      "formas": [
+        "autorregulación"
+      ],
+      "definicion": "Capacidad de órganos como el cerebro, el corazón y el riñón de mantener constante la sangre que reciben aunque cambie la presión arterial."
+    },
+    {
+      "id": "vasoconstriccion",
+      "termino": "Vasoconstricción",
+      "categoria": "Fisiología",
+      "formas": [
+        "vasoconstricción",
+        "vasoconstrictor",
+        "vasoconstrictores"
+      ],
+      "definicion": "Estrechamiento de un vaso sanguíneo por contracción de su músculo; aumenta la presión y reduce el flujo."
+    },
+    {
+      "id": "vasodilatacion",
+      "termino": "Vasodilatación",
+      "categoria": "Fisiología",
+      "formas": [
+        "vasodilatación",
+        "vasodilatador",
+        "vasodilatadores"
+      ],
+      "definicion": "Ensanchamiento de un vaso sanguíneo por relajación de su músculo; baja la presión y aumenta el flujo."
+    },
+    {
+      "id": "natriuresis",
+      "termino": "Natriuresis",
+      "categoria": "Fisiología",
+      "formas": [
+        "natriuresis"
+      ],
+      "definicion": "Eliminación de sodio por la orina. Al eliminar sodio también se elimina agua."
+    },
+    {
+      "id": "osmolaridad",
+      "termino": "Osmolaridad",
+      "categoria": "Laboratorio",
+      "formas": [
+        "osmolaridad"
+      ],
+      "definicion": "Medida de cuántas partículas disueltas (sobre todo sodio) hay en un líquido. Si sube, el cuerpo siente sed y ahorra agua."
+    },
+    {
+      "id": "hipotension-ortostatica",
+      "termino": "Hipotensión ortostática",
+      "categoria": "Clínica",
+      "formas": [
+        "hipotensión ortostática"
+      ],
+      "definicion": "Caída importante de la presión arterial al ponerse de pie, que causa mareo o desmayo."
+    },
+    {
+      "id": "reflejo-cushing",
+      "termino": "Reflejo de Cushing",
+      "categoria": "Clínica",
+      "formas": [
+        "reflejo de Cushing",
+        "tríada de Cushing"
+      ],
+      "definicion": "Presión alta, pulso lento y respiración irregular que aparecen cuando aumenta mucho la presión dentro del cráneo. Es una urgencia."
+    },
+    {
+      "id": "poscarga",
+      "termino": "Poscarga",
+      "categoria": "Fisiología",
+      "formas": [
+        "poscarga"
+      ],
+      "definicion": "Fuerza contra la que el ventrículo tiene que empujar para sacar la sangre; depende sobre todo de la presión en la aorta."
+    },
+    {
+      "id": "precarga",
+      "termino": "Precarga",
+      "categoria": "Fisiología",
+      "formas": [
+        "precarga"
+      ],
+      "definicion": "Grado de llenado y estiramiento del ventrículo antes de contraerse; depende de la sangre que regresa por las venas."
+    },
+    {
+      "id": "asma",
+      "termino": "Asma",
+      "categoria": "Clínica",
+      "formas": [
+        "asma",
+        "asmática",
+        "asmático",
+        "asmáticas",
+        "asmáticos"
+      ],
+      "definicion": "Enfermedad crónica en la que los bronquios se inflaman y se cierran por momentos, lo que causa tos, silbidos en el pecho y falta de aire. Las crisis suelen desencadenarse con alérgenos, infecciones, frío o ejercicio, y se controlan con medicamentos inhalados."
+    },
+    {
+      "id": "epoc",
+      "termino": "EPOC",
+      "categoria": "Clínica",
+      "formas": [
+        "EPOC"
+      ],
+      "definicion": "Siglas de enfermedad pulmonar obstructiva crónica. El aire queda atrapado en los pulmones porque los bronquios se estrechan y los alvéolos se dañan de forma permanente, casi siempre por fumar o por respirar humo de leña. Causa falta de aire que empeora con los años."
+    },
+    {
+      "id": "broncodilatador",
+      "termino": "Broncodilatador",
+      "categoria": "Farmacología",
+      "formas": [
+        "broncodilatador",
+        "broncodilatadores",
+        "broncodilatadora",
+        "broncodilatadoras"
+      ],
+      "definicion": "Medicamento que relaja el músculo que rodea los bronquios para que se abran y pase mejor el aire. Casi siempre se usa inhalado, por ejemplo el salbutamol en una crisis de asma."
+    },
+    {
+      "id": "atelectasia",
+      "termino": "Atelectasia",
+      "categoria": "Patología",
+      "formas": [
+        "atelectasia",
+        "atelectasias"
+      ],
+      "definicion": "Colapso de una parte del pulmón: los alvéolos se quedan sin aire y se aplastan. Puede deberse a un tapón de moco, a algo que obstruye el bronquio o a que la persona respira muy superficial, por ejemplo después de una cirugía."
+    },
+    {
+      "id": "derrame-pleural",
+      "termino": "Derrame pleural",
+      "categoria": "Clínica",
+      "formas": [
+        "derrame pleural",
+        "derrames pleurales"
+      ],
+      "definicion": "Acumulación de líquido entre las dos capas de la pleura, que envuelven al pulmón. Si es abundante, aprieta el pulmón y causa falta de aire; se busca su causa analizando una muestra del líquido."
+    },
+    {
+      "id": "empiema",
+      "termino": "Empiema",
+      "categoria": "Clínica",
+      "formas": [
+        "empiema",
+        "empiemas"
+      ],
+      "definicion": "Pus acumulado dentro de una cavidad del cuerpo, sobre todo en el espacio pleural, casi siempre como complicación de una neumonía. Además de antibióticos, suele necesitar que se drene con una sonda."
+    },
+    {
+      "id": "tromboembolia-pulmonar",
+      "termino": "Tromboembolia pulmonar",
+      "categoria": "Clínica",
+      "formas": [
+        "tromboembolia pulmonar",
+        "tromboembolias pulmonares"
+      ],
+      "definicion": "Bloqueo de una arteria del pulmón por un coágulo que casi siempre se formó en las venas de las piernas y viajó con la sangre. Causa falta de aire repentina y dolor en el pecho, y puede ser mortal si no se trata rápido."
+    },
+    {
+      "id": "dimero-d",
+      "termino": "Dímero D",
+      "categoria": "Laboratorio",
+      "formas": [
+        "dímero D",
+        "dímero-D"
+      ],
+      "definicion": "Fragmento que queda en la sangre cuando el cuerpo deshace un coágulo. Si sale normal, ayuda a descartar una trombosis o una tromboembolia; si sale alto no la confirma, porque también sube con infecciones, cirugías, embarazo o la edad."
+    },
+    {
+      "id": "bronquiectasia",
+      "termino": "Bronquiectasia",
+      "categoria": "Patología",
+      "formas": [
+        "bronquiectasia",
+        "bronquiectasias"
+      ],
+      "definicion": "Ensanchamiento permanente de algunos bronquios, que quedan dañados y no limpian bien el moco. Por eso la persona tiene tos con flemas casi a diario e infecciones respiratorias que se repiten."
+    },
+    {
+      "id": "enfisema",
+      "termino": "Enfisema",
+      "categoria": "Patología",
+      "formas": [
+        "enfisema",
+        "enfisematoso",
+        "enfisematosa"
+      ],
+      "definicion": "Destrucción de las paredes de los alvéolos, que se unen en bolsas de aire más grandes y menos útiles. El pulmón pierde elasticidad y le cuesta sacar el aire; el tabaco es la causa principal."
+    },
+    {
+      "id": "sibilancia",
+      "termino": "Sibilancia",
+      "categoria": "Exploración",
+      "formas": [
+        "sibilancia",
+        "sibilancias"
+      ],
+      "definicion": "Silbido agudo que se escucha al respirar, sobre todo al sacar el aire, cuando los bronquios están estrechos. Es típico del asma y de la EPOC."
+    },
+    {
+      "id": "hipercapnia",
+      "termino": "Hipercapnia",
+      "categoria": "Fisiología",
+      "formas": [
+        "hipercapnia",
+        "hipercápnica",
+        "hipercápnico"
+      ],
+      "definicion": "Exceso de dióxido de carbono en la sangre porque los pulmones no lo eliminan bien. Puede dar dolor de cabeza, somnolencia y confusión; se mide con una gasometría."
+    },
+    {
+      "id": "toracocentesis",
+      "termino": "Toracocentesis",
+      "categoria": "Procedimientos",
+      "formas": [
+        "toracocentesis"
+      ],
+      "definicion": "Procedimiento en el que se introduce una aguja entre las costillas para sacar líquido acumulado alrededor del pulmón. Sirve para analizar el líquido y para aliviar la falta de aire."
+    },
+    {
+      "id": "exudado",
+      "termino": "Exudado",
+      "categoria": "Laboratorio",
+      "formas": [
+        "exudado",
+        "exudados",
+        "exudativo",
+        "exudativa"
+      ],
+      "definicion": "Líquido rico en proteínas y células que sale de los vasos cuando hay inflamación, infección o cáncer. Se distingue del trasudado, que es un líquido más claro y pobre en proteínas que se acumula por problemas de presión, como en la insuficiencia cardiaca."
+    },
+    {
+      "id": "estridor",
+      "termino": "Estridor",
+      "categoria": "Exploración",
+      "formas": [
+        "estridor"
+      ],
+      "definicion": "Sonido agudo y áspero al meter el aire, que indica que la vía aérea alta (laringe o tráquea) está estrecha. En un niño o adulto con estridor hay que actuar rápido porque la vía aérea puede cerrarse."
+    },
+    {
+      "id": "tincion-gram",
+      "termino": "Tinción de Gram",
+      "categoria": "Laboratorio",
+      "formas": [
+        "tinción de Gram",
+        "Gram",
+        "grampositivo",
+        "grampositivos",
+        "grampositiva",
+        "grampositivas",
+        "gramnegativo",
+        "gramnegativos",
+        "gramnegativa",
+        "gramnegativas"
+      ],
+      "definicion": "Técnica de laboratorio que pinta las bacterias para verlas al microscopio. Las que se tiñen de morado son grampositivas (pared gruesa) y las que quedan rosas son gramnegativas (pared delgada con una capa externa); esto orienta qué antibiótico usar."
+    },
+    {
+      "id": "bacilo",
+      "termino": "Bacilo",
+      "categoria": "Microbiología",
+      "formas": [
+        "bacilo",
+        "bacilos"
+      ],
+      "definicion": "Bacteria con forma de bastón alargado. Por ejemplo, la que causa la tuberculosis y la Escherichia coli son bacilos."
+    },
+    {
+      "id": "coco",
+      "termino": "Coco",
+      "categoria": "Microbiología",
+      "formas": [
+        "coco",
+        "cocos"
+      ],
+      "definicion": "Bacteria de forma redonda. Según cómo se agrupa, puede verse en racimos, como el estafilococo, o en cadenas, como el estreptococo."
+    },
+    {
+      "id": "espora",
+      "termino": "Espora",
+      "categoria": "Microbiología",
+      "formas": [
+        "espora",
+        "esporas"
+      ],
+      "definicion": "Forma de resistencia que producen algunas bacterias y hongos. Aguanta calor, sequedad y desinfectantes durante mucho tiempo y, cuando encuentra condiciones favorables, vuelve a activarse; así sobreviven por ejemplo el tétanos y el botulismo en la tierra."
+    },
+    {
+      "id": "toxina",
+      "termino": "Toxina",
+      "categoria": "Microbiología",
+      "formas": [
+        "toxina",
+        "toxinas",
+        "exotoxina",
+        "exotoxinas"
+      ],
+      "definicion": "Sustancia dañina que fabrica un microorganismo. Algunas enfermedades, como el tétanos, el botulismo o la difteria, se deben sobre todo a la toxina y no a la bacteria en sí."
+    },
+    {
+      "id": "endotoxina",
+      "termino": "Endotoxina",
+      "categoria": "Microbiología",
+      "formas": [
+        "endotoxina",
+        "endotoxinas"
+      ],
+      "definicion": "Molécula que forma parte de la capa externa de las bacterias gramnegativas y se libera cuando estas mueren. En la sangre provoca fiebre, baja de presión y puede desencadenar un choque séptico."
+    },
+    {
+      "id": "zoonosis",
+      "termino": "Zoonosis",
+      "categoria": "Clínica",
+      "formas": [
+        "zoonosis",
+        "zoonótica",
+        "zoonóticas",
+        "zoonótico",
+        "zoonóticos"
+      ],
+      "definicion": "Infección que pasa de los animales a las personas, por mordedura, contacto, alimentos o picaduras de insectos. La rabia, la brucelosis y la leptospirosis son ejemplos."
+    },
+    {
+      "id": "periodo-incubacion",
+      "termino": "Periodo de incubación",
+      "categoria": "Conceptos",
+      "formas": [
+        "periodo de incubación",
+        "período de incubación",
+        "incubación"
+      ],
+      "definicion": "Tiempo que pasa desde que una persona se contagia hasta que aparecen los primeros síntomas. Conocerlo ayuda a sospechar la infección y a decidir cuánto tiempo vigilar a quienes tuvieron contacto."
+    },
+    {
+      "id": "parasito",
+      "termino": "Parásito",
+      "categoria": "Microbiología",
+      "formas": [
+        "parásito",
+        "parásitos",
+        "parasitario",
+        "parasitaria",
+        "parasitarios",
+        "parasitarias"
+      ],
+      "definicion": "Ser vivo que vive dentro o encima de otro y se alimenta a su costa, haciéndole daño. En medicina incluye protozoarios (de una sola célula, como la amiba), gusanos como la lombriz o la tenia, y algunos insectos como los piojos."
+    },
+    {
+      "id": "plasmido",
+      "termino": "Plásmido",
+      "categoria": "Microbiología",
+      "formas": [
+        "plásmido",
+        "plásmidos"
+      ],
+      "definicion": "Pequeño círculo de material genético que las bacterias tienen aparte de su cromosoma. Pueden pasárselo entre ellas, y así se contagian genes de resistencia a antibióticos o de toxinas."
+    },
+    {
+      "id": "anaerobio",
+      "termino": "Anaerobio",
+      "categoria": "Microbiología",
+      "formas": [
+        "anaerobio",
+        "anaerobios",
+        "anaerobia",
+        "anaerobias"
+      ],
+      "definicion": "Microorganismo que vive sin oxígeno; para muchos el oxígeno incluso es dañino. Suelen causar abscesos e infecciones en zonas con poco aire, como el intestino o heridas profundas. Lo contrario es aerobio, que necesita oxígeno."
+    },
+    {
+      "id": "virulencia",
+      "termino": "Virulencia",
+      "categoria": "Microbiología",
+      "formas": [
+        "virulencia"
+      ],
+      "definicion": "Qué tan capaz es un microorganismo de causar enfermedad grave. Depende de sus factores de virulencia, como la cápsula, las toxinas o las sustancias que le ayudan a pegarse a los tejidos."
+    },
+    {
+      "id": "antigeno",
+      "termino": "Antígeno",
+      "categoria": "Laboratorio",
+      "formas": [
+        "antígeno",
+        "antígenos"
+      ],
+      "definicion": "Cualquier molécula que el sistema inmunitario reconoce como extraña, por ejemplo una proteína de un virus. Detectar antígenos en sangre u otras muestras sirve para diagnosticar infecciones."
+    },
+    {
+      "id": "anticuerpo",
+      "termino": "Anticuerpo",
+      "categoria": "Laboratorio",
+      "formas": [
+        "anticuerpo",
+        "anticuerpos"
+      ],
+      "definicion": "Proteína que fabrica el sistema inmunitario para unirse a un antígeno específico y ayudar a eliminarlo. Medirlos indica si alguien tiene o tuvo una infección, o si respondió a una vacuna."
+    },
+    {
+      "id": "antibiograma",
+      "termino": "Antibiograma",
+      "categoria": "Laboratorio",
+      "formas": [
+        "antibiograma",
+        "antibiogramas"
+      ],
+      "definicion": "Prueba que, tras cultivar la bacteria de una muestra, muestra a qué antibióticos es sensible y a cuáles es resistente. Permite elegir el tratamiento más eficaz."
+    },
+    {
+      "id": "colecistitis",
+      "termino": "Colecistitis",
+      "categoria": "Clínica",
+      "formas": [
+        "colecistitis"
+      ],
+      "definicion": "Inflamación de la vesícula biliar, casi siempre porque un cálculo tapa su salida. Causa dolor en la parte alta derecha del abdomen, fiebre y náusea; suele tratarse quitando la vesícula (colecistectomía)."
+    },
+    {
+      "id": "colelitiasis",
+      "termino": "Colelitiasis",
+      "categoria": "Clínica",
+      "formas": [
+        "colelitiasis"
+      ],
+      "definicion": "Presencia de cálculos (piedras) dentro de la vesícula biliar. Muchas personas no tienen síntomas; otras presentan cólicos después de comer grasa."
+    },
+    {
+      "id": "colangitis",
+      "termino": "Colangitis",
+      "categoria": "Clínica",
+      "formas": [
+        "colangitis"
+      ],
+      "definicion": "Infección de las vías biliares, generalmente porque un cálculo las obstruye y la bilis se estanca. Se sospecha con fiebre, ictericia y dolor abdominal, y es una urgencia que requiere drenar la vía biliar."
+    },
+    {
+      "id": "coledocolitiasis",
+      "termino": "Coledocolitiasis",
+      "categoria": "Clínica",
+      "formas": [
+        "coledocolitiasis"
+      ],
+      "definicion": "Cálculo atorado en el colédoco, el conducto que lleva la bilis al intestino. Puede causar ictericia, colangitis o pancreatitis."
+    },
+    {
+      "id": "diverticulitis",
+      "termino": "Diverticulitis",
+      "categoria": "Clínica",
+      "formas": [
+        "diverticulitis",
+        "diverticulosis"
+      ],
+      "definicion": "Los divertículos son pequeñas bolsas que se forman en la pared del colon (diverticulosis). Cuando una se inflama o infecta se llama diverticulitis y produce dolor, casi siempre en la parte baja izquierda del abdomen."
+    },
+    {
+      "id": "volvulo",
+      "termino": "Vólvulo",
+      "categoria": "Clínica",
+      "formas": [
+        "vólvulo",
+        "vólvulos",
+        "volvulo"
+      ],
+      "definicion": "Torsión de un segmento del intestino sobre su propio eje, que lo obstruye y puede cortarle la sangre. En el colon ocurre sobre todo en el sigmoides de personas mayores."
+    },
+    {
+      "id": "fistula",
+      "termino": "Fístula",
+      "categoria": "Patología",
+      "formas": [
+        "fístula",
+        "fístulas",
+        "fistula",
+        "fistulas"
+      ],
+      "definicion": "Conducto anormal que comunica dos órganos o un órgano con la piel. Por ejemplo, la fístula perianal une el interior del ano con la piel cercana y suele aparecer después de un absceso."
+    },
+    {
+      "id": "hernia-estrangulada",
+      "termino": "Hernia encarcelada y estrangulada",
+      "categoria": "Clínica",
+      "formas": [
+        "estrangulada",
+        "estranguladas",
+        "estrangulación",
+        "encarcelada",
+        "encarceladas"
+      ],
+      "definicion": "Una hernia está encarcelada cuando su contenido queda atrapado y ya no se puede regresar. Si además se interrumpe su circulación está estrangulada: el intestino puede morir, por lo que es una urgencia quirúrgica."
+    },
+    {
+      "id": "claudicacion",
+      "termino": "Claudicación intermitente",
+      "categoria": "Clínica",
+      "formas": [
+        "claudicación",
+        "claudicación intermitente",
+        "claudicacion"
+      ],
+      "definicion": "Dolor o calambre en las piernas al caminar que se quita con unos minutos de reposo. Es la señal típica de que las arterias de las piernas están estrechas y no llevan suficiente sangre al músculo."
+    },
+    {
+      "id": "indice-tobillo-brazo",
+      "termino": "Índice tobillo-brazo",
+      "categoria": "Exploración",
+      "formas": [
+        "índice tobillo-brazo",
+        "indice tobillo-brazo",
+        "ITB"
+      ],
+      "definicion": "Cociente entre la presión arterial medida en el tobillo y la del brazo. Lo normal es alrededor de 1; un valor bajo (menor de 0.9) indica enfermedad arterial periférica."
+    },
+    {
+      "id": "peritonitis",
+      "termino": "Peritonitis",
+      "categoria": "Clínica",
+      "formas": [
+        "peritonitis"
+      ],
+      "definicion": "Inflamación del peritoneo, la membrana que recubre por dentro el abdomen, por infección o por salida de contenido intestinal. Da dolor intenso, abdomen rígido y suele requerir cirugía urgente."
+    },
+    {
+      "id": "ileo",
+      "termino": "Íleo",
+      "categoria": "Clínica",
+      "formas": [
+        "íleo",
+        "íleo paralítico",
+        "ileo"
+      ],
+      "definicion": "Detención del avance normal del contenido intestinal porque el intestino deja de moverse, sin que haya algo que lo tape. Es frecuente después de una cirugía abdominal. No confundir con íleon, la última parte del intestino delgado."
+    },
+    {
+      "id": "choque",
+      "termino": "Choque",
+      "categoria": "Clínica",
+      "formas": [
+        "choque",
+        "choques",
+        "estado de choque"
+      ],
+      "definicion": "Falla de la circulación en la que los órganos no reciben suficiente oxígeno. Puede deberse a pérdida de sangre, infección grave, falla del corazón o alergia; sin tratamiento rápido es mortal."
+    },
+    {
+      "id": "escala-glasgow",
+      "termino": "Escala de coma de Glasgow",
+      "categoria": "Exploración",
+      "formas": [
+        "escala de coma de Glasgow",
+        "escala de Glasgow",
+        "Glasgow"
+      ],
+      "definicion": "Puntuación de 3 a 15 que mide el nivel de conciencia según cómo abre los ojos, cómo habla y cómo se mueve el paciente. Un puntaje de 8 o menos indica un coma y la necesidad de proteger la vía aérea."
+    },
+    {
+      "id": "fast",
+      "termino": "FAST (ultrasonido en trauma)",
+      "categoria": "Estudios",
+      "formas": [
+        "FAST",
+        "eFAST"
+      ],
+      "definicion": "Ultrasonido rápido que se hace en la sala de urgencias a un paciente lesionado para buscar sangre libre en el abdomen, alrededor del corazón o en el tórax. Ayuda a decidir en minutos si necesita cirugía."
+    },
+    {
+      "id": "macula",
+      "termino": "Mácula (lesión de la piel)",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "máculas",
+        "macular"
+      ],
+      "definicion": "Mancha plana de la piel, de color distinto al resto, que no se siente al tocarla porque no sobresale. Las pecas son un ejemplo."
+    },
+    {
+      "id": "papula",
+      "termino": "Pápula",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "pápula",
+        "pápulas",
+        "papula",
+        "papulas",
+        "papular"
+      ],
+      "definicion": "Lesión de la piel pequeña (menor de 1 cm), sólida y elevada, que se siente al pasar el dedo. Puede ser roja, del color de la piel u oscura."
+    },
+    {
+      "id": "pustula",
+      "termino": "Pústula",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "pústula",
+        "pústulas",
+        "pustula",
+        "pustulas",
+        "pustular"
+      ],
+      "definicion": "Pequeña elevación de la piel llena de pus, de color blanco o amarillento. Es típica del acné y de algunas infecciones."
+    },
+    {
+      "id": "comedon",
+      "termino": "Comedón",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "comedón",
+        "comedones",
+        "comedónico",
+        "comedónica"
+      ],
+      "definicion": "Poro tapado por grasa y células muertas, lesión inicial del acné. Puede ser abierto (punto negro) o cerrado (punto blanco)."
+    },
+    {
+      "id": "prurito",
+      "termino": "Prurito",
+      "categoria": "Clínica",
+      "formas": [
+        "prurito",
+        "pruriginoso",
+        "pruriginosa",
+        "pruriginosos",
+        "pruriginosas"
+      ],
+      "definicion": "Término médico para la comezón: sensación en la piel que provoca ganas de rascarse. Es el síntoma principal de muchas enfermedades de la piel, como la dermatitis atópica o la sarna."
+    },
+    {
+      "id": "eritema",
+      "termino": "Eritema",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "eritema",
+        "eritematoso",
+        "eritematosa",
+        "eritematosos",
+        "eritematosas"
+      ],
+      "definicion": "Enrojecimiento de la piel porque se dilatan los vasos sanguíneos, por ejemplo por inflamación, infección o sol. Al apretarlo suele palidecer."
+    },
+    {
+      "id": "liquenificacion",
+      "termino": "Liquenificación",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "liquenificación",
+        "liquenificada",
+        "liquenificadas",
+        "liquenifica"
+      ],
+      "definicion": "Engrosamiento de la piel, que se ve más marcada y áspera, por rascarse o frotarse durante mucho tiempo. Es frecuente en la dermatitis atópica crónica."
+    },
+    {
+      "id": "signo-nikolsky",
+      "termino": "Signo de Nikolsky",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Nikolsky",
+        "Nikolsky"
+      ],
+      "definicion": "Se considera positivo cuando, al frotar con el dedo piel de aspecto sano, la capa superficial se desprende o se forma una ampolla. Indica que las células de la epidermis han perdido su unión, como en el pénfigo o la necrólisis epidérmica tóxica."
+    },
+    {
+      "id": "dermatoscopia",
+      "termino": "Dermatoscopia",
+      "categoria": "Estudios",
+      "formas": [
+        "dermatoscopia",
+        "dermatoscopía",
+        "dermatoscopio"
+      ],
+      "definicion": "Revisión de la piel con una lupa especial con luz que deja ver estructuras que no se distinguen a simple vista. Se usa para decidir si un lunar parece benigno o sospechoso de cáncer."
+    },
+    {
+      "id": "indice-breslow",
+      "termino": "Índice de Breslow",
+      "categoria": "Patología",
+      "formas": [
+        "índice de Breslow",
+        "Breslow"
+      ],
+      "definicion": "Medida, en milímetros, de qué tan profundo ha crecido un melanoma dentro de la piel, tomada en la biopsia. Entre más profundo, mayor riesgo de que se haya diseminado."
+    },
+    {
+      "id": "isotretinoina",
+      "termino": "Isotretinoína",
+      "categoria": "Farmacología",
+      "formas": [
+        "isotretinoína",
+        "isotretinoina"
+      ],
+      "definicion": "Medicamento derivado de la vitamina A que se toma para el acné grave o resistente. Reduce mucho la producción de grasa de la piel, pero causa malformaciones en el embarazo, por lo que exige anticoncepción segura."
+    },
+    {
+      "id": "fenomeno-koebner",
+      "termino": "Fenómeno de Koebner",
+      "categoria": "Exploración",
+      "formas": [
+        "fenómeno de Koebner",
+        "Koebner"
+      ],
+      "definicion": "Aparición de lesiones de una enfermedad de la piel justo sobre una zona lastimada, como un rasguño o una cicatriz. Es característico de la psoriasis, el liquen plano y el vitiligo."
+    },
+    {
+      "id": "stevens-johnson",
+      "termino": "Síndrome de Stevens-Johnson",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Stevens-Johnson",
+        "Stevens-Johnson"
+      ],
+      "definicion": "Reacción grave, casi siempre a un medicamento, en la que la piel y las mucosas se llenan de ampollas y se desprenden. Es una urgencia; la forma más extensa se llama necrólisis epidérmica tóxica."
+    },
+    {
+      "id": "telangiectasia",
+      "termino": "Telangiectasia",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "telangiectasia",
+        "telangiectasias"
+      ],
+      "definicion": "Pequeños vasos sanguíneos dilatados que se ven en la piel como líneas rojas finas o arañitas. Aparecen, por ejemplo, en la rosácea, en el carcinoma basocelular o por daño solar."
+    },
+    {
+      "id": "melanocito",
+      "termino": "Melanocito",
+      "categoria": "Anatomía",
+      "formas": [
+        "melanocito",
+        "melanocitos"
+      ],
+      "definicion": "Célula de la piel que fabrica la melanina, el pigmento que le da color y protege del sol. De ella se originan los lunares y el melanoma; en el vitiligo estas células se pierden."
+    },
+    {
+      "id": "hipersensibilidad",
+      "termino": "Hipersensibilidad",
+      "categoria": "Clínica",
+      "formas": [
+        "hipersensibilidad"
+      ],
+      "definicion": "Respuesta del sistema inmune exagerada o dirigida contra algo que normalmente es inofensivo, y que termina dañando al propio cuerpo. Se clasifica en cuatro tipos (I a IV) según el mecanismo que la produce."
+    },
+    {
+      "id": "ige",
+      "termino": "IgE (inmunoglobulina E)",
+      "categoria": "Laboratorio",
+      "formas": [
+        "IgE",
+        "inmunoglobulina E"
+      ],
+      "definicion": "Tipo de anticuerpo que participa en las alergias. Se pega a la superficie de mastocitos y basófilos y, cuando reconoce al alérgeno, hace que liberen histamina en minutos."
+    },
+    {
+      "id": "mastocito",
+      "termino": "Mastocito",
+      "categoria": "Fisiología",
+      "formas": [
+        "mastocito",
+        "mastocitos"
+      ],
+      "definicion": "Célula del sistema inmune que vive en la piel, las vías respiratorias y el intestino. Guarda gránulos con histamina y otras sustancias que suelta de golpe durante una reacción alérgica."
+    },
+    {
+      "id": "histamina",
+      "termino": "Histamina",
+      "categoria": "Fisiología",
+      "formas": [
+        "histamina"
+      ],
+      "definicion": "Sustancia que liberan mastocitos y basófilos en una alergia. Dilata los vasos y los hace más permeables, por lo que causa comezón, ronchas, hinchazón, moco y estrechamiento de los bronquios."
+    },
+    {
+      "id": "inmunocomplejo",
+      "termino": "Inmunocomplejo",
+      "categoria": "Patología",
+      "formas": [
+        "inmunocomplejo",
+        "inmunocomplejos"
+      ],
+      "definicion": "Unión de un anticuerpo con el antígeno que reconoce. Si se acumula en vasos, riñón o articulaciones, activa la inflamación y produce la hipersensibilidad tipo III."
+    },
+    {
+      "id": "atopia",
+      "termino": "Atopia",
+      "categoria": "Clínica",
+      "formas": [
+        "atopia",
+        "atópica",
+        "atópico",
+        "atópicas"
+      ],
+      "definicion": "Tendencia, muchas veces heredada, a producir IgE contra sustancias comunes del ambiente. Las personas atópicas suelen tener rinitis alérgica, asma o dermatitis atópica."
+    },
+    {
+      "id": "urticaria",
+      "termino": "Urticaria",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "urticaria"
+      ],
+      "definicion": "Aparición de ronchas rojas, elevadas y con mucha comezón que cambian de lugar y desaparecen en menos de 24 horas sin dejar marca. Si dura menos de 6 semanas es aguda; si dura más, crónica."
+    },
+    {
+      "id": "angioedema",
+      "termino": "Angioedema",
+      "categoria": "Clínica",
+      "formas": [
+        "angioedema"
+      ],
+      "definicion": "Hinchazón de las capas profundas de la piel o de las mucosas, por ejemplo en labios, párpados o lengua. Suele doler o arder más que picar y puede comprometer la vía aérea."
+    },
+    {
+      "id": "rinorrea",
+      "termino": "Rinorrea",
+      "categoria": "Clínica",
+      "formas": [
+        "rinorrea"
+      ],
+      "definicion": "Salida de moco o líquido por la nariz; lo que coloquialmente se llama \"escurrimiento nasal\". Es hialina cuando es transparente, como en la rinitis alérgica."
+    },
+    {
+      "id": "eosinofilo",
+      "termino": "Eosinófilo",
+      "categoria": "Laboratorio",
+      "formas": [
+        "eosinófilo",
+        "eosinófilos"
+      ],
+      "definicion": "Glóbulo blanco que aumenta en las alergias y en las infecciones por parásitos. Encontrar muchos en el moco nasal apoya el diagnóstico de rinitis alérgica."
+    },
+    {
+      "id": "prick-test",
+      "termino": "Prueba cutánea (prick test)",
+      "categoria": "Estudios",
+      "formas": [
+        "prick test",
+        "prick",
+        "pruebas cutáneas"
+      ],
+      "definicion": "Prueba de alergia en la que se coloca una gota de cada alérgeno sobre la piel del antebrazo y se pica levemente. Si aparece una roncha en unos 15 minutos, la persona está sensibilizada a esa sustancia."
+    },
+    {
+      "id": "inmunoterapia",
+      "termino": "Inmunoterapia con alérgenos",
+      "categoria": "Procedimientos",
+      "formas": [
+        "inmunoterapia"
+      ],
+      "definicion": "Tratamiento que aplica dosis pequeñas y crecientes del alérgeno, por inyección o bajo la lengua, durante años. Enseña al sistema inmune a tolerarlo y es el único que cambia la evolución natural de la alergia."
+    },
+    {
+      "id": "triptasa",
+      "termino": "Triptasa",
+      "categoria": "Laboratorio",
+      "formas": [
+        "triptasa"
+      ],
+      "definicion": "Enzima que liberan los mastocitos al activarse. Medirla en sangre en las primeras horas ayuda a confirmar que una reacción fue anafilaxia."
+    },
+    {
+      "id": "adrenalina",
+      "termino": "Adrenalina (epinefrina)",
+      "categoria": "Farmacología",
+      "formas": [
+        "adrenalina",
+        "epinefrina"
+      ],
+      "definicion": "Hormona y medicamento que contrae los vasos, sube la presión y abre los bronquios. Inyectada en el músculo del muslo es el tratamiento de primera línea de la anafilaxia."
+    },
+    {
+      "id": "antihistaminico",
+      "termino": "Antihistamínico",
+      "categoria": "Farmacología",
+      "formas": [
+        "antihistamínico",
+        "antihistamínicos"
+      ],
+      "definicion": "Medicamento que bloquea los receptores de la histamina y alivia comezón, ronchas, estornudos y moco. Los de segunda generación (como la loratadina) dan menos sueño que los de primera."
+    },
+    {
+      "id": "acetabulo",
+      "termino": "Acetábulo",
+      "categoria": "Anatomía",
+      "formas": [
+        "acetábulo"
+      ],
+      "definicion": "Hueco en forma de copa de la pelvis donde encaja la cabeza del fémur para formar la cadera. En la displasia es poco profundo y no sostiene bien la cabeza femoral."
+    },
+    {
+      "id": "cabeza-femoral",
+      "termino": "Cabeza femoral",
+      "categoria": "Anatomía",
+      "formas": [
+        "cabeza femoral"
+      ],
+      "definicion": "Extremo superior y redondeado del fémur que se acomoda dentro del acetábulo. Su correcta posición desde bebé estimula que la cadera se forme bien."
+    },
+    {
+      "id": "luxacion",
+      "termino": "Luxación",
+      "categoria": "Clínica",
+      "formas": [
+        "luxación",
+        "luxada",
+        "luxadas",
+        "luxable"
+      ],
+      "definicion": "Salida completa de un hueso de su articulación, de modo que las superficies dejan de tocarse. Una cadera luxable está en su lugar en reposo, pero se puede sacar con una maniobra."
+    },
+    {
+      "id": "subluxacion",
+      "termino": "Subluxación",
+      "categoria": "Clínica",
+      "formas": [
+        "subluxación",
+        "subluxada",
+        "subluxable"
+      ],
+      "definicion": "Desplazamiento parcial de un hueso dentro de su articulación: las superficies siguen en contacto, pero no están bien centradas."
+    },
+    {
+      "id": "maniobra-barlow",
+      "termino": "Maniobra de Barlow",
+      "categoria": "Exploración",
+      "formas": [
+        "Barlow"
+      ],
+      "definicion": "Exploración del recién nacido en la que se junta la pierna hacia la línea media y se empuja suavemente hacia atrás. Si la cadera se sale, es inestable (luxable)."
+    },
+    {
+      "id": "maniobra-ortolani",
+      "termino": "Maniobra de Ortolani",
+      "categoria": "Exploración",
+      "formas": [
+        "Ortolani"
+      ],
+      "definicion": "Exploración del recién nacido en la que se separa la pierna y se empuja el trocánter hacia arriba. Si se siente un \"clunk\" al regresar la cabeza femoral a su lugar, la cadera estaba luxada."
+    },
+    {
+      "id": "signo-galeazzi",
+      "termino": "Signo de Galeazzi",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Galeazzi",
+        "Galeazzi"
+      ],
+      "definicion": "Con el niño boca arriba, caderas y rodillas dobladas y pies juntos, una rodilla queda más baja que la otra. Indica que el fémur de ese lado se ve más corto, como pasa en la cadera luxada."
+    },
+    {
+      "id": "abduccion",
+      "termino": "Abducción",
+      "categoria": "Anatomía",
+      "formas": [
+        "abducción",
+        "abduce"
+      ],
+      "definicion": "Movimiento que separa una extremidad de la línea media del cuerpo, como abrir las piernas. Su contrario es la aducción, que la acerca."
+    },
+    {
+      "id": "oligohidramnios",
+      "termino": "Oligohidramnios",
+      "categoria": "Clínica",
+      "formas": [
+        "oligohidramnios"
+      ],
+      "definicion": "Cantidad de líquido amniótico menor a la normal durante el embarazo. Deja poco espacio al bebé para moverse y aumenta el riesgo de displasia de cadera y de pie zambo."
+    },
+    {
+      "id": "presentacion-pelvica",
+      "termino": "Presentación pélvica",
+      "categoria": "Clínica",
+      "formas": [
+        "presentación pélvica"
+      ],
+      "definicion": "Posición del bebé dentro del útero con las nalgas o los pies hacia abajo en lugar de la cabeza. Es uno de los factores de riesgo más fuertes de displasia de cadera."
+    },
+    {
+      "id": "arnes-pavlik",
+      "termino": "Arnés de Pavlik",
+      "categoria": "Procedimientos",
+      "formas": [
+        "arnés de Pavlik",
+        "Pavlik"
+      ],
+      "definicion": "Arnés de tela con tirantes que mantiene las caderas del bebé dobladas y separadas, para que la cabeza femoral se quede dentro del acetábulo. Es el tratamiento de primera elección antes de los 6 meses."
+    },
+    {
+      "id": "necrosis-avascular",
+      "termino": "Necrosis avascular",
+      "categoria": "Patología",
+      "formas": [
+        "necrosis avascular"
+      ],
+      "definicion": "Muerte de una parte del hueso porque le deja de llegar sangre. En la cadera puede deformar la cabeza femoral y es la complicación más temida del tratamiento de la displasia."
+    },
+    {
+      "id": "indice-acetabular",
+      "termino": "Índice acetabular",
+      "categoria": "Estudios",
+      "formas": [
+        "índice acetabular"
+      ],
+      "definicion": "Ángulo que se mide en la radiografía de pelvis para ver qué tan inclinado o poco profundo es el acetábulo. Al nacer debe ser menor de 30° y disminuye con la edad."
+    },
+    {
+      "id": "osteotomia",
+      "termino": "Osteotomía",
+      "categoria": "Procedimientos",
+      "formas": [
+        "osteotomía",
+        "osteotomías"
+      ],
+      "definicion": "Cirugía en la que se corta un hueso para cambiar su forma, ángulo o longitud. En la displasia de cadera se hace en la pelvis o el fémur para cubrir mejor la cabeza femoral."
+    },
+    {
+      "id": "marcha-trendelenburg",
+      "termino": "Marcha de Trendelenburg",
+      "categoria": "Exploración",
+      "formas": [
+        "Trendelenburg"
+      ],
+      "definicion": "Forma de caminar en la que, al apoyarse sobre la pierna afectada, la pelvis cae hacia el lado contrario porque los músculos abductores de la cadera están débiles."
+    },
+    {
+      "id": "tiroglobulina",
+      "termino": "Tiroglobulina",
+      "categoria": "Fisiología",
+      "formas": [
+        "tiroglobulina"
+      ],
+      "definicion": "Proteína grande que fabrica la tiroides y guarda dentro del coloide. Sobre ella se forman las hormonas tiroideas, que quedan almacenadas ahí hasta que se necesitan."
+    },
+    {
+      "id": "coloide-tiroideo",
+      "termino": "Coloide",
+      "categoria": "Anatomía",
+      "formas": [
+        "coloide"
+      ],
+      "definicion": "Material espeso que llena el centro de cada folículo de la tiroides. Funciona como bodega de la tiroglobulina y de las hormonas tiroideas ya formadas."
+    },
+    {
+      "id": "tirocito",
+      "termino": "Tirocito",
+      "categoria": "Anatomía",
+      "formas": [
+        "tirocito",
+        "tirocitos",
+        "células foliculares"
+      ],
+      "definicion": "Célula de la tiroides que forma la pared de los folículos. Atrapa yodo de la sangre y produce las hormonas T4 y T3."
+    },
+    {
+      "id": "peroxidasa-tiroidea",
+      "termino": "Peroxidasa tiroidea (TPO)",
+      "categoria": "Fisiología",
+      "formas": [
+        "peroxidasa tiroidea",
+        "TPO"
+      ],
+      "definicion": "Enzima de la tiroides que activa el yodo y lo pega a la tiroglobulina para formar las hormonas. Medicamentos como el metimazol la bloquean, y en la tiroiditis de Hashimoto el cuerpo produce anticuerpos contra ella."
+    },
+    {
+      "id": "desyodasa",
+      "termino": "Desyodasa",
+      "categoria": "Fisiología",
+      "formas": [
+        "desyodasa",
+        "desyodasas",
+        "desyodación"
+      ],
+      "definicion": "Enzima que le quita un átomo de yodo a las hormonas tiroideas. Según el tipo, convierte la T4 en T3 activa o la inactiva."
+    },
+    {
+      "id": "tbg",
+      "termino": "Globulina fijadora de tiroxina (TBG)",
+      "categoria": "Laboratorio",
+      "formas": [
+        "globulina fijadora de tiroxina",
+        "TBG"
+      ],
+      "definicion": "Proteína de la sangre que transporta la mayor parte de las hormonas tiroideas. Aumenta en el embarazo, por eso ahí se mide la T4 libre y no la total."
+    },
+    {
+      "id": "trh",
+      "termino": "TRH",
+      "categoria": "Fisiología",
+      "formas": [
+        "TRH",
+        "hormona liberadora de tirotropina"
+      ],
+      "definicion": "Hormona que produce el hipotálamo para ordenar a la hipófisis que libere TSH. También estimula la liberación de prolactina."
+    },
+    {
+      "id": "tamiz-neonatal",
+      "termino": "Tamiz neonatal",
+      "categoria": "Estudios",
+      "formas": [
+        "tamiz neonatal"
+      ],
+      "definicion": "Prueba que se hace a todos los recién nacidos con unas gotas de sangre del talón, idealmente entre el tercer y quinto día de vida. Detecta a tiempo enfermedades como el hipotiroidismo congénito."
+    },
+    {
+      "id": "cretinismo",
+      "termino": "Cretinismo",
+      "categoria": "Patología",
+      "formas": [
+        "cretinismo"
+      ],
+      "definicion": "Daño permanente en el desarrollo del cerebro y del cuerpo por falta de hormona tiroidea desde el embarazo o los primeros meses de vida. Se previene con yodo en la dieta y con el tamiz neonatal."
+    },
+    {
+      "id": "prolactina",
+      "termino": "Prolactina",
+      "categoria": "Fisiología",
+      "formas": [
+        "prolactina",
+        "hiperprolactinemia"
+      ],
+      "definicion": "Hormona de la hipófisis que estimula la producción de leche. Cuando está alta fuera del embarazo puede causar salida de leche por el pezón, falta de menstruación e infertilidad."
+    },
+    {
+      "id": "dopamina",
+      "termino": "Dopamina",
+      "categoria": "Fisiología",
+      "formas": [
+        "dopamina",
+        "dopaminérgico",
+        "dopaminérgicos"
+      ],
+      "definicion": "Sustancia química del sistema nervioso que, entre otras funciones, frena todo el tiempo la liberación de prolactina en la hipófisis."
+    },
+    {
+      "id": "cabergolina",
+      "termino": "Cabergolina",
+      "categoria": "Farmacología",
+      "formas": [
+        "cabergolina"
+      ],
+      "definicion": "Medicamento que imita a la dopamina. Baja la prolactina y reduce el tamaño de los prolactinomas."
+    },
+    {
+      "id": "islote-langerhans",
+      "termino": "Islote de Langerhans",
+      "categoria": "Anatomía",
+      "formas": [
+        "islotes de Langerhans",
+        "islote de Langerhans",
+        "islotes"
+      ],
+      "definicion": "Pequeños grupos de células dentro del páncreas que producen hormonas como la insulina y el glucagón. Son apenas 1 a 2 % del órgano."
+    },
+    {
+      "id": "glucagon",
+      "termino": "Glucagón",
+      "categoria": "Fisiología",
+      "formas": [
+        "glucagón"
+      ],
+      "definicion": "Hormona del páncreas que sube la glucosa en la sangre cuando bajas de energía: hace que el hígado suelte su glucosa guardada y fabrique glucosa nueva."
+    },
+    {
+      "id": "peptido-c",
+      "termino": "Péptido C",
+      "categoria": "Laboratorio",
+      "formas": [
+        "péptido C"
+      ],
+      "definicion": "Fragmento que se separa de la insulina cuando el páncreas la produce. Medirlo sirve para saber cuánta insulina fabrica el propio cuerpo, porque la insulina inyectada no lo trae."
+    },
+    {
+      "id": "glucocinasa",
+      "termino": "Glucocinasa",
+      "categoria": "Fisiología",
+      "formas": [
+        "glucocinasa"
+      ],
+      "definicion": "Enzima del hígado y del páncreas que atrapa la glucosa dentro de la célula. En el páncreas funciona como un sensor que decide cuánta insulina liberar."
+    },
+    {
+      "id": "glut4",
+      "termino": "GLUT4",
+      "categoria": "Fisiología",
+      "formas": [
+        "GLUT4",
+        "GLUT 4"
+      ],
+      "definicion": "Puerta para la glucosa en las células del músculo y la grasa. La insulina y el ejercicio la llevan a la superficie de la célula para que la glucosa pueda entrar."
+    },
+    {
+      "id": "incretina",
+      "termino": "Incretina",
+      "categoria": "Fisiología",
+      "formas": [
+        "incretina",
+        "incretinas"
+      ],
+      "definicion": "Hormonas del intestino (como GLP-1 y GIP) que se liberan al comer y ayudan al páncreas a soltar más insulina. Varios medicamentos para la diabetes y la obesidad se basan en ellas."
+    },
+    {
+      "id": "gluconeogenesis",
+      "termino": "Gluconeogénesis",
+      "categoria": "Fisiología",
+      "formas": [
+        "gluconeogénesis"
+      ],
+      "definicion": "Fabricación de glucosa nueva, sobre todo en el hígado, a partir de piezas que no son azúcar, como el lactato, algunos aminoácidos y el glicerol. Es clave durante el ayuno."
+    },
+    {
+      "id": "glucogeno",
+      "termino": "Glucógeno",
+      "categoria": "Fisiología",
+      "formas": [
+        "glucógeno",
+        "glucogenólisis"
+      ],
+      "definicion": "Forma en que el cuerpo guarda la glucosa en el hígado y el músculo. Cuando se necesita energía se rompe para liberar glucosa (glucogenólisis)."
+    },
+    {
+      "id": "lipolisis",
+      "termino": "Lipólisis",
+      "categoria": "Fisiología",
+      "formas": [
+        "lipólisis"
+      ],
+      "definicion": "Proceso en el que la grasa guardada en el tejido adiposo se rompe en ácidos grasos y glicerol para usarse como combustible."
+    },
+    {
+      "id": "cuerpos-cetonicos",
+      "termino": "Cuerpos cetónicos",
+      "categoria": "Fisiología",
+      "formas": [
+        "cuerpos cetónicos",
+        "cetonas",
+        "cetogénesis"
+      ],
+      "definicion": "Combustibles que fabrica el hígado a partir de la grasa cuando falta insulina o en el ayuno prolongado. En exceso vuelven ácida la sangre, como en la cetoacidosis diabética."
+    },
+    {
+      "id": "lipoproteina",
+      "termino": "Lipoproteína",
+      "categoria": "Fisiología",
+      "formas": [
+        "lipoproteína",
+        "lipoproteínas",
+        "quilomicrones",
+        "quilomicrón",
+        "VLDL"
+      ],
+      "definicion": "Partícula que transporta grasas (colesterol y triglicéridos) por la sangre, porque la grasa sola no se mezcla con el agua. Ejemplos: quilomicrones, VLDL, LDL y HDL."
+    },
+    {
+      "id": "apolipoproteina",
+      "termino": "Apolipoproteína",
+      "categoria": "Fisiología",
+      "formas": [
+        "apolipoproteína",
+        "apolipoproteínas"
+      ],
+      "definicion": "Proteína que forma parte de las lipoproteínas: les da estructura, sirve de llave para entrar a las células y activa enzimas que procesan la grasa."
+    },
+    {
+      "id": "grasa-parda",
+      "termino": "Grasa parda",
+      "categoria": "Anatomía",
+      "formas": [
+        "grasa parda",
+        "tejido adiposo pardo"
+      ],
+      "definicion": "Tipo de grasa con muchas mitocondrias que quema energía para producir calor. Abunda en los recién nacidos y ayuda a mantener la temperatura sin tiritar."
+    },
+    {
+      "id": "adipocina",
+      "termino": "Adipocina",
+      "categoria": "Fisiología",
+      "formas": [
+        "adipocina",
+        "adipocinas",
+        "adiponectina",
+        "leptina"
+      ],
+      "definicion": "Hormonas y señales que libera el tejido graso, como la leptina (saciedad) y la adiponectina (mejora la acción de la insulina). Muestran que la grasa funciona como un órgano endocrino."
+    },
+    {
+      "id": "resistencia-insulina",
+      "termino": "Resistencia a la insulina",
+      "categoria": "Clínica",
+      "formas": [
+        "resistencia a la insulina"
+      ],
+      "definicion": "Situación en la que las células responden menos a la insulina, por lo que el páncreas tiene que producir más para mantener normal la glucosa. Se relaciona con obesidad abdominal y antecede a la diabetes tipo 2."
+    },
+    {
+      "id": "lipotoxicidad",
+      "termino": "Lipotoxicidad",
+      "categoria": "Patología",
+      "formas": [
+        "lipotoxicidad"
+      ],
+      "definicion": "Daño que causa la grasa cuando se acumula fuera del tejido adiposo, por ejemplo en el músculo, el hígado o el páncreas. Empeora la resistencia a la insulina."
+    },
+    {
+      "id": "respiracion-kussmaul",
+      "termino": "Respiración de Kussmaul",
+      "categoria": "Exploración",
+      "formas": [
+        "Kussmaul"
+      ],
+      "definicion": "Respiración profunda y rápida con la que el cuerpo intenta eliminar ácido a través del dióxido de carbono. Es típica de la cetoacidosis diabética."
+    },
+    {
+      "id": "lipohipertrofia",
+      "termino": "Lipohipertrofia",
+      "categoria": "Clínica",
+      "formas": [
+        "lipohipertrofia"
+      ],
+      "definicion": "Bulto blando bajo la piel que se forma al inyectar insulina siempre en el mismo sitio. La insulina se absorbe de forma irregular ahí; se evita rotando los sitios."
+    },
+    {
+      "id": "trepanacion",
+      "termino": "Trepanación",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "trepanación",
+        "trepanaciones"
+      ],
+      "definicion": "Perforación del cráneo para hacer un orificio. Es una de las cirugías más antiguas que se conocen; hoy se hacen procedimientos parecidos con fines médicos muy precisos."
+    },
+    {
+      "id": "papiro-medico",
+      "termino": "Papiro médico",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "papiro",
+        "papiros"
+      ],
+      "definicion": "Documento escrito sobre papiro en el antiguo Egipto. Los papiros Edwin Smith (heridas) y Ebers (recetas) son de los textos médicos más antiguos."
+    },
+    {
+      "id": "ayurveda",
+      "termino": "Ayurveda",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "ayurveda"
+      ],
+      "definicion": "Medicina tradicional de la India. Explica la salud como equilibrio del cuerpo y usa dieta, plantas, masajes y hábitos de vida."
+    },
+    {
+      "id": "acupuntura",
+      "termino": "Acupuntura",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "acupuntura"
+      ],
+      "definicion": "Técnica de la medicina tradicional china que inserta agujas finas en puntos del cuerpo. Se estudia científicamente para usos concretos."
+    },
+    {
+      "id": "teoria-humoral",
+      "termino": "Teoría humoral",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "teoría humoral",
+        "cuatro humores",
+        "humores"
+      ],
+      "definicion": "Idea antigua de que la salud dependía del equilibrio de cuatro líquidos del cuerpo: sangre, flema, bilis amarilla y bilis negra. Se abandonó con la medicina científica."
+    },
+    {
+      "id": "juramento-hipocratico",
+      "termino": "Juramento hipocrático",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "juramento hipocrático"
+      ],
+      "definicion": "Promesa ética atribuida a Hipócrates: buscar el bien del paciente, no dañar y guardar el secreto. Hoy se usan versiones modernas."
+    },
+    {
+      "id": "sangria",
+      "termino": "Sangría",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "sangría",
+        "sangrías"
+      ],
+      "definicion": "Extracción de sangre que se hacía para 'equilibrar los humores'. Hoy solo se usa en pocas enfermedades concretas, como el exceso de hierro o de glóbulos rojos."
+    },
+    {
+      "id": "ticitl",
+      "termino": "Ticitl",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "ticitl"
+      ],
+      "definicion": "Nombre del médico en la cultura mexica. Combinaba conocimientos prácticos, como entablillar fracturas y usar plantas, con rituales."
+    },
+    {
+      "id": "herbolaria",
+      "termino": "Herbolaria",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "herbolaria",
+        "herbario"
+      ],
+      "definicion": "Conocimiento y uso de plantas medicinales. Muchos medicamentos actuales se descubrieron estudiando plantas."
+    },
+    {
+      "id": "temazcal",
+      "termino": "Temazcal",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "temazcal"
+      ],
+      "definicion": "Baño de vapor tradicional de Mesoamérica, usado para la higiene y la recuperación."
+    },
+    {
+      "id": "variolizacion",
+      "termino": "Variolización",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "variolización"
+      ],
+      "definicion": "Práctica antigua de inocular material de viruela leve para proteger contra la viruela grave. Fue la antecesora de la vacuna."
+    },
+    {
+      "id": "anatomia-patologica",
+      "termino": "Anatomía patológica",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "anatomía patológica"
+      ],
+      "definicion": "Rama de la medicina que estudia los cambios que producen las enfermedades en los órganos y tejidos, por ejemplo en autopsias y biopsias."
+    },
+    {
+      "id": "ensayo-clinico",
+      "termino": "Ensayo clínico",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "ensayo clínico",
+        "ensayos clínicos"
+      ],
+      "definicion": "Estudio en personas que compara tratamientos de forma controlada para saber cuál funciona mejor y es más seguro."
+    },
+    {
+      "id": "epidemiologia",
+      "termino": "Epidemiología",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "epidemiología",
+        "epidemiológica"
+      ],
+      "definicion": "Ciencia que estudia cómo se distribuyen las enfermedades en la población, sus causas y cómo controlarlas."
+    },
+    {
+      "id": "cuarentena",
+      "termino": "Cuarentena",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "cuarentena"
+      ],
+      "definicion": "Aislamiento de personas que pudieron estar expuestas a una enfermedad contagiosa. El nombre viene de los 40 días de aislamiento durante la peste."
+    },
+    {
+      "id": "antisepsia",
+      "termino": "Antisepsia",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "antisepsia",
+        "antiséptico",
+        "antisépticos"
+      ],
+      "definicion": "Uso de sustancias para destruir microbios en la piel, heridas o instrumentos. La difundió Joseph Lister en 1867."
+    },
+    {
+      "id": "asepsia",
+      "termino": "Asepsia",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "asepsia"
+      ],
+      "definicion": "Conjunto de medidas para evitar que los microbios lleguen a un sitio estéril, como el campo de una cirugía."
+    },
+    {
+      "id": "teoria-microbiana",
+      "termino": "Teoría microbiana",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "teoría microbiana"
+      ],
+      "definicion": "Idea, demostrada en el siglo XIX, de que muchas enfermedades las causan microorganismos."
+    },
+    {
+      "id": "postulados-koch",
+      "termino": "Postulados de Koch",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "postulados de Koch",
+        "postulados"
+      ],
+      "definicion": "Criterios de Robert Koch para demostrar que un microbio causa una enfermedad: encontrarlo en los enfermos, aislarlo y reproducir la enfermedad."
+    },
+    {
+      "id": "estetoscopio",
+      "termino": "Estetoscopio",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "estetoscopio"
+      ],
+      "definicion": "Instrumento para escuchar los sonidos del corazón, los pulmones y el abdomen. Lo inventó René Laennec en 1816."
+    },
+    {
+      "id": "bioetica",
+      "termino": "Bioética",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "bioética"
+      ],
+      "definicion": "Rama de la ética que estudia los problemas morales de la medicina y la investigación, como el consentimiento y el trato justo a los pacientes."
+    },
+    {
+      "id": "consentimiento-informado",
+      "termino": "Consentimiento informado",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "consentimiento informado"
+      ],
+      "definicion": "Aceptación libre de un paciente a un procedimiento o estudio después de recibir información clara sobre riesgos, beneficios y alternativas."
+    },
+    {
+      "id": "medicina-basada-evidencia",
+      "termino": "Medicina basada en evidencia",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "medicina basada en evidencia"
+      ],
+      "definicion": "Forma de decidir en medicina que combina la mejor evidencia científica, la experiencia del médico y los valores del paciente."
+    },
+    {
+      "id": "erradicacion",
+      "termino": "Erradicación",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "erradicación",
+        "erradicada"
+      ],
+      "definicion": "Eliminación total y permanente de una enfermedad en todo el mundo. La viruela es la única enfermedad humana erradicada."
+    }
   ]
 }

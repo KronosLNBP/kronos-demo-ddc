@@ -275,6 +275,22 @@
       "horas": "—",
       "recursos": [],
       "disponible": false
+    },
+    {
+      "id": "historia-medicina",
+      "titulo": "Historia de la medicina (experimental)",
+      "especialidad": "Humanidades médicas",
+      "horas": 5.5,
+      "recursos": [
+        "14 módulos",
+        "Podcast",
+        "Línea del tiempo",
+        "56 flash cards",
+        "Banco de 42 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
     }
   ],
   "videos3d": [
