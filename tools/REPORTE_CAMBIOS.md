@@ -9,6 +9,7 @@
 - Pendiente: en login.html el enlace "Políticas de Privacidad" sigue apuntando a "#" (falta el texto de la política).
 
 ## 2026-12-15 (a pedido de Manuel)
+- Versión 6.11: temporada de fiestas del 12 dic al 6 ene; nuevos temas: primavera (20–21 mar), otoño (22 sep), Día Mundial contra el Cáncer (4 feb), Cáncer de Mama (19 oct), Día Nacional de la Lucha contra el Cáncer (26 oct) y Cáncer de Pulmón (17 nov).
 - Versión 6.10: temas de temporada (assets/js/temas.js) en todas las páginas de alumnos; Nosotros con "¿Para quién es KronosMedicine?" (estudiantes —público principal—, médicos que se actualizan y personas curiosas). Regla condicional anotada: traducción al inglés solo desde la versión 15.0 o si Manuel lo ordena.
 - Versión 6.9: pantalla de carga con consejos rápidos de estudio (assets/js/consejos.js) en curso, catálogo, perfil, planes, aula y shorts; aparece solo si la carga tarda más de 600 ms y rota el consejo cada 4 s.
 - Versión 6.8: curso experimental a pedido "Historia de la medicina" (14 módulos, 56 flash cards, 42 preguntas, ~5.5 h, línea del tiempo, PDFs) y 24 términos de glosario en la categoría Historia de la medicina. No mueve el orden base. Pendiente: publicarlo en admin.html.

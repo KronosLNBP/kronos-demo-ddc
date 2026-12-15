@@ -2,10 +2,13 @@
 // Menos es más: solo un detalle de color, un emoji junto al logo y una franja que se puede cerrar.
 // Fechas en hora del centro de México. Vista previa: agrega ?tema=<id> a cualquier página (por ejemplo ?tema=navidad).
 (function () {
+  // El orden importa: si dos temas coinciden, gana el primero (los días específicos van antes que las temporadas).
   var TEMAS = [
     { id: 'anio-nuevo', desde: [12, 31], hasta: [1, 1], emoji: '🎆', a: '#f6e05e', b: '#b794f4', txt: '¡Feliz Año Nuevo! Que este año estudies con todo y sin desvelos.' },
     { id: 'reyes', desde: [1, 6], hasta: [1, 6], emoji: '👑', a: '#f6e05e', b: '#b794f4', txt: 'Feliz Día de Reyes. Tu mejor regalo: diez flash cards antes de la rosca.' },
+    { id: 'cancer', desde: [2, 4], hasta: [2, 4], emoji: '🎗️', a: '#b794f4', b: '#63b3ed', txt: '4 de febrero: Día Mundial contra el Cáncer. La prevención y la detección temprana salvan vidas.' },
     { id: 'amor', desde: [2, 14], hasta: [2, 14], emoji: '❤️', a: '#f687b3', b: '#fc8181', txt: 'Feliz Día del Amor y la Amistad. Cuida tu corazón… y repasa Cardiología.' },
+    { id: 'primavera', desde: [3, 20], hasta: [3, 21], emoji: '🌸', a: '#f687b3', b: '#68d391', txt: '¡Llegó la primavera! Nuevas flores, nuevas metas de estudio.' },
     { id: 'nino', desde: [4, 30], hasta: [4, 30], emoji: '🎈', a: '#f6ad55', b: '#63b3ed', txt: 'Feliz Día del Niño. Nunca dejes de aprender con curiosidad.' },
     { id: 'trabajo', desde: [5, 1], hasta: [5, 1], emoji: '🛠️', a: '#f6ad55', b: '#4fd1c5', txt: 'Feliz Día del Trabajo a todo el personal de salud que nos cuida.' },
     { id: 'puebla', desde: [5, 5], hasta: [5, 5], emoji: '🇲🇽', a: '#48bb78', b: '#fc8181', txt: '5 de mayo: aniversario de la Batalla de Puebla.' },
@@ -13,10 +16,16 @@
     { id: 'maestro', desde: [5, 15], hasta: [5, 15], emoji: '🍎', a: '#68d391', b: '#f6e05e', txt: 'Feliz Día del Maestro a quienes nos enseñan medicina todos los días.' },
     { id: 'independencia', desde: [9, 15], hasta: [9, 16], emoji: '🇲🇽', a: '#48bb78', b: '#fc8181', txt: '¡Viva México! Aniversario del inicio de la lucha de Independencia.' },
     { id: 'paz', desde: [9, 21], hasta: [9, 21], emoji: '🌼', a: '#f6e05e', b: '#63b3ed', txt: '21 de septiembre: Día Internacional de la Paz, Día Mundial del Alzheimer y Día de la Lucha Libre mexicana. ¡Flores amarillas para ti!' },
+    { id: 'otono', desde: [9, 22], hasta: [9, 22], emoji: '🍂', a: '#ed8936', b: '#f6e05e', txt: '¡Llegó el otoño! Buena temporada para ponerte al día con tus cursos.' },
+    { id: 'cancer-mama', desde: [10, 19], hasta: [10, 19], emoji: '🎀', a: '#f687b3', b: '#fbb6ce', txt: '19 de octubre: Día Internacional de la Lucha contra el Cáncer de Mama. La autoexploración y la mastografía salvan vidas.' },
+    { id: 'cancer-nacional', desde: [10, 26], hasta: [10, 26], emoji: '🎗️', a: '#b794f4', b: '#63b3ed', txt: '26 de octubre: Día Nacional de la Lucha contra el Cáncer. Hazte tus chequeos médicos.' },
     { id: 'halloween', desde: [10, 31], hasta: [10, 31], emoji: '🎃', a: '#f6ad55', b: '#b794f4', txt: 'Feliz Halloween. Lo único que debe dar miedo es no repasar.' },
     { id: 'muertos', desde: [11, 1], hasta: [11, 2], emoji: '💀', a: '#ed8936', b: '#f687b3', txt: 'Día de Muertos: honramos a quienes nos enseñaron. 🌼' },
+    { id: 'cancer-pulmon', desde: [11, 17], hasta: [11, 17], emoji: '🫁', a: '#63b3ed', b: '#4fd1c5', txt: '17 de noviembre: Día Internacional de Lucha contra el Cáncer de Pulmón. Dejar de fumar es la mejor prevención.' },
     { id: 'revolucion', desde: [11, 20], hasta: [11, 20], emoji: '🇲🇽', a: '#48bb78', b: '#fc8181', txt: '20 de noviembre: aniversario del inicio de la Revolución Mexicana.' },
     { id: 'navidad', desde: [12, 24], hasta: [12, 25], emoji: '🎄', a: '#fc8181', b: '#68d391', txt: 'Feliz Nochebuena y Navidad de parte de KronosMedicine.' },
+    // Temporada decembrina completa (12 dic – 6 ene); los días de arriba tienen prioridad.
+    { id: 'fiestas', desde: [12, 12], hasta: [1, 6], emoji: '🎄', a: '#fc8181', b: '#68d391', txt: 'Felices fiestas de parte de KronosMedicine. Aprovecha las vacaciones para repasar a tu ritmo.' },
   ];
 
   function hoyMexico() {

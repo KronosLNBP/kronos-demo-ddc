@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.10",
+  "actual": "6.11",
   "historial": [
+    {
+      "version": "6.11",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "Temas de temporada: temporada de fiestas (12 dic – 6 ene), primavera, otoño y días de lucha contra el cáncer (4 feb, 19 oct, 26 oct y 17 nov)."
+    },
     {
       "version": "6.10",
       "fecha": "15 de diciembre de 2026",
