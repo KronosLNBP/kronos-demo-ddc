@@ -58,6 +58,11 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 - login.html: Google + "entrar con enlace por correo" (Firebase, proveedor Correo con vínculo sin contraseña; lo activa Manuel en la consola). Apple descartado por costo. Facebook queda pendiente (requiere app de Meta y política de privacidad). SMS solo si pasan al plan Blaze.
 - app.html: "Eliminar mi cuenta". Si hay Premium vigente se bloquea y pide cancelar la suscripción por correo (no se toca Stripe). Pide escribir ELIMINAR y confirmar identidad con Google; intenta borrar users/{uid} y, si las reglas no lo permiten, borra los datos personales y marca cuentaEliminada; luego borra el acceso.
 
+## "Boleto dorado" (idea de Manuel, en pausa hasta 2028)
+- NO implementar antes de 2028, salvo orden expresa de Manuel. Ni código, ni textos, ni anuncios.
+- Idea: una vez al año, de forma secreta, una persona que se registre en un momento elegido al azar gana una suscripción Premium de un año gratis; al registrarse le aparece en automático la pantalla de "¡Ganaste!" para canjearla. No se repite hasta el año siguiente.
+- Antes de hacerlo: revisión legal (en México puede considerarse sorteo: Ley Federal de Juegos y Sorteos/SEGOB y bases de promoción ante Profeco) y hacerlo del lado del servidor, porque desde el navegador se puede descubrir o manipular y las reglas de Firebase no permiten activar Premium desde la página.
+
 ## Versión de la plataforma
 - `content/version.json` guarda la versión actual y el historial que se muestra en `terminos.html#versiones`. Entero = cambio grande (nuevas funciones, páginas o secciones); decimal = cambio pequeño (curso nuevo, preguntas de egreso, correcciones). En cada corrida que publique algo, subir la versión (normalmente el decimal: 3.1 → 3.2) y agregar la entrada arriba del historial con fecha y resumen.
 
