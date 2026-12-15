@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Curso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261214d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261215a">
 </head>
 <body class="course hidden" id="app-body">
   <header class="topbar">
@@ -38,11 +38,10 @@
       <p class="gym-aviso-ico" aria-hidden="true">⚠️</p>
       <h3>Antes de empezar</h3>
       <ul>
-        <li>Fija el celular en el soporte de la máquina, a la altura de tus ojos, y sujétate cuando lo necesites.</li>
-        <li><strong>Con velocidad 7 o más</strong> en el tablero de la caminadora (trote): <strong>no toques la pantalla</strong>. Deja que las tarjetas avancen solas y activa <strong>"Leer en voz alta"</strong>.</li>
-        <li><strong>Con velocidad mayor a 10</strong> (carrera), o con mucha intensidad en la bici o las escaleras: <strong>mejor no uses el curso</strong>. Concéntrate en tu ejercicio; si quieres, solo escucha el podcast.</li>
-        <li>Si te mareas o pierdes el equilibrio, detén la máquina antes de hacer cualquier otra cosa.</li>
+        <li><strong>Velocidad mayor a 7:</strong> no toques la pantalla, solo mírala. Las tarjetas avanzan solas.</li>
+        <li><strong>Velocidad 10 o más:</strong> deja de ver la pantalla y concéntrate en correr.</li>
       </ul>
+      <p class="gym-aviso-mas"><a href="terminos.html#gym" target="_blank" rel="noopener">Recomendaciones completas del modo gym</a></p>
       <label class="gym-voz gym-aviso-voz"><input type="checkbox" id="gymAvisoVoz"> 🔊 Leer las tarjetas en voz alta</label>
       <div class="gym-aviso-btns">
         <button class="btn" id="gymEmpezar">Entendido, empezar</button>
@@ -178,8 +177,8 @@
     <div data-terminos></div>
   </main>
 
-  <script src="assets/js/glosario.js?v=20261214c"></script>
-  <script src="assets/js/curso.js?v=20261214c"></script>
+  <script src="assets/js/glosario.js?v=20261215a"></script>
+  <script src="assets/js/curso.js?v=20261215a"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {
@@ -241,7 +240,7 @@
     if (window.KRONOS_INVITADO) import('./assets/js/logros.js').then((L) => L.marcarEstudio(null)).catch(console.warn);
     if (!window.KRONOS_INVITADO) document.getElementById('salir').addEventListener('click', salir);
   </script>
-  <script src="assets/js/terminos.js?v=20261214c"></script>
+  <script src="assets/js/terminos.js?v=20261215a"></script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>

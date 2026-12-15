@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.4",
+  "actual": "6.5",
   "historial": [
+    {
+      "version": "6.5",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "Modo gym: advertencia corta (velocidad mayor a 7: no tocar la pantalla; 10 o más: concentrarse en correr) y recomendaciones completas en Términos. Video nuevo «La circulación sistémica»."
+    },
     {
       "version": "6.4",
       "fecha": "14 de diciembre de 2026",

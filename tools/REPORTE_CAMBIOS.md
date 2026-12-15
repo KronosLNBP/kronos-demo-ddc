@@ -1,5 +1,8 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-15 (a pedido de Manuel)
+- Versión 6.5: la advertencia del modo gym queda solo con dos reglas (velocidad mayor a 7: no tocar la pantalla; velocidad 10 o más: concentrarse en correr) y enlace a las recomendaciones completas, que pasan a Términos y condiciones (#gym), incluido el programa Cardio (sujetar la barra siempre, hasta velocidad 7). Video "La circulación sistémica" en Videos 3D y en el curso Control de la circulación.
+
 ## 2026-12-14 (automática, lunes)
 - Revisión de la página: 61 vistas revisadas (inicio, catálogo, egreso, planes, glosario, términos, nosotros, login, app, shorts, aula y las 5 rutas de los 10 cursos) sin errores de consola, 404 locales, `undefined`/`NaN` ni JSON inválido; enlaces y archivos de `content/` completos; protección de contenido presente en las 8 páginas de alumnos. 1 corrección: en celular (375 px) la tabla "Resultado por tema" del examen de todos los cursos se salía de la pantalla (446 px); ahora cabe (columnas más compactas y barra de dominio más corta). Hojas de estilo con versión nueva (?v=20261214d).
 - Curso nuevo: Regulación del metabolismo (Fisiología; 19 módulos, 76 flash cards, 57 preguntas, ~7.4 h), desde el mapa de Lucid "REGULACION DE METABOLISMO", con infografía, diagrama de flujo "Cetoacidosis diabética: manejo inicial", PDFs y portada. Ya no aparece como "Próximamente". Temas: sistema neuroendocrino, apetito, folículo tiroideo, síntesis y transporte de T4/T3, desyodasas, eje tiroideo, trastornos tiroideos, prolactina, páncreas endocrino, secreción y acciones de la insulina, glucagón, ayuno y ejercicio, lipoproteínas, tejido adiposo, resistencia a la insulina, diabetes, crisis hiperglucémicas e insulinoterapia.

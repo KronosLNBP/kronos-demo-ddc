@@ -445,3 +445,6 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .gym-aviso-voz { justify-content: center; font-size: 1.1rem; min-height: 48px; display: flex; align-items: center; gap: 10px; }
 .gym-aviso-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .gym-aviso-btns .btn { min-height: 56px; font-size: 1.1rem; padding: 0 26px; }
+
+.gym-aviso-mas { text-align: center; margin: 0; }
+.gym-aviso-mas a { color: #4fd1c5; font-size: 1rem; display: inline-block; padding: 10px 0; }

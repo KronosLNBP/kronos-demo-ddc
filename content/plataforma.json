@@ -333,6 +333,14 @@
       "poster": "assets/img/posters/3d-melanoma.jpg"
     },
     {
+      "id": "kronos-circulacion-sistemica",
+      "titulo": "La circulación sistémica",
+      "especialidad": "Fisiología",
+      "video": "assets/videos/intro-circulacion-sistemica.mp4",
+      "poster": "assets/img/posters/intro-circulacion-sistemica.jpg",
+      "curso": "circulacion"
+    },
+    {
       "id": "kronos-rinones",
       "titulo": "En los riñones",
       "especialidad": "Fisiología",
