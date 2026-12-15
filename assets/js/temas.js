@@ -46,30 +46,33 @@
     }) || null;
   }
 
+  // Solo en estas páginas (pedido de Manuel): inicio, glosario, nosotros y planes.
+  var PAGINAS = ['', 'index.html', 'glosario.html', 'nosotros.html', 'planes.html'];
   function aplicar() {
+    var pagina = location.pathname.split('/').pop();
+    if (PAGINAS.indexOf(pagina) < 0) return;
     var t = temaDeHoy();
     if (!t) return;
-    var h = hoyMexico(), clave = 'kronos-tema-cerrado-' + t.id + '-' + h.y;
     // Color de acento de la temporada (páginas con styles.css).
     var st = document.createElement('style');
     st.textContent = ':root{--accent:' + t.a + ';--accent-2:' + t.b + '}' +
-      '.kt-tema{position:relative;z-index:40;display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 48px 8px 16px;min-height:40px;box-sizing:border-box;' +
+      '.kt-tema{position:relative;z-index:40;display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 16px;overflow:hidden;max-height:120px;transition:opacity .5s,max-height .6s,padding .6s;min-height:40px;box-sizing:border-box;' +
       'background:linear-gradient(90deg,' + t.b + '33,' + t.a + '33);border-bottom:1px solid ' + t.a + '66;color:#eef2ff;font:600 .9rem/1.35 Inter,"Segoe UI",Roboto,Arial,sans-serif;text-align:center}' +
-      '.kt-tema button{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:#eef2ff;font-size:1rem;cursor:pointer}' +
+      '.kt-tema.kt-tema-sale{opacity:0;max-height:0;padding-top:0;padding-bottom:0;border-bottom-width:0}' +
       '.kt-tema-emoji{margin-left:6px;font-size:1.1em}';
     document.head.appendChild(st);
     // Emoji discreto junto al logo.
     var marca = document.querySelector('.brand, a[href="./"], a[href="index.html"]');
     if (marca && !marca.querySelector('.kt-tema-emoji')) { var e = document.createElement('span'); e.className = 'kt-tema-emoji'; e.setAttribute('aria-hidden', 'true'); e.textContent = t.emoji; marca.appendChild(e); }
-    // Franja con el saludo (se puede cerrar; no vuelve a salir ese año).
-    var cerrado = false;
-    try { cerrado = localStorage.getItem(clave) === '1'; } catch (err) { cerrado = false; }
-    if (cerrado && !new URLSearchParams(location.search).get('tema')) return;
+    // Franja con el saludo: aparece y se va sola a los 10 segundos (una vez por página en cada visita al sitio).
+    var forzado = !!new URLSearchParams(location.search).get('tema');
+    var claveVista = 'kronos-tema-visto-' + t.id + '-' + (pagina || 'index.html');
+    try { if (!forzado && sessionStorage.getItem(claveVista) === '1') return; sessionStorage.setItem(claveVista, '1'); } catch (err) { /* sin almacenamiento */ }
     var f = document.createElement('div'); f.className = 'kt-tema'; f.setAttribute('role', 'note');
-    f.innerHTML = '<span aria-hidden="true">' + t.emoji + '</span><span></span><button type="button" aria-label="Cerrar saludo">✕</button>';
+    f.innerHTML = '<span aria-hidden="true">' + t.emoji + '</span><span></span>';
     f.children[1].textContent = t.txt;
-    f.querySelector('button').addEventListener('click', function () { f.remove(); try { localStorage.setItem(clave, '1'); } catch (err) { /* sin almacenamiento */ } });
     document.body.insertBefore(f, document.body.firstChild);
+    setTimeout(function () { f.classList.add('kt-tema-sale'); setTimeout(function () { f.remove(); }, 600); }, 10000);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', aplicar); else aplicar();
 })();
