@@ -66,6 +66,9 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 ## Modo gym
 - `curso.html` tiene un modo gym (botón "🏋️ Modo gym" en Inicio del curso y en Flash cards): flash cards a pantalla completa con letras grandes, avance automático, lectura en voz alta opcional y pantalla encendida. Funciona con las flash cards de cualquier curso, sin pasos extra. Antes de empezar muestra siempre una advertencia de seguridad con solo dos reglas (velocidad mayor a 7: no tocar la pantalla; 10 o más: concentrarse en correr) y las recomendaciones completas están en terminos.html#gym (pedido de Manuel): no quitarla, no hacerla opcional ni agregarle más texto.
 
+## Pantalla de carga con consejos (pedido de Manuel, 2026-12-15)
+- `assets/js/consejos.js` muestra consejos rápidos de estudio mientras cargan curso, catálogo, perfil, planes, aula y shorts. Se pueden agregar consejos a la lista `CONSEJOS` (frases cortas, prácticas, con palabras propias). Incluirlo en páginas nuevas que esperen la sesión de Firebase.
+
 ## Cursos "Próximamente"
 - `content/proximamente.json` lista los cursos pendientes con su fecha estimada; el catálogo los muestra como "Próximamente" y la página de inicio también (entradas con `"disponible": false` en `plataforma.json`). Si cambia el calendario, actualizar las fechas.
 
