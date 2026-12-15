@@ -23,7 +23,7 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 
 ## Supervisión y pedidos fuera de calendario (acordado con Manuel, supervisor, 2026-12-10)
 - Manuel supervisa este chat y las corridas. El ritmo estándar sigue siendo: curso nuevo lunes, miércoles y viernes; preguntas de egreso martes y jueves.
-- Además, cada vez que Manuel pida un curso en el chat, se hace ese mismo día, sin importar el día de la semana (con las mismas reglas, pruebas y reporte). Ese curso cuenta como avance de `lucid_pendientes`.
+- Además, cada vez que Manuel pida un curso en el chat, se hace ese mismo día, sin importar el día de la semana (con las mismas reglas, pruebas y reporte). Si es un curso del calendario (mapa de Lucid o Medicina básica), cuenta como avance; si es un curso a pedido (`"a_pedido": true`), no mueve el orden base.
 - Los mapas de Lucid son copias (cuenta de Saúl Irving Alejo Ramírez) de los mapas del Dr. Díaz Campuzano.
 
 ## Tarea nocturna de mejoras (creada 2026-12-10, pedida por Manuel)
@@ -57,7 +57,8 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 
 ## Cursos sin mapa de Lucid (pedido de Manuel, 2026-12-14)
 - Cuando `lucid_pendientes` quede vacío, el siguiente día de curso (L/Mi/V) se toma el primer elemento de `cursos_sin_mapa` en `estado_automatizacion.json` que tenga `"aprobado": true`. Se construye con el mismo formato y reglas (14–20 módulos, GPC y fuentes reconocidas, palabras propias), sin mapa de Lucid, y se marca como experimental: en el título del catálogo y de "Próximamente" se agrega "(experimental)" y en el subtítulo se aclara que es un curso de introducción.
-- Primero va **Medicina básica** (obligatorio, introducción para quien va a estudiar medicina o algo relacionado; ver su `nota`). **Medicina deportiva** y **Psicología** tienen `"aprobado": false`: NO hacerlos hasta que Manuel los apruebe (él cambiará el valor o lo pedirá en el chat).
+- Primero va **Medicina básica** (obligatorio, introducción para quien va a estudiar medicina o algo relacionado; ver su `nota`).
+- **Medicina deportiva** y **Psicología** (experimentales, `"a_pedido": true`) NO entran en el calendario automático. Se hacen solo cuando Manuel lo ordene en el chat, cualquier día, y **no mueven el orden base**: ese día se hacen además del bloque normal (si toca), no cuentan como el curso del día ni recorren los mapas pendientes ni Medicina básica. Mientras tanto aparecen en "Próximamente" con "fecha por confirmar".
 - Al terminar un curso sin mapa, quitarlo de `cursos_sin_mapa` y anotarlo en `cursos_hechos_sin_mapa`.
 - Psicología: contenido educativo, sin diagnósticos ni consejos personales; incluir cuándo buscar ayuda profesional y la Línea de la Vida (800 911 2000) verificada con fuente oficial antes de publicarla.
 

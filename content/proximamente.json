@@ -18,6 +18,18 @@
       "titulo": "Medicina básica (experimental)",
       "especialidad": "Introducción a la medicina",
       "fecha": "lunes 21 de diciembre"
+    },
+    {
+      "id": "medicina-deportiva",
+      "titulo": "Medicina deportiva (experimental)",
+      "especialidad": "Medicina del deporte",
+      "fecha": "fecha por confirmar"
+    },
+    {
+      "id": "psicologia",
+      "titulo": "Psicología (experimental)",
+      "especialidad": "Psicología",
+      "fecha": "fecha por confirmar"
     }
   ]
 }

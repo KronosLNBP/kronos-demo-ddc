@@ -74,14 +74,16 @@
    "titulo": "Medicina deportiva",
    "aprobado": false,
    "experimental": true,
-   "nota": "Solo si Manuel aprueba Medicina básica y luego da el visto bueno a este curso."
+   "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
+   "a_pedido": true
   },
   {
    "id": "psicologia",
    "titulo": "Psicología",
    "aprobado": false,
    "experimental": true,
-   "nota": "Solo si Manuel aprueba Medicina básica y luego da el visto bueno a este curso."
+   "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
+   "a_pedido": true
   }
  ]
 }
