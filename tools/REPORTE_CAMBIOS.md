@@ -1,6 +1,7 @@
 # Reporte de cambios de KronosMedicine
 
 ## 2026-12-15 (a pedido de Manuel)
+- Versión 6.6: Términos con texto justificado; pagos y facturación con Stripe (factura por correo de contacto). Pendiente para el final (cuando estén todos los cursos): agregar el equipo de trabajo en Nosotros.
 - Versión 6.5: la advertencia del modo gym queda solo con dos reglas (velocidad mayor a 7: no tocar la pantalla; velocidad 10 o más: concentrarse en correr) y enlace a las recomendaciones completas, que pasan a Términos y condiciones (#gym), incluido el programa Cardio (sujetar la barra siempre, hasta velocidad 7). Video "La circulación sistémica" en Videos 3D y en el curso Control de la circulación.
 
 ## 2026-12-14 (automática, lunes)
