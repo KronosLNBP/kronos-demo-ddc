@@ -85,6 +85,15 @@ FLUJOS = {
         ("Horas: renina → angiotensina II → aldosterona · ADH · sed", 'box', None),
         ("Días: el riñón retiene sodio y agua hasta normalizar el volumen (natriuresis por presión)", 'end', None),
     ]),
+    'metabolismo': ("Cetoacidosis diabética: manejo inicial", [
+        ("Glucosa ≥ 200 mg/dL o diabetes conocida + cetonas ≥ 3 mmol/L + pH < 7.3 o HCO₃ < 18 mEq/L", 'box', None),
+        ("Solución salina 0.9 %: 1–1.5 L en la primera hora · buscar el desencadenante", 'act', None),
+        ("¿Potasio < 3.5 mEq/L?", 'dec', "Sí: reponer potasio y NO iniciar insulina hasta que supere 3.5"),
+        ("Insulina regular IV 0.1 U/kg/h · potasio en los líquidos si K < 5.0 (meta 4–5)", 'act', None),
+        ("¿Glucosa < 250 mg/dL?", 'dec', "No: seguir líquidos e insulina y medir glucosa cada hora"),
+        ("Agregar glucosa al 5–10 % sin suspender la insulina IV", 'box', None),
+        ("Resuelta: cetonas < 0.6 mmol/L y pH ≥ 7.3 o HCO₃ ≥ 18 → insulina basal SC 1–2 h antes de retirar la IV", 'end', None),
+    ]),
 }
 
 
@@ -160,7 +169,7 @@ def infografia_svg(d):
 <rect width="{W}" height="{H}" fill="#0b1020"/>
 <rect width="{W}" height="200" fill="url(#hdr)"/>
 <text x="{pad}" y="62" font-size="20" font-weight="700" fill="#0b1020" letter-spacing="3">KRONOSMEDICINE · {E(d['especialidad'].upper())}</text>
-<text x="{pad}" y="128" font-size="52" font-weight="800" fill="#0b1020">{E(d['titulo'])} de un vistazo</text>
+<text x="{pad}" y="128" font-size="{min(52, int(52 * 36 / max(1, len(d['titulo']) + 14)))}" font-weight="800" fill="#0b1020">{E(d['titulo'])} de un vistazo</text>
 <text x="{pad}" y="172" font-size="22" fill="#0b1020">{len(d['modulos'])} temas · la perla ENARM de cada uno</text>
 {''.join(cards)}
 <text x="{W/2}" y="{H-22}" text-anchor="middle" font-size="14" fill="#5b648a">Material educativo de KronosMedicine · Revisar siempre la Guía de Práctica Clínica vigente</text>

@@ -259,6 +259,7 @@ a.course-card:hover { border-color: var(--accent); transform: translateY(-3px); 
 .by-topic th { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
 .tbar { display: inline-block; width: 110px; height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; vertical-align: middle; margin-right: 8px; }
 .tbar span { display: block; height: 100%; }
+@media (max-width: 480px) { .by-topic th, .by-topic td { padding: 10px 8px; } .by-topic td:first-child { overflow-wrap: anywhere; } .by-topic td:last-child { white-space: nowrap; } .tbar { width: 48px; margin-right: 6px; } }
 .recos { background: rgba(246,173,85,.08); border: 1px solid rgba(246,173,85,.35); border-radius: var(--radius); padding: 4px 22px 14px; margin-top: 20px; }
 .recos.ok { background: rgba(72,187,120,.08); border-color: rgba(72,187,120,.35); }
 .recos ul { padding-left: 18px; }

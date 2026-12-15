@@ -1,11 +1,6 @@
 {
  "lucid_pendientes": [
   {
-   "id": "metabolismo",
-   "titulo": "Regulación del metabolismo",
-   "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
-  },
-  {
    "id": "embriologia",
    "titulo": "Embriología",
    "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
@@ -44,10 +39,14 @@
   {
    "id": "circulacion",
    "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"
+  },
+  {
+   "id": "metabolismo",
+   "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
   }
  ],
  "egreso_preguntas": 175,
- "ultima_corrida": "2026-12-11",
+ "ultima_corrida": "2026-12-14",
  "glosario_cursos": [
   "cardiologia",
   "endocrinologia",
@@ -57,7 +56,8 @@
   "cirugia",
   "dermatologia",
   "alergologia",
-  "ddc"
+  "ddc",
+  "metabolismo"
  ],
  "ultima_mejora_nocturna": "2026-12-14",
  "cursos_sin_mapa": [

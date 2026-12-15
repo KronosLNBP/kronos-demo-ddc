@@ -219,10 +219,17 @@
       "id": "metabolismo",
       "titulo": "Regulación del metabolismo",
       "especialidad": "Fisiología",
-      "horas": "—",
-      "recursos": [],
-      "disponible": false,
-      "fecha": "lunes 14 de diciembre"
+      "horas": 7.4,
+      "recursos": [
+        "19 módulos",
+        "Podcast",
+        "Infografía",
+        "76 flash cards",
+        "Banco de 57 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
     },
     {
       "id": "embriologia",

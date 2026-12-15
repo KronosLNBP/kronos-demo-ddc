@@ -95,6 +95,18 @@
       "horas": 7.4,
       "preguntas": 57,
       "flashcards": 76
+    },
+    {
+      "id": "metabolismo",
+      "titulo": "Regulación del metabolismo",
+      "descripcion": "Hipotálamo y apetito, hormonas tiroideas, prolactina, insulina, glucagón, lipoproteínas, tejido adiposo, resistencia a la insulina y crisis hiperglucémicas con enfoque clínico y ENARM",
+      "especialidad": "Fisiología",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-metabolismo.jpg",
+      "modulos": 19,
+      "horas": 7.4,
+      "preguntas": 57,
+      "flashcards": 76
     }
   ]
 }

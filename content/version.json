@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.3",
+  "actual": "6.4",
   "historial": [
+    {
+      "version": "6.4",
+      "fecha": "14 de diciembre de 2026",
+      "cambios": "Curso nuevo: Regulación del metabolismo (19 módulos, 76 flash cards y 57 preguntas), 30 términos nuevos en el glosario y la tabla «Resultado por tema» del examen ya cabe en celular."
+    },
     {
       "version": "6.3",
       "fecha": "14 de diciembre de 2026",

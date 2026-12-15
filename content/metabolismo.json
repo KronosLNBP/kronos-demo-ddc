@@ -1,0 +1,2470 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "metabolismo",
+  "titulo": "Regulación del metabolismo",
+  "subtitulo": "Hipotálamo y apetito, hormonas tiroideas, prolactina, insulina, glucagón, lipoproteínas, tejido adiposo, resistencia a la insulina y crisis hiperglucémicas con enfoque clínico y ENARM",
+  "especialidad": "Fisiología",
+  "duracionMin": 444,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "Eje hipotálamo-hipófisis-tiroides",
+    "Desyodasas D1, D2 y D3",
+    "Glucocinasa y canal KATP",
+    "Insulina: PI3K-Akt y GLUT4",
+    "Glucagón y contrarreguladoras",
+    "Lipoproteínas",
+    "Resistencia a la insulina",
+    "Cetoacidosis diabética"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "El sistema neuroendocrino que regula el metabolismo",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Describir cómo el hipotálamo controla a la adenohipófisis y a la neurohipófisis",
+        "Explicar el papel del sistema nervioso autónomo en el uso de la energía"
+      ],
+      "temas": [
+        "Sistema porta hipotálamo-hipofisario",
+        "Retroalimentación negativa",
+        "Neurotransmisores del simpático y del parasimpático",
+        "Respuesta metabólica al estrés"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: El sistema neuroendocrino que regula el metabolismo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Sistema neuroendocrino",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Regulación del metabolismo de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: Hipotálamo, hipófisis y sistema autónomo: quién manda en el metabolismo",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Sistema neuroendocrino",
+          "minutos": 3,
+          "destino": "Sistema neuroendocrino"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Hipotálamo, apetito y gasto de energía",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar los núcleos hipotalámicos que regulan la ingesta",
+        "Explicar las señales periféricas de hambre y saciedad"
+      ],
+      "temas": [
+        "Núcleo arcuato: POMC y NPY/AgRP",
+        "Hipotálamo lateral y ventromedial",
+        "Núcleo paraventricular",
+        "Leptina, grelina, insulina y péptidos intestinales"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hipotálamo, apetito y gasto de energía",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Apetito y energía",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Hambre y saciedad: el núcleo arcuato, la leptina y la grelina",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Apetito y energía",
+          "minutos": 3,
+          "destino": "Apetito y energía"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Glándula tiroides: el folículo y la captación de yodo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la estructura funcional del folículo tiroideo",
+        "Explicar el transporte y la organificación del yodo"
+      ],
+      "temas": [
+        "Tirocitos y coloide",
+        "Cotransportador sodio-yoduro (NIS)",
+        "Pendrina",
+        "Peroxidasa tiroidea y tiroglobulina"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Glándula tiroides: el folículo y la captación de yodo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Folículo tiroideo",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: El folículo tiroideo: una fábrica que atrapa yodo",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Folículo tiroideo",
+          "minutos": 3,
+          "destino": "Folículo tiroideo"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Síntesis, almacenamiento y secreción de T4 y T3",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la formación de MIT, DIT, T3 y T4",
+        "Describir la recaptura del coloide y el reciclaje del yodo"
+      ],
+      "temas": [
+        "Monoyodotirosina y diyodotirosina",
+        "Acoplamiento",
+        "Endocitosis del coloide y proteólisis",
+        "Yodotirosina desyodasa y reciclaje del yodo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Síntesis, almacenamiento y secreción de T4 y T3",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Síntesis de T4 y T3",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: De la tirosina a la tiroxina: MIT, DIT y acoplamiento",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Síntesis de T4 y T3",
+          "minutos": 3,
+          "destino": "Síntesis de T4 y T3"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Transporte de las hormonas tiroideas y desyodasas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar las proteínas que transportan la T4 y la T3",
+        "Distinguir las funciones y la localización de las desyodasas D1, D2 y D3"
+      ],
+      "temas": [
+        "TBG, transtiretina y albúmina",
+        "Hormona libre y vida media",
+        "MCT8 y síndrome de Allan-Herndon-Dudley",
+        "Desyodasas tipo 1, 2 y 3"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Transporte de las hormonas tiroideas y desyodasas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Transporte y desyodasas",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: TBG, MCT8 y las tres desyodasas",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Transporte y desyodasas",
+          "minutos": 3,
+          "destino": "Transporte y desyodasas"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Eje hipotálamo-hipófisis-tiroides y acciones de las hormonas tiroideas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la regulación del eje tiroideo",
+        "Explicar los efectos metabólicos, cardiacos y en el desarrollo de la T3"
+      ],
+      "temas": [
+        "TRH y tirotropos",
+        "TSH (tirotropina) y su receptor",
+        "Receptor nuclear de T3",
+        "Efectos sobre metabolismo, corazón, lípidos y desarrollo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Eje hipotálamo-hipófisis-tiroides y acciones de las hormonas tiroideas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Eje tiroideo y acciones",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: TRH, TSH y lo que hace la T3 en cada tejido",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Eje tiroideo y acciones",
+          "minutos": 3,
+          "destino": "Eje tiroideo y acciones"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Trastornos de la función tiroidea",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Interpretar el perfil TSH y T4 libre en los principales trastornos",
+        "Reconocer el hipotiroidismo congénito y la resistencia a hormonas tiroideas"
+      ],
+      "temas": [
+        "Hipotiroidismo primario y central",
+        "Hipotiroidismo congénito y tamiz neonatal",
+        "Cretinismo",
+        "Resistencia a hormonas tiroideas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Trastornos de la función tiroidea",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Trastornos tiroideos",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Hipotiroidismo congénito, cretinismo y resistencia a hormonas tiroideas",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Trastornos tiroideos",
+          "minutos": 3,
+          "destino": "Trastornos tiroideos"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Prolactina y dopamina",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la regulación inhibitoria de la prolactina",
+        "Reconocer las causas y el tratamiento de la hiperprolactinemia"
+      ],
+      "temas": [
+        "Lactotropos y dopamina",
+        "Receptores D1 y D2",
+        "Funciones de la prolactina",
+        "Hiperprolactinemia y prolactinoma"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Prolactina y dopamina",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Prolactina",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Prolactina: la hormona que la dopamina mantiene a raya",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Prolactina",
+          "minutos": 3,
+          "destino": "Prolactina"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Páncreas endocrino e insulina",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las células de los islotes y sus hormonas",
+        "Explicar la síntesis de la insulina y la utilidad del péptido C"
+      ],
+      "temas": [
+        "Células α, β, δ y PP",
+        "Irrigación y drenaje portal",
+        "Estructura de la insulina",
+        "Proinsulina y péptido C"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Páncreas endocrino e insulina",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Páncreas endocrino",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Islotes de Langerhans: dónde nace la insulina",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Páncreas endocrino",
+          "minutos": 3,
+          "destino": "Páncreas endocrino"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Secreción de insulina: mecanismo molecular",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la secuencia molecular que acopla la glucosa con la secreción de insulina",
+        "Identificar los secretagogos y los inhibidores de la insulina"
+      ],
+      "temas": [
+        "GLUT2 y glucocinasa",
+        "Canal KATP y calcio",
+        "Fases de la secreción",
+        "Secretagogos: aminoácidos, ácidos grasos e incretinas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Secreción de insulina: mecanismo molecular",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Secreción de insulina",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Glucocinasa, ATP y el canal de potasio: cómo la célula β detecta la glucosa",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Secreción de insulina",
+          "minutos": 3,
+          "destino": "Secreción de insulina"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Acciones de la insulina en el hígado, el músculo y el tejido adiposo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la señalización del receptor de insulina",
+        "Explicar los efectos de la insulina en hígado, músculo y tejido adiposo"
+      ],
+      "temas": [
+        "Receptor tirosina cinasa, IRS, PI3K-Akt y MAPK",
+        "GLUT4",
+        "Glucógeno, lipogénesis y malonil-CoA",
+        "Lipasa sensible a hormona y potasio"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Acciones de la insulina en el hígado, el músculo y el tejido adiposo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Acciones de la insulina",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: Guardar energía: lo que hace la insulina en cada tejido",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Acciones de la insulina",
+          "minutos": 3,
+          "destino": "Acciones de la insulina"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Glucagón y hormonas contrarreguladoras",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la regulación y las acciones del glucagón",
+        "Explicar la respuesta contrarreguladora a la hipoglucemia"
+      ],
+      "temas": [
+        "Células α y proglucagón",
+        "Estímulos e inhibidores del glucagón",
+        "Glucogenólisis, gluconeogénesis y cetogénesis",
+        "Adrenalina, cortisol y hormona de crecimiento"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Glucagón y hormonas contrarreguladoras",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Glucagón",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Cuando falta glucosa: glucagón, adrenalina, cortisol y hormona de crecimiento",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Glucagón",
+          "minutos": 3,
+          "destino": "Glucagón"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Integración: alimentación, ayuno y ejercicio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Comparar el estado posprandial con el ayuno",
+        "Explicar la captación de glucosa del músculo durante el ejercicio"
+      ],
+      "temas": [
+        "Estado posprandial",
+        "Ayuno corto y prolongado",
+        "Ciclos de Cori y glucosa-alanina",
+        "Ejercicio y GLUT4"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Integración: alimentación, ayuno y ejercicio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Ayuno y ejercicio",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Del desayuno al ayuno prolongado: cómo cambia el combustible",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Ayuno y ejercicio",
+          "minutos": 3,
+          "destino": "Ayuno y ejercicio"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Metabolismo de los lípidos y lipoproteínas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir el origen y la función de cada lipoproteína",
+        "Relacionar las apolipoproteínas con sus funciones y con la dislipidemia"
+      ],
+      "temas": [
+        "Vía exógena y endógena",
+        "Apolipoproteínas A, B, C y E",
+        "Lipoproteína lipasa y lipasa sensible a hormona",
+        "SREBP y síntesis de colesterol"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Metabolismo de los lípidos y lipoproteínas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Lipoproteínas",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Quilomicrones, VLDL, LDL y HDL: el transporte de la grasa",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Lipoproteínas",
+          "minutos": 3,
+          "destino": "Lipoproteínas"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "El tejido adiposo como órgano endocrino",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Distinguir el tejido adiposo blanco del pardo",
+        "Explicar las adipocinas, los factores de transcripción y la lipotoxicidad"
+      ],
+      "temas": [
+        "Grasa blanca, parda y beige; UCP1",
+        "PPARγ, PGC-1α y PRDM16",
+        "Leptina, adiponectina, TNF-α e IL-6",
+        "Lipotoxicidad"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: El tejido adiposo como órgano endocrino",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Tejido adiposo",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: Grasa blanca, parda y beige: un órgano que habla con todo el cuerpo",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Tejido adiposo",
+          "minutos": 3,
+          "destino": "Tejido adiposo"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Resistencia a la insulina y síndrome metabólico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar los mecanismos moleculares de la resistencia a la insulina",
+        "Conocer cómo se mide y cómo se previene"
+      ],
+      "temas": [
+        "Defectos posreceptor",
+        "Grasa ectópica e inflamación",
+        "Clamp euglucémico y HOMA-IR",
+        "Dieta y ejercicio: el Programa de Prevención de Diabetes"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Resistencia a la insulina y síndrome metabólico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Resistencia a la insulina",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Resistencia a la insulina: de la grasa en el músculo a la prevención con ejercicio",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Resistencia a la insulina",
+          "minutos": 3,
+          "destino": "Resistencia a la insulina"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Diabetes mellitus: fisiopatología y diagnóstico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Comparar la fisiopatología de la diabetes tipo 1 y tipo 2",
+        "Aplicar los criterios diagnósticos vigentes"
+      ],
+      "temas": [
+        "Diabetes tipo 1 autoinmune",
+        "Diabetes tipo 2: resistencia y falla β",
+        "Criterios diagnósticos ADA",
+        "Prediabetes"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diabetes mellitus: fisiopatología y diagnóstico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Diabetes mellitus",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: De la resistencia a la falla de la célula β: diabetes tipo 1 y tipo 2",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Diabetes mellitus",
+          "minutos": 3,
+          "destino": "Diabetes mellitus"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Crisis hiperglucémicas: cetoacidosis y estado hiperosmolar",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Explicar la fisiopatología de la cetoacidosis y del estado hiperglucémico hiperosmolar",
+        "Aplicar el manejo inicial: líquidos, potasio e insulina"
+      ],
+      "temas": [
+        "Falta de insulina y exceso de contrarreguladoras",
+        "Criterios diagnósticos",
+        "Líquidos, potasio, insulina y dextrosa",
+        "Criterios de resolución"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Crisis hiperglucémicas: cetoacidosis y estado hiperosmolar",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Crisis hiperglucémicas",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: manejo inicial de la cetoacidosis diabética",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: Cetoacidosis diabética: de la falta de insulina a la respiración de Kussmaul",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Crisis hiperglucémicas",
+          "minutos": 3,
+          "destino": "Crisis hiperglucémicas"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "Insulinoterapia: tipos de insulina y esquemas",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Comparar el perfil de acción de las insulinas",
+        "Reconocer los errores de aplicación y sus consecuencias"
+      ],
+      "temas": [
+        "Insulina regular y NPH",
+        "Análogos rápidos y ultrarrápidos",
+        "Análogos basales",
+        "Esquema basal-bolo, lipohipertrofia e hipoglucemia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Insulinoterapia: tipos de insulina y esquemas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Insulinoterapia",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: De la insulina regular a los análogos: cómo elegir y aplicar la insulina",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Insulinoterapia",
+          "minutos": 3,
+          "destino": "Insulinoterapia"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "El sistema neuroendocrino que regula el metabolismo",
+      "puntos": [
+        "El metabolismo se regula en dos niveles que trabajan juntos: el sistema nervioso (respuestas en segundos) y las hormonas (respuestas de minutos a días). El hipotálamo es el puente entre ambos.",
+        "Las hormonas liberadoras del hipotálamo (TRH, CRH, GnRH, GHRH) salen en la eminencia media y viajan por el sistema porta hipotálamo-hipofisario hasta la adenohipófisis. La dopamina llega por la misma vía y frena a la prolactina.",
+        "La neurohipófisis no fabrica hormonas: guarda y libera la ADH y la oxitocina que sintetizan los núcleos supraóptico y paraventricular.",
+        "Casi todos los ejes se controlan por retroalimentación negativa: la hormona final (T4, cortisol, IGF-1) frena al hipotálamo y a la hipófisis. Por eso una glándula periférica que falla eleva la hormona hipofisaria que la estimula.",
+        "Sistema autónomo: la neurona preganglionar de ambos sistemas libera acetilcolina; la posganglionar simpática libera noradrenalina y la parasimpática, acetilcolina. El simpático y la adrenalina suben la glucosa (glucogenólisis, gluconeogénesis, lipólisis) e inhiben la insulina a través de receptores α2."
+      ],
+      "perla": "El mapa invertía los neurotransmisores: el posganglionar simpático usa noradrenalina y el parasimpático acetilcolina (excepción: las glándulas sudoríparas, simpáticas colinérgicas)."
+    },
+    {
+      "id": "m2",
+      "titulo": "Hipotálamo, apetito y gasto de energía",
+      "puntos": [
+        "El núcleo arcuato tiene dos grupos de neuronas opuestas: las POMC/CART producen α-MSH, que actúa en el receptor MC4R y QUITA el hambre; las NPY/AgRP lo ESTIMULAN y reducen el gasto de energía.",
+        "El hipotálamo lateral funciona como centro del hambre (orexinas, MCH) y el ventromedial como centro de la saciedad: lesiones del ventromedial causan hiperfagia y obesidad.",
+        "El núcleo paraventricular integra estas señales y controla la termogénesis y el uso de glucosa en el músculo por medio del simpático, además de liberar TRH y CRH.",
+        "Señales periféricas: la leptina (tejido adiposo) y la insulina informan las reservas y frenan el hambre; la grelina (fondo gástrico) es la única hormona periférica que lo estimula y sube antes de comer; GLP-1, PYY y colecistocinina dan saciedad después de comer.",
+        "La mutación del receptor MC4R es la causa monogénica más frecuente de obesidad grave de inicio en la infancia. En la obesidad común la leptina está alta, pero hay resistencia a su efecto."
+      ],
+      "perla": "Grelina = hambre (sube antes de comer). Leptina = saciedad a largo plazo; en la obesidad común está ALTA por resistencia."
+    },
+    {
+      "id": "m3",
+      "titulo": "Glándula tiroides: el folículo y la captación de yodo",
+      "puntos": [
+        "El folículo es la unidad funcional de la tiroides: una esfera de tirocitos (células foliculares) que rodea el coloide, donde se guarda la tiroglobulina, una glucoproteína grande rica en tirosinas. Entre los folículos están las células C, que producen calcitonina.",
+        "El yoduro entra al tirocito por su cara basal gracias al cotransportador sodio-yoduro (NIS), que aprovecha el gradiente de sodio para concentrar el yodo 20 a 40 veces sobre el plasma. La TSH aumenta su expresión.",
+        "En la cara apical, la pendrina lleva el yoduro hacia el coloide. Su mutación causa el síndrome de Pendred: bocio con sordera neurosensorial.",
+        "La peroxidasa tiroidea (TPO), con peróxido de hidrógeno producido por DUOX2, oxida el yoduro y lo une a las tirosinas de la tiroglobulina (organificación). El metimazol y el propiltiouracilo bloquean a la TPO.",
+        "Un exceso agudo de yodo frena por unos días la organificación (efecto Wolff-Chaikoff). El perclorato compite con el yoduro por el NIS."
+      ],
+      "perla": "NIS = entrada basal del yodo; pendrina = salida apical; TPO = oxidación y organificación (blanco del metimazol)."
+    },
+    {
+      "id": "m4",
+      "titulo": "Síntesis, almacenamiento y secreción de T4 y T3",
+      "puntos": [
+        "Al organificarse, cada tirosina de la tiroglobulina recibe uno o dos átomos de yodo: monoyodotirosina (MIT) o diyodotirosina (DIT).",
+        "La TPO también acopla estas moléculas: DIT + DIT forman T4 (tiroxina) y MIT + DIT forman T3 (triyodotironina). Todo ocurre sin que la hormona salga de la tiroglobulina, que funciona como almacén para semanas.",
+        "Para secretar, el tirocito recupera gotas de coloide por endocitosis (pinocitosis), las une a lisosomas y sus proteasas liberan T4, T3, MIT y DIT. La T4 y la T3 salen a la sangre, en parte por el transportador MCT8.",
+        "La MIT y la DIT no salen a la circulación: la yodotirosina desyodasa les quita el yodo y lo recicla dentro de la glándula. Su deficiencia causa hipotiroidismo con bocio.",
+        "La tiroides secreta cada día unos 80–100 µg de T4 y solo una pequeña cantidad de T3 (alrededor de 5 µg); cerca del 80 % de la T3 circulante se forma fuera de la tiroides al quitarle un yodo a la T4."
+      ],
+      "perla": "La tiroides produce sobre todo T4 (prohormona); la T3, más potente, sale principalmente de la desyodación periférica."
+    },
+    {
+      "id": "m5",
+      "titulo": "Transporte de las hormonas tiroideas y desyodasas",
+      "puntos": [
+        "Más del 99 % de la T4 y la T3 viaja unido a proteínas: globulina fijadora de tiroxina (TBG, la principal), transtiretina y albúmina. Solo la fracción libre entra a las células y actúa. (El mapa ponía 'tiroxina' como proteína transportadora: es la TBG.)",
+        "El embarazo y los estrógenos aumentan la TBG: la T4 total sube pero la T4 libre queda normal. Por eso se mide la T4 libre. La vida media de la T4 es de unos 7 días y la de la T3, de alrededor de 1 día.",
+        "Las hormonas entran a las células por transportadores; el más importante en el cerebro es el MCT8. Su mutación (cromosoma X) causa el síndrome de Allan-Herndon-Dudley: varones con retraso psicomotor grave e hipotonía, T3 alta, T4 baja y TSH normal o un poco alta.",
+        "Desyodasa tipo 1 (hígado, riñón, tiroides): forma T3 que pasa a la sangre y elimina T3 inversa; la inhibe el propiltiouracilo. Desyodasa tipo 2 (cerebro, hipófisis, grasa parda, músculo, placenta): forma T3 dentro de la célula y es la que permite a la hipófisis 'sentir' la T4.",
+        "Desyodasa tipo 3 (cerebro, piel, placenta, hígado fetal): inactiva, convierte T4 en T3 inversa y T3 en T2; protege al feto del exceso de hormona. En el paciente grave baja la T3 y sube la T3 inversa (síndrome del eutiroideo enfermo)."
+      ],
+      "perla": "D1 y D2 activan (T4 → T3); D3 inactiva (T4 → T3 inversa). El PTU inhibe la D1; por eso se prefiere en la tormenta tiroidea."
+    },
+    {
+      "id": "m6",
+      "titulo": "Eje hipotálamo-hipófisis-tiroides y acciones de las hormonas tiroideas",
+      "puntos": [
+        "La TRH se produce en el núcleo paraventricular, se libera en la eminencia media y llega por el sistema porta a los tirotropos de la adenohipófisis, que secretan TSH (tirotropina; el mapa decía 'tirotripsina'). La TRH también estimula la prolactina.",
+        "La TSH actúa en un receptor acoplado a proteína Gs (AMPc) y estimula todos los pasos: captación de yodo, síntesis, liberación y crecimiento de la glándula (bocio). La T3 y la T4 frenan a la TRH y a la TSH.",
+        "La T3 actúa en receptores nucleares (TRα y TRβ) unidos al ADN con el receptor de retinoides X; tiene unas 10 veces más afinidad que la T4 y cambia la expresión de genes.",
+        "Efectos: más tasa metabólica basal, consumo de oxígeno, mitocondrias, bomba Na⁺/K⁺ y calor; en el corazón, más receptores β, más contractilidad y frecuencia. En el metabolismo aumentan la absorción intestinal de glucosa, la gluconeogénesis, la lipólisis y los receptores de LDL (por eso el hipotiroidismo eleva el colesterol).",
+        "Son indispensables para la maduración del cerebro y del hueso en el feto y en los primeros años. El exceso de hormona empeora el control de la glucosa porque aumenta la producción hepática de glucosa y la degradación de insulina."
+      ],
+      "perla": "Hipotiroidismo = colesterol LDL alto, bradicardia y piel fría; hipertiroidismo = taquicardia, pérdida de peso e intolerancia al calor."
+    },
+    {
+      "id": "m7",
+      "titulo": "Trastornos de la función tiroidea",
+      "puntos": [
+        "Hipotiroidismo primario: TSH alta y T4 libre baja; en zonas con yodo suficiente la causa principal es la tiroiditis de Hashimoto (anticuerpos anti-TPO). En el subclínico la TSH está alta con T4 libre normal. En el central (hipofisario o hipotalámico) la T4 libre está baja con TSH baja o inapropiadamente normal.",
+        "El hipotiroidismo congénito es la causa prevenible más común de discapacidad intelectual. En México el tamiz neonatal (gota de sangre del talón, idealmente entre el día 3 y 5 de vida) lo detecta; la levotiroxina debe iniciarse en las primeras 2 semanas.",
+        "Cretinismo: daño irreversible por falta de hormona tiroidea en el desarrollo (por deficiencia de yodo o hipotiroidismo congénito no tratado): discapacidad intelectual, talla baja, macroglosia, hernia umbilical e ictericia prolongada.",
+        "Resistencia a hormonas tiroideas (casi siempre por mutación del receptor TRβ): T4 y T3 libres altas con TSH normal o alta (no suprimida), bocio y taquicardia; se ha asociado a déficit de atención con hiperactividad. Debe diferenciarse del adenoma productor de TSH.",
+        "Hipertiroidismo: TSH suprimida con T4 o T3 libres altas; la causa más común es la enfermedad de Graves (anticuerpos estimulantes del receptor de TSH)."
+      ],
+      "perla": "T4 libre alta + TSH NO suprimida = resistencia a hormonas tiroideas o adenoma productor de TSH; piensa en ellos antes que en Graves."
+    },
+    {
+      "id": "m8",
+      "titulo": "Prolactina y dopamina",
+      "puntos": [
+        "La prolactina se produce en los lactotropos de la adenohipófisis. A diferencia de las demás hormonas hipofisarias, su control principal es INHIBITORIO: la dopamina de la vía tuberoinfundibular la frena todo el tiempo.",
+        "La dopamina actúa en receptores D2, acoplados a proteína Gi, que disminuyen la adenilil ciclasa y el AMPc; los D1 la aumentan. Estimulan la prolactina la TRH, los estrógenos, la succión del pezón, el estrés y el sueño.",
+        "Funciones: desarrollo de la glándula mamaria y producción de leche; frena la GnRH, lo que explica la amenorrea de la lactancia. Hay receptores de prolactina en linfocitos y en estudios experimentales actúa como inmunomoduladora y antiapoptótica; su papel en humanos sigue en estudio.",
+        "Causas de hiperprolactinemia: embarazo, fármacos que bloquean D2 (antipsicóticos, metoclopramida), hipotiroidismo primario, enfermedad renal crónica, compresión del tallo hipofisario y prolactinoma. Siempre descartar embarazo primero.",
+        "Clínica: galactorrea, oligomenorrea o amenorrea, infertilidad y baja de la libido. El tratamiento del prolactinoma es un agonista dopaminérgico (cabergolina de elección), aun en macroadenomas."
+      ],
+      "perla": "Primer paso ante prolactina alta: prueba de embarazo, revisar fármacos y medir TSH. Tratamiento del prolactinoma: cabergolina."
+    },
+    {
+      "id": "m9",
+      "titulo": "Páncreas endocrino e insulina",
+      "puntos": [
+        "Los islotes de Langerhans son solo 1–2 % del páncreas. Células β (la mayoría): insulina y amilina; α: glucagón; δ: somatostatina; PP: polipéptido pancreático; ε: grelina. Se comunican entre sí (control paracrino).",
+        "El páncreas recibe sangre del tronco celíaco (arterias pancreaticoduodenales superiores y esplénica) y de la mesentérica superior (pancreaticoduodenal inferior). Su sangre venosa drena a la vena porta, así que el hígado recibe la insulina en alta concentración y retira cerca de la mitad en el primer paso.",
+        "La insulina es una hormona peptídica de 51 aminoácidos con dos cadenas, A (21) y B (30), unidas por puentes disulfuro. Su gen está en el cromosoma 11.",
+        "Se sintetiza como preproinsulina; en el retículo endoplásmico pasa a proinsulina y en los gránulos se corta en insulina y péptido C, que salen en cantidades iguales. La insulina vive en sangre unos 5–6 minutos y se degrada en hígado y riñón.",
+        "El péptido C refleja la secreción propia: alto con insulina alta sugiere insulinoma o sulfonilureas; bajo con insulina alta sugiere insulina inyectada (hipoglucemia facticia)."
+      ],
+      "perla": "Hipoglucemia + insulina alta + péptido C BAJO = insulina exógena. Péptido C alto = insulinoma o secretagogos."
+    },
+    {
+      "id": "m10",
+      "titulo": "Secreción de insulina: mecanismo molecular",
+      "puntos": [
+        "La glucosa entra a la célula β por transportadores GLUT (GLUT2 en roedores; en humanos sobre todo GLUT1) y la glucocinasa la FOSFORILA a glucosa-6-fosfato. La glucocinasa es el 'sensor de glucosa' porque trabaja en proporción a la glucemia; su mutación causa MODY 2.",
+        "La glucólisis y la oxidación mitocondrial elevan el ATP, que cierra los canales de potasio sensibles a ATP (KATP: Kir6.2 y SUR1). La célula se despolariza, abren los canales de calcio tipo L y el calcio dispara la exocitosis de los gránulos.",
+        "La secreción tiene dos fases: una primera rápida (5–10 minutos, gránulos listos) y una segunda sostenida. La primera fase es la que se pierde primero en la diabetes tipo 2.",
+        "Secretagogos: glucosa (el principal), aminoácidos (arginina, leucina, lisina), ácidos grasos que actúan en el receptor GPR40/FFAR1 y amplifican el efecto de la glucosa, incretinas (GLP-1 y GIP) y acetilcolina vagal. Por el efecto incretina, la glucosa oral libera más insulina que la intravenosa.",
+        "Inhiben la secreción la somatostatina y las catecolaminas (α2). Las sulfonilureas cierran el canal KATP al unirse a SUR1; el diazóxido lo abre y se usa en el insulinoma."
+      ],
+      "perla": "Glucosa → glucocinasa → ↑ATP → cierre de KATP → despolarización → entra Ca²⁺ → exocitosis. Sulfonilureas = cierran KATP."
+    },
+    {
+      "id": "m11",
+      "titulo": "Acciones de la insulina en el hígado, el músculo y el tejido adiposo",
+      "puntos": [
+        "La función principal de la insulina es que las células capten, usen y guarden los nutrientes. Su receptor es una tirosina cinasa que se autofosforila y fosforila a los sustratos IRS.",
+        "Vía PI3K-Akt: efectos metabólicos (GLUT4 a la membrana en músculo y tejido adiposo, síntesis de glucógeno y de proteínas). Vía Ras-MAP cinasa: crecimiento y división celular.",
+        "Hígado: no necesita GLUT4 (usa GLUT2); la insulina activa la glucocinasa y la glucógeno sintasa, inhibe la gluconeogénesis y la glucogenólisis y estimula la síntesis de ácidos grasos y triglicéridos. La acetil-CoA CARBOXILASA forma malonil-CoA, que bloquea a la carnitina palmitoil transferasa 1 y así frena la oxidación de grasas y la cetogénesis.",
+        "Tejido adiposo: más captación de glucosa y más lipoproteína lipasa; baja el AMPc (fosfodiesterasa 3B), cae la actividad de la proteína cinasa A y se inactiva la lipasa sensible a hormona: menos lipólisis. Músculo: más glucosa, glucógeno y proteína.",
+        "La insulina mete potasio a las células (bomba Na⁺/K⁺): por eso se usa con glucosa en la hiperpotasemia y por eso puede causar hipopotasemia en la cetoacidosis."
+      ],
+      "perla": "El piruvato sale de la glucólisis; el ciclo de Krebs oxida acetil-CoA (el mapa decía que Krebs 'produce piruvato')."
+    },
+    {
+      "id": "m12",
+      "titulo": "Glucagón y hormonas contrarreguladoras",
+      "puntos": [
+        "El glucagón (29 aminoácidos) lo liberan las células α. Lo estimulan la hipoglucemia, los aminoácidos (arginina, alanina), el ejercicio y el simpático; lo frenan la glucosa, la insulina, la somatostatina, el GABA y el zinc que liberan las células β, y el GLP-1.",
+        "Su blanco principal es el hígado: por receptor Gs y AMPc activa la glucogenólisis y la gluconeogénesis, y al bajar el malonil-CoA permite la oxidación de ácidos grasos y la formación de cuerpos cetónicos.",
+        "El músculo no tiene receptores de glucagón: su glucógeno lo libera la ADRENALINA, y como el músculo no tiene glucosa-6-fosfatasa produce lactato y no glucosa (el mapa atribuía esto al glucagón).",
+        "Hormonas contrarreguladoras: glucagón y adrenalina actúan en minutos; cortisol y hormona de crecimiento en horas. La hormona de crecimiento tiene un efecto parecido a la insulina muy breve y luego es diabetógena; su pico nocturno contribuye al fenómeno del alba.",
+        "Ante la hipoglucemia, primero baja la insulina (≈ 80 mg/dL), luego suben glucagón y adrenalina (≈ 65–70 mg/dL), aparecen síntomas (≈ 55 mg/dL) y por debajo de 50 mg/dL hay alteración cognitiva. En la diabetes tipo 1 de larga evolución se pierde la respuesta del glucagón."
+      ],
+      "perla": "Glucagón = hígado. Adrenalina = hígado + músculo (glucogenólisis muscular → lactato)."
+    },
+    {
+      "id": "m13",
+      "titulo": "Integración: alimentación, ayuno y ejercicio",
+      "puntos": [
+        "Después de comer domina la insulina: el hígado y el músculo guardan glucógeno y el tejido adiposo guarda triglicéridos. La vía aerobia de la glucosa es glucólisis (piruvato) → acetil-CoA → ciclo de Krebs → cadena respiratoria.",
+        "En el ayuno corto (hasta ~24 h) el hígado mantiene la glucosa sobre todo con glucogenólisis. Después predomina la gluconeogénesis a partir de lactato (ciclo de Cori), alanina del músculo (ciclo glucosa-alanina) y glicerol del tejido adiposo.",
+        "En el ayuno prolongado el hígado forma cuerpos cetónicos y el cerebro llega a cubrir hasta dos tercios de su energía con ellos, lo que ahorra proteína muscular. Los eritrocitos siempre dependen de la glucosa.",
+        "En el ejercicio la contracción muscular lleva GLUT4 a la membrana sin necesidad de insulina (vía AMPK y calcio). Por eso el ejercicio baja la glucosa aun con resistencia a la insulina y puede causar hipoglucemia en quien se aplica insulina.",
+        "La activación simpática del ejercicio y del estrés aumenta la glucogenólisis, la gluconeogénesis y la lipólisis para dar combustible."
+      ],
+      "perla": "El ejercicio mete glucosa al músculo por GLUT4 sin insulina: herramienta clave contra la resistencia a la insulina."
+    },
+    {
+      "id": "m14",
+      "titulo": "Metabolismo de los lípidos y lipoproteínas",
+      "puntos": [
+        "Las lipoproteínas transportan grasa en la sangre: un centro de triglicéridos y ésteres de colesterol rodeado de fosfolípidos, colesterol libre y apolipoproteínas, que les dan estabilidad, sirven de llave para los receptores y activan enzimas.",
+        "Vía exógena: el intestino forma quilomicrones (apo B-48) con la grasa de la dieta. Vía endógena: el hígado forma VLDL (apo B-100), que al perder triglicéridos pasan a IDL y LDL. La LDL lleva colesterol a los tejidos y entra por el receptor de LDL.",
+        "La HDL (apo A-I) recoge colesterol de los tejidos y lo regresa al hígado (transporte reverso) con la enzima LCAT. La apo C-II activa a la lipoproteína lipasa; la apo C-III la inhibe y su exceso eleva los triglicéridos. La apo E permite al hígado captar los remanentes.",
+        "La lipoproteína lipasa del endotelio hidroliza los triglicéridos de quilomicrones y VLDL; la lipasa sensible a hormona, dentro del adipocito, libera ácidos grasos y glicerol de la grasa guardada (la activan las catecolaminas y la inhibe la insulina).",
+        "El hígado sintetiza colesterol con la HMG-CoA reductasa (blanco de las estatinas). Los factores SREBP controlan la síntesis de colesterol y ácidos grasos; cuando hay suficiente colesterol se frenan (retroalimentación negativa)."
+      ],
+      "perla": "Apo C-II activa la lipoproteína lipasa; su deficiencia o la de la enzima produce quilomicronemia y pancreatitis."
+    },
+    {
+      "id": "m15",
+      "titulo": "El tejido adiposo como órgano endocrino",
+      "puntos": [
+        "El tejido adiposo blanco guarda energía como triglicéridos y secreta hormonas; el pardo tiene muchas mitocondrias con UCP1 (termogenina), que desacopla la respiración y produce calor sin tiritar. El frío lo activa por el simpático (receptores β3). La grasa 'beige' aparece dentro de la blanca con estímulos como el frío.",
+        "PPARγ es el factor maestro para formar adipocitos (blanco de las tiazolidinedionas, como la pioglitazona); PPARα favorece la oxidación de grasas en el hígado (blanco de los fibratos). PGC-1α, inducido por el frío, aumenta las mitocondrias, y PRDM16 dirige la formación de grasa parda.",
+        "Adipocinas: la leptina da saciedad; la adiponectina mejora la sensibilidad a la insulina y BAJA en la obesidad; el TNF-α, la IL-6 y la IL-1 de los macrófagos de la grasa visceral producen inflamación crónica de bajo grado y resistencia a la insulina.",
+        "Lipotoxicidad: cuando el adipocito ya no puede guardar más, la grasa se deposita en músculo, hígado y células β; sus derivados (diacilglicerol, ceramidas) alteran la señal de la insulina y dañan a la célula β.",
+        "La grasa visceral (abdominal) es más dañina que la subcutánea; por eso la circunferencia de cintura es parte de los criterios de síndrome metabólico."
+      ],
+      "perla": "Adiponectina BAJA y leptina ALTA en la obesidad. Pioglitazona = agonista PPARγ; fibratos = agonistas PPARα."
+    },
+    {
+      "id": "m16",
+      "titulo": "Resistencia a la insulina y síndrome metabólico",
+      "puntos": [
+        "En la resistencia a la insulina la hormona produce menos efecto: el páncreas compensa secretando más y la glucosa se mantiene normal hasta que la célula β falla. La causa más común son defectos POSRECEPTOR; la disminución del número de receptores contribuye pero es menos importante.",
+        "En el músculo, el diacilglicerol y las ceramidas de la grasa acumulada activan cinasas (PKC) que fosforilan al IRS-1 en serina, apagan la vía PI3K-Akt y GLUT4 ya no sube a la membrana. El TNF-α y la IL-6 actúan por vías inflamatorias (JNK, IKKβ) con el mismo resultado.",
+        "En el hígado hay resistencia 'selectiva': la insulina ya no frena la gluconeogénesis, pero sigue estimulando la síntesis de grasa; resultado: hígado graso, triglicéridos altos, HDL bajo y LDL pequeñas y densas.",
+        "El estándar de oro para medirla es el clamp euglucémico hiperinsulinémico (investigación). En la clínica se usan HOMA-IR, la relación triglicéridos/HDL, la cintura y signos como la acantosis nigricans.",
+        "La dieta con ejercicio es lo más eficaz: en el Programa de Prevención de Diabetes, bajar 7 % de peso con 150 minutos de actividad a la semana redujo 58 % la progresión a diabetes (metformina, 31 %). El ejercicio reduce la grasa en el músculo y la inflamación."
+      ],
+      "perla": "Estándar de oro: clamp euglucémico hiperinsulinémico. Mejor intervención: dieta + ejercicio (−58 % de diabetes en el DPP)."
+    },
+    {
+      "id": "m17",
+      "titulo": "Diabetes mellitus: fisiopatología y diagnóstico",
+      "puntos": [
+        "Diabetes tipo 1: destrucción autoinmune de las células β (anticuerpos anti-GAD65, IA-2, ZnT8, antiinsulina) con deficiencia absoluta de insulina; requiere insulina desde el inicio y tiene riesgo de cetoacidosis.",
+        "Diabetes tipo 2: resistencia a la insulina más falla progresiva de la célula β; participan también el exceso de glucagón, menor efecto incretina, más reabsorción renal de glucosa y alteraciones cerebrales del apetito.",
+        "Diagnóstico (ADA y GPC): glucosa de ayuno ≥ 126 mg/dL, glucosa ≥ 200 mg/dL a las 2 h de una carga de 75 g, HbA1c ≥ 6.5 % (confirmar con una segunda prueba si no hay síntomas) o glucosa al azar ≥ 200 mg/dL con síntomas.",
+        "Prediabetes: glucosa de ayuno de 100–125 mg/dL, glucosa a las 2 h de 140–199 mg/dL o HbA1c de 5.7–6.4 %.",
+        "Síntomas clásicos: poliuria, polidipsia y polifagia con PÉRDIDA de peso (la glucosa se pierde en la orina y se degradan grasa y músculo), además de visión borrosa e infecciones."
+      ],
+      "perla": "HbA1c ≥ 6.5 %, ayuno ≥ 126, 2 h ≥ 200 o al azar ≥ 200 con síntomas. Sin síntomas, confirmar con una segunda prueba."
+    },
+    {
+      "id": "m18",
+      "titulo": "Crisis hiperglucémicas: cetoacidosis y estado hiperosmolar",
+      "puntos": [
+        "En la cetoacidosis (CAD) falta insulina y sobran glucagón, catecolaminas, cortisol y hormona de crecimiento: aumenta la lipólisis, los ácidos grasos llegan al hígado y, con malonil-CoA bajo, se convierten en β-hidroxibutirato y acetoacetato: acidosis metabólica con brecha aniónica elevada.",
+        "Criterios (consenso internacional 2024): glucosa ≥ 200 mg/dL o diabetes conocida, cetonas en sangre ≥ 3 mmol/L (o cetonuria ≥ 2+) y pH < 7.3 o bicarbonato < 18 mEq/L. Clínica: poliuria, polidipsia, vómito, dolor abdominal, aliento afrutado y respiración de Kussmaul: PROFUNDA y rápida (el mapa decía 'poco profunda').",
+        "Estado hiperglucémico hiperosmolar (EHH): más frecuente en diabetes tipo 2 y adultos mayores; glucosa ≥ 600 mg/dL, osmolalidad efectiva > 300 mOsm/kg, sin cetoacidosis importante; hay más deshidratación y alteración del estado de alerta.",
+        "Tratamiento: 1) líquidos (solución salina 0.9 % 1–1.5 L la primera hora, luego según el estado de hidratación y el sodio corregido); 2) potasio: si K < 3.5 mEq/L reponerlo y NO iniciar insulina hasta que lo supere (consenso 2024; guías previas y la GPC usan 3.3); con K menor de 5.0 agregar potasio a los líquidos para mantenerlo entre 4 y 5; 3) insulina regular IV 0.1 U/kg/h; agregar glucosa al 5–10 % cuando la glucemia baje de 250 mg/dL. Bicarbonato solo si el pH es < 7.0.",
+        "Resolución de la CAD: cetonas < 0.6 mmol/L y pH ≥ 7.3 o bicarbonato ≥ 18 mEq/L. Antes de suspender la insulina IV se aplica insulina basal subcutánea (1–2 h antes) para evitar el rebote."
+      ],
+      "perla": "Antes de la insulina, mide el potasio: con K < 3.5 (consenso 2024) primero reponer, porque la insulina lo mete a las células y puede causar arritmias."
+    },
+    {
+      "id": "m19",
+      "titulo": "Insulinoterapia: tipos de insulina y esquemas",
+      "puntos": [
+        "Insulina regular (humana): empieza a actuar en 30–60 minutos, pico a las 2–3 h; por eso se aplicaba 30 minutos antes de comer. Es la única que se usa por vía IV. NPH (intermedia): inicio en 1–2 h, pico a las 4–10 h y dura 12–18 h; con dos aplicaciones al día cubre la necesidad basal.",
+        "Análogos rápidos (lispro, aspart, glulisina): inicio en 10–15 minutos; se aplican justo antes de comer (0–15 minutos). Los ultrarrápidos (aspart de acción más rápida, lispro-aabc) llegan aún antes y controlan mejor los picos después de comer.",
+        "Análogos basales (glargina, detemir, degludec): sin pico marcado, una vez al día. Frente a la NPH logran una HbA1c parecida, pero con menos hipoglucemias, sobre todo nocturnas.",
+        "Esquema basal-bolo: una insulina basal para el ayuno y bolos de rápida en las comidas. En la DM2 se suele iniciar la basal con 10 U o 0.1–0.2 U/kg al día y ajustar según la glucosa de ayuno.",
+        "Aplicar siempre en el mismo sitio causa lipohipertrofia: la absorción se vuelve errática y produce hiperglucemias o hipoglucemias inesperadas. Hay que rotar los sitios. Hipoglucemia leve: regla 15-15 (15 g de glucosa y revisar en 15 minutos)."
+      ],
+      "perla": "Glargina vs NPH: HbA1c similar, MENOS hipoglucemia nocturna. Única insulina para vía IV: la regular."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Regulación del metabolismo de un vistazo",
+      "imagen": "assets/img/infografias/metabolismo-infografia.svg",
+      "alt": "Infografía de Regulación del metabolismo: hipotálamo, tiroides, páncreas endocrino, lípidos y resistencia a la insulina"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: manejo inicial de la cetoacidosis diabética",
+      "imagen": "assets/img/infografias/metabolismo-algoritmo.svg",
+      "alt": "Pasos del manejo inicial de la cetoacidosis diabética: líquidos, potasio, insulina y criterios de resolución"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Sistema neuroendocrino",
+      "frente": "Vía por la que las hormonas hipotalámicas llegan a la adenohipófisis",
+      "reverso": "Sistema porta hipotálamo-hipofisario, desde la eminencia media."
+    },
+    {
+      "tema": "Sistema neuroendocrino",
+      "frente": "Hormonas que libera la neurohipófisis",
+      "reverso": "ADH (vasopresina) y oxitocina, sintetizadas en el hipotálamo."
+    },
+    {
+      "tema": "Sistema neuroendocrino",
+      "frente": "Neurotransmisor posganglionar simpático",
+      "reverso": "Noradrenalina (las glándulas sudoríparas usan acetilcolina)."
+    },
+    {
+      "tema": "Sistema neuroendocrino",
+      "frente": "Efecto de la estimulación α2 sobre la célula β",
+      "reverso": "Inhibe la secreción de insulina."
+    },
+    {
+      "tema": "Apetito y energía",
+      "frente": "Neuronas del arcuato que quitan el hambre",
+      "reverso": "POMC/CART (α-MSH sobre el receptor MC4R)."
+    },
+    {
+      "tema": "Apetito y energía",
+      "frente": "Neuronas del arcuato que estimulan el hambre",
+      "reverso": "NPY y AgRP."
+    },
+    {
+      "tema": "Apetito y energía",
+      "frente": "Hormona periférica que estimula el apetito",
+      "reverso": "Grelina, del fondo gástrico."
+    },
+    {
+      "tema": "Apetito y energía",
+      "frente": "Nivel de leptina en la obesidad común",
+      "reverso": "Elevado, con resistencia a su acción."
+    },
+    {
+      "tema": "Folículo tiroideo",
+      "frente": "Unidad funcional de la tiroides",
+      "reverso": "El folículo: tirocitos alrededor del coloide."
+    },
+    {
+      "tema": "Folículo tiroideo",
+      "frente": "Transportador que capta el yodo en la cara basal del tirocito",
+      "reverso": "Cotransportador sodio-yoduro (NIS)."
+    },
+    {
+      "tema": "Folículo tiroideo",
+      "frente": "Síndrome por mutación de la pendrina",
+      "reverso": "Síndrome de Pendred: bocio y sordera neurosensorial."
+    },
+    {
+      "tema": "Folículo tiroideo",
+      "frente": "Enzima que bloquea el metimazol",
+      "reverso": "Peroxidasa tiroidea (TPO)."
+    },
+    {
+      "tema": "Síntesis de T4 y T3",
+      "frente": "Combinación que forma T4",
+      "reverso": "DIT + DIT."
+    },
+    {
+      "tema": "Síntesis de T4 y T3",
+      "frente": "Combinación que forma T3",
+      "reverso": "MIT + DIT."
+    },
+    {
+      "tema": "Síntesis de T4 y T3",
+      "frente": "Destino del yodo de MIT y DIT",
+      "reverso": "Se recicla dentro de la tiroides por la yodotirosina desyodasa."
+    },
+    {
+      "tema": "Síntesis de T4 y T3",
+      "frente": "Origen de la mayor parte de la T3 circulante",
+      "reverso": "Desyodación periférica de la T4 (≈ 80 %)."
+    },
+    {
+      "tema": "Transporte y desyodasas",
+      "frente": "Principal proteína transportadora de T4",
+      "reverso": "Globulina fijadora de tiroxina (TBG)."
+    },
+    {
+      "tema": "Transporte y desyodasas",
+      "frente": "T4 total y libre en el embarazo",
+      "reverso": "Total alta (más TBG), libre normal."
+    },
+    {
+      "tema": "Transporte y desyodasas",
+      "frente": "Síndrome por mutación del transportador MCT8",
+      "reverso": "Allan-Herndon-Dudley: retraso psicomotor grave, T3 alta y T4 baja."
+    },
+    {
+      "tema": "Transporte y desyodasas",
+      "frente": "Desyodasa que inactiva la T4 y protege al feto",
+      "reverso": "Desyodasa tipo 3 (forma T3 inversa)."
+    },
+    {
+      "tema": "Eje tiroideo y acciones",
+      "frente": "Nombre correcto de la TSH",
+      "reverso": "Tirotropina u hormona estimulante de la tiroides."
+    },
+    {
+      "tema": "Eje tiroideo y acciones",
+      "frente": "Dónde se produce la TRH",
+      "reverso": "Núcleo paraventricular del hipotálamo."
+    },
+    {
+      "tema": "Eje tiroideo y acciones",
+      "frente": "Tipo de receptor de la T3",
+      "reverso": "Receptor nuclear (TRα/TRβ) que regula la transcripción de genes."
+    },
+    {
+      "tema": "Eje tiroideo y acciones",
+      "frente": "Por qué el hipotiroidismo eleva el colesterol",
+      "reverso": "Hay menos receptores de LDL en el hígado."
+    },
+    {
+      "tema": "Trastornos tiroideos",
+      "frente": "Perfil del hipotiroidismo primario",
+      "reverso": "TSH alta y T4 libre baja."
+    },
+    {
+      "tema": "Trastornos tiroideos",
+      "frente": "Momento ideal del tamiz neonatal",
+      "reverso": "Entre el día 3 y 5 de vida."
+    },
+    {
+      "tema": "Trastornos tiroideos",
+      "frente": "Perfil de la resistencia a hormonas tiroideas",
+      "reverso": "T4 y T3 libres altas con TSH normal o alta."
+    },
+    {
+      "tema": "Trastornos tiroideos",
+      "frente": "Causa más común de hipotiroidismo en zonas con yodo suficiente",
+      "reverso": "Tiroiditis de Hashimoto."
+    },
+    {
+      "tema": "Prolactina",
+      "frente": "Principal regulador de la prolactina",
+      "reverso": "La dopamina, que la inhibe (receptores D2)."
+    },
+    {
+      "tema": "Prolactina",
+      "frente": "Efecto de los receptores D2 sobre el AMPc",
+      "reverso": "Lo disminuyen (proteína Gi)."
+    },
+    {
+      "tema": "Prolactina",
+      "frente": "Tratamiento de elección del prolactinoma",
+      "reverso": "Agonista dopaminérgico: cabergolina."
+    },
+    {
+      "tema": "Prolactina",
+      "frente": "Por qué la lactancia produce amenorrea",
+      "reverso": "La prolactina frena la GnRH."
+    },
+    {
+      "tema": "Páncreas endocrino",
+      "frente": "Número de aminoácidos de la insulina",
+      "reverso": "51 (cadena A de 21 y cadena B de 30)."
+    },
+    {
+      "tema": "Páncreas endocrino",
+      "frente": "Cromosoma del gen de la insulina",
+      "reverso": "Cromosoma 11."
+    },
+    {
+      "tema": "Páncreas endocrino",
+      "frente": "Hormona de las células δ",
+      "reverso": "Somatostatina."
+    },
+    {
+      "tema": "Páncreas endocrino",
+      "frente": "Utilidad del péptido C",
+      "reverso": "Mide la secreción de insulina propia (no está en la insulina inyectada)."
+    },
+    {
+      "tema": "Secreción de insulina",
+      "frente": "Enzima sensor de glucosa de la célula β",
+      "reverso": "Glucocinasa (hexocinasa IV); su mutación causa MODY 2."
+    },
+    {
+      "tema": "Secreción de insulina",
+      "frente": "Qué cierra el canal KATP",
+      "reverso": "El aumento de ATP (y las sulfonilureas)."
+    },
+    {
+      "tema": "Secreción de insulina",
+      "frente": "Ion que dispara la exocitosis de insulina",
+      "reverso": "Calcio, por canales tipo L."
+    },
+    {
+      "tema": "Secreción de insulina",
+      "frente": "Receptor de ácidos grasos en la célula β",
+      "reverso": "GPR40 (FFAR1)."
+    },
+    {
+      "tema": "Acciones de la insulina",
+      "frente": "Vía de la insulina que lleva GLUT4 a la membrana",
+      "reverso": "PI3K-Akt."
+    },
+    {
+      "tema": "Acciones de la insulina",
+      "frente": "Enzima que forma malonil-CoA",
+      "reverso": "Acetil-CoA carboxilasa."
+    },
+    {
+      "tema": "Acciones de la insulina",
+      "frente": "Qué inhibe el malonil-CoA",
+      "reverso": "La carnitina palmitoil transferasa 1 (entrada de ácidos grasos a la mitocondria)."
+    },
+    {
+      "tema": "Acciones de la insulina",
+      "frente": "Efecto de la insulina sobre la lipasa sensible a hormona",
+      "reverso": "La inhibe (baja el AMPc y la PKA)."
+    },
+    {
+      "tema": "Glucagón",
+      "frente": "Órgano blanco principal del glucagón",
+      "reverso": "El hígado."
+    },
+    {
+      "tema": "Glucagón",
+      "frente": "Por qué el músculo no aporta glucosa a la sangre",
+      "reverso": "No tiene glucosa-6-fosfatasa (y no tiene receptores de glucagón)."
+    },
+    {
+      "tema": "Glucagón",
+      "frente": "Hormonas contrarreguladoras rápidas",
+      "reverso": "Glucagón y adrenalina."
+    },
+    {
+      "tema": "Glucagón",
+      "frente": "Primera defensa ante la caída de la glucosa",
+      "reverso": "Bajar la secreción de insulina."
+    },
+    {
+      "tema": "Ayuno y ejercicio",
+      "frente": "Fuente principal de glucosa en las primeras horas de ayuno",
+      "reverso": "Glucogenólisis hepática."
+    },
+    {
+      "tema": "Ayuno y ejercicio",
+      "frente": "Sustratos de la gluconeogénesis",
+      "reverso": "Lactato, alanina (y otros aminoácidos) y glicerol."
+    },
+    {
+      "tema": "Ayuno y ejercicio",
+      "frente": "Combustible alternativo del cerebro en ayuno prolongado",
+      "reverso": "Cuerpos cetónicos."
+    },
+    {
+      "tema": "Ayuno y ejercicio",
+      "frente": "Cómo entra la glucosa al músculo en el ejercicio",
+      "reverso": "GLUT4 por contracción (AMPK), sin necesidad de insulina."
+    },
+    {
+      "tema": "Lipoproteínas",
+      "frente": "Apolipoproteína de los quilomicrones",
+      "reverso": "Apo B-48."
+    },
+    {
+      "tema": "Lipoproteínas",
+      "frente": "Apolipoproteína de la LDL que se une al receptor",
+      "reverso": "Apo B-100."
+    },
+    {
+      "tema": "Lipoproteínas",
+      "frente": "Apolipoproteína principal de la HDL",
+      "reverso": "Apo A-I."
+    },
+    {
+      "tema": "Lipoproteínas",
+      "frente": "Enzima limitante de la síntesis de colesterol",
+      "reverso": "HMG-CoA reductasa (inhibida por estatinas)."
+    },
+    {
+      "tema": "Tejido adiposo",
+      "frente": "Proteína que produce calor en la grasa parda",
+      "reverso": "UCP1 (termogenina)."
+    },
+    {
+      "tema": "Tejido adiposo",
+      "frente": "Factor de transcripción maestro de la adipogénesis",
+      "reverso": "PPARγ."
+    },
+    {
+      "tema": "Tejido adiposo",
+      "frente": "Adipocina que mejora la sensibilidad a la insulina",
+      "reverso": "Adiponectina (baja en la obesidad)."
+    },
+    {
+      "tema": "Tejido adiposo",
+      "frente": "Citocinas de la grasa visceral ligadas a resistencia a la insulina",
+      "reverso": "TNF-α, IL-6 e IL-1."
+    },
+    {
+      "tema": "Resistencia a la insulina",
+      "frente": "Estándar de oro para medir la resistencia a la insulina",
+      "reverso": "Clamp euglucémico hiperinsulinémico."
+    },
+    {
+      "tema": "Resistencia a la insulina",
+      "frente": "Defecto más frecuente en la resistencia a la insulina",
+      "reverso": "Posreceptor (señalización IRS-PI3K-Akt)."
+    },
+    {
+      "tema": "Resistencia a la insulina",
+      "frente": "Reducción de diabetes con estilo de vida en el DPP",
+      "reverso": "58 % (7 % de peso y 150 min/semana de ejercicio)."
+    },
+    {
+      "tema": "Resistencia a la insulina",
+      "frente": "Signo cutáneo de resistencia a la insulina",
+      "reverso": "Acantosis nigricans."
+    },
+    {
+      "tema": "Diabetes mellitus",
+      "frente": "Glucosa de ayuno diagnóstica de diabetes",
+      "reverso": "≥ 126 mg/dL."
+    },
+    {
+      "tema": "Diabetes mellitus",
+      "frente": "HbA1c de prediabetes",
+      "reverso": "5.7–6.4 %."
+    },
+    {
+      "tema": "Diabetes mellitus",
+      "frente": "Anticuerpos de la diabetes tipo 1",
+      "reverso": "Anti-GAD65, IA-2, ZnT8 y antiinsulina."
+    },
+    {
+      "tema": "Diabetes mellitus",
+      "frente": "Mecanismo central de la diabetes tipo 2",
+      "reverso": "Resistencia a la insulina más falla progresiva de la célula β."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Dosis de insulina IV en la CAD",
+      "reverso": "Insulina regular 0.1 U/kg/h."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Potasio con el que no se inicia insulina",
+      "reverso": "< 3.5 mEq/L según el consenso 2024 (reponer primero)."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Tipo de respiración en la CAD",
+      "reverso": "Kussmaul: profunda y rápida."
+    },
+    {
+      "tema": "Crisis hiperglucémicas",
+      "frente": "Cuándo agregar dextrosa en la CAD",
+      "reverso": "Cuando la glucosa baja de 250 mg/dL."
+    },
+    {
+      "tema": "Insulinoterapia",
+      "frente": "Insulina que se usa por vía intravenosa",
+      "reverso": "Insulina regular (humana)."
+    },
+    {
+      "tema": "Insulinoterapia",
+      "frente": "Duración aproximada de la NPH",
+      "reverso": "12–18 h (dos aplicaciones al día)."
+    },
+    {
+      "tema": "Insulinoterapia",
+      "frente": "Ventaja de la glargina frente a la NPH",
+      "reverso": "Menos hipoglucemia nocturna con HbA1c similar."
+    },
+    {
+      "tema": "Insulinoterapia",
+      "frente": "Consecuencia de inyectar siempre en el mismo sitio",
+      "reverso": "Lipohipertrofia con absorción errática de la insulina."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "Hipotálamo, hipófisis y sistema autónomo: quién manda en el metabolismo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Hambre y saciedad: el núcleo arcuato, la leptina y la grelina",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "El folículo tiroideo: una fábrica que atrapa yodo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "De la tirosina a la tiroxina: MIT, DIT y acoplamiento",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "TBG, MCT8 y las tres desyodasas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "TRH, TSH y lo que hace la T3 en cada tejido",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Hipotiroidismo congénito, cretinismo y resistencia a hormonas tiroideas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Prolactina: la hormona que la dopamina mantiene a raya",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Islotes de Langerhans: dónde nace la insulina",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Glucocinasa, ATP y el canal de potasio: cómo la célula β detecta la glucosa",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "Guardar energía: lo que hace la insulina en cada tejido",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Cuando falta glucosa: glucagón, adrenalina, cortisol y hormona de crecimiento",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Del desayuno al ayuno prolongado: cómo cambia el combustible",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Quilomicrones, VLDL, LDL y HDL: el transporte de la grasa",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "Grasa blanca, parda y beige: un órgano que habla con todo el cuerpo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Resistencia a la insulina: de la grasa en el músculo a la prevención con ejercicio",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "De la resistencia a la falla de la célula β: diabetes tipo 1 y tipo 2",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "Cetoacidosis diabética: de la falta de insulina a la respiración de Kussmaul",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "De la insulina regular a los análogos: cómo elegir y aplicar la insulina",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Sistema neuroendocrino",
+        "modulo": "m1",
+        "caso": "Paciente con hipotiroidismo primario por tiroiditis autoinmune.",
+        "pregunta": "¿Qué esperas encontrar en la TSH?",
+        "opciones": [
+          "Disminuida, por falta de estímulo hipotalámico",
+          "Normal, porque la hipófisis está sana",
+          "Indetectable por destrucción hipofisaria",
+          "Elevada, por pérdida de la retroalimentación negativa"
+        ],
+        "correcta": 3,
+        "explicacion": "Si la glándula periférica falla, baja la T4 y se pierde el freno sobre TRH y TSH, que suben."
+      },
+      {
+        "tema": "Sistema neuroendocrino",
+        "modulo": "m1",
+        "caso": "Estudiante de medicina repasa el sistema autónomo.",
+        "pregunta": "¿Qué neurotransmisor libera la neurona posganglionar parasimpática?",
+        "opciones": [
+          "Noradrenalina",
+          "Adrenalina",
+          "Acetilcolina",
+          "Dopamina"
+        ],
+        "correcta": 2,
+        "explicacion": "Ambos sistemas usan acetilcolina en el ganglio; el parasimpático también la usa en el órgano efector."
+      },
+      {
+        "tema": "Sistema neuroendocrino",
+        "modulo": "m1",
+        "caso": "Corredor de maratón en el kilómetro 30 con glucosa de 85 mg/dL.",
+        "pregunta": "¿Qué efecto tiene la activación simpática sobre la insulina?",
+        "opciones": [
+          "La inhibe por receptores α2 de la célula β",
+          "La estimula por receptores β1",
+          "No la modifica",
+          "La duplica para que el músculo capte glucosa"
+        ],
+        "correcta": 0,
+        "explicacion": "El simpático baja la insulina y sube el glucagón para liberar glucosa y ácidos grasos durante el esfuerzo."
+      },
+      {
+        "tema": "Apetito y energía",
+        "modulo": "m2",
+        "caso": "Niño de 4 años con obesidad grave desde el primer año, hiperfagia intensa y talla alta; leptina normal.",
+        "pregunta": "¿Qué alteración genética es la causa monogénica más frecuente?",
+        "opciones": [
+          "Deficiencia de grelina",
+          "Mutación del gen de la insulina",
+          "Mutación del receptor MC4R",
+          "Deleción del cromosoma 21"
+        ],
+        "correcta": 2,
+        "explicacion": "Las mutaciones de MC4R son la causa monogénica más común de obesidad grave en la infancia."
+      },
+      {
+        "tema": "Apetito y energía",
+        "modulo": "m2",
+        "caso": "Paciente con un tumor que destruye el hipotálamo ventromedial.",
+        "pregunta": "¿Qué cambio de conducta alimentaria esperas?",
+        "opciones": [
+          "Hiperfagia y aumento de peso",
+          "Anorexia y pérdida de peso",
+          "Polidipsia sin cambios en la ingesta",
+          "Ninguno"
+        ],
+        "correcta": 0,
+        "explicacion": "El ventromedial participa en la saciedad; su lesión produce hiperfagia y obesidad."
+      },
+      {
+        "tema": "Apetito y energía",
+        "modulo": "m2",
+        "caso": "Estudiante que no desayunó siente mucha hambre a las 13:00 h.",
+        "pregunta": "¿Qué hormona aumentó antes de la comida?",
+        "opciones": [
+          "Grelina",
+          "Leptina",
+          "Péptido YY",
+          "Colecistocinina"
+        ],
+        "correcta": 0,
+        "explicacion": "La grelina gástrica sube en el ayuno y antes de las comidas, y estimula a las neuronas NPY/AgRP."
+      },
+      {
+        "tema": "Folículo tiroideo",
+        "modulo": "m3",
+        "caso": "Niña de 9 años con bocio difuso y sordera neurosensorial congénita.",
+        "pregunta": "¿Qué proteína está alterada?",
+        "opciones": [
+          "Cotransportador sodio-yoduro",
+          "Pendrina",
+          "Receptor de TSH",
+          "Globulina fijadora de tiroxina"
+        ],
+        "correcta": 1,
+        "explicacion": "El síndrome de Pendred combina bocio por defecto de organificación y sordera; se debe a mutaciones de la pendrina."
+      },
+      {
+        "tema": "Folículo tiroideo",
+        "modulo": "m3",
+        "caso": "Mujer con enfermedad de Graves inicia metimazol.",
+        "pregunta": "¿Qué paso de la síntesis hormonal inhibe?",
+        "opciones": [
+          "La captación de yodo por el NIS",
+          "La liberación de TSH",
+          "La oxidación y organificación del yodo por la TPO",
+          "La unión de T4 a sus proteínas"
+        ],
+        "correcta": 2,
+        "explicacion": "Las tionamidas inhiben a la peroxidasa tiroidea, que oxida el yoduro y forma MIT, DIT, T3 y T4."
+      },
+      {
+        "tema": "Folículo tiroideo",
+        "modulo": "m3",
+        "caso": "Paciente que recibió un medio de contraste yodado y presenta disminución transitoria de la síntesis de hormonas tiroideas.",
+        "pregunta": "¿Cómo se llama este fenómeno?",
+        "opciones": [
+          "Fenómeno de Jod-Basedow",
+          "Efecto Somogyi",
+          "Efecto Wolff-Chaikoff",
+          "Fenómeno del alba"
+        ],
+        "correcta": 2,
+        "explicacion": "El exceso agudo de yodo frena la organificación por unos días; Jod-Basedow es lo contrario (hipertiroidismo inducido por yodo)."
+      },
+      {
+        "tema": "Síntesis de T4 y T3",
+        "modulo": "m4",
+        "caso": "En una clase de fisiología se pregunta qué se forma al unir dos diyodotirosinas.",
+        "pregunta": "¿Cuál es el producto?",
+        "opciones": [
+          "Triyodotironina (T3)",
+          "T3 inversa",
+          "Tiroxina (T4)",
+          "Monoyodotirosina"
+        ],
+        "correcta": 2,
+        "explicacion": "DIT + DIT = T4; MIT + DIT = T3."
+      },
+      {
+        "tema": "Síntesis de T4 y T3",
+        "modulo": "m4",
+        "caso": "Lactante con bocio e hipotiroidismo; el yodo se pierde en la orina como MIT y DIT.",
+        "pregunta": "¿Qué enzima es deficiente?",
+        "opciones": [
+          "Yodotirosina desyodasa",
+          "Peroxidasa tiroidea",
+          "Desyodasa tipo 3",
+          "Tiroglobulina sintasa"
+        ],
+        "correcta": 0,
+        "explicacion": "Sin la yodotirosina desyodasa el yodo de MIT y DIT no se recicla y se pierde, lo que produce deficiencia de yodo intratiroidea."
+      },
+      {
+        "tema": "Síntesis de T4 y T3",
+        "modulo": "m4",
+        "caso": "Paciente con TSH normal pregunta de dónde sale su T3.",
+        "pregunta": "¿Cuál es la principal fuente de T3 circulante?",
+        "opciones": [
+          "Secreción directa de la tiroides",
+          "Síntesis hepática a partir de tirosina",
+          "Conversión periférica de T4 a T3",
+          "Liberación desde la hipófisis"
+        ],
+        "correcta": 2,
+        "explicacion": "Alrededor del 80 % de la T3 se forma en los tejidos por desyodasas a partir de la T4."
+      },
+      {
+        "tema": "Transporte y desyodasas",
+        "modulo": "m5",
+        "caso": "Mujer de 28 años con 12 semanas de embarazo, asintomática: T4 total elevada, T4 libre y TSH normales.",
+        "pregunta": "¿Cuál es la explicación?",
+        "opciones": [
+          "Hipertiroidismo subclínico",
+          "Resistencia a hormonas tiroideas",
+          "Adenoma productor de TSH",
+          "Aumento de la TBG por estrógenos"
+        ],
+        "correcta": 3,
+        "explicacion": "Los estrógenos elevan la TBG; aumenta la hormona total sin cambiar la libre."
+      },
+      {
+        "tema": "Transporte y desyodasas",
+        "modulo": "m5",
+        "caso": "Paciente en terapia intensiva por choque séptico con T3 baja, T3 inversa alta y TSH normal.",
+        "pregunta": "¿Qué enzima contribuye más a este patrón?",
+        "opciones": [
+          "Aumento de la peroxidasa tiroidea",
+          "Deficiencia del NIS",
+          "Aumento de la desyodasa tipo 2 hepática",
+          "Aumento de la desyodasa tipo 3 y menor actividad de la tipo 1"
+        ],
+        "correcta": 3,
+        "explicacion": "En el eutiroideo enfermo baja la conversión periférica a T3 y aumenta la inactivación a T3 inversa."
+      },
+      {
+        "tema": "Transporte y desyodasas",
+        "modulo": "m5",
+        "caso": "Lactante varón de 8 meses con hipotonía grave, retraso del desarrollo, T3 libre alta y T4 libre baja.",
+        "pregunta": "¿Qué diagnóstico sugiere?",
+        "opciones": [
+          "Hipotiroidismo congénito por agenesia",
+          "Enfermedad de Graves neonatal",
+          "Deficiencia de TBG",
+          "Síndrome de Allan-Herndon-Dudley"
+        ],
+        "correcta": 3,
+        "explicacion": "La falla del transportador MCT8, ligada al X, impide que la hormona llegue a las neuronas y da este perfil hormonal."
+      },
+      {
+        "tema": "Eje tiroideo y acciones",
+        "modulo": "m6",
+        "caso": "Mujer de 45 años con fatiga, LDL de 210 mg/dL y TSH de 18 mUI/L.",
+        "pregunta": "¿Qué conducta es adecuada antes de iniciar una estatina?",
+        "opciones": [
+          "Iniciar estatina de alta intensidad de inmediato",
+          "Tratar el hipotiroidismo y volver a medir los lípidos",
+          "Indicar fibrato",
+          "Solicitar prueba genética de hipercolesterolemia familiar"
+        ],
+        "correcta": 1,
+        "explicacion": "El hipotiroidismo es causa secundaria de dislipidemia; al corregirlo el LDL suele bajar."
+      },
+      {
+        "tema": "Eje tiroideo y acciones",
+        "modulo": "m6",
+        "caso": "Hombre con hipertiroidismo por enfermedad de Graves y frecuencia de 118 lpm.",
+        "pregunta": "¿Qué mecanismo explica la taquicardia?",
+        "opciones": [
+          "Aumento del tono vagal",
+          "Disminución de la bomba Na⁺/K⁺",
+          "Hipocalcemia",
+          "Más receptores β y mayor sensibilidad a catecolaminas"
+        ],
+        "correcta": 3,
+        "explicacion": "La T3 aumenta la expresión de receptores β-adrenérgicos y de proteínas contráctiles del miocardio."
+      },
+      {
+        "tema": "Eje tiroideo y acciones",
+        "modulo": "m6",
+        "caso": "Mujer con hipotiroidismo primario no tratado y galactorrea.",
+        "pregunta": "¿Qué explica la galactorrea?",
+        "opciones": [
+          "La TSH se une al receptor de prolactina",
+          "Falta de estrógenos",
+          "Exceso de dopamina",
+          "La TRH elevada estimula a los lactotropos"
+        ],
+        "correcta": 3,
+        "explicacion": "En el hipotiroidismo primario la TRH aumenta y, además de la TSH, estimula la secreción de prolactina."
+      },
+      {
+        "tema": "Trastornos tiroideos",
+        "modulo": "m7",
+        "caso": "Recién nacido de 5 días con TSH de 60 mUI/L en el tamiz neonatal, confirmada en suero con T4 libre baja.",
+        "pregunta": "¿Cuál es la conducta?",
+        "opciones": [
+          "Iniciar levotiroxina de inmediato",
+          "Repetir el tamiz a los 6 meses",
+          "Esperar a que aparezcan síntomas",
+          "Dar yodo oral"
+        ],
+        "correcta": 0,
+        "explicacion": "El tratamiento temprano (antes de las 2 semanas) previene la discapacidad intelectual."
+      },
+      {
+        "tema": "Trastornos tiroideos",
+        "modulo": "m7",
+        "caso": "Niño de 10 años con bocio, taquicardia, déficit de atención; T4 libre alta y TSH de 3.5 mUI/L; resonancia de hipófisis normal; su padre tiene el mismo perfil.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Resistencia a hormonas tiroideas",
+          "Enfermedad de Graves",
+          "Tiroiditis subaguda",
+          "Hipotiroidismo central"
+        ],
+        "correcta": 0,
+        "explicacion": "Hormona alta con TSH no suprimida, carácter familiar e hipófisis normal sugieren mutación del receptor TRβ."
+      },
+      {
+        "tema": "Trastornos tiroideos",
+        "modulo": "m7",
+        "caso": "Mujer de 70 años con T4 libre baja y TSH de 0.8 mUI/L; antecedente de cirugía de hipófisis.",
+        "pregunta": "¿Qué tipo de hipotiroidismo tiene?",
+        "opciones": [
+          "Primario",
+          "Subclínico",
+          "Por resistencia periférica",
+          "Central"
+        ],
+        "correcta": 3,
+        "explicacion": "Con daño hipofisario la TSH no sube aunque la T4 esté baja; la TSH no sirve para vigilar el tratamiento."
+      },
+      {
+        "tema": "Prolactina",
+        "modulo": "m8",
+        "caso": "Mujer de 30 años con esquizofrenia tratada con risperidona; presenta galactorrea y amenorrea; prueba de embarazo negativa.",
+        "pregunta": "¿Cuál es el mecanismo más probable?",
+        "opciones": [
+          "Bloqueo de receptores D2 de los lactotropos",
+          "Exceso de TRH",
+          "Adenoma productor de GH",
+          "Deficiencia de estrógenos"
+        ],
+        "correcta": 0,
+        "explicacion": "Los antipsicóticos bloquean la dopamina y quitan el freno sobre la prolactina."
+      },
+      {
+        "tema": "Prolactina",
+        "modulo": "m8",
+        "caso": "Mujer de 26 años con prolactina de 180 ng/mL y microadenoma hipofisario de 7 mm; desea embarazo.",
+        "pregunta": "¿Cuál es el tratamiento de primera línea?",
+        "opciones": [
+          "Cirugía transesfenoidal",
+          "Radioterapia",
+          "Metoclopramida",
+          "Cabergolina"
+        ],
+        "correcta": 3,
+        "explicacion": "Los agonistas dopaminérgicos normalizan la prolactina, reducen el tumor y restauran la ovulación."
+      },
+      {
+        "tema": "Prolactina",
+        "modulo": "m8",
+        "caso": "Mujer con galactorrea, prolactina de 45 ng/mL, fatiga y estreñimiento.",
+        "pregunta": "¿Qué estudio debe solicitarse además de la prueba de embarazo?",
+        "opciones": [
+          "Cortisol nocturno",
+          "TSH",
+          "IGF-1",
+          "Calcio sérico"
+        ],
+        "correcta": 1,
+        "explicacion": "El hipotiroidismo primario eleva la TRH, que estimula la prolactina; se corrige con levotiroxina."
+      },
+      {
+        "tema": "Páncreas endocrino",
+        "modulo": "m9",
+        "caso": "Enfermera de 32 años con hipoglucemia de 38 mg/dL, insulina muy alta y péptido C indetectable.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Administración de insulina exógena",
+          "Insulinoma",
+          "Uso de sulfonilureas",
+          "Insuficiencia suprarrenal"
+        ],
+        "correcta": 0,
+        "explicacion": "La insulina comercial no contiene péptido C; con secreción propia ambos estarían altos."
+      },
+      {
+        "tema": "Páncreas endocrino",
+        "modulo": "m9",
+        "caso": "Estudiante pregunta qué órgano recibe primero la insulina secretada.",
+        "pregunta": "¿Cuál es la respuesta?",
+        "opciones": [
+          "El músculo esquelético",
+          "El hígado, por la vena porta",
+          "El riñón",
+          "El cerebro"
+        ],
+        "correcta": 1,
+        "explicacion": "El drenaje portal expone al hígado a concentraciones altas de insulina; ahí se extrae alrededor de la mitad."
+      },
+      {
+        "tema": "Páncreas endocrino",
+        "modulo": "m9",
+        "caso": "Al estudiar el islote se observa una célula que frena tanto a la insulina como al glucagón.",
+        "pregunta": "¿Qué célula es?",
+        "opciones": [
+          "Célula δ (somatostatina)",
+          "Célula α",
+          "Célula PP",
+          "Célula ε"
+        ],
+        "correcta": 0,
+        "explicacion": "La somatostatina inhibe de forma paracrina la secreción de insulina y glucagón."
+      },
+      {
+        "tema": "Secreción de insulina",
+        "modulo": "m10",
+        "caso": "Joven de 19 años con glucosa de ayuno entre 105 y 130 mg/dL desde la infancia, sin progresión, y padre y abuelo con el mismo hallazgo.",
+        "pregunta": "¿Qué gen está alterado con mayor probabilidad?",
+        "opciones": [
+          "Receptor de insulina",
+          "Gen de la leptina",
+          "HLA-DR3",
+          "Glucocinasa"
+        ],
+        "correcta": 3,
+        "explicacion": "MODY 2: la glucocinasa mutada sube el umbral de glucosa para secretar insulina; hiperglucemia leve y estable."
+      },
+      {
+        "tema": "Secreción de insulina",
+        "modulo": "m10",
+        "caso": "Paciente con diabetes tipo 2 inicia glibenclamida.",
+        "pregunta": "¿Cuál es su mecanismo de acción?",
+        "opciones": [
+          "Activa el receptor de GLP-1",
+          "Cierra el canal de potasio sensible a ATP al unirse a SUR1",
+          "Inhibe la DPP-4",
+          "Aumenta la translocación de GLUT4"
+        ],
+        "correcta": 1,
+        "explicacion": "Las sulfonilureas despolarizan la célula β sin necesidad de glucosa; por eso pueden causar hipoglucemia."
+      },
+      {
+        "tema": "Secreción de insulina",
+        "modulo": "m10",
+        "caso": "En un experimento se da la misma carga de glucosa por vía oral y por vía intravenosa.",
+        "pregunta": "¿Por qué la vía oral libera más insulina?",
+        "opciones": [
+          "Por las incretinas GLP-1 y GIP del intestino",
+          "Porque la glucosa oral se absorbe más rápido",
+          "Por el glucagón intestinal",
+          "Por estímulo simpático"
+        ],
+        "correcta": 0,
+        "explicacion": "El efecto incretina explica hasta la mitad o más de la insulina liberada tras comer."
+      },
+      {
+        "tema": "Acciones de la insulina",
+        "modulo": "m11",
+        "caso": "Paciente con potasio de 7.1 mEq/L y ondas T picudas.",
+        "pregunta": "¿Por qué se administra insulina con glucosa?",
+        "opciones": [
+          "Activa la bomba Na⁺/K⁺ y mete potasio a las células",
+          "Aumenta la excreción renal de potasio",
+          "Estabiliza la membrana del miocardio",
+          "Une el potasio en el intestino"
+        ],
+        "correcta": 0,
+        "explicacion": "La insulina redistribuye el potasio al interior celular en 15–30 minutos; el calcio es el que estabiliza la membrana."
+      },
+      {
+        "tema": "Acciones de la insulina",
+        "modulo": "m11",
+        "caso": "Después de una comida rica en carbohidratos, el hígado reduce la oxidación de ácidos grasos.",
+        "pregunta": "¿Qué molécula explica este efecto?",
+        "opciones": [
+          "Acetoacetato",
+          "AMPc",
+          "Glucagón",
+          "Malonil-CoA"
+        ],
+        "correcta": 3,
+        "explicacion": "El malonil-CoA, producido por acción de la insulina, inhibe a la CPT-1 y bloquea la β-oxidación."
+      },
+      {
+        "tema": "Acciones de la insulina",
+        "modulo": "m11",
+        "caso": "En el tejido adiposo la insulina frena la liberación de ácidos grasos.",
+        "pregunta": "¿Qué enzima inhibe?",
+        "opciones": [
+          "Lipoproteína lipasa",
+          "Glucógeno sintasa",
+          "Lipasa sensible a hormona",
+          "Acetil-CoA carboxilasa"
+        ],
+        "correcta": 2,
+        "explicacion": "La insulina inactiva la lipasa sensible a hormona y estimula la lipoproteína lipasa: guarda grasa."
+      },
+      {
+        "tema": "Glucagón",
+        "modulo": "m12",
+        "caso": "Paciente con hipoglucemia grave e inconsciente en su casa; el familiar no puede canalizar una vena.",
+        "pregunta": "¿Qué medicamento puede aplicar?",
+        "opciones": [
+          "Insulina regular",
+          "Octreotida",
+          "Glucagón intramuscular o intranasal",
+          "Glucosa por vía oral"
+        ],
+        "correcta": 2,
+        "explicacion": "El glucagón moviliza el glucógeno hepático; no dar nada por vía oral a un paciente inconsciente."
+      },
+      {
+        "tema": "Glucagón",
+        "modulo": "m12",
+        "caso": "Durante un sprint el músculo degrada su glucógeno y produce lactato.",
+        "pregunta": "¿Qué hormona estimula esta glucogenólisis muscular?",
+        "opciones": [
+          "Glucagón",
+          "Insulina",
+          "Cortisol",
+          "Adrenalina"
+        ],
+        "correcta": 3,
+        "explicacion": "El músculo responde a la adrenalina (receptores β2), no al glucagón."
+      },
+      {
+        "tema": "Glucagón",
+        "modulo": "m12",
+        "caso": "Paciente con diabetes tipo 1 de 25 años de evolución que ya no siente síntomas de hipoglucemia.",
+        "pregunta": "¿Qué alteración de la contrarregulación es típica?",
+        "opciones": [
+          "Exceso de cortisol",
+          "Pérdida de la respuesta del glucagón y menor respuesta adrenérgica",
+          "Hipersecreción de glucagón",
+          "Aumento de la secreción de insulina propia"
+        ],
+        "correcta": 1,
+        "explicacion": "Con los años se pierde la respuesta del glucagón y, tras hipoglucemias repetidas, también la adrenérgica."
+      },
+      {
+        "tema": "Ayuno y ejercicio",
+        "modulo": "m13",
+        "caso": "Persona en ayuno de 5 días por huelga de hambre.",
+        "pregunta": "¿Qué combustible ahorra la proteína muscular al ser usado por el cerebro?",
+        "opciones": [
+          "Ácidos grasos libres",
+          "Lactato",
+          "Glucógeno muscular",
+          "Cuerpos cetónicos"
+        ],
+        "correcta": 3,
+        "explicacion": "Los ácidos grasos no cruzan bien la barrera hematoencefálica; las cetonas sí y reducen la gluconeogénesis desde proteína."
+      },
+      {
+        "tema": "Ayuno y ejercicio",
+        "modulo": "m13",
+        "caso": "Adolescente con diabetes tipo 1 juega fútbol 90 minutos tras aplicarse su dosis habitual de insulina.",
+        "pregunta": "¿Qué riesgo aumenta y por qué?",
+        "opciones": [
+          "Cetoacidosis por exceso de glucagón",
+          "Hipoglucemia, porque el músculo capta glucosa por GLUT4 sin insulina",
+          "Hiperglucemia por cortisol",
+          "Hiperpotasemia por la contracción muscular"
+        ],
+        "correcta": 1,
+        "explicacion": "El ejercicio suma su efecto al de la insulina; se ajusta la dosis o se toman carbohidratos."
+      },
+      {
+        "tema": "Ayuno y ejercicio",
+        "modulo": "m13",
+        "caso": "El lactato que produce el músculo durante el ejercicio intenso regresa al hígado.",
+        "pregunta": "¿Qué ocurre con él?",
+        "opciones": [
+          "Se convierte en glucógeno muscular",
+          "Se elimina por el pulmón",
+          "Se transforma en cuerpos cetónicos",
+          "Se convierte en glucosa (ciclo de Cori)"
+        ],
+        "correcta": 3,
+        "explicacion": "El hígado usa el lactato para la gluconeogénesis y devuelve glucosa al músculo."
+      },
+      {
+        "tema": "Lipoproteínas",
+        "modulo": "m14",
+        "caso": "Niño de 8 años con dolor abdominal recurrente, xantomas eruptivos, triglicéridos de 3 500 mg/dL y suero lechoso.",
+        "pregunta": "¿Qué deficiencia es más probable?",
+        "opciones": [
+          "Receptor de LDL",
+          "Apo A-I",
+          "HMG-CoA reductasa",
+          "Lipoproteína lipasa o apo C-II"
+        ],
+        "correcta": 3,
+        "explicacion": "Sin lipoproteína lipasa funcional se acumulan quilomicrones; el riesgo principal es la pancreatitis."
+      },
+      {
+        "tema": "Lipoproteínas",
+        "modulo": "m14",
+        "caso": "Mujer de 35 años con LDL de 280 mg/dL, xantomas tendinosos y padre con infarto a los 42 años.",
+        "pregunta": "¿Qué alteración es más probable?",
+        "opciones": [
+          "Deficiencia de lipoproteína lipasa",
+          "Exceso de apo A-I",
+          "Deficiencia de LCAT",
+          "Mutación del receptor de LDL"
+        ],
+        "correcta": 3,
+        "explicacion": "La hipercolesterolemia familiar suele deberse a mutaciones del receptor de LDL (o de apo B o PCSK9)."
+      },
+      {
+        "tema": "Lipoproteínas",
+        "modulo": "m14",
+        "caso": "Paciente pregunta cómo funcionan las estatinas.",
+        "pregunta": "¿Qué enzima inhiben?",
+        "opciones": [
+          "Lipoproteína lipasa",
+          "HMG-CoA reductasa",
+          "Acetil-CoA carboxilasa",
+          "Lipasa sensible a hormona"
+        ],
+        "correcta": 1,
+        "explicacion": "Al bajar la síntesis hepática de colesterol aumentan los receptores de LDL y baja el LDL sérico."
+      },
+      {
+        "tema": "Tejido adiposo",
+        "modulo": "m15",
+        "caso": "Recién nacido expuesto al frío mantiene su temperatura sin tiritar.",
+        "pregunta": "¿Qué mecanismo lo permite?",
+        "opciones": [
+          "Contracción muscular involuntaria",
+          "Vasodilatación cutánea",
+          "Aumento de la insulina",
+          "Termogénesis de la grasa parda por UCP1"
+        ],
+        "correcta": 3,
+        "explicacion": "El neonato tiene abundante grasa parda; la UCP1 disipa el gradiente de protones como calor."
+      },
+      {
+        "tema": "Tejido adiposo",
+        "modulo": "m15",
+        "caso": "Paciente con diabetes tipo 2 y obesidad inicia pioglitazona.",
+        "pregunta": "¿Cuál es su mecanismo de acción?",
+        "opciones": [
+          "Agonista de PPARγ que mejora la sensibilidad a la insulina",
+          "Inhibidor de SGLT2",
+          "Agonista del receptor de GLP-1",
+          "Bloqueo del canal KATP"
+        ],
+        "correcta": 0,
+        "explicacion": "Las tiazolidinedionas activan PPARγ, aumentan la adiponectina y redistribuyen la grasa; pueden causar edema y aumento de peso."
+      },
+      {
+        "tema": "Tejido adiposo",
+        "modulo": "m15",
+        "caso": "Hombre con cintura de 112 cm y resistencia a la insulina.",
+        "pregunta": "¿Qué esperas en sus adipocinas?",
+        "opciones": [
+          "Adiponectina alta y leptina baja",
+          "Leptina y adiponectina bajas",
+          "TNF-α bajo",
+          "Adiponectina baja y TNF-α alto"
+        ],
+        "correcta": 3,
+        "explicacion": "La grasa visceral inflamada baja la adiponectina y eleva las citocinas proinflamatorias."
+      },
+      {
+        "tema": "Resistencia a la insulina",
+        "modulo": "m16",
+        "caso": "Mujer de 38 años con IMC de 33, glucosa de ayuno de 112 mg/dL y HbA1c de 6.1 %.",
+        "pregunta": "¿Qué intervención reduce más el riesgo de diabetes?",
+        "opciones": [
+          "Pérdida de 7 % de peso con 150 min/semana de actividad física",
+          "Metformina sola sin cambios de hábitos",
+          "Insulina basal",
+          "Dieta sin carbohidratos por 2 semanas"
+        ],
+        "correcta": 0,
+        "explicacion": "El cambio de estilo de vida redujo 58 % la progresión a diabetes en el DPP, más que la metformina."
+      },
+      {
+        "tema": "Resistencia a la insulina",
+        "modulo": "m16",
+        "caso": "Un grupo de investigación quiere medir con la mayor precisión la sensibilidad a la insulina.",
+        "pregunta": "¿Qué método es el estándar de oro?",
+        "opciones": [
+          "HOMA-IR",
+          "Clamp euglucémico hiperinsulinémico",
+          "HbA1c",
+          "Glucosa de ayuno"
+        ],
+        "correcta": 1,
+        "explicacion": "El clamp mide cuánta glucosa hay que infundir para mantener la glucemia con insulina alta constante."
+      },
+      {
+        "tema": "Resistencia a la insulina",
+        "modulo": "m16",
+        "caso": "Paciente con obesidad central, triglicéridos de 260 mg/dL y HDL de 34 mg/dL.",
+        "pregunta": "¿Qué explica los triglicéridos altos?",
+        "opciones": [
+          "El hígado sigue formando grasa y VLDL pese a la resistencia a la insulina",
+          "Deficiencia de apo B-100",
+          "Exceso de lipoproteína lipasa",
+          "Aumento de la captación de VLDL"
+        ],
+        "correcta": 0,
+        "explicacion": "La resistencia hepática es selectiva: no frena la gluconeogénesis, pero la lipogénesis continúa."
+      },
+      {
+        "tema": "Diabetes mellitus",
+        "modulo": "m17",
+        "caso": "Hombre de 50 años asintomático con glucosa de ayuno de 131 mg/dL en un chequeo.",
+        "pregunta": "¿Cuál es el siguiente paso?",
+        "opciones": [
+          "Diagnosticar diabetes e iniciar insulina",
+          "Diagnosticar prediabetes",
+          "Repetir una prueba diagnóstica para confirmar",
+          "Solicitar péptido C"
+        ],
+        "correcta": 2,
+        "explicacion": "Sin síntomas ni hiperglucemia inequívoca se necesitan dos resultados alterados."
+      },
+      {
+        "tema": "Diabetes mellitus",
+        "modulo": "m17",
+        "caso": "Niña de 9 años con poliuria, polidipsia, pérdida de 4 kg y glucosa al azar de 380 mg/dL; anticuerpos anti-GAD positivos.",
+        "pregunta": "¿Cuál es el mecanismo de su diabetes?",
+        "opciones": [
+          "Resistencia a la insulina por obesidad",
+          "Destrucción autoinmune de las células β",
+          "Mutación de la glucocinasa",
+          "Exceso de hormona de crecimiento"
+        ],
+        "correcta": 1,
+        "explicacion": "Es diabetes tipo 1: deficiencia absoluta de insulina por autoinmunidad."
+      },
+      {
+        "tema": "Diabetes mellitus",
+        "modulo": "m17",
+        "caso": "Mujer de 44 años con HbA1c de 6.0 % y glucosa de ayuno de 104 mg/dL.",
+        "pregunta": "¿Cómo se clasifica?",
+        "opciones": [
+          "Diabetes mellitus",
+          "Normal",
+          "Prediabetes",
+          "Diabetes gestacional"
+        ],
+        "correcta": 2,
+        "explicacion": "HbA1c 5.7–6.4 % y ayuno 100–125 mg/dL corresponden a prediabetes."
+      },
+      {
+        "tema": "Crisis hiperglucémicas",
+        "modulo": "m18",
+        "caso": "Joven de 17 años con DM1: glucosa de 480 mg/dL, pH de 7.12, bicarbonato de 9 mEq/L, cetonas de 5 mmol/L y potasio de 3.0 mEq/L. Ya recibió 1 L de solución salina.",
+        "pregunta": "¿Cuál es el siguiente paso?",
+        "opciones": [
+          "Iniciar insulina regular 0.1 U/kg/h de inmediato",
+          "Reponer potasio antes de iniciar la insulina",
+          "Administrar bicarbonato",
+          "Iniciar insulina subcutánea de acción prolongada"
+        ],
+        "correcta": 1,
+        "explicacion": "Con K < 3.5 mEq/L la insulina puede causar hipopotasemia grave y arritmias; primero se repone el potasio."
+      },
+      {
+        "tema": "Crisis hiperglucémicas",
+        "modulo": "m18",
+        "caso": "Mujer de 78 años con DM2, confusión, glucosa de 920 mg/dL, osmolalidad efectiva de 345 mOsm/kg, pH de 7.36 y cetonas mínimas.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Estado hiperglucémico hiperosmolar",
+          "Cetoacidosis diabética",
+          "Acidosis láctica",
+          "Hipoglucemia"
+        ],
+        "correcta": 0,
+        "explicacion": "Hiperglucemia extrema con hiperosmolalidad y sin acidosis cetónica define el EHH."
+      },
+      {
+        "tema": "Crisis hiperglucémicas",
+        "modulo": "m18",
+        "caso": "Paciente con CAD en tratamiento: glucosa de 230 mg/dL, pH de 7.24 y cetonas de 2.5 mmol/L.",
+        "pregunta": "¿Qué ajuste corresponde?",
+        "opciones": [
+          "Suspender la insulina",
+          "Aumentar la insulina al doble sin glucosa",
+          "Iniciar bicarbonato",
+          "Agregar dextrosa y continuar la insulina IV"
+        ],
+        "correcta": 3,
+        "explicacion": "La cetosis aún no se resuelve: se da glucosa para seguir con la insulina sin causar hipoglucemia."
+      },
+      {
+        "tema": "Insulinoterapia",
+        "modulo": "m19",
+        "caso": "Paciente con DM2 y glucosa variable sin explicación; a la exploración tiene un abultamiento blando en el abdomen donde siempre se inyecta.",
+        "pregunta": "¿Cuál es la causa más probable?",
+        "opciones": [
+          "Alergia a la insulina",
+          "Resistencia a la insulina por anticuerpos",
+          "Insulinoma",
+          "Lipohipertrofia con absorción errática de insulina"
+        ],
+        "correcta": 3,
+        "explicacion": "Rotar los sitios de aplicación corrige la variabilidad causada por la lipohipertrofia."
+      },
+      {
+        "tema": "Insulinoterapia",
+        "modulo": "m19",
+        "caso": "Paciente con DM1 usa NPH dos veces al día y tiene hipoglucemias a las 3:00 h.",
+        "pregunta": "¿Qué cambio reduce este riesgo?",
+        "opciones": [
+          "Aumentar la NPH nocturna",
+          "Agregar insulina regular a la cena",
+          "Cambiar a un análogo basal como glargina o degludec",
+          "Suspender la insulina nocturna"
+        ],
+        "correcta": 2,
+        "explicacion": "Los análogos basales no tienen el pico de la NPH y causan menos hipoglucemia nocturna."
+      },
+      {
+        "tema": "Insulinoterapia",
+        "modulo": "m19",
+        "caso": "Hombre con DM2 y glucosa de 54 mg/dL, consciente y sudoroso.",
+        "pregunta": "¿Cuál es el manejo inicial?",
+        "opciones": [
+          "15 g de glucosa oral y revisar en 15 minutos",
+          "Glucagón intramuscular",
+          "Glucosa al 50 % IV de inmediato",
+          "Esperar a la siguiente comida"
+        ],
+        "correcta": 0,
+        "explicacion": "Si el paciente está consciente y puede tragar se usa la regla 15-15."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/metabolismo_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/metabolismo_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/metabolismo_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/metabolismo_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/metabolismo_hoja.pdf"
+      }
+    ]
+  }
+}
