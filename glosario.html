@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Glosario médico | KronosMedicine</title>
+  <title>KronosMedicine</title>
   <meta name="description" content="Glosario de términos médicos explicados en lenguaje sencillo.">
   <link rel="icon" href="assets/img/logo.png">
   <link rel="stylesheet" href="assets/css/styles.css?v=20261215f">
@@ -51,7 +51,7 @@
             $('nombre').textContent = x.termino;
             $('def').textContent = x.definicion;
             $('mas').href = 'https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus-spanish&query=' + encodeURIComponent(x.termino.replace(/\s*\(.*\)$/, ''));
-            document.title = x.termino + ' | Glosario KronosMedicine';
+            
           } else { $('noEncontrado').hidden = false; }
         }
         function pintar(q) {

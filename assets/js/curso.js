@@ -51,7 +51,6 @@ Promise.all([
 
 function init(data) {
   DATA = data;
-  document.title = `${data.titulo} | KronosMedicine`;
   $('crumb').innerHTML = `<a href="catalogo.html">Catálogo</a> · ${data.especialidad === data.titulo ? '' : `${esc(data.especialidad)} · `}${esc(data.titulo)}`;
   $('drawerTitulo').textContent = data.titulo;
 

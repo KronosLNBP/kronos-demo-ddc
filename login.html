@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iniciar sesión | KronosMedicine</title>
+    <title>KronosMedicine</title>
     <link rel="icon" href="assets/img/logo.png">
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
@@ -83,7 +83,7 @@
           cambio.textContent = 'Inicia sesión';
           const p2 = new URLSearchParams(params); p2.delete('modo');
           cambio.href = 'login.html' + (p2.toString() ? '?' + p2.toString() : '');
-          document.title = 'Crea tu cuenta | KronosMedicine';
+          
       } else {
           const p2 = new URLSearchParams(params); p2.set('modo', 'registro');
           document.getElementById('login-cambio').href = 'login.html?' + p2.toString();
