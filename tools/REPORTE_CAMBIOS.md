@@ -9,6 +9,7 @@
 - Pendiente: en login.html el enlace "Políticas de Privacidad" sigue apuntando a "#" (falta el texto de la política).
 
 ## 2026-12-15 (a pedido de Manuel)
+- Versión 6.14: título de la página de inicio "KronosMedicine" (se ve así en la pestaña y al guardar en marcadores).
 - Versión 6.13: créditos académicos a nombre del Grupo Empresarial Díaz (enlace a grupoempresarialdiaz.com.mx, que incluye la Clínica de Rodillas). Equipo de desarrollo para Nosotros anotado de forma condicional para la versión 16.0.
 - Versión 6.12: el tema de temporada solo se aplica en inicio, glosario, nosotros y planes; la franja ya no tiene ✕ y desaparece sola a los 10 segundos (una vez por página en cada visita).
 - Versión 6.11: temporada de fiestas del 12 dic al 6 ene; nuevos temas: primavera (20–21 mar), otoño (22 sep), Día Mundial contra el Cáncer (4 feb), Cáncer de Mama (19 oct), Día Nacional de la Lucha contra el Cáncer (26 oct) y Cáncer de Pulmón (17 nov).
