@@ -456,3 +456,13 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 .legal > .indice { text-align: left; }
 /* 2026-12-15: la marca de agua de los videos (proteccion.js) no debe ensanchar la página en celular */
 body.course { overflow-x: clip; }
+
+/* Nosotros: para quién es */
+.nos-personas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 14px 0 34px; }
+.nos-persona { background: var(--surface, #141b33); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.nos-persona.destacada { border: 2px solid var(--accent, #4fd1c5); background: linear-gradient(160deg, rgba(79,209,197,.12), var(--surface, #141b33) 60%); }
+.nos-persona h3 { margin: 10px 0 8px; font-size: 1.2rem; }
+.nos-persona p { margin: 0; line-height: 1.6; color: var(--muted); }
+.nos-tag { display: inline-block; margin: 10px 0 0 !important; padding: 4px 10px; border-radius: 99px; background: var(--accent, #4fd1c5); color: #0b1020 !important; font-weight: 800; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; }
+.nosotros section.nos-persona { padding: 22px; margin: 0; }
+@media (min-width: 900px) { .nos-persona.destacada { grid-column: span 1; } }

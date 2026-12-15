@@ -69,6 +69,18 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 ## Pantalla de carga con consejos (pedido de Manuel, 2026-12-15)
 - `assets/js/consejos.js` muestra consejos rápidos de estudio mientras cargan curso, catálogo, perfil, planes, aula y shorts. Se pueden agregar consejos a la lista `CONSEJOS` (frases cortas, prácticas, con palabras propias). Incluirlo en páginas nuevas que esperen la sesión de Firebase.
 
+## Temas de temporada (pedido de Manuel, 2026-12-15)
+- `assets/js/temas.js` cambia el color de acento y muestra una franja con saludo (que se puede cerrar) en fechas especiales, en hora del centro de México: Año Nuevo (31 dic–1 ene), Reyes (6 ene), Amor y Amistad (14 feb), Día del Niño (30 abr), Día del Trabajo (1 may), Batalla de Puebla (5 may), Día de las Madres (10 may), Día del Maestro (15 may), Independencia (15–16 sep), 21 de septiembre (Día Internacional de la Paz, Día Mundial del Alzheimer, Día de la Lucha Libre mexicana y flores amarillas), Halloween (31 oct), Día de Muertos (1–2 nov), Revolución (20 nov) y Navidad (24–25 dic). Vista previa con `?tema=<id>`. Para agregar fechas, sumar un elemento a `TEMAS`; mantenerlo discreto (menos es más).
+
+## Traducción al inglés — "arma secreta" de Manuel (CONDICIONAL, no hacer antes)
+- NO traducir nada mientras la versión de `content/version.json` sea menor a 15.0, salvo que Manuel lo ordene en el chat.
+- Cuando la versión llegue a 15.0 o más, la tarea nocturna empieza la traducción al inglés de toda la plataforma, poco a poco (1–2 cursos por noche):
+  1. Estructura: cada curso traducido en `content/en/<id>.json` (mismo formato), glosario en `content/en/glosario.json`, textos de la interfaz en un archivo de traducciones; el español sigue siendo el idioma principal.
+  2. En Mi perfil (app.html), opción para cambiar el idioma (Español / English), guardada en la cuenta del alumno; al cambiarlo, toda la plataforma se muestra en inglés: cursos, resúmenes, flash cards, preguntas, glosario, menús, términos y condiciones y páginas de información.
+  3. Excepción: los videos no se traducen (se quedan como están).
+  4. Términos y condiciones: versión en inglés y una cláusula que explique que la traducción se hizo con apoyo de inteligencia artificial y que, ante cualquier diferencia, prevalece la versión en español.
+  5. Traducción médica cuidadosa (terminología correcta en inglés, sin copiar textos de terceros) y pruebas con Playwright en ambos idiomas antes de publicar.
+
 ## Cursos "Próximamente"
 - `content/proximamente.json` lista los cursos pendientes con su fecha estimada; el catálogo los muestra como "Próximamente" y la página de inicio también (entradas con `"disponible": false` en `plataforma.json`). Si cambia el calendario, actualizar las fechas.
 
