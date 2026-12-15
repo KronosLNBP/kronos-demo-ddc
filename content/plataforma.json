@@ -291,6 +291,15 @@
       ],
       "disponible": true,
       "premium": true
+    },
+    {
+      "id": "primeros-auxilios",
+      "titulo": "Primeros auxilios (experimental)",
+      "especialidad": "Urgencias",
+      "fecha": "fecha por confirmar",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false
     }
   ],
   "videos3d": [

@@ -30,6 +30,12 @@
       "titulo": "Psicología (experimental)",
       "especialidad": "Psicología",
       "fecha": "fecha por confirmar"
+    },
+    {
+      "id": "primeros-auxilios",
+      "titulo": "Primeros auxilios (experimental)",
+      "especialidad": "Urgencias",
+      "fecha": "fecha por confirmar"
     }
   ]
 }
