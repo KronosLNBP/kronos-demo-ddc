@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.15",
+  "actual": "6.16",
   "historial": [
+    {
+      "version": "6.16",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "Se restauran los títulos de cada página (solo la página de inicio dice «KronosMedicine»)."
+    },
     {
       "version": "6.15",
       "fecha": "15 de diciembre de 2026",

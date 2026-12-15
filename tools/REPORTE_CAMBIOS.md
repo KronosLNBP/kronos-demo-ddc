@@ -9,6 +9,7 @@
 - Pendiente: en login.html el enlace "Políticas de Privacidad" sigue apuntando a "#" (falta el texto de la política).
 
 ## 2026-12-15 (a pedido de Manuel)
+- Versión 6.16: se deshace el cambio de la 6.15; cada página recupera su título (p. ej. "Iniciar sesión | KronosMedicine"). Solo inicio queda como "KronosMedicine".
 - Versión 6.15: todas las páginas de alumnos con título "KronosMedicine" (también los títulos que cambiaban solos en curso, registro y glosario).
 - Versión 6.14: título de la página de inicio "KronosMedicine" (se ve así en la pestaña y al guardar en marcadores).
 - Versión 6.13: créditos académicos a nombre del Grupo Empresarial Díaz (enlace a grupoempresarialdiaz.com.mx, que incluye la Clínica de Rodillas). Equipo de desarrollo para Nosotros anotado de forma condicional para la versión 16.0.
