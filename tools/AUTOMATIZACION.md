@@ -37,7 +37,13 @@ Cada corrida empieza sin memoria: todo lo que necesita está aquí y en `tools/e
 
 ## Términos y condiciones, créditos, pie de página y videos
 - Los términos y condiciones (contenido hecho con IA, herramienta complementaria, no es consejo médico) y los créditos al Dr. Díaz Campuzano con enlace a https://www.clinicaderodillas.com.mx/ están en `terminos.html`. No quitarlos.
-- `nosotros.html` tiene misión, visión, filosofía y valores (aprobada por Manuel). El equipo de trabajo se agregará al final, cuando estén dados de alta todos los cursos; no agregarlo antes.
+- `nosotros.html` tiene misión, visión, filosofía, "¿Para quién es KronosMedicine?" y valores (aprobada por Manuel).
+- Créditos: el contenido académico se atribuye al **Grupo Empresarial Díaz** (https://grupoempresarialdiaz.com.mx/), dirigido por su fundador, el Dr. Díaz Campuzano; la Clínica de Rodillas es una de sus empresas (cambio pedido por Manuel, 2026-12-15).
+
+## Equipo de desarrollo en Nosotros (CONDICIONAL: desde la versión 16.0)
+- NO publicar nombres del equipo mientras la versión de `content/version.json` sea menor a 16.0, salvo orden de Manuel.
+- Al llegar a la 16.0, agregar en nosotros.html una sección "Nuestro equipo" con: Saúl, Manuel, Tere, Laryza, Fernando Vargas, Dr. Díaz Campuzano y Yahir Molina. Antes de publicarla, confirmar con Manuel la escritura de los nombres y el puesto de cada uno; no inventar cargos. Mantenerla discreta (menos es más).
+- La traducción al inglés sigue condicionada a la versión 15.0.
 - `assets/js/terminos.js` pinta el pie compacto (Glosario · Términos y condiciones · Nosotros · redes sociales) en todas las páginas; en index solo llena los íconos de `[data-redes]`. Manuel pidió un pie poco saturado: no agregar bloques grandes al pie. Debe seguir incluido junto a `proteccion.js`. Íconos del pie: SOLO Facebook, Instagram y TikTok (TikTok en "Próximamente" hasta que pongan su URL en `REDES`). KronosMedicine es un producto digital sin oficinas: no agregar Google Maps, dirección física ni ícono de correo al pie (pedido del equipo, 2026-12-11). El correo de contacto de Kronos que aparece en `terminos.html#contacto` fue autorizado por Manuel (2026-12-10) como correo público oficial: no quitarlo ni confundirlo con un correo personal. Se arma con JavaScript para dificultar el spam. No agregar otros correos.
 - Los videos `assets/videos/intro-*.mp4` se publicaron el 2026-12-14 en la sección Videos 3D de inicio (entradas `kronos-*` en `videos3d` de `plataforma.json`, después de Melanoma). `intro-circulacion-sistemica.mp4` también se publicó (2026-12-15). Videos nuevos del equipo: comprimir a 720×1280 H.264 (CRF 26, -preset veryfast).
 

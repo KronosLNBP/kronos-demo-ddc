@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.12",
+  "actual": "6.13",
   "historial": [
+    {
+      "version": "6.13",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "Créditos académicos a nombre del Grupo Empresarial Díaz, con enlace a su sitio."
+    },
     {
       "version": "6.12",
       "fecha": "15 de diciembre de 2026",
