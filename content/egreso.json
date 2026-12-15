@@ -18,7 +18,7 @@
   {
    "n": 2,
    "area": "Geriatría",
-   "caso": "Mujer de 78 años llevada por su hijo porque tropezó en casa. En el último año la nota más aislada y distraída. Le cuesta leer de cerca y subir el volumen de la televisión. Signos vitales normales.",
+   "caso": "Mujer de 78 años llevada por su hijo porque tropezó en casa. En el último año la nota más aislada y distraída. Le cuesta leer de cerca y sube mucho el volumen de la televisión. Signos vitales normales.",
    "pregunta": "¿Qué cambio propio del envejecimiento explica su dificultad para ver de cerca?",
    "opciones": [
     "Pérdida de elasticidad y engrosamiento del cristalino",
@@ -1032,7 +1032,7 @@
   {
    "n": 80,
    "area": "Bioética",
-   "caso": "Mujer de 36 años con tres cesáreas previas que se le practicará una cuarta. Se le recomienda la oclusión tubaria por el alto riesgo de otro embarazo, pero la rechaza sin dar motivos.",
+   "caso": "Mujer de 36 años con tres cesáreas previas a quien se le practicará una cuarta. Se le recomienda la oclusión tubaria por el alto riesgo de otro embarazo, pero la rechaza sin dar motivos.",
    "pregunta": "¿Qué principio representa su decisión?",
    "opciones": [
     "Justicia",
@@ -1427,10 +1427,10 @@
    "opciones": [
     "Cuarta dosis de hexavalente y prevención de accidentes en el hogar",
     "Introducir frutos secos enteros en su dieta",
-    "Segunda dosis de SRP y dormir siempre boca arriba"
+    "Vacuna contra VPH y dormir siempre boca arriba"
    ],
    "correcta": 0,
-   "explicacion": "A los 18 meses corresponde el refuerzo de hexavalente (pentavalente); a esta edad los accidentes en casa son el principal riesgo. La segunda SRP es a los 6 años."
+   "explicacion": "A los 18 meses corresponde el refuerzo de hexavalente (pentavalente); a esta edad los accidentes en casa son el principal riesgo. También toca la segunda dosis de SRP (12 y 18 meses en el esquema mexicano vigente). La vacuna contra VPH se aplica más adelante, en la edad escolar."
   },
   {
    "n": 111,
@@ -1553,7 +1553,7 @@
    "n": 120,
    "area": "Endocrinología",
    "caso": "Hombre de 70 años con diabetes y pulsos pedios disminuidos, sin neuropatía ni deformidades.",
-   "pregunta": "¿Cada cuánto debe revisarse sistemáticamente sus pies?",
+   "pregunta": "¿Cada cuánto deben revisarse sus pies de forma sistemática?",
    "opciones": [
     "Solo si aparece una úlcera",
     "Cada 2 años",
@@ -2197,7 +2197,7 @@
     "Levonorgestrel 1.5 mg por vía oral en una sola toma"
    ],
    "correcta": 2,
-   "explicacion": "El levonorgestrel es anticoncepción de emergencia eficaz hasta 72 horas después de la relación (mejor entre más pronto); no es abortivo. También es buen momento para orientarla sobre un método regular."
+   "explicacion": "El levonorgestrel es anticoncepción de emergencia eficaz hasta 72 horas después de la relación (mejor cuanto más pronto); no es abortivo. También es buen momento para orientarla sobre un método regular."
   },
   {
    "n": 170,

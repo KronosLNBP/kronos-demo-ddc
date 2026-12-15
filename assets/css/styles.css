@@ -348,6 +348,8 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
   .check input { top: 0; left: 0; width: 100%; height: 100%; }
   /* 2026-12-14: índice de términos y "Volver al inicio" de login con área táctil de 44 px */
   .indice a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* 2026-12-15: enlace "Abrir en tamaño completo" de las infografías */
+  figcaption a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 /* Pie de página: redes sociales y sitio */
@@ -451,3 +453,6 @@ a.term:hover, a.term:focus-visible { color: var(--accent, #4fd1c5); }
 
 /* Términos y condiciones con texto justificado */
 .legal .legal-lista li, .legal > p, .legal .contacto p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.legal > .indice { text-align: left; }
+/* 2026-12-15: la marca de agua de los videos (proteccion.js) no debe ensanchar la página en celular */
+body.course { overflow-x: clip; }

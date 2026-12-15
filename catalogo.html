@@ -14,7 +14,7 @@
             <a href="index.html" class="flex items-center space-x-2 min-h-[44px] min-w-[44px]"><img src="assets/img/logo.png" alt="" class="h-9"><span class="text-xl font-bold text-white hidden sm:block">Kronos<span class="text-teal-300">Medicine</span></span></a>
             <div class="h-6 w-px bg-slate-700 hidden sm:block mx-2"></div>
             <a href="app.html" class="inline-flex items-center min-h-[44px] text-slate-400 hover:text-white transition bg-slate-700/50 hover:bg-slate-700 px-3 py-1.5 rounded-lg text-sm font-medium">Mi perfil</a>
-            <a href="shorts.html" class="text-slate-400 hover:text-white transition bg-slate-700/50 hover:bg-slate-700 px-3 py-1.5 rounded-lg text-sm font-medium hidden sm:inline">Shorts</a>
+            <a href="shorts.html" class="text-slate-400 hover:text-white transition bg-slate-700/50 hover:bg-slate-700 px-3 py-1.5 rounded-lg text-sm font-medium hidden sm:inline-flex items-center min-h-[44px]">Shorts</a>
         </div>
         <div class="flex items-center space-x-3">
             <span id="badge-premium" class="hidden bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-900 text-xs font-bold px-3 py-1 rounded-full">PREMIUM</span>
@@ -116,21 +116,21 @@
                     const inscrito = misCursos.includes(id);
                     const destino = c.contenido ? `curso.html?id=${encodeURIComponent(c.contenido)}` : `aula.html?id=${id}`;
                     const media = c.poster
-                        ? `<img src="${esc(c.poster)}" alt="" class="w-full h-48 object-cover" loading="lazy">`
+                        ? `<img src="${esc(c.poster)}" alt="" class="w-full aspect-video object-cover" loading="lazy">`
                         : c.videoUrl
                         ? `<iframe class="w-full h-48 bg-black pointer-events-none" src="${esc(c.videoUrl)}?controls=0&mute=1" title="${titulo}" frameborder="0" loading="lazy"></iframe>`
                         : `<div class="h-48 bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center"><img src="assets/img/logo.png" alt="" class="h-20 opacity-40"></div>`;
                     let boton;
-                    if (!isPremium) boton = `<a href="planes.html" class="w-full bg-slate-800 hover:bg-amber-500 border border-slate-700 hover:border-amber-400 text-slate-300 hover:text-slate-900 py-2.5 rounded-lg text-sm font-bold transition text-center mt-auto">🔒 Desbloquear Premium</a>`;
-                    else if (inscrito || c.contenido) boton = `<a href="${destino}" class="w-full bg-green-600 hover:bg-green-700 text-white py-2.5 rounded-lg text-sm font-semibold transition text-center mt-auto">Continuar aprendiendo →</a>`;
-                    else boton = `<button id="btn-add-${id}" onclick="agregarCurso('${id}')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2.5 rounded-lg text-sm font-semibold transition mt-auto">Agregar a mis cursos +</button>`;
+                    if (!isPremium) boton = `<a href="planes.html" class="inline-flex items-center justify-center min-h-[44px] w-full bg-slate-800 hover:bg-amber-500 border border-slate-700 hover:border-amber-400 text-slate-300 hover:text-slate-900 py-2.5 rounded-lg text-sm font-bold transition text-center mt-auto">🔒 Desbloquear Premium</a>`;
+                    else if (inscrito || c.contenido) boton = `<a href="${destino}" class="inline-flex items-center justify-center min-h-[44px] w-full bg-green-700 hover:bg-green-600 text-white py-2.5 rounded-lg text-sm font-semibold transition text-center mt-auto">Continuar aprendiendo →</a>`;
+                    else boton = `<button id="btn-add-${id}" onclick="agregarCurso('${id}')" class="inline-flex items-center justify-center min-h-[44px] w-full bg-blue-600 hover:bg-blue-700 text-white py-2.5 rounded-lg text-sm font-semibold transition mt-auto">Agregar a mis cursos +</button>`;
                     html += `
                     <div class="bg-slate-800 border border-slate-700 rounded-2xl overflow-hidden hover:border-slate-500 transition flex flex-col relative ${!isPremium ? 'opacity-80' : ''}">
                         <span class="absolute top-3 right-3 bg-slate-900/80 text-white text-[10px] font-bold px-3 py-1.5 rounded-full uppercase tracking-wider z-10 border border-slate-700">${nivel}</span>
                         <div class="relative">${media}</div>
                         <div class="p-6 flex-1 flex flex-col">
                             <h3 class="text-lg font-bold text-white mb-2 leading-tight">${titulo}</h3>${meta}
-                            <p class="text-slate-400 text-sm mb-6 flex-1 line-clamp-3">${desc}</p>
+                            <p class="text-slate-400 text-sm mb-6 flex-1">${desc}</p>
                             ${boton}
                         </div>
                     </div>`;
@@ -143,7 +143,7 @@
                         html += `
                     <div class="bg-slate-800/60 border border-dashed border-slate-600 rounded-2xl overflow-hidden flex flex-col relative">
                         <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-[10px] font-bold px-3 py-1.5 rounded-full uppercase tracking-wider z-10">Próximamente</span>
-                        <div class="h-48 bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center"><img src="assets/img/logo.png" alt="" class="h-20 opacity-30"></div>
+                        <div class="aspect-video bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center"><img src="assets/img/logo.png" alt="" class="h-20 opacity-30"></div>
                         <div class="p-6 flex-1 flex flex-col">
                             <h3 class="text-lg font-bold text-white mb-2 leading-tight">${esc(p.titulo)}</h3>
                             <p class="text-xs text-teal-300 mb-3">${esc(p.especialidad)}</p>

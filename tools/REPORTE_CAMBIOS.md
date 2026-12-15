@@ -1,5 +1,13 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-15 (mejora nocturna)
+- Ortografía y redacción: 12 correcciones. Egreso, 4 de redacción (casos 2, 80, 120 y 169). Regulación del metabolismo (6) y Control de la circulación (2): se quitaron notas internas que el alumno podía leer ("el mapa decía…") y se dejó solo la explicación correcta; también se regeneraron las infografías (SVG y PDF) de ambos cursos.
+- Contenido médico: 2 datos actualizados. Egreso, caso 110: la segunda dosis de SRP es a los 18 meses (PRONAM "Vacunación a lo largo de la vida", DOF 2026, y lineamiento del IMSS 2026), ya no a los 6 años; se cambió el distractor que la mencionaba para que siga habiendo una sola respuesta correcta. Metabolismo: la insulina regular es "la de elección" por vía IV (no "la única").
+- Glosario: 0 términos nuevos. Todos los cursos publicados ya están en `glosario_cursos`; el siguiente será Embriología cuando se publique.
+- Diseño: revisadas 150 vistas (375 y 1280 px) más examen, resultados y modo gym. Corregido: logo encimado con el botón en egreso y login (celular); portadas recortadas y descripciones cortadas en el catálogo; el séptimo día de la racha se salía de la tarjeta en Mi perfil; la marca de agua de los videos ensanchaba la página del curso en celular (arreglado en styles.css, sin tocar proteccion.js); índice de Términos con huecos por el texto justificado; ejemplo cortado en el buscador del glosario; botones de menos de 44 px en app, catálogo, planes, aula, shorts e infografías; contraste bajo en login, planes, aula, racha y botones verdes. En Mi perfil, los cursos muestran su portada y abren su página. Hojas de estilo ?v=20261215c.
+- Versión 6.7.
+- Pendiente: en login.html el enlace "Políticas de Privacidad" sigue apuntando a "#" (falta el texto de la política).
+
 ## 2026-12-15 (a pedido de Manuel)
 - Versión 6.6: Términos con texto justificado; pagos y facturación con Stripe (factura por correo de contacto). Pendiente para el final (cuando estén todos los cursos): agregar el equipo de trabajo en Nosotros.
 - Versión 6.5: la advertencia del modo gym queda solo con dos reglas (velocidad mayor a 7: no tocar la pantalla; velocidad 10 o más: concentrarse en correr) y enlace a las recomendaciones completas, que pasan a Términos y condiciones (#gym), incluido el programa Cardio (sujetar la barra siempre, hasta velocidad 7). Video "La circulación sistémica" en Videos 3D y en el curso Control de la circulación.

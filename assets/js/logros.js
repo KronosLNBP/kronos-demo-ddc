@@ -127,13 +127,13 @@ export function pintarRacha(el, r) {
         <p class="text-3xl font-extrabold text-white">🔥 ${n} día${n === 1 ? '' : 's'} seguidos</p>
         <p class="text-sm text-slate-400">${n ? (r.ultimoDia === hoy() ? '¡Ya estudiaste hoy! Síguele mañana.' : 'Estudia hoy para no perder tu racha.') : 'Entra a un curso o haz un examen para empezar tu racha.'}
           Mejor racha: <b class="text-slate-200">${r.mejor || 0}</b>.${sig ? ` Te faltan <b class="text-teal-300">${sig.dias - n}</b> día(s) para ${sig.icono} ${sig.nombre}.` : ''}</p>
-        <div class="flex gap-2 mt-3">${ult7.map((d) => `<div class="text-center"><div class="w-8 h-8 rounded-full grid place-items-center text-sm ${dias.has(d) ? 'bg-orange-500 text-white' : 'bg-slate-700 text-slate-500'}">${dias.has(d) ? '🔥' : '·'}</div><div class="text-[10px] text-slate-500 mt-1 uppercase">${nombreDia(d)}</div></div>`).join('')}</div>
+        <div class="flex gap-1 sm:gap-2 mt-3">${ult7.map((d) => `<div class="text-center"><div class="w-6 h-6 sm:w-8 sm:h-8 rounded-full grid place-items-center text-sm ${dias.has(d) ? 'bg-orange-500 text-white' : 'bg-slate-700 text-slate-400'}">${dias.has(d) ? '🔥' : '·'}</div><div class="text-[10px] text-slate-400 mt-1 uppercase">${nombreDia(d)}</div></div>`).join('')}</div>
       </div>
     </div>
     <div class="grid grid-cols-4 sm:grid-cols-7 gap-2 mt-5">${NIVELES.map((x) => {
       const ok = (r.medallas || []).includes(x.dias);
       return `<div class="rounded-xl p-2 text-center border ${ok ? 'border-amber-400 bg-amber-400/10' : 'border-slate-700 opacity-50'}" title="${x.texto}">
-        <div class="text-2xl ${ok ? '' : 'grayscale'}">${ok ? x.icono : '🔒'}</div><div class="text-[11px] text-slate-300 leading-tight mt-1">${x.nombre}</div><div class="text-[10px] text-slate-500">${x.dias} día${x.dias === 1 ? '' : 's'}</div></div>`;
+        <div class="text-2xl ${ok ? '' : 'grayscale'}">${ok ? x.icono : '🔒'}</div><div class="text-[11px] text-slate-300 leading-tight mt-1">${x.nombre}</div><div class="text-[10px] text-slate-400">${x.dias} día${x.dias === 1 ? '' : 's'}</div></div>`;
     }).join('')}</div>`;
 }
 
@@ -173,8 +173,8 @@ export async function pintarReferidos(el, user, datos = {}) {
     <p class="text-slate-300 text-sm">Comparte tu código. Por cada amigo que se suscriba a un plan, te descontamos <b class="text-amber-300">$${DESCUENTO_REFERIDO_MXN} MXN</b> en tu siguiente pago.</p>
     <div class="flex flex-wrap items-center gap-3 mt-4">
       <span class="font-mono text-2xl font-extrabold tracking-widest bg-slate-950 border border-dashed border-teal-400 text-teal-300 rounded-xl px-4 py-2">${codigo}</span>
-      <button type="button" id="refCopiar" class="bg-teal-400 hover:bg-teal-300 text-slate-900 font-bold px-4 py-2.5 rounded-lg text-sm">Copiar liga</button>
-      <a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener" class="bg-green-500 hover:bg-green-400 text-white font-bold px-4 py-2.5 rounded-lg text-sm">Enviar por WhatsApp</a>
+      <button type="button" id="refCopiar" class="inline-flex items-center justify-center min-h-[44px] bg-teal-400 hover:bg-teal-300 text-slate-900 font-bold px-4 py-2.5 rounded-lg text-sm">Copiar liga</button>
+      <a href="https://wa.me/?text=${msg}" target="_blank" rel="noopener" class="inline-flex items-center justify-center min-h-[44px] bg-green-700 hover:bg-green-600 text-white font-bold px-4 py-2.5 rounded-lg text-sm">Enviar por WhatsApp</a>
     </div>
     <div class="grid grid-cols-3 gap-3 mt-5 text-center">
       <div class="bg-slate-900 rounded-xl p-3"><b class="block text-2xl text-white">${lista.length}</b><span class="text-xs text-slate-400">amigos registrados</span></div>

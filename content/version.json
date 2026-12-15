@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.6",
+  "actual": "6.7",
   "historial": [
+    {
+      "version": "6.7",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "Textos corregidos en Regulación del metabolismo, Control de la circulación y los casos de egreso (incluida la segunda dosis de SRP a los 18 meses). Mejoras de diseño: portadas y descripciones completas en el catálogo, encabezados sin encimarse en celular, botones más grandes y mejor contraste."
+    },
     {
       "version": "6.6",
       "fecha": "15 de diciembre de 2026",

@@ -901,7 +901,7 @@
         "Casi todos los ejes se controlan por retroalimentación negativa: la hormona final (T4, cortisol, IGF-1) frena al hipotálamo y a la hipófisis. Por eso una glándula periférica que falla eleva la hormona hipofisaria que la estimula.",
         "Sistema autónomo: la neurona preganglionar de ambos sistemas libera acetilcolina; la posganglionar simpática libera noradrenalina y la parasimpática, acetilcolina. El simpático y la adrenalina suben la glucosa (glucogenólisis, gluconeogénesis, lipólisis) e inhiben la insulina a través de receptores α2."
       ],
-      "perla": "El mapa invertía los neurotransmisores: el posganglionar simpático usa noradrenalina y el parasimpático acetilcolina (excepción: las glándulas sudoríparas, simpáticas colinérgicas)."
+      "perla": "No confundas los neurotransmisores: el posganglionar simpático usa noradrenalina y el parasimpático, acetilcolina (excepción: las glándulas sudoríparas, simpáticas colinérgicas)."
     },
     {
       "id": "m2",
@@ -943,7 +943,7 @@
       "id": "m5",
       "titulo": "Transporte de las hormonas tiroideas y desyodasas",
       "puntos": [
-        "Más del 99 % de la T4 y la T3 viaja unido a proteínas: globulina fijadora de tiroxina (TBG, la principal), transtiretina y albúmina. Solo la fracción libre entra a las células y actúa. (El mapa ponía 'tiroxina' como proteína transportadora: es la TBG.)",
+        "Más del 99 % de la T4 y la T3 viaja unido a proteínas: globulina fijadora de tiroxina (TBG, la principal), transtiretina y albúmina. Solo la fracción libre entra a las células y actúa.",
         "El embarazo y los estrógenos aumentan la TBG: la T4 total sube pero la T4 libre queda normal. Por eso se mide la T4 libre. La vida media de la T4 es de unos 7 días y la de la T3, de alrededor de 1 día.",
         "Las hormonas entran a las células por transportadores; el más importante en el cerebro es el MCT8. Su mutación (cromosoma X) causa el síndrome de Allan-Herndon-Dudley: varones con retraso psicomotor grave e hipotonía, T3 alta, T4 baja y TSH normal o un poco alta.",
         "Desyodasa tipo 1 (hígado, riñón, tiroides): forma T3 que pasa a la sangre y elimina T3 inversa; la inhibe el propiltiouracilo. Desyodasa tipo 2 (cerebro, hipófisis, grasa parda, músculo, placenta): forma T3 dentro de la célula y es la que permite a la hipófisis 'sentir' la T4.",
@@ -955,7 +955,7 @@
       "id": "m6",
       "titulo": "Eje hipotálamo-hipófisis-tiroides y acciones de las hormonas tiroideas",
       "puntos": [
-        "La TRH se produce en el núcleo paraventricular, se libera en la eminencia media y llega por el sistema porta a los tirotropos de la adenohipófisis, que secretan TSH (tirotropina; el mapa decía 'tirotripsina'). La TRH también estimula la prolactina.",
+        "La TRH se produce en el núcleo paraventricular, se libera en la eminencia media y llega por el sistema porta a los tirotropos de la adenohipófisis, que secretan TSH (tirotropina). La TRH también estimula la prolactina.",
         "La TSH actúa en un receptor acoplado a proteína Gs (AMPc) y estimula todos los pasos: captación de yodo, síntesis, liberación y crecimiento de la glándula (bocio). La T3 y la T4 frenan a la TRH y a la TSH.",
         "La T3 actúa en receptores nucleares (TRα y TRβ) unidos al ADN con el receptor de retinoides X; tiene unas 10 veces más afinidad que la T4 y cambia la expresión de genes.",
         "Efectos: más tasa metabólica basal, consumo de oxígeno, mitocondrias, bomba Na⁺/K⁺ y calor; en el corazón, más receptores β, más contractilidad y frecuencia. En el metabolismo aumentan la absorción intestinal de glucosa, la gluconeogénesis, la lipólisis y los receptores de LDL (por eso el hipotiroidismo eleva el colesterol).",
@@ -1021,7 +1021,7 @@
         "Tejido adiposo: más captación de glucosa y más lipoproteína lipasa; baja el AMPc (fosfodiesterasa 3B), cae la actividad de la proteína cinasa A y se inactiva la lipasa sensible a hormona: menos lipólisis. Músculo: más glucosa, glucógeno y proteína.",
         "La insulina mete potasio a las células (bomba Na⁺/K⁺): por eso se usa con glucosa en la hiperpotasemia y por eso puede causar hipopotasemia en la cetoacidosis."
       ],
-      "perla": "El piruvato sale de la glucólisis; el ciclo de Krebs oxida acetil-CoA (el mapa decía que Krebs 'produce piruvato')."
+      "perla": "El piruvato sale de la glucólisis; el ciclo de Krebs no lo produce: oxida la acetil-CoA."
     },
     {
       "id": "m12",
@@ -1029,7 +1029,7 @@
       "puntos": [
         "El glucagón (29 aminoácidos) lo liberan las células α. Lo estimulan la hipoglucemia, los aminoácidos (arginina, alanina), el ejercicio y el simpático; lo frenan la glucosa, la insulina, la somatostatina, el GABA y el zinc que liberan las células β, y el GLP-1.",
         "Su blanco principal es el hígado: por receptor Gs y AMPc activa la glucogenólisis y la gluconeogénesis, y al bajar el malonil-CoA permite la oxidación de ácidos grasos y la formación de cuerpos cetónicos.",
-        "El músculo no tiene receptores de glucagón: su glucógeno lo libera la ADRENALINA, y como el músculo no tiene glucosa-6-fosfatasa produce lactato y no glucosa (el mapa atribuía esto al glucagón).",
+        "El músculo no tiene receptores de glucagón: su glucógeno lo libera la ADRENALINA, y como el músculo no tiene glucosa-6-fosfatasa produce lactato y no glucosa.",
         "Hormonas contrarreguladoras: glucagón y adrenalina actúan en minutos; cortisol y hormona de crecimiento en horas. La hormona de crecimiento tiene un efecto parecido a la insulina muy breve y luego es diabetógena; su pico nocturno contribuye al fenómeno del alba.",
         "Ante la hipoglucemia, primero baja la insulina (≈ 80 mg/dL), luego suben glucagón y adrenalina (≈ 65–70 mg/dL), aparecen síntomas (≈ 55 mg/dL) y por debajo de 50 mg/dL hay alteración cognitiva. En la diabetes tipo 1 de larga evolución se pierde la respuesta del glucagón."
       ],
@@ -1100,7 +1100,7 @@
       "titulo": "Crisis hiperglucémicas: cetoacidosis y estado hiperosmolar",
       "puntos": [
         "En la cetoacidosis (CAD) falta insulina y sobran glucagón, catecolaminas, cortisol y hormona de crecimiento: aumenta la lipólisis, los ácidos grasos llegan al hígado y, con malonil-CoA bajo, se convierten en β-hidroxibutirato y acetoacetato: acidosis metabólica con brecha aniónica elevada.",
-        "Criterios (consenso internacional 2024): glucosa ≥ 200 mg/dL o diabetes conocida, cetonas en sangre ≥ 3 mmol/L (o cetonuria ≥ 2+) y pH < 7.3 o bicarbonato < 18 mEq/L. Clínica: poliuria, polidipsia, vómito, dolor abdominal, aliento afrutado y respiración de Kussmaul: PROFUNDA y rápida (el mapa decía 'poco profunda').",
+        "Criterios (consenso internacional 2024): glucosa ≥ 200 mg/dL o diabetes conocida, cetonas en sangre ≥ 3 mmol/L (o cetonuria ≥ 2+) y pH < 7.3 o bicarbonato < 18 mEq/L. Clínica: poliuria, polidipsia, vómito, dolor abdominal, aliento afrutado y respiración de Kussmaul: PROFUNDA y rápida.",
         "Estado hiperglucémico hiperosmolar (EHH): más frecuente en diabetes tipo 2 y adultos mayores; glucosa ≥ 600 mg/dL, osmolalidad efectiva > 300 mOsm/kg, sin cetoacidosis importante; hay más deshidratación y alteración del estado de alerta.",
         "Tratamiento: 1) líquidos (solución salina 0.9 % 1–1.5 L la primera hora, luego según el estado de hidratación y el sodio corregido); 2) potasio: si K < 3.5 mEq/L reponerlo y NO iniciar insulina hasta que lo supere (consenso 2024; guías previas y la GPC usan 3.3); con K menor de 5.0 agregar potasio a los líquidos para mantenerlo entre 4 y 5; 3) insulina regular IV 0.1 U/kg/h; agregar glucosa al 5–10 % cuando la glucemia baje de 250 mg/dL. Bicarbonato solo si el pH es < 7.0.",
         "Resolución de la CAD: cetonas < 0.6 mmol/L y pH ≥ 7.3 o bicarbonato ≥ 18 mEq/L. Antes de suspender la insulina IV se aplica insulina basal subcutánea (1–2 h antes) para evitar el rebote."
@@ -1111,13 +1111,13 @@
       "id": "m19",
       "titulo": "Insulinoterapia: tipos de insulina y esquemas",
       "puntos": [
-        "Insulina regular (humana): empieza a actuar en 30–60 minutos, pico a las 2–3 h; por eso se aplicaba 30 minutos antes de comer. Es la única que se usa por vía IV. NPH (intermedia): inicio en 1–2 h, pico a las 4–10 h y dura 12–18 h; con dos aplicaciones al día cubre la necesidad basal.",
+        "Insulina regular (humana): empieza a actuar en 30–60 minutos, pico a las 2–3 h; por eso se aplicaba 30 minutos antes de comer. Es la de elección por vía IV. NPH (intermedia): inicio en 1–2 h, pico a las 4–10 h y dura 12–18 h; con dos aplicaciones al día cubre la necesidad basal.",
         "Análogos rápidos (lispro, aspart, glulisina): inicio en 10–15 minutos; se aplican justo antes de comer (0–15 minutos). Los ultrarrápidos (aspart de acción más rápida, lispro-aabc) llegan aún antes y controlan mejor los picos después de comer.",
         "Análogos basales (glargina, detemir, degludec): sin pico marcado, una vez al día. Frente a la NPH logran una HbA1c parecida, pero con menos hipoglucemias, sobre todo nocturnas.",
         "Esquema basal-bolo: una insulina basal para el ayuno y bolos de rápida en las comidas. En la DM2 se suele iniciar la basal con 10 U o 0.1–0.2 U/kg al día y ajustar según la glucosa de ayuno.",
         "Aplicar siempre en el mismo sitio causa lipohipertrofia: la absorción se vuelve errática y produce hiperglucemias o hipoglucemias inesperadas. Hay que rotar los sitios. Hipoglucemia leve: regla 15-15 (15 g de glucosa y revisar en 15 minutos)."
       ],
-      "perla": "Glargina vs NPH: HbA1c similar, MENOS hipoglucemia nocturna. Única insulina para vía IV: la regular."
+      "perla": "Glargina vs NPH: HbA1c similar, MENOS hipoglucemia nocturna. Insulina de elección por vía IV: la regular."
     }
   ],
   "infografias": [

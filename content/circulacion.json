@@ -900,7 +900,7 @@
         "Cálculo a la cabecera: PAM ≈ presión diastólica + 1/3 de la presión de pulso (sistólica − diastólica). Con 120/80 mmHg, la PAM es ≈ 93 mmHg; una PAM ≥ 65 mmHg es la meta mínima en el choque.",
         "Los mecanismos actúan por etapas: segundos (barorreflejo, quimiorreceptores), minutos a horas (renina-angiotensina, ADH, desplazamiento de líquido capilar) y días (riñón: natriuresis por presión)."
       ],
-      "perla": "El mapa dice 'PAM = GC + RVP': es un error. La relación correcta es un producto: PAM = GC × RVP."
+      "perla": "La presión arterial media es un producto, no una suma: PAM = GC × RVP. Si sube el gasto o la resistencia, sube la presión."
     },
     {
       "id": "m2",
@@ -996,7 +996,7 @@
         "Reflejo de Bainbridge: el estiramiento de la aurícula derecha por más retorno venoso aumenta la frecuencia cardiaca, para que el corazón no se sobrecargue.",
         "Receptores J (fibras C pulmonares, yuxtacapilares): responden a congestión y edema pulmonar y producen respiración rápida y superficial y sensación de disnea. El reflejo de Bezold-Jarisch (fibras C ventriculares) causa bradicardia e hipotensión, típico del IAM inferior."
       ],
-      "perla": "Volumen alto → menos ADH + más péptido natriurético → diuresis. (El mapa dice que el reflejo 'inhibe la ADH y el factor natriurético': solo inhibe la ADH; al natriurético lo aumenta.)"
+      "perla": "Volumen alto → menos ADH + más péptido natriurético → diuresis. El reflejo solo inhibe la ADH; al péptido natriurético lo aumenta."
     },
     {
       "id": "m10",

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Preparación para tus exámenes de egreso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261215b">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261215c">
   <style>
     .eg { max-width: 860px; margin: 0 auto; padding: 24px 18px 80px; }
     .eg-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
@@ -75,13 +75,14 @@
     .repaso .r { margin: 0 0 4px; color: var(--ok); font-weight: 700; }
     .repaso .e { margin: 0; color: var(--muted); font-size: .93rem; }
     .acciones { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    @media (max-width: 560px) { .acciones { grid-template-columns: 1fr; } .op { font-size: .97rem; flex-wrap: wrap; } .op .marca { flex-basis: 100%; margin-left: 48px; } }
+    .eg-top .btn { flex: none; white-space: nowrap; }
+    @media (max-width: 560px) { .solo-ancho { display: none; } .acciones { grid-template-columns: 1fr; } .op { font-size: .97rem; flex-wrap: wrap; } .op .marca { flex-basis: 100%; margin-left: 48px; } }
   </style>
 </head>
 <body>
   <header class="eg-top">
     <a class="brand" href="./"><img src="assets/img/logo.png" alt=""><b>Kronos<span style="color:var(--accent)">Medicine</span></b></a>
-    <a class="btn sm ghost" href="curso.html?id=ddc&invitado=1#examenes">← Volver a exámenes</a>
+    <a class="btn sm ghost" href="curso.html?id=ddc&invitado=1#examenes">← Volver<span class="solo-ancho">&nbsp;a exámenes</span></a>
   </header>
 
   <main class="eg">
