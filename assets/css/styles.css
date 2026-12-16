@@ -273,7 +273,7 @@ a.course-card:hover { border-color: var(--accent); transform: translateY(-3px); 
 .correcta { color: var(--ok); font-weight: 700; margin: 0 0 6px; }
 .exp { margin: 0; }
 
-.pager { display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); }
+.pager { display: flex; justify-content: space-between; margin-top: 40px; margin-bottom: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
 @media (max-width: 480px) { .top-progress .bar { width: 70px; } .topbar { padding: 10px 14px; } }
 
 .capsula{margin-bottom:18px}

@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.18",
+  "actual": "6.19",
   "historial": [
+    {
+      "version": "6.19",
+      "fecha": "16 de diciembre de 2026",
+      "cambios": "30 términos nuevos en el glosario (282 en total), correcciones de redacción y ortografía, y ajustes de diseño."
+    },
     {
       "version": "6.18",
       "fecha": "15 de diciembre de 2026",

@@ -124,9 +124,9 @@ export function pintarRacha(el, r) {
         <div class="text-xs text-slate-400 mt-1">${nivel ? nivel.nombre : 'Sin racha'}</div>
       </div>
       <div class="flex-1 min-w-[200px]">
-        <p class="text-3xl font-extrabold text-white">🔥 ${n} día${n === 1 ? '' : 's'} seguidos</p>
+        <p class="text-3xl font-extrabold text-white">🔥 ${n === 1 ? '1 día' : `${n} días seguidos`}</p>
         <p class="text-sm text-slate-400">${n ? (r.ultimoDia === hoy() ? '¡Ya estudiaste hoy! Síguele mañana.' : 'Estudia hoy para no perder tu racha.') : 'Entra a un curso o haz un examen para empezar tu racha.'}
-          Mejor racha: <b class="text-slate-200">${r.mejor || 0}</b>.${sig ? ` Te faltan <b class="text-teal-300">${sig.dias - n}</b> día(s) para ${sig.icono} ${sig.nombre}.` : ''}</p>
+          Mejor racha: <b class="text-slate-200">${r.mejor || 0}</b>.${sig ? ` ${sig.dias - n === 1 ? 'Te falta' : 'Te faltan'} <b class="text-teal-300">${sig.dias - n}</b> ${sig.dias - n === 1 ? 'día' : 'días'} para ${sig.icono} ${sig.nombre}.` : ''}</p>
         <div class="flex gap-1 sm:gap-2 mt-3">${ult7.map((d) => `<div class="text-center"><div class="w-6 h-6 sm:w-8 sm:h-8 rounded-full grid place-items-center text-sm ${dias.has(d) ? 'bg-orange-500 text-white' : 'bg-slate-700 text-slate-400'}">${dias.has(d) ? '🔥' : '·'}</div><div class="text-[10px] text-slate-400 mt-1 uppercase">${nombreDia(d)}</div></div>`).join('')}</div>
       </div>
     </div>

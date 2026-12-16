@@ -2557,6 +2557,298 @@
         "erradicada"
       ],
       "definicion": "Eliminación total y permanente de una enfermedad en todo el mundo. La viruela es la única enfermedad humana erradicada."
+    },
+    {
+      "id": "escorbuto",
+      "termino": "Escorbuto",
+      "categoria": "Clínica",
+      "formas": [
+        "escorbuto"
+      ],
+      "definicion": "Enfermedad por falta de vitamina C, que se obtiene de frutas y verduras frescas. Causa encías que sangran, moretones, cansancio y heridas que no cierran. Era común en los marineros que pasaban meses sin alimentos frescos."
+    },
+    {
+      "id": "viruela",
+      "termino": "Viruela",
+      "categoria": "Clínica",
+      "formas": [
+        "viruela"
+      ],
+      "definicion": "Infección grave y muy contagiosa, causada por un virus, que producía fiebre y ampollas en la piel, y dejaba cicatrices. Mató a millones de personas hasta que la vacunación la eliminó del mundo. No es lo mismo que la varicela."
+    },
+    {
+      "id": "viruela-vacas",
+      "termino": "Viruela de las vacas",
+      "categoria": "Clínica",
+      "formas": [
+        "viruela de las vacas",
+        "cowpox"
+      ],
+      "definicion": "Enfermedad leve del ganado que a veces pasaba a las manos de quienes ordeñaban. Como su virus se parece al de la viruela humana, quien la tenía quedaba protegido. Con ella se hizo la primera vacuna."
+    },
+    {
+      "id": "sarampion",
+      "termino": "Sarampión",
+      "categoria": "Clínica",
+      "formas": [
+        "sarampión"
+      ],
+      "definicion": "Infección por virus muy contagiosa que da fiebre, tos, ojos rojos y manchas que empiezan en la cara y bajan por el cuerpo. Puede complicarse con neumonía o daño cerebral. Se previene con vacuna."
+    },
+    {
+      "id": "colera",
+      "termino": "Cólera",
+      "categoria": "Clínica",
+      "formas": [
+        "cólera"
+      ],
+      "definicion": "Infección del intestino por la bacteria Vibrio cholerae, que llega en agua o alimentos contaminados. Causa una diarrea líquida tan abundante que puede deshidratar a una persona en horas. Lo más urgente es reponer líquidos y sales."
+    },
+    {
+      "id": "peste",
+      "termino": "Peste",
+      "categoria": "Clínica",
+      "formas": [
+        "peste",
+        "peste negra"
+      ],
+      "definicion": "Infección por la bacteria Yersinia pestis, que pasa de las ratas a las personas por la picadura de pulgas. Produce fiebre y ganglios inflamados y dolorosos (bubones). La gran epidemia del siglo XIV se conoce como peste negra; hoy se trata con antibióticos."
+    },
+    {
+      "id": "poliomielitis",
+      "termino": "Poliomielitis",
+      "categoria": "Clínica",
+      "formas": [
+        "poliomielitis",
+        "polio"
+      ],
+      "definicion": "Infección por un virus que puede dañar las neuronas que mueven los músculos y dejar parálisis permanente, sobre todo en niños. No tiene cura, pero se previene con vacuna."
+    },
+    {
+      "id": "rabia",
+      "termino": "Rabia",
+      "categoria": "Clínica",
+      "formas": [
+        "rabia"
+      ],
+      "definicion": "Infección del cerebro por un virus que se transmite con la mordida o la saliva de un animal enfermo, como un murciélago o un perro. Cuando aparecen los síntomas casi siempre es mortal, por eso hay que lavar la herida y buscar atención de inmediato."
+    },
+    {
+      "id": "sifilis",
+      "termino": "Sífilis",
+      "categoria": "Clínica",
+      "formas": [
+        "sífilis"
+      ],
+      "definicion": "Infección de transmisión sexual por la bacteria Treponema pallidum. Suele empezar con una úlcera que no duele y, sin tratamiento, puede dañar años después el corazón y el cerebro. Se cura con penicilina."
+    },
+    {
+      "id": "tuberculosis",
+      "termino": "Tuberculosis",
+      "categoria": "Clínica",
+      "formas": [
+        "tuberculosis"
+      ],
+      "definicion": "Infección por la bacteria Mycobacterium tuberculosis, que se contagia por el aire y afecta sobre todo a los pulmones. Da tos de varias semanas, fiebre por las tardes y pérdida de peso. Se cura con varios antibióticos tomados durante meses."
+    },
+    {
+      "id": "fiebre-puerperal",
+      "termino": "Fiebre puerperal",
+      "categoria": "Clínica",
+      "formas": [
+        "fiebre puerperal"
+      ],
+      "definicion": "Infección grave del útero que aparece en los días siguientes al parto. Antes de que se entendiera la importancia de lavarse las manos, era una causa frecuente de muerte en las mujeres que acababan de dar a luz."
+    },
+    {
+      "id": "pandemia",
+      "termino": "Pandemia",
+      "categoria": "Conceptos",
+      "formas": [
+        "pandemia",
+        "pandemias"
+      ],
+      "definicion": "Epidemia que se extiende por varios países o continentes y afecta a muchísimas personas, como ocurrió con la COVID-19. La palabra habla de qué tanto se extiende la enfermedad, no de qué tan grave es."
+    },
+    {
+      "id": "vacuna",
+      "termino": "Vacuna",
+      "categoria": "Farmacología",
+      "formas": [
+        "vacuna",
+        "vacunas",
+        "vacunación",
+        "vacunarse"
+      ],
+      "definicion": "Producto que le enseña a las defensas a reconocer un microbio sin tener que pasar por la enfermedad. Si después llega el microbio real, el cuerpo responde más rápido y mejor."
+    },
+    {
+      "id": "penicilina",
+      "termino": "Penicilina",
+      "categoria": "Farmacología",
+      "formas": [
+        "penicilina",
+        "penicilinas"
+      ],
+      "definicion": "Antibiótico obtenido al principio del hongo Penicillium. Mata bacterias porque les impide construir su pared. Se sigue usando, por ejemplo, contra la sífilis y algunas infecciones de la garganta."
+    },
+    {
+      "id": "insulina",
+      "termino": "Insulina",
+      "categoria": "Fisiología",
+      "formas": [
+        "insulina"
+      ],
+      "definicion": "Hormona que produce el páncreas y que permite que la glucosa de la sangre entre a músculos y grasa. Cuando falta o no funciona bien, la glucosa sube y aparece la diabetes. También se aplica como medicamento."
+    },
+    {
+      "id": "progestageno",
+      "termino": "Progestágeno",
+      "categoria": "Farmacología",
+      "formas": [
+        "progestágeno",
+        "progestágenos",
+        "noretisterona"
+      ],
+      "definicion": "Sustancia que imita a la progesterona, una hormona del ciclo menstrual y del embarazo. Es parte de muchos anticonceptivos. La noretisterona es uno de los primeros que se fabricaron."
+    },
+    {
+      "id": "anestesia",
+      "termino": "Anestesia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "anestesia",
+        "anestésico",
+        "anestésicos"
+      ],
+      "definicion": "Uso de medicamentos para que una persona no sienta dolor durante una cirugía o un procedimiento. Puede dormir solo una zona (local o regional) o a la persona completa (general)."
+    },
+    {
+      "id": "eter",
+      "termino": "Éter",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "éter",
+        "cloroformo"
+      ],
+      "definicion": "Líquido que se evapora con facilidad y que, al respirarlo, hace perder la conciencia. El éter y el cloroformo fueron los primeros anestésicos usados en cirugía en el siglo XIX; después se cambiaron por otros más seguros."
+    },
+    {
+      "id": "rayos-x",
+      "termino": "Rayos X",
+      "categoria": "Estudios",
+      "formas": [
+        "rayos x",
+        "radiografía",
+        "radiografías"
+      ],
+      "definicion": "Radiación que atraviesa el cuerpo y forma una imagen. El hueso la detiene más y se ve blanco; el aire la deja pasar y se ve negro. La imagen que se obtiene se llama radiografía."
+    },
+    {
+      "id": "autopsia",
+      "termino": "Autopsia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "autopsia",
+        "autopsias"
+      ],
+      "definicion": "Examen del cuerpo de una persona fallecida, por fuera y por dentro, para saber de qué murió o entender mejor su enfermedad. También se llama necropsia."
+    },
+    {
+      "id": "rinoplastia",
+      "termino": "Rinoplastia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "rinoplastia"
+      ],
+      "definicion": "Cirugía para reconstruir o cambiar la forma de la nariz. Se puede hacer por una lesión, para respirar mejor o por apariencia."
+    },
+    {
+      "id": "colgajo",
+      "termino": "Colgajo",
+      "categoria": "Procedimientos",
+      "formas": [
+        "colgajo",
+        "colgajos"
+      ],
+      "definicion": "Porción de piel u otro tejido que se mueve de un sitio a otro cercano para cubrir una herida, sin cortar los vasos que le llevan sangre. Por eso sigue viva en su nuevo lugar, a diferencia del injerto, que se separa por completo."
+    },
+    {
+      "id": "ligadura",
+      "termino": "Ligadura",
+      "categoria": "Procedimientos",
+      "formas": [
+        "ligadura",
+        "ligaduras"
+      ],
+      "definicion": "Amarre con un hilo o una banda alrededor de un vaso sanguíneo u otro conducto para cerrarlo, por ejemplo, para detener un sangrado."
+    },
+    {
+      "id": "pasteurizacion",
+      "termino": "Pasteurización",
+      "categoria": "Microbiología",
+      "formas": [
+        "pasteurización"
+      ],
+      "definicion": "Proceso que calienta un alimento, como la leche, a una temperatura y un tiempo controlados para matar los microbios que enferman sin echarlo a perder. Lleva el nombre de Louis Pasteur."
+    },
+    {
+      "id": "fenol",
+      "termino": "Fenol",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "fenol",
+        "ácido carbólico"
+      ],
+      "definicion": "Sustancia química que destruye microbios, llamada antes ácido carbólico. Joseph Lister la usó en heridas e instrumentos para evitar infecciones. Hoy se prefieren antisépticos que irritan menos la piel."
+    },
+    {
+      "id": "adn",
+      "termino": "ADN",
+      "categoria": "Conceptos",
+      "formas": [
+        "adn"
+      ],
+      "definicion": "Molécula con forma de escalera torcida (doble hélice) que guarda las instrucciones para formar y hacer funcionar a un ser vivo. Se hereda de los padres. Sus siglas significan ácido desoxirribonucleico."
+    },
+    {
+      "id": "genoma",
+      "termino": "Genoma",
+      "categoria": "Conceptos",
+      "formas": [
+        "genoma",
+        "genoma humano"
+      ],
+      "definicion": "Conjunto completo del ADN de un ser vivo. El del ser humano tiene unos 3 mil millones de pares de letras y alrededor de 20 mil genes que sirven para fabricar proteínas."
+    },
+    {
+      "id": "arn-mensajero",
+      "termino": "ARN mensajero",
+      "categoria": "Conceptos",
+      "formas": [
+        "arn mensajero"
+      ],
+      "definicion": "Copia temporal de una instrucción del ADN que la célula lee para fabricar una proteína. Algunas vacunas lo usan para que el cuerpo produzca una parte inofensiva de un virus y aprenda a defenderse."
+    },
+    {
+      "id": "revision-sistematica",
+      "termino": "Revisión sistemática",
+      "categoria": "Conceptos",
+      "formas": [
+        "revisión sistemática",
+        "revisiones sistemáticas"
+      ],
+      "definicion": "Trabajo que busca, con un método definido, todos los estudios sobre una pregunta, revisa su calidad y resume lo que dicen en conjunto. Da más certeza que leer un solo estudio."
+    },
+    {
+      "id": "bimaristan",
+      "termino": "Bimaristán",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "bimaristán",
+        "bimaristanes"
+      ],
+      "definicion": "Hospital del mundo islámico medieval. Atendía a enfermos en salas separadas según su padecimiento, tenía farmacia y servía para enseñar medicina."
     }
   ]
 }

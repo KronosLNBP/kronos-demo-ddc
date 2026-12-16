@@ -772,7 +772,7 @@
         "Antes de la vacuna existía la variolización: inocular material de una persona con viruela leve para proteger; funcionaba, pero podía causar la enfermedad grave.",
         "En 1796 Edward Jenner inoculó a un niño con material de viruela de las vacas (cowpox) y demostró que quedaba protegido contra la viruela. La palabra vacuna viene de vaca.",
         "Giovanni Battista Morgagni (1761) relacionó lo que encontraba en las autopsias con los síntomas que el paciente había tenido en vida: nace la anatomía patológica (la enfermedad tiene un sitio en el cuerpo).",
-        "James Lind (1747) comparó varios tratamientos en marineros con escorbuto y encontró que solo los que comían naranjas y limones mejoraban: se le considera uno de los primeros ensayos clínicos controlados.",
+        "James Lind (1747) comparó varios tratamientos en marineros con escorbuto y encontró que los que comían naranjas y limones se recuperaban con rapidez, a diferencia de los demás: se le considera uno de los primeros ensayos clínicos controlados.",
         "Hoy sabemos que el escorbuto se debe a la falta de vitamina C y que la viruela fue la primera enfermedad humana erradicada gracias a la vacunación."
       ],
       "perla": "Jenner (1796) = primera vacuna (viruela). Morgagni (1761) = anatomía patológica. Lind (1747) = ensayo clínico del escorbuto con cítricos."
@@ -823,7 +823,7 @@
         "En 1951 el químico mexicano Luis Ernesto Miramontes sintetizó la noretisterona, uno de los primeros progestágenos usados en los anticonceptivos orales.",
         "La Facultad de Medicina de la UNAM, heredera de la Real Universidad, y las grandes campañas de vacunación del país forman parte de esta historia."
       ],
-      "perla": "1943: IMSS, Secretaría de Salubridad y Asistencia e Hospital Infantil de México. 1944: Instituto Nacional de Cardiología (Ignacio Chávez). 1951: Miramontes y la noretisterona."
+      "perla": "1943: IMSS, Secretaría de Salubridad y Asistencia, y Hospital Infantil de México. 1944: Instituto Nacional de Cardiología (Ignacio Chávez). 1951: Miramontes y la noretisterona."
     },
     {
       "id": "m13",
@@ -843,11 +843,11 @@
       "puntos": [
         "La medicina basada en evidencia (término difundido a inicios de los años noventa) propone decidir con la mejor evidencia científica disponible, la experiencia clínica y los valores del paciente. La Colaboración Cochrane (1993) reúne revisiones sistemáticas.",
         "Las guías de práctica clínica (en México, las del CENETEC) resumen esa evidencia en recomendaciones; por eso los cursos de KronosMedicine se basan en ellas.",
-        "El Proyecto Genoma Humano terminó de secuenciar el genoma en 2003; abrió la puerta a la medicina genómica y a tratamientos dirigidos.",
+        "El Proyecto Genoma Humano concluyó en 2003 con casi todo el genoma secuenciado (las últimas regiones se completaron en 2022); abrió la puerta a la medicina genómica y a tratamientos dirigidos.",
         "Las pandemias recientes, como la de COVID-19, mostraron la importancia de la vigilancia epidemiológica, la ciencia abierta y las vacunas desarrolladas con tecnologías nuevas (por ejemplo, ARN mensajero).",
         "La inteligencia artificial ya ayuda a leer imágenes, organizar información y estudiar, pero no reemplaza el juicio clínico ni la responsabilidad del médico: es una herramienta, igual que esta plataforma."
       ],
-      "perla": "Medicina basada en evidencia = mejor evidencia + experiencia clínica + valores del paciente. Genoma humano completo en 2003. La IA apoya, no sustituye al médico."
+      "perla": "Medicina basada en evidencia = mejor evidencia + experiencia clínica + valores del paciente. Proyecto Genoma Humano concluido en 2003. La IA apoya, no sustituye al médico."
     }
   ],
   "infografias": [
@@ -1137,7 +1137,7 @@
     },
     {
       "tema": "Medicina actual",
-      "frente": "Año en que se completó el Proyecto Genoma Humano",
+      "frente": "Año en que concluyó el Proyecto Genoma Humano",
       "reverso": "2003."
     },
     {
@@ -1550,7 +1550,7 @@
       {
         "tema": "Siglo XVIII",
         "modulo": "m8",
-        "caso": "Un cirujano naval divide marineros con escorbuto en grupos con distintos tratamientos; solo mejoran los que reciben cítricos.",
+        "caso": "Un cirujano naval divide marineros con escorbuto en grupos con distintos tratamientos; los que reciben cítricos se recuperan con rapidez y los demás no.",
         "pregunta": "¿Por qué es importante este experimento?",
         "opciones": [
           "Descubrió la penicilina",

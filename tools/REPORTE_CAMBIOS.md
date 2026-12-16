@@ -1,5 +1,13 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-16 (mejora nocturna)
+- Ortografía y redacción: 14 correcciones. "Tríada" con acento en 9 lugares (Cirugía, Endocrinología, Neumología y egreso, caso 46); 4 notas internas del tipo "(Corrección: …)" que todavía veía el alumno en Control de la circulación, convertidas en explicación normal; y "e Hospital" → "y Hospital" en Historia de la medicina.
+- Contenido, Historia de la medicina: 2 datos precisados. El Proyecto Genoma Humano concluyó en 2003 con casi todo el genoma (las últimas regiones se completaron en 2022), y en el experimento de Lind los marineros con cítricos se recuperaron con rapidez (antes decía que fueron los únicos que mejoraron). Se regeneraron la infografía (SVG y PDF) y los PDF de flash cards de Historia, Cirugía, Endocrinología y Neumología.
+- Glosario: 30 términos nuevos de Historia de la medicina (282 en total), varios útiles en otros cursos: insulina, vacuna, penicilina, tuberculosis, sífilis, sarampión, rayos X, ADN, ligadura, entre otros. Con esto, todos los cursos publicados están en `glosario_cursos`; sigue Embriología cuando se publique.
+- Diseño: 168 vistas en 375 y 1280 px (14 páginas y las 7 secciones de los 11 cursos) y otras 168 en 768 y 1024 px, más examen de egreso y resultados, sin desbordes, errores de consola ni 404 locales. Corregido: botones Anterior/Siguiente pegados al pie de página del curso; contraste del botón Salir en el aula; descripción cortada en las tarjetas de Mi perfil; plurales de la racha ("Te falta 1 día"); fecha de última actualización de Términos (15 de diciembre). Hojas de estilo ?v=20261216a.
+- Nota: las páginas con sesión se revisaron con una cuenta simulada, sin conectarse a Firebase.
+- Versión 6.19.
+
 ## 2026-12-15 (automática, martes)
 - **Atención, videos faltantes:** 9 videos 3D no existen ni en el repositorio ni, según la revisión de hoy, en el sitio (se probaron 3 y los 3 dan error): consolidación de una fractura, ciclo cardiaco, conducción cardiaca (2), DDC, anafilaxia, IAM, colecistitis y melanoma. Causa: `.gitignore` excluía la carpeta `assets/videos/3d/`, así que nunca se subieron. Ya se corrigió la regla. Pendiente del equipo: subir los 9 archivos originales a `assets/videos/3d/` con los nombres que indica `plataforma.json` (`3d-*.mp4`, 720×1280 H.264).
 - Mientras tanto, inicio y cursos muestran la portada con "Este video no está disponible por ahora" en lugar de un reproductor vacío (solo si el archivo falla; los demás videos no cambian).

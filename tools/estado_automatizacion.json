@@ -57,9 +57,10 @@
   "dermatologia",
   "alergologia",
   "ddc",
-  "metabolismo"
+  "metabolismo",
+  "historia-medicina"
  ],
- "ultima_mejora_nocturna": "2026-12-15",
+ "ultima_mejora_nocturna": "2026-12-16",
  "cursos_sin_mapa": [
   {
    "id": "medicina-basica",

@@ -285,7 +285,7 @@ MODULOS = [
   "perla": "Anillo de sello en la TACAR = bronquiectasias. Bronquiectasias + situs inversus + sinusitis = Kartagener.",
   "flash": [("Estudio de elección para bronquiectasias", "TAC de alta resolución."),
             ("Signo tomográfico de bronquiectasia", "Signo del anillo de sello (bronquio más ancho que la arteria)."),
-            ("Triada de Kartagener", "Situs inversus, sinusitis crónica y bronquiectasias."),
+            ("Tríada de Kartagener", "Situs inversus, sinusitis crónica y bronquiectasias."),
             ("Antibiótico oral con cobertura para Pseudomonas", "Ciprofloxacino.")],
   "preguntas": [
    ("Mujer de 40 años con tos y expectoración abundante diaria desde hace años, que tuvo sarampión complicado de niña. Hay estertores gruesos basales.", "¿Qué estudio confirma el diagnóstico?", ["TAC de alta resolución", "Broncoscopia", "Radiografía lateral", "Gammagrafía V/Q"], 0, "La TACAR es el estudio de elección para bronquiectasias."),

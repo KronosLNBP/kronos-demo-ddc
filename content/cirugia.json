@@ -1354,7 +1354,7 @@
         "Neumotórax a tensión: diagnóstico clínico (dificultad respiratoria, hipotensión, ingurgitación yugular, desviación traqueal, ruidos abolidos); descompresión inmediata con aguja (4.º–5.º espacio línea axilar media en adultos) y luego sonda pleural.",
         "Neumotórax abierto (herida \"aspirante\"): apósito oclusivo cerrado en tres lados (efecto de válvula) y sonda pleural lejos de la herida.",
         "Hemotórax masivo: > 1,500 mL al colocar la sonda o > 200 mL/h por 2–4 h → toracotomía. Hay choque con ruidos abolidos y MATIDEZ.",
-        "Tamponade cardiaco (heridas penetrantes precordiales): triada de Beck (hipotensión, ingurgitación yugular y ruidos cardiacos apagados); FAST con líquido pericárdico; tratamiento: toracotomía o ventana pericárdica (pericardiocentesis solo como puente).",
+        "Tamponade cardiaco (heridas penetrantes precordiales): tríada de Beck (hipotensión, ingurgitación yugular y ruidos cardiacos apagados); FAST con líquido pericárdico; tratamiento: toracotomía o ventana pericárdica (pericardiocentesis solo como puente).",
         "Tórax inestable (≥ 2 fracturas en ≥ 2 costillas contiguas): movimiento paradójico y contusión pulmonar subyacente (lo que causa la hipoxemia); oxígeno, analgesia y ventilación si es necesario. Ruptura traumática de aorta (desaceleración): mediastino ensanchado en la Rx; angiotomografía; reparación endovascular."
       ],
       "perla": "Ruidos abolidos + choque: timpanismo = neumotórax a tensión (aguja); matidez = hemotórax masivo (sonda y quizá toracotomía)."
@@ -1377,7 +1377,7 @@
       "puntos": [
         "La presión intracraneal normal es de alrededor de 10 mmHg; presión de perfusión cerebral = PAM − PIC. Doctrina de Monro-Kellie: si crece un volumen (hematoma, edema), otro debe disminuir (LCR, sangre) hasta que se agota y hay herniación.",
         "Glasgow (ojos 4, verbal 5, motor 6): leve 13–15, moderado 9–12, grave 3–8. La mejor respuesta motora es el componente más pronóstico.",
-        "Hematoma epidural: arteria meníngea media, fractura temporal, intervalo lúcido y lente biconvexa en la TAC. Subdural: venas puente, ancianos y alcohólicos, forma de semiluna (cruza suturas). Triada de Cushing (HTA, bradicardia, respiración irregular) = hipertensión intracraneal grave.",
+        "Hematoma epidural: arteria meníngea media, fractura temporal, intervalo lúcido y lente biconvexa en la TAC. Subdural: venas puente, ancianos y alcohólicos, forma de semiluna (cruza suturas). Tríada de Cushing (HTA, bradicardia, respiración irregular) = hipertensión intracraneal grave.",
         "Evitar la lesión secundaria: evitar hipotensión (TAS ≥ 100–110) e hipoxia (SatO2 > 94 %), cabecera a 30°, normocapnia, normoglucemia y normotermia; manitol o solución salina hipertónica si hay herniación. TAC simple ante Glasgow < 15 o factores de riesgo.",
         "TCE leve (13–15): vigilancia y TAC si hay pérdida de conciencia, amnesia, vómito, anticoagulación, edad > 65 o signos de fractura de base de cráneo (ojos de mapache, signo de Battle, oto/rinorraquia)."
       ],
@@ -1825,7 +1825,7 @@
     },
     {
       "tema": "Trauma de tórax",
-      "frente": "Triada de Beck",
+      "frente": "Tríada de Beck",
       "reverso": "Hipotensión, ingurgitación yugular y ruidos cardiacos apagados."
     },
     {
@@ -1880,7 +1880,7 @@
     },
     {
       "tema": "TCE",
-      "frente": "Triada de Cushing",
+      "frente": "Tríada de Cushing",
       "reverso": "Hipertensión, bradicardia y respiración irregular."
     },
     {
@@ -2935,7 +2935,7 @@
           "Contusión pulmonar"
         ],
         "correcta": 1,
-        "explicacion": "Triada de Beck con ventilación conservada: tamponade."
+        "explicacion": "Tríada de Beck con ventilación conservada: tamponade."
       },
       {
         "tema": "Trauma de tórax",

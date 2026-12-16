@@ -115,7 +115,7 @@ MODULOS = [
   "objetivos": ["Describir el origen craneosacro del parasimpático", "Explicar el control vagal de la frecuencia cardiaca"],
   "temas": ["Nervios craneales III, VII, IX y X", "Segmentos sacros S2–S4", "Nervio vago", "Acetilcolina y receptores M2"],
   "puntos": [
-   "El parasimpático tiene origen craneosacro: nervios craneales III (oculomotor), VII (facial), IX (glosofaríngeo) y X (vago), y segmentos sacros S2 a S4. (Corrección: el nervio VI y S1 no llevan fibras parasimpáticas.)",
+   "El parasimpático tiene origen craneosacro: nervios craneales III (oculomotor), VII (facial), IX (glosofaríngeo) y X (vago), y segmentos sacros S2 a S4. El nervio VI y el segmento S1 no llevan fibras parasimpáticas.",
    "Cerca del 75 % de las fibras parasimpáticas viajan en el nervio vago; es el que controla al corazón. Sus ganglios están cerca o dentro del órgano, por lo que las fibras posganglionares son cortas.",
    "El vago libera acetilcolina sobre receptores muscarínicos M2 del nodo sinusal y del nodo auriculoventricular: baja la frecuencia y enlentece la conducción AV; su efecto sobre la contractilidad ventricular es pequeño.",
    "En reposo predomina el tono vagal: el nodo sinusal sin inervación late a unos 100 lpm, pero la frecuencia normal es de 60–80 lpm. El vago es el principal regulador de la frecuencia cardiaca en reposo.",
@@ -158,7 +158,7 @@ MODULOS = [
   "temas": ["Seno carotídeo y arco aórtico", "Nervio de Hering (IX) y vago (X)", "Respuesta ante presión alta y baja", "Reajuste en hipertensión crónica"],
   "puntos": [
    "Los barorreceptores de alta presión son terminaciones sensibles al estiramiento en el seno carotídeo y en el arco aórtico.",
-   "El seno carotídeo envía señales por el nervio de Hering, rama del glosofaríngeo (IX); el arco aórtico, por el vago (X). (Corrección: no ambos por el glosofaríngeo.)",
+   "El seno carotídeo envía señales por el nervio de Hering, rama del glosofaríngeo (IX); el arco aórtico, por el vago (X). Son dos vías distintas: no confundas una con otra.",
    "Si la presión sube, disparan más: se inhibe el simpático y se activa el vago → bajan la frecuencia, la contractilidad y la RVP, y aumenta la capacitancia venosa. Si la presión baja, ocurre lo contrario.",
    "Funcionan mejor entre 60 y 180 mmHg y amortiguan cambios rápidos (al pararse, al toser). En horas a días se reajustan al nuevo nivel, por eso no controlan la hipertensión crónica.",
    "Aplicación clínica: el masaje del seno carotídeo aumenta el tono vagal y puede frenar una taquicardia supraventricular; en el adulto mayor con hipersensibilidad del seno puede causar síncope.",
@@ -242,7 +242,7 @@ MODULOS = [
   "temas": ["Células yuxtaglomerulares y estímulos de la renina", "Angiotensinógeno hepático", "Enzima convertidora en el pulmón", "Efectos de la angiotensina II"],
   "puntos": [
    "La renina se produce en las células yuxtaglomerulares de la arteriola aferente. Se libera por baja perfusión renal, poco cloruro de sodio en la mácula densa y estimulación simpática β1.",
-   "La renina actúa sobre el angiotensinógeno (fabricado en el hígado) y lo convierte en angiotensina I. (Corrección: es la renina, no una 'angiotensinasa'; las angiotensinasas degradan a la angiotensina II.)",
+   "La renina actúa sobre el angiotensinógeno (fabricado en el hígado) y lo convierte en angiotensina I. No la confundas con las angiotensinasas, que degradan la angiotensina II.",
    "La enzima convertidora de angiotensina (ECA), abundante en el endotelio pulmonar, transforma la angiotensina I en angiotensina II; también degrada la bradicinina (por eso los IECA causan tos y angioedema).",
    "La angiotensina II es la hormona más importante del sistema: vasoconstricción arteriolar potente, liberación de aldosterona, reabsorción de sodio en el túbulo proximal, liberación de ADH, sed y aumento del tono simpático.",
    "Bloqueo: IECA (enalapril, captopril), ARA II (losartán, telmisartán) y antagonistas de aldosterona. Están contraindicados en el embarazo y en la estenosis bilateral de arterias renales.",
@@ -283,7 +283,7 @@ MODULOS = [
   "objetivos": ["Describir la síntesis, liberación y estímulos de la ADH", "Relacionar sus receptores con sus efectos y con la clínica"],
   "temas": ["Núcleos supraóptico y paraventricular", "Osmorreceptores y volumen", "Receptores V1 y V2", "SIADH, diabetes insípida y vasopresina en el choque"],
   "puntos": [
-   "La ADH se sintetiza en los núcleos supraóptico y paraventricular del hipotálamo y se almacena y libera en la neurohipófisis. (Corrección: la hipófisis no la fabrica, solo la libera.)",
+   "La ADH se sintetiza en los núcleos supraóptico y paraventricular del hipotálamo y se almacena y libera en la neurohipófisis. La hipófisis no la fabrica, solo la libera.",
    "Estímulo principal: aumento de la osmolaridad plasmática (sodio extracelular alto), detectado por osmorreceptores hipotalámicos; basta un aumento de 1–2 %. También la estimulan la hipovolemia o hipotensión importantes, el dolor, la náusea y la angiotensina II.",
    "Receptores V2 en el túbulo colector: insertan acuaporina 2 y reabsorben agua libre (orina concentrada). Receptores V1 en el músculo liso vascular: vasoconstricción.",
    "Junto con la ADH, la hiperosmolaridad estimula la sed en el hipotálamo; ambos mecanismos corrigen el sodio alto.",

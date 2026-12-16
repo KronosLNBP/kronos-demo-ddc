@@ -1056,7 +1056,7 @@
       "id": "m18",
       "titulo": "Feocromocitoma, hiperaldosteronismo e incidentaloma",
       "puntos": [
-        "Feocromocitoma: tumor de la médula suprarrenal productor de catecolaminas. Triada: cefalea, sudoración y palpitaciones en crisis, con HTA paroxística o sostenida. Regla del 10 (aunque hoy ~30–40 % son hereditarios: MEN 2, Von Hippel-Lindau, NF1).",
+        "Feocromocitoma: tumor de la médula suprarrenal productor de catecolaminas. Tríada: cefalea, sudoración y palpitaciones en crisis, con HTA paroxística o sostenida. Regla del 10 (aunque hoy ~30–40 % son hereditarios: MEN 2, Von Hippel-Lindau, NF1).",
         "Diagnóstico: metanefrinas fraccionadas en plasma o en orina de 24 h; después TAC o RM. Preparación: alfabloqueador (fenoxibenzamina o doxazosina) 10–14 días ANTES del betabloqueador, luego adrenalectomía. Un betabloqueador solo puede causar crisis hipertensiva.",
         "Hiperaldosteronismo primario (la causa endocrina más común de HTA secundaria): HTA resistente con o sin hipopotasemia y alcalosis metabólica. Tamizaje: cociente aldosterona/renina elevado (renina suprimida). Causas: hiperplasia bilateral (espironolactona) y adenoma de Conn (adrenalectomía tras cateterismo de venas suprarrenales).",
         "Incidentaloma suprarrenal: masa hallada en una imagen hecha por otro motivo. A todos: descartar feocromocitoma (metanefrinas), Cushing subclínico (supresión con 1 mg de dexametasona) y, si hay HTA, hiperaldosteronismo.",
@@ -1422,7 +1422,7 @@
     },
     {
       "tema": "Suprarrenal: HTA secundaria",
-      "frente": "Triada clásica del feocromocitoma",
+      "frente": "Tríada clásica del feocromocitoma",
       "reverso": "Cefalea, sudoración y palpitaciones."
     },
     {
