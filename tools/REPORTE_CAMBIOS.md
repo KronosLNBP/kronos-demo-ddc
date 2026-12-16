@@ -17,6 +17,7 @@
 - Pendiente: en login.html el enlace "Políticas de Privacidad" sigue apuntando a "#" (falta el texto de la política).
 
 ## 2026-12-15 (a pedido de Manuel)
+- Versión 6.18: cláusula "No discriminación y respeto" en términos (artículo 1° constitucional; los temas de temporada son expresión cultural sin exclusión; se pide respeto a todas las personas).
 - Primeros auxilios (experimental) agregado como curso a pedido, sin mover el orden base; aparece en "Próximamente" con fecha por confirmar.
 - Versión 6.16: se deshace el cambio de la 6.15; cada página recupera su título (p. ej. "Iniciar sesión | KronosMedicine"). Solo inicio queda como "KronosMedicine".
 - Versión 6.15: todas las páginas de alumnos con título "KronosMedicine" (también los títulos que cambiaban solos en curso, registro y glosario).
