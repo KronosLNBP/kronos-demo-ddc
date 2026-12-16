@@ -96,6 +96,10 @@ function init(data) {
 
 function abrirModal(s) {
   $('modalVideo').innerHTML = `<video src="${esc(s.video)}" poster="${esc(s.poster)}" controls autoplay playsinline></video>`;
+  // Si el archivo del video no está en el servidor, se avisa en lugar de dejar el reproductor vacío.
+  $('modalVideo').querySelector('video').addEventListener('error', (e) => {
+    e.target.outerHTML = `<img src="${esc(s.poster)}" alt="" style="display:block;width:100%"><p class="muted center" role="status">Este video no está disponible por ahora.</p>`;
+  });
   $('modalIcono').textContent = s.icono;
   $('modalTitulo').textContent = s.titulo;
   $('modalTexto').textContent = s.texto;

@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.16",
+  "actual": "6.17",
   "historial": [
+    {
+      "version": "6.17",
+      "fecha": "15 de diciembre de 2026",
+      "cambios": "20 casos clínicos nuevos en Preparación para tus exámenes de egreso (195 en total). Si un video no está disponible, la página lo avisa."
+    },
     {
       "version": "6.16",
       "fecha": "15 de diciembre de 2026",

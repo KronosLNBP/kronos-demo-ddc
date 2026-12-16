@@ -134,6 +134,10 @@ function renderVideos3d() {
         <video src="${esc(v.video)}" poster="${esc(v.poster)}" controls preload="none" playsinline></video>
         <figcaption><small>${esc(v.especialidad)}</small>${esc(v.titulo)}</figcaption>
       </figure>`).join('');
+    // Si el archivo del video no está en el servidor, se avisa en lugar de dejar el reproductor vacío.
+    $('v3dLista').querySelectorAll('video').forEach((el) => el.addEventListener('error', () => {
+      el.outerHTML = `<img src="${esc(el.getAttribute('poster'))}" alt="" style="display:block;width:100%"><p class="muted center" role="status">Este video no está disponible por ahora.</p>`;
+    }));
     $('v3dCurso').hidden = false;
   }).catch(() => {});
 }

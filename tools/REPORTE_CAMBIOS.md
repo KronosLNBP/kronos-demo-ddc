@@ -1,5 +1,13 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-15 (automática, martes)
+- **Atención, videos faltantes:** 9 videos 3D no existen ni en el repositorio ni, según la revisión de hoy, en el sitio (se probaron 3 y los 3 dan error): consolidación de una fractura, ciclo cardiaco, conducción cardiaca (2), DDC, anafilaxia, IAM, colecistitis y melanoma. Causa: `.gitignore` excluía la carpeta `assets/videos/3d/`, así que nunca se subieron. Ya se corrigió la regla. Pendiente del equipo: subir los 9 archivos originales a `assets/videos/3d/` con los nombres que indica `plataforma.json` (`3d-*.mp4`, 720×1280 H.264).
+- Mientras tanto, inicio y cursos muestran la portada con "Este video no está disponible por ahora" en lugar de un reproductor vacío (solo si el archivo falla; los demás videos no cambian).
+- Revisión de la página: 122 vistas (61 páginas y secciones en 375 y 1280 px) sin errores de consola propios, 404 al cargar, `undefined`/`NaN` ni JSON inválido; protección de contenido presente en las 8 páginas de alumnos. No se pudieron revisar las pantallas que dependen de Firebase ni el diseño de las páginas con Tailwind (bloqueados en el entorno de la tarea).
+- Egreso: 20 casos clínicos nuevos (n 176–195; 195 en total): medicina familiar 2, sistemas de salud 2, salud global 2, educación para la salud 2, salud sexual 2, y 1 de geriatría, psiquiatría, infectología, neumología, dermatología, otorrinolaringología, urgencias, cirugía, neurología y salud mental.
+- Corrección médica: caso 23 (Duchenne) aclara que hoy se confirma primero con el estudio del gen DMD y la biopsia queda para casos no concluyentes.
+- Versión 6.17.
+
 ## 2026-12-15 (mejora nocturna)
 - Ortografía y redacción: 12 correcciones. Egreso, 4 de redacción (casos 2, 80, 120 y 169). Regulación del metabolismo (6) y Control de la circulación (2): se quitaron notas internas que el alumno podía leer ("el mapa decía…") y se dejó solo la explicación correcta; también se regeneraron las infografías (SVG y PDF) de ambos cursos.
 - Contenido médico: 2 datos actualizados. Egreso, caso 110: la segunda dosis de SRP es a los 18 meses (PRONAM "Vacunación a lo largo de la vida", DOF 2026, y lineamiento del IMSS 2026), ya no a los 6 años; se cambió el distractor que la mencionaba para que siga habiendo una sola respuesta correcta. Metabolismo: la insulina regular es "la de elección" por vía IV (no "la única").

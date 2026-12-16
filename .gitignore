@@ -8,5 +8,6 @@ Thumbs.db
 node_modules/
 .vscode/
 !assets/videos/*.mp4
+!assets/videos/3d/*.mp4
 
 php/config.php

@@ -292,14 +292,14 @@
    "n": 23,
    "area": "Pediatría",
    "caso": "Niño de 5 años que se cae con frecuencia y para levantarse del suelo se apoya en sus rodillas y muslos. Tiene pantorrillas grandes y marcha de pato. La CPK está muy elevada.",
-   "pregunta": "¿Qué biopsia confirma el diagnóstico?",
+   "pregunta": "Si el estudio genético no es concluyente, ¿qué biopsia confirma el diagnóstico?",
    "opciones": [
     "Biopsia de músculo",
     "Biopsia de nervio periférico",
     "Biopsia de piel"
    ],
    "correcta": 0,
-   "explicacion": "Signo de Gowers, seudohipertrofia de pantorrillas y CPK alta sugieren distrofia muscular de Duchenne; la biopsia muscular muestra ausencia de distrofina."
+   "explicacion": "Signo de Gowers, seudohipertrofia de pantorrillas y CPK alta sugieren distrofia muscular de Duchenne. Hoy se confirma primero con el estudio del gen DMD; si no aclara el caso, la biopsia muscular muestra ausencia de distrofina."
   },
   {
    "n": 24,
@@ -2276,6 +2276,266 @@
    ],
    "correcta": 0,
    "explicacion": "Un cálculo ureteral distal de 5 mm sin infección ni obstrucción complicada suele expulsarse solo; los AINE controlan el dolor y la tamsulosina facilita su paso."
+  },
+  {
+   "n": 176,
+   "area": "Medicina familiar",
+   "caso": "Mujer de 47 años con dolor de cabeza frecuente y estudios normales. Cuenta que en su casa \"cada quien anda por su lado\" y que casi no recibe ayuda. El médico quiere medir cómo percibe ella el funcionamiento de su familia.",
+   "pregunta": "¿Qué instrumento conviene aplicar?",
+   "opciones": [
+    "Familiograma",
+    "APGAR familiar",
+    "Índice de Barthel"
+   ],
+   "correcta": 1,
+   "explicacion": "El APGAR familiar mide qué tan satisfecha está la persona con la función de su familia (apoyo, participación, afecto). El familiograma muestra estructura y relaciones, y el Barthel mide independencia en actividades básicas."
+  },
+  {
+   "n": 177,
+   "area": "Medicina familiar",
+   "caso": "Matrimonio de 54 y 56 años. Su hijo menor acaba de mudarse a otra ciudad para estudiar. Ella se siente triste y discuten más desde hace tres semanas, pero ambos trabajan, duermen bien y siguen con sus actividades.",
+   "pregunta": "¿Cómo se clasifica la crisis que vive esta familia?",
+   "opciones": [
+    "Normativa, propia del ciclo de vida familiar",
+    "Paranormativa, por un suceso inesperado",
+    "Estructural, por abandono de un integrante"
+   ],
+   "correcta": 0,
+   "explicacion": "La salida de los hijos es un cambio esperado del ciclo familiar, por eso es una crisis normativa. Las paranormativas surgen de hechos imprevistos, como un despido, un accidente o una enfermedad grave."
+  },
+  {
+   "n": 178,
+   "area": "Sistemas de salud",
+   "caso": "Empleada de una tienda, afiliada al IMSS, se fractura el tobillo al caer del camión cuando iba directo de su casa al trabajo. El IMSS califica el caso como riesgo de trabajo y le da 28 días de incapacidad.",
+   "pregunta": "¿Qué porcentaje de su salario registrado cubre el subsidio?",
+   "opciones": [
+    "60 % desde el cuarto día",
+    "75 % desde el primer día",
+    "100 % desde el primer día"
+   ],
+   "correcta": 2,
+   "explicacion": "El accidente en el trayecto directo al trabajo es un riesgo de trabajo y la Ley del Seguro Social cubre el 100 % del salario registrado desde el primer día. El 60 % a partir del cuarto día corresponde a la enfermedad general."
+  },
+  {
+   "n": 179,
+   "area": "Sistemas de salud",
+   "caso": "Hombre de 59 años hospitalizado por neumonía en un hospital general. Ya está estable y egresa. El hospital envía un documento a su centro de salud con el diagnóstico, el tratamiento y las indicaciones para continuar su control allí.",
+   "pregunta": "¿Cómo se llama este procedimiento?",
+   "opciones": [
+    "Interconsulta",
+    "Contrarreferencia",
+    "Referencia"
+   ],
+   "correcta": 1,
+   "explicacion": "La contrarreferencia regresa al paciente a la unidad que lo envió o que le corresponde, con la información para seguir su atención. La referencia va en sentido contrario: hacia una unidad con mayor capacidad de resolución."
+  },
+  {
+   "n": 180,
+   "area": "Salud global",
+   "caso": "Un organismo internacional quiere comparar la carga de la depresión, que causa pocas muertes directas pero mucha discapacidad, con la del infarto, que causa muchas muertes prematuras.",
+   "pregunta": "¿Qué indicador permite compararlas con una misma medida?",
+   "opciones": [
+    "Tasa de letalidad",
+    "Esperanza de vida al nacer",
+    "Años de vida ajustados por discapacidad"
+   ],
+   "correcta": 2,
+   "explicacion": "Los AVISA (DALY en inglés) suman los años perdidos por muerte prematura y los años vividos con discapacidad, así que permiten comparar enfermedades que matan con enfermedades que incapacitan."
+  },
+  {
+   "n": 181,
+   "area": "Salud global",
+   "caso": "En una región ganadera aumentan las infecciones humanas por enterobacterias multirresistentes. En las granjas se dan antibióticos para engordar a los animales y sus desechos llegan al río del que se riegan las hortalizas.",
+   "pregunta": "¿Qué enfoque es el más adecuado para enfrentar el problema?",
+   "opciones": [
+    "Una sola salud, con acciones en personas, animales y ambiente",
+    "Uso de antibióticos de mayor espectro en los hospitales",
+    "Profilaxis antibiótica para los habitantes de la región"
+   ],
+   "correcta": 0,
+   "explicacion": "La resistencia antimicrobiana se genera y circula entre personas, animales y ambiente. El enfoque \"Una sola salud\" coordina a los tres sectores; dar más antibióticos aumentaría la resistencia."
+  },
+  {
+   "n": 182,
+   "area": "Educación para la salud",
+   "caso": "Hombre de 39 años que fuma 12 cigarros al día. En la consulta dice que ya decidió dejarlo, escogió como fecha el próximo lunes y avisó a su familia para que lo apoye.",
+   "pregunta": "Según el modelo de etapas de cambio, ¿en cuál se encuentra?",
+   "opciones": [
+    "Contemplación",
+    "Acción",
+    "Preparación"
+   ],
+   "correcta": 2,
+   "explicacion": "En la preparación la persona ya decidió cambiar, piensa hacerlo en el siguiente mes y da pasos concretos. En la contemplación aún lo duda y en la acción ya dejó de fumar."
+  },
+  {
+   "n": 183,
+   "area": "Educación para la salud",
+   "caso": "Mujer de 63 años con EPOC que reingresa por usar mal su inhalador. Estudió hasta segundo de primaria. La enfermera le explica la técnica paso a paso y quiere comprobar que la entendió.",
+   "pregunta": "¿Cuál es la mejor manera de comprobarlo?",
+   "opciones": [
+    "Preguntarle si le quedó alguna duda",
+    "Pedirle que muestre y explique cómo lo usará",
+    "Darle un folleto con los pasos por escrito"
+   ],
+   "correcta": 1,
+   "explicacion": "Pedir que la persona explique o demuestre lo aprendido permite descubrir y corregir errores en ese momento. Muchas personas contestan que no tienen dudas por pena, y un folleto sirve poco si cuesta trabajo leerlo."
+  },
+  {
+   "n": 184,
+   "area": "Salud sexual",
+   "caso": "Hombre de 26 años, sano, que tiene sexo con hombres. En los últimos seis meses tuvo varias parejas y usó condón solo algunas veces. Su última relación sin protección fue hace dos meses. La prueba de VIH de hoy es negativa y su función renal es normal.",
+   "pregunta": "Además del condón, ¿qué medida ofrece mayor protección contra el VIH?",
+   "opciones": [
+    "Profilaxis preexposición con emtricitabina y tenofovir",
+    "Profilaxis posexposición durante 28 días",
+    "Prueba rápida de VIH después de cada relación"
+   ],
+   "correcta": 0,
+   "explicacion": "La profilaxis preexposición (PrEP) está indicada en personas sin VIH con riesgo continuo de adquirirlo. La posexposición solo sirve si se inicia en las primeras 72 horas, y la prueba detecta la infección, pero no la evita."
+  },
+  {
+   "n": 185,
+   "area": "Salud sexual",
+   "caso": "Hombre de 31 años con una úlcera en el glande desde hace 10 días. Es única, indolora, de fondo limpio y bordes duros, con ganglios inguinales firmes que no duelen. La prueba VDRL es reactiva. No tiene alergias.",
+   "pregunta": "¿Cuál es el tratamiento de elección?",
+   "opciones": [
+    "Aciclovir por vía oral durante 7 días",
+    "Penicilina benzatínica 2.4 millones de UI intramuscular, dosis única",
+    "Ceftriaxona 500 mg intramuscular, dosis única"
+   ],
+   "correcta": 1,
+   "explicacion": "El chancro indurado e indoloro con serología reactiva corresponde a sífilis primaria, que se trata con una dosis de penicilina benzatínica. También hay que ofrecer prueba de VIH y atender a las parejas sexuales."
+  },
+  {
+   "n": 186,
+   "area": "Geriatría",
+   "caso": "Mujer de 82 años, independiente y sin problemas de memoria, operada de fractura de cadera hace dos días. Desde anoche está desorientada, se distrae con facilidad y ve insectos en la pared. Por ratos está somnolienta y por ratos conversa con claridad.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Enfermedad de Alzheimer",
+    "Depresión mayor",
+    "Delirium"
+   ],
+   "correcta": 2,
+   "explicacion": "El inicio agudo, el curso fluctuante y la falta de atención definen al delirium. Es frecuente después de una cirugía y obliga a buscar la causa: infección, dolor, fármacos, retención urinaria o alteraciones de electrolitos."
+  },
+  {
+   "n": 187,
+   "area": "Psiquiatría",
+   "caso": "Hombre de 27 años que desde hace 9 días duerme tres horas sin sentirse cansado, habla muy rápido, gastó sus ahorros en negocios improvisados y asegura tener una misión especial. Hace un año tuvo un episodio depresivo. No consume drogas.",
+   "pregunta": "¿Qué medicamento debe evitarse como único tratamiento?",
+   "opciones": [
+    "Fluoxetina",
+    "Litio",
+    "Quetiapina"
+   ],
+   "correcta": 0,
+   "explicacion": "El cuadro es un episodio maníaco de trastorno bipolar tipo I. Un antidepresivo solo puede mantener o agravar la manía; se usan estabilizadores del ánimo, como el litio, o antipsicóticos, como la quetiapina."
+  },
+  {
+   "n": 188,
+   "area": "Infectología",
+   "caso": "Niño de 3 años con vacuna BCG que vive con su abuelo, a quien se le acaba de diagnosticar tuberculosis pulmonar sensible a los fármacos. El niño no tiene síntomas, y la exploración y la radiografía de tórax son normales. Ya se descartó tuberculosis activa.",
+   "pregunta": "¿Qué conducta corresponde según la norma mexicana?",
+   "opciones": [
+    "Repetir la vacuna BCG",
+    "Observarlo, porque ya está vacunado",
+    "Dar isoniacida durante 6 meses"
+   ],
+   "correcta": 2,
+   "explicacion": "La NOM-006-SSA2-2013 indica terapia preventiva con isoniacida por 6 meses en contactos menores de 5 años, con o sin BCG, una vez descartada la enfermedad activa. A esta edad es alto el riesgo de formas graves, como la meníngea."
+  },
+  {
+   "n": 189,
+   "area": "Neumología",
+   "caso": "Mujer de 21 años con asma que usa salbutamol tres o cuatro días por semana, desde hace meses. El mes pasado despertó dos noches con tos y sibilancias. Nunca ha usado otro inhalador y su técnica es correcta.",
+   "pregunta": "¿Qué cambio de tratamiento es el más adecuado?",
+   "opciones": [
+    "Agregar un antibiótico macrólido",
+    "Cambiar a budesonida con formoterol inhalados",
+    "Aumentar el salbutamol a cada 6 horas con horario"
+   ],
+   "correcta": 1,
+   "explicacion": "Usar solo salbutamol no trata la inflamación y aumenta el riesgo de crisis graves. GINA recomienda que todo adulto con asma reciba un esteroide inhalado, de preferencia combinado con formoterol."
+  },
+  {
+   "n": 190,
+   "area": "Dermatología",
+   "caso": "Mujer de 58 años con una mancha en la planta del pie que ha crecido en ocho meses. Mide 9 mm, es asimétrica, de bordes irregulares y con tonos café, negro y azul. No hay ganglios palpables.",
+   "pregunta": "¿Cuál es el siguiente paso?",
+   "opciones": [
+    "Biopsia escisional completa con margen estrecho",
+    "Crioterapia y revisión en tres meses",
+    "Rasurado superficial de la lesión"
+   ],
+   "correcta": 0,
+   "explicacion": "Los datos ABCDE hacen sospechar melanoma; el acral es frecuente en México. Se extirpa la lesión completa con margen de 1 a 3 mm para medir su grosor (Breslow). Congelarla o rasurarla puede impedir esa medición."
+  },
+  {
+   "n": 191,
+   "area": "Otorrinolaringología",
+   "caso": "Hombre de 33 años con congestión nasal, escurrimiento amarillento, presión leve en la cara y tos desde hace 5 días. Temperatura de 37.4 °C. Se siente un poco mejor que ayer y no tiene edema alrededor de los ojos.",
+   "pregunta": "¿Cuál es el manejo más adecuado?",
+   "opciones": [
+    "Amoxicilina con ácido clavulánico por 10 días",
+    "Tratamiento de los síntomas y vigilancia",
+    "Tomografía de senos paranasales"
+   ],
+   "correcta": 1,
+   "explicacion": "Menos de 10 días de evolución y con mejoría apuntan a una rinosinusitis viral, aunque el moco sea amarillo. Se sospecha causa bacteriana si dura 10 días o más sin mejorar, si empeora tras una mejoría o si inicia grave."
+  },
+  {
+   "n": 192,
+   "area": "Urgencias",
+   "caso": "Jornalero de 36 años que se desploma en el campo a las 2 de la tarde, con 40 °C a la sombra. Está confuso, con la piel caliente y temperatura rectal de 41.2 °C. Respira por sí mismo y tiene pulso rápido.",
+   "pregunta": "Además de asegurar la vía aérea y pedir traslado, ¿qué medida es prioritaria?",
+   "opciones": [
+    "Paracetamol por vía rectal",
+    "Suero oral a sorbos frecuentes",
+    "Enfriamiento corporal inmediato"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un golpe de calor: más de 40 °C con alteración neurológica. Enfriar de inmediato, con inmersión en agua fría o agua y ventilación, reduce la mortalidad. Los antipiréticos no sirven y dar líquidos por boca a una persona confusa puede causar broncoaspiración."
+  },
+  {
+   "n": 193,
+   "area": "Cirugía",
+   "caso": "Mujer de 55 años operada de histerectomía hace seis años. Desde hace un día tiene dolor abdominal tipo cólico, vómito, distensión y no expulsa gases. Está estable, sin fiebre ni irritación peritoneal. La radiografía muestra asas de intestino delgado dilatadas con niveles hidroaéreos y el lactato es normal.",
+   "pregunta": "¿Cuál es el manejo inicial?",
+   "opciones": [
+    "Laparotomía inmediata",
+    "Laxantes y enemas evacuantes",
+    "Ayuno, líquidos intravenosos y sonda nasogástrica"
+   ],
+   "correcta": 2,
+   "explicacion": "Es una oclusión de intestino delgado, probablemente por adherencias. Sin datos de isquemia, estrangulación ni peritonitis se inicia con manejo conservador y vigilancia estrecha; si aparecen esos datos o no mejora, se opera."
+  },
+  {
+   "n": 194,
+   "area": "Neurología",
+   "caso": "Mujer de 29 años con epilepsia que dejó su tratamiento. Llega a urgencias con una crisis tónico-clónica generalizada que lleva 8 minutos. Ya tiene oxígeno, acceso venoso y glucosa capilar de 96 mg/dL.",
+   "pregunta": "¿Qué medicamento se administra primero?",
+   "opciones": [
+    "Diazepam intravenoso",
+    "Carbamazepina por vía oral",
+    "Haloperidol intramuscular"
+   ],
+   "correcta": 0,
+   "explicacion": "Una crisis tónico-clónica de 5 minutos o más se trata como estado epiléptico y la primera línea es una benzodiacepina. Si no cede, se agrega otro anticonvulsivo intravenoso, como levetiracetam, valproato o fenitoína."
+  },
+  {
+   "n": 195,
+   "area": "Salud mental",
+   "caso": "Mujer de 25 años que tuvo a su bebé hace seis semanas. Desde hace un mes está triste casi todo el día, llora, no disfruta nada, se siente culpable y le cuesta cuidar al bebé. Niega ideas de hacerse daño o de dañar al bebé.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Tristeza posparto pasajera",
+    "Depresión posparto",
+    "Psicosis posparto"
+   ],
+   "correcta": 1,
+   "explicacion": "La tristeza pasajera aparece en los primeros días y se quita en unas dos semanas. Si los síntomas duran más y afectan el cuidado propio o del bebé, se sospecha depresión posparto, que requiere tratamiento y seguimiento."
   }
  ]
 }
