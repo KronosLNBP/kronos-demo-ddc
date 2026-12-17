@@ -116,3 +116,4 @@ En el entorno de la tarea no hay acceso a gstatic.com ni al CDN de Tailwind: sin
 - Al publicar un curso nuevo, agregar su id en `content/enarm.json` (en `areas[].cursos` y, si aplica, en el mes del `plan`). El simulador toma solo los cursos de `catalogo.json` (excepto historia-medicina).
 - Los casos de alta complejidad de `content/enarm.json` siguen el formato de 3 preguntas (diagnóstico, confirmación, tratamiento), redactados con palabras propias y conforme a las GPC.
 - No agregar cobro por examen, alianzas con universidades ni shorts (Manuel los descartó). No usar frases sin respaldo: "40 % más rápido", "la plataforma más importante", "récord Guinness", "+30 médicos / +20 ingenieros".
+- Las cifras de la página de inicio "+30 médicos editores" y "+20 ingenieros" se quedan como están (decisión de Manuel, 17 dic 2026: es la meta del equipo). No quitarlas ni repetirlas en páginas nuevas.
