@@ -71,6 +71,12 @@
                 <div id="racha-panel"><p class="text-slate-400 text-sm">Cargando tu racha…</p></div>
             </section>
 
+            <!-- Mi avance: métricas de exámenes -->
+            <section id="avance" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl scroll-mt-4">
+                <h2 class="text-2xl font-bold text-white mb-4">Mi avance</h2>
+                <div id="avance-panel"><p class="text-slate-400 text-sm">Cargando tus resultados…</p></div>
+            </section>
+
             <!-- Invita a un amigo -->
             <section class="bg-gradient-to-br from-slate-900 to-slate-800 border border-teal-500/40 rounded-2xl p-6 shadow-xl">
                 <h2 class="text-2xl font-bold text-white mb-2">Invita a tus amigos y gana descuentos</h2>
@@ -145,6 +151,10 @@
                 }).catch(console.warn);
             } catch (e) { console.error('Error al cargar perfil:', e); }
             cargarCursos();
+            import('./assets/js/avance.js?v=20261217b').then((A) => A.pintarAvance(document.getElementById('avance-panel'), user)).catch((e) => {
+                console.warn(e); document.getElementById('avance-panel').innerHTML = '<p class="text-slate-400 text-sm">No se pudieron cargar tus resultados.</p>';
+            });
+            if (location.hash === '#avance') setTimeout(() => document.getElementById('avance').scrollIntoView(), 300);
         });
 
         function pintarPlan(d) {

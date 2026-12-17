@@ -1,0 +1,120 @@
+{
+  "_nota": "Módulo ENARM (enarm.html). 'areas': áreas de estudio con cursos (ids de content/) y temas prioritarios por frecuencia en la consulta en México y en las GPC. 'plan': 6 meses; el mes 6 es el intensivo. 'casos': casos de alta complejidad con preguntas en secuencia. Redactar con palabras propias y conforme a las GPC vigentes. Al publicar un curso nuevo, agregar su id al área que corresponda.",
+  "areas": [
+    {
+      "id": "interna",
+      "nombre": "Medicina interna",
+      "icono": "🫀",
+      "cursos": ["cardiologia", "circulacion", "neumologia", "endocrinologia", "metabolismo", "alergologia", "dermatologia", "microbiologia"],
+      "prioridad": ["Diabetes tipo 2 y sus crisis", "Hipertensión arterial", "Síndrome coronario agudo", "Insuficiencia cardiaca", "Asma y EPOC", "Neumonía adquirida en la comunidad", "Enfermedad tiroidea", "Sepsis"]
+    },
+    {
+      "id": "pediatria",
+      "nombre": "Pediatría",
+      "icono": "🧸",
+      "cursos": ["ddc"],
+      "egreso": ["Pediatría"],
+      "prioridad": ["Control del niño sano y vacunación", "Enfermedad diarreica y deshidratación", "Infecciones respiratorias agudas", "Desnutrición y obesidad infantil", "Urgencias neonatales", "Displasia del desarrollo de la cadera"]
+    },
+    {
+      "id": "gineco",
+      "nombre": "Ginecología y obstetricia",
+      "icono": "🤰",
+      "cursos": ["embriologia"],
+      "egreso": ["Obstetricia", "Ginecología"],
+      "prioridad": ["Control prenatal", "Preeclampsia y eclampsia", "Hemorragia obstétrica", "Diabetes gestacional", "Cáncer cervicouterino y de mama", "Planificación familiar"]
+    },
+    {
+      "id": "cirugia",
+      "nombre": "Cirugía y urgencias",
+      "icono": "🔪",
+      "cursos": ["cirugia"],
+      "egreso": ["Cirugía", "Urgencias"],
+      "prioridad": ["Abdomen agudo y apendicitis", "Patología de la vía biliar", "Atención inicial del trauma", "Hernias de pared abdominal", "Quemaduras", "Intoxicaciones frecuentes"]
+    },
+    {
+      "id": "publica",
+      "nombre": "Salud pública",
+      "icono": "📊",
+      "cursos": [],
+      "egreso": ["Salud pública", "Medicina preventiva", "Epidemiología", "Bioestadística", "Medicina familiar"],
+      "prioridad": ["Niveles de prevención", "Medidas epidemiológicas", "Tipos de estudio y sesgos", "Normas Oficiales Mexicanas", "Determinantes sociales de la salud"]
+    }
+  ],
+  "plan": [
+    { "mes": 1, "titulo": "Medicina interna I", "areas": ["interna"], "cursos": ["cardiologia", "circulacion", "neumologia", "alergologia"], "meta": "Termina la ruta de los cuatro cursos (uno por semana) y su examen cronometrado." },
+    { "mes": 2, "titulo": "Medicina interna II", "areas": ["interna"], "cursos": ["endocrinologia", "metabolismo", "dermatologia", "microbiologia"], "meta": "Un curso por semana. Al final del mes, tu primer simulador ENARM para medir tu punto de partida." },
+    { "mes": 3, "titulo": "Cirugía y urgencias", "areas": ["cirugia"], "cursos": ["cirugia"], "meta": "Cirugía General en dos semanas; las otras dos, casos de egreso de cirugía y urgencias y dos casos de alta complejidad." },
+    { "mes": 4, "titulo": "Pediatría", "areas": ["pediatria"], "cursos": ["ddc"], "meta": "Displasia del desarrollo de la cadera y casos de egreso de pediatría. Simulador ENARM al cierre del mes." },
+    { "mes": 5, "titulo": "Ginecología, obstetricia y salud pública", "areas": ["gineco", "publica"], "cursos": ["embriologia"], "meta": "Embriología, casos de egreso de obstetricia, ginecología y salud pública." },
+    { "mes": 6, "titulo": "Intensivo final", "areas": ["interna", "pediatria", "gineco", "cirugia", "publica"], "cursos": [], "intensivo": true, "meta": "Un simulador ENARM cada semana, repaso diario de flash cards (las de hoy), todos los casos de alta complejidad y repaso de las áreas con menor porcentaje. La última semana, solo repaso ligero y descanso." }
+  ],
+  "casos": [
+    {
+      "id": "crisis-hipertensivas",
+      "titulo": "Crisis hipertensivas que van y vienen",
+      "area": "Medicina interna",
+      "caso": "Mujer de 38 años que acude por tercera vez en dos meses a urgencias por episodios de 20 minutos de cefalea pulsátil intensa, palpitaciones y sudoración profusa. En los episodios la presión llega a 210/120 mmHg; entre ellos mide 128/82. Ha bajado 4 kg sin dieta y la glucosa en ayuno salió en 118 mg/dL. Le dieron propranolol en otro hospital y el siguiente episodio fue peor.",
+      "preguntas": [
+        { "pregunta": "¿Cuál es el estudio inicial más útil para confirmar la sospecha?", "opciones": ["Renina y aldosterona plasmáticas", "Metanefrinas libres en plasma o fraccionadas en orina de 24 h", "Cortisol en saliva a medianoche", "Ultrasonido Doppler de arterias renales"], "correcta": 1, "explicacion": "La tríada cefalea, palpitaciones y diaforesis con hipertensión paroxística sugiere feocromocitoma. Las metanefrinas son el estudio bioquímico de mayor sensibilidad; la imagen se pide después de confirmar." },
+        { "pregunta": "Las metanefrinas salen cuatro veces arriba del límite. ¿Qué estudio de imagen sigue?", "opciones": ["Tomografía o resonancia de abdomen y suprarrenales", "Radiografía de tórax", "Ecocardiograma transtorácico", "Gammagrama tiroideo"], "correcta": 0, "explicacion": "Con la confirmación bioquímica se localiza el tumor con TC o RM de abdomen; la mayoría está en la glándula suprarrenal." },
+        { "pregunta": "Antes de la cirugía, ¿qué tratamiento se inicia primero?", "opciones": ["Betabloqueador solo", "Bloqueo alfa (doxazosina o fenoxibenzamina) y después, si hace falta, betabloqueador", "Diurético de asa", "IECA a dosis altas"], "correcta": 1, "explicacion": "Primero se bloquean los receptores alfa por 1 a 2 semanas. Dar betabloqueador solo deja la vasoconstricción alfa sin oposición y puede causar una crisis, como le pasó a la paciente." }
+      ]
+    },
+    {
+      "id": "piel-oscura",
+      "titulo": "Bronceada en pleno invierno",
+      "area": "Medicina interna",
+      "caso": "Hombre de 45 años con 3 meses de cansancio, náusea, dolor abdominal difuso y antojo de comida salada. Se ve más moreno, sobre todo en pliegues de las manos y encías. Llega con PA de 78/45 mmHg y FC de 118 lpm tras un cuadro de gastroenteritis. Laboratorio: sodio 124 mEq/L, potasio 6.1 mEq/L, glucosa 62 mg/dL.",
+      "preguntas": [
+        { "pregunta": "¿Cuál es el diagnóstico más probable?", "opciones": ["Síndrome de Cushing", "Insuficiencia suprarrenal primaria en crisis", "Hipotiroidismo", "Síndrome de secreción inapropiada de ADH"], "correcta": 1, "explicacion": "Hiperpigmentación, hiponatremia, hiperpotasemia, hipoglucemia e hipotensión apuntan a insuficiencia suprarrenal primaria; la infección precipitó la crisis." },
+        { "pregunta": "¿Qué haces de inmediato?", "opciones": ["Esperar el cortisol para confirmar antes de tratar", "Hidrocortisona intravenosa y solución salina al 0.9 %, tomando antes una muestra de cortisol y ACTH", "Fludrocortisona oral sola", "Solución glucosada al 5 % sin esteroide"], "correcta": 1, "explicacion": "La crisis suprarrenal amenaza la vida: se toma la muestra y se trata sin esperar el resultado, con hidrocortisona IV y reposición de volumen con solución salina." },
+        { "pregunta": "Ya estable, ¿qué estudio confirma el diagnóstico?", "opciones": ["Prueba de estimulación con ACTH sintética (cosintropina)", "Prueba de supresión con dexametasona", "Curva de tolerancia a la glucosa", "Gasometría arterial"], "correcta": 0, "explicacion": "Un cortisol que no sube tras la cosintropina, con ACTH alta, confirma la insuficiencia suprarrenal primaria." }
+      ]
+    },
+    {
+      "id": "dolor-epigastrio-embarazo",
+      "titulo": "Dolor en la boca del estómago a las 32 semanas",
+      "area": "Ginecología y obstetricia",
+      "caso": "Mujer de 27 años, primigesta, con 32 semanas de gestación. Desde la mañana tiene dolor en epigastrio e hipocondrio derecho, náusea y cefalea. PA 164/112 mmHg en dos tomas. Laboratorio: plaquetas 82 000/µL, AST 210 U/L, ALT 190 U/L, DHL 780 U/L y esquistocitos en el frotis.",
+      "preguntas": [
+        { "pregunta": "¿Cuál es el diagnóstico?", "opciones": ["Colecistitis aguda", "Preeclampsia con síndrome HELLP", "Hígado graso agudo del embarazo", "Hepatitis viral aguda"], "correcta": 1, "explicacion": "Hipertensión después de la semana 20 con hemólisis, enzimas hepáticas elevadas y plaquetas bajas define el síndrome HELLP, una forma grave de preeclampsia." },
+        { "pregunta": "¿Qué fármaco previene las convulsiones?", "opciones": ["Diazepam", "Fenitoína", "Sulfato de magnesio", "Levetiracetam"], "correcta": 2, "explicacion": "El sulfato de magnesio es el fármaco de elección para prevenir y tratar la eclampsia. Se vigilan reflejos, diuresis y frecuencia respiratoria." },
+        { "pregunta": "Junto con el control de la presión, ¿cuál es el tratamiento definitivo?", "opciones": ["Reposo absoluto hasta la semana 37", "Interrumpir el embarazo una vez estabilizada la madre", "Plasmaféresis", "Antihipertensivo oral y alta a domicilio"], "correcta": 1, "explicacion": "La curación es terminar el embarazo. Se estabiliza a la madre (presión y magnesio) y, si su estado lo permite, se aplican corticoides para la maduración pulmonar fetal antes de la interrupción." }
+      ]
+    },
+    {
+      "id": "fiebre-seis-dias",
+      "titulo": "Seis días de fiebre y labios rojos",
+      "area": "Pediatría",
+      "caso": "Niño de 3 años con fiebre de 39.5 °C desde hace 6 días que no cede con antipiréticos ni con la amoxicilina que le dieron. Tiene ojos rojos sin secreción, labios rojos y agrietados, lengua de fresa, un exantema en tronco, manos y pies hinchados y un ganglio cervical de 2 cm.",
+      "preguntas": [
+        { "pregunta": "¿Cuál es el diagnóstico más probable?", "opciones": ["Escarlatina", "Enfermedad de Kawasaki", "Sarampión", "Mononucleosis infecciosa"], "correcta": 1, "explicacion": "Fiebre de 5 días o más con conjuntivitis no exudativa, cambios en labios y boca, exantema, cambios en extremidades y adenopatía cervical cumple criterios de enfermedad de Kawasaki." },
+        { "pregunta": "¿Cuál es el tratamiento inicial?", "opciones": ["Inmunoglobulina intravenosa 2 g/kg más ácido acetilsalicílico", "Penicilina benzatínica", "Prednisona oral sola", "Solo antipiréticos y vigilancia"], "correcta": 0, "explicacion": "La inmunoglobulina IV en una dosis, idealmente en los primeros 10 días, junto con ácido acetilsalicílico, reduce el riesgo de dañar las arterias coronarias." },
+        { "pregunta": "¿Qué complicación debes buscar y con qué estudio?", "opciones": ["Glomerulonefritis, con examen general de orina", "Aneurismas coronarios, con ecocardiograma", "Meningitis, con punción lumbar", "Artritis, con radiografías"], "correcta": 1, "explicacion": "La complicación más grave son los aneurismas de las coronarias. Se hace ecocardiograma al diagnóstico y se repite en las semanas siguientes." }
+      ]
+    },
+    {
+      "id": "dolor-desproporcionado",
+      "titulo": "Un dolor que no cuadra con la exploración",
+      "area": "Cirugía",
+      "caso": "Hombre de 74 años con fibrilación auricular que dejó su anticoagulante hace un mes. Desde hace 4 horas tiene dolor abdominal intenso, periumbilical, que lo hace gritar; sin embargo, el abdomen está blando y casi no duele a la palpación. Vomitó una vez. Lactato de 4.8 mmol/L y leucocitos de 19 000/µL.",
+      "preguntas": [
+        { "pregunta": "¿Cuál es la sospecha principal?", "opciones": ["Pancreatitis aguda", "Isquemia mesentérica aguda por embolia", "Gastroenteritis", "Cólico renoureteral"], "correcta": 1, "explicacion": "Dolor desproporcionado a la exploración en un paciente con fibrilación auricular sin anticoagular hace pensar en embolia de la arteria mesentérica superior." },
+        { "pregunta": "¿Qué estudio confirma el diagnóstico?", "opciones": ["Radiografía simple de abdomen", "Angiotomografía de abdomen", "Ultrasonido abdominal", "Endoscopia alta"], "correcta": 1, "explicacion": "La angiotomografía es el estudio de elección: muestra la oclusión vascular y el sufrimiento del intestino. No hay que retrasarla." },
+        { "pregunta": "Se confirma la oclusión con datos de intestino no viable. ¿Qué sigue?", "opciones": ["Manejo conservador con ayuno", "Anticoagulación y cirugía urgente para revascularizar y resecar el intestino necrótico", "Solo antibióticos", "Colonoscopia"], "correcta": 1, "explicacion": "Se anticoagula con heparina y se opera de urgencia: embolectomía o revascularización y resección del segmento necrótico. El tiempo determina la mortalidad." }
+      ]
+    },
+    {
+      "id": "familia-con-cefalea",
+      "titulo": "Toda la familia con dolor de cabeza",
+      "area": "Urgencias",
+      "caso": "En enero llegan a urgencias una madre y sus dos hijos con cefalea, mareo y náusea que empezaron en la mañana; el perro de la casa también está decaído. Usan un calentador de gas dentro del departamento con las ventanas cerradas. La saturación por oxímetro de pulso es de 98 % en los tres.",
+      "preguntas": [
+        { "pregunta": "¿Cuál es el diagnóstico más probable?", "opciones": ["Migraña", "Intoxicación por monóxido de carbono", "Gastroenteritis viral", "Meningitis"], "correcta": 1, "explicacion": "Varios convivientes, mascotas incluidas, con cefalea y náusea junto a una fuente de combustión en un lugar cerrado sugieren intoxicación por monóxido de carbono." },
+        { "pregunta": "¿Por qué la oximetría de pulso salió normal?", "opciones": ["Porque descarta la intoxicación", "Porque el oxímetro común no distingue la carboxihemoglobina de la oxihemoglobina", "Porque están hiperventilando", "Por un error de calibración"], "correcta": 1, "explicacion": "El oxímetro de pulso lee la carboxihemoglobina como oxihemoglobina. El diagnóstico se hace midiendo la carboxihemoglobina con cooximetría en gasometría." },
+        { "pregunta": "¿Cuál es el tratamiento inicial?", "opciones": ["Oxígeno al 100 % con mascarilla con reservorio", "Analgésicos y alta", "Azul de metileno", "Hidroxocobalamina"], "correcta": 0, "explicacion": "El oxígeno al 100 % acorta mucho la vida media de la carboxihemoglobina. La cámara hiperbárica se considera en casos graves: pérdida del estado de alerta, embarazo o datos neurológicos." }
+      ]
+    }
+  ]
+}

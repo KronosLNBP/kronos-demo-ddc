@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Curso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261217a">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217b">
   <script src="assets/js/consejos.js?v=20261215d"></script>
 </head>
 <body class="course hidden" id="app-body">
@@ -81,7 +81,8 @@
       <h1 id="seccionTitulo"></h1>
       <div class="explainer" id="explainer">
         <div class="explainer-video" id="seccionVideo"></div>
-        <p class="explainer-text"><strong>Dra. Torres:</strong> <span id="seccionIntro"></span></p>
+        <p class="explainer-text"><strong>Dra. Torres:</strong> <span id="seccionIntro"></span>
+          <button class="link escuchar" id="escucharIntro" type="button" hidden>🔊 Escuchar</button></p>
       </div>
     </section>
 
@@ -92,6 +93,14 @@
         <ul class="meta" id="meta"></ul>
         <ul class="keywords" id="palabras"></ul>
       </div>
+      <h2 class="h2">Cómo estudiar con KronosMedicine</h2>
+      <ol class="pasos-estudio">
+        <li><a href="#resumenes"><span class="paso-ico">📄🎧</span><strong>1. Comprende</strong><span>Lee el resumen o escucha el podcast del tema.</span></a></li>
+        <li><a href="#flashcards"><span class="paso-ico">🃏</span><strong>2. Repasa</strong><span>Flash cards al terminar; vuelven mañana, a los 3 y a los 7 días.</span></a></li>
+        <li><a href="#diagramas"><span class="paso-ico">🧭</span><strong>3. Integra</strong><span>Revisa el diagrama de flujo para unir todo el tema.</span></a></li>
+        <li><a href="#examenes"><span class="paso-ico">✅</span><strong>4. Pruébate</strong><span>Haz el examen muestra; si fallas un tema, regresa a él.</span></a></li>
+        <li><a href="#examenes"><span class="paso-ico">⏱️</span><strong>5. Mide tu agilidad</strong><span>Examen cronometrado y, al final, el simulador de 100 preguntas.</span></a></li>
+      </ol>
       <h2 class="h2" id="mixTitulo">Así se reparte tu tiempo</h2>
       <div class="mix" id="mix"></div>
       <div class="course-v3d" id="v3dCurso" hidden>
@@ -134,6 +143,7 @@
         <button class="btn" id="lase">La sé</button>
       </div>
       <p class="center"><button class="link" id="reiniciar">Reiniciar mazo</button></p>
+      <p class="repaso-plan" id="repasoPlan"></p>
     </section>
 
     <!-- 7. Exámenes -->
@@ -144,6 +154,12 @@
         <h3>Preparación para tus exámenes de egreso</h3>
         <p>Casos clínicos tipo EGEL. Una pregunta a la vez, con reloj, y al responder ves la correcta en verde con su explicación.</p>
         <span class="btn">Entrar a la preparación →</span>
+      </a>
+      <a class="gate egreso-card" href="simulador.html">
+        <span class="badge ok">Nuevo · 100 preguntas</span>
+        <h3>Simulador de examen</h3>
+        <p>Examen tipo profesional o simulador ENARM con preguntas de todos los cursos, cronometrado y con resultado por área.</p>
+        <span class="btn">Ir al simulador →</span>
       </a>
         <div class="gate">
           <span class="badge ok">Gratis</span>
@@ -179,7 +195,7 @@
   </main>
 
   <script src="assets/js/glosario.js?v=20261215f"></script>
-  <script src="assets/js/curso.js?v=20261215g"></script>
+  <script src="assets/js/curso.js?v=20261217b"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {

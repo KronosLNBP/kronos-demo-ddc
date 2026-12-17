@@ -111,3 +111,8 @@ En el entorno de la tarea no hay acceso a gstatic.com ni al CDN de Tailwind: sin
 
 ## Racha y referidos (no romper)
 - `assets/js/logros.js` maneja la racha de estudio (localStorage + users/{uid}.racha) y el programa "Invita a un amigo" (código KR + 6 caracteres del uid). Se usa en curso.html, egreso.html, app.html y planes.html; `terminos.js` guarda `?ref=` en localStorage. No quitar ni cambiar el monto ($10 MXN) sin pedido del equipo. La acreditación la hace el webhook en `functions/index.js`.
+
+## Módulo ENARM, simulador y Mi avance (versión 7.0)
+- Al publicar un curso nuevo, agregar su id en `content/enarm.json` (en `areas[].cursos` y, si aplica, en el mes del `plan`). El simulador toma solo los cursos de `catalogo.json` (excepto historia-medicina).
+- Los casos de alta complejidad de `content/enarm.json` siguen el formato de 3 preguntas (diagnóstico, confirmación, tratamiento), redactados con palabras propias y conforme a las GPC.
+- No agregar cobro por examen, alianzas con universidades ni shorts (Manuel los descartó). No usar frases sin respaldo: "40 % más rápido", "la plataforma más importante", "récord Guinness", "+30 médicos / +20 ingenieros".

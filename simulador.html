@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de examen | KronosMedicine</title>
+  <meta name="description" content="Simulador de 100 preguntas cronometradas: examen tipo profesional y simulador ENARM con resultado por área.">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217b">
+  <link rel="stylesheet" href="assets/css/simulador.css?v=20261217b">
+</head>
+<body>
+  <header class="eg-top">
+    <a class="brand" href="./"><img src="assets/img/logo.png" alt=""><b>Kronos<span style="color:var(--accent)">Medicine</span></b></a>
+    <a class="btn sm ghost" href="enarm.html">Módulo ENARM</a>
+  </header>
+
+  <main class="eg">
+    <!-- PANTALLA 1: ELEGIR -->
+    <section id="inicio">
+      <p class="eyebrow">Exámenes · 100 preguntas</p>
+      <h1>Simulador de examen</h1>
+      <p class="lead">Contesta como en el examen real: 100 preguntas con un solo reloj. No ves la respuesta hasta el final; puedes saltar, regresar y marcar preguntas para revisarlas.</p>
+
+      <h2>Elige tu examen</h2>
+      <div class="elige" id="elige">
+        <button type="button" data-modo="enarm" aria-pressed="true">
+          <span class="cuantas">🎯 Simulador ENARM</span>
+          <span class="tiempo">100 preguntas · 100 minutos</span>
+          <span class="desc">Casos de todos los cursos y de las áreas troncales: medicina interna, pediatría, ginecología y obstetricia, y cirugía.</span>
+        </button>
+        <button type="button" data-modo="profesional" aria-pressed="false">
+          <span class="cuantas">🎓 Tipo profesional</span>
+          <span class="tiempo">100 preguntas · 100 minutos</span>
+          <span class="desc">Casos tipo examen de egreso (EGEL): clínica, salud pública, bioética, investigación y más.</span>
+        </button>
+      </div>
+      <button class="btn comenzar" id="comenzar" disabled>Cargando preguntas…</button>
+      <p class="nota" id="nota"></p>
+      <p class="nota">Es un ejercicio de práctica de KronosMedicine. No es el examen oficial ni está avalado por el CIFRHS ni por el CENEVAL.</p>
+    </section>
+
+    <!-- PANTALLA 2: EXAMEN -->
+    <section id="examen" hidden>
+      <div class="barra">
+        <span class="cuenta" id="cuenta"></span>
+        <span class="reloj" id="reloj"><small>Tiempo</small><span id="relojTxt"></span></span>
+      </div>
+      <div class="avance"><i id="avance"></i></div>
+      <article class="qcard">
+        <span class="area" id="area"></span>
+        <p class="caso" id="caso"></p>
+        <p class="preg" id="preg"></p>
+        <div class="ops" id="ops"></div>
+      </article>
+      <div class="navq">
+        <button class="btn ghost" id="ant">← Anterior</button>
+        <button class="btn ghost" id="marcar" aria-pressed="false">⚑ Marcar</button>
+        <button class="btn" id="sig">Siguiente →</button>
+      </div>
+      <details class="mapa">
+        <summary>Ver todas las preguntas <span class="muted" id="mapaInfo"></span></summary>
+        <div class="mapa-grid" id="mapa"></div>
+      </details>
+      <button class="btn terminar" id="terminar">Terminar y calificar</button>
+    </section>
+
+    <!-- PANTALLA 3: RESULTADO -->
+    <section id="resultado" hidden>
+      <p class="eyebrow" id="resModo">Resultado</p>
+      <h1>Tu resultado</h1>
+      <div class="res-hero">
+        <div class="pct" id="pct"></div>
+        <p id="resMsg"></p>
+      </div>
+      <div class="res-grid">
+        <div><b id="nBien" style="color:var(--ok)"></b><span>Correctas</span></div>
+        <div><b id="nMal" style="color:var(--bad)"></b><span>Incorrectas</span></div>
+        <div><b id="nSin"></b><span>Sin contestar</span></div>
+        <div><b id="nTiempo"></b><span>Tiempo usado</span></div>
+      </div>
+      <h2>Resultado por área</h2>
+      <table class="by-topic" id="porArea"></table>
+      <h2 id="repasoTit">Preguntas para repasar</h2>
+      <ul class="repaso" id="repaso"></ul>
+      <div class="acciones">
+        <button class="btn" id="otra">Hacer otro simulador</button>
+        <a class="btn ghost" href="app.html#avance">Ver mi avance</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/simulador.js?v=20261217b"></script>
+  <script src="assets/js/terminos.js?v=20261215f"></script>
+  <script src="assets/js/proteccion.js"></script>
+</body>
+</html>

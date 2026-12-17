@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo ENARM | KronosMedicine</title>
+  <meta name="description" content="Plan de estudio de 6 meses para el ENARM con intensivo final, áreas prioritarias, casos de alta complejidad y simulador de 100 preguntas.">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217b">
+  <link rel="stylesheet" href="assets/css/simulador.css?v=20261217b">
+  <link rel="stylesheet" href="assets/css/enarm.css?v=20261217b">
+</head>
+<body>
+  <header class="eg-top">
+    <a class="brand" href="./"><img src="assets/img/logo.png" alt=""><b>Kronos<span style="color:var(--accent)">Medicine</span></b></a>
+    <a class="btn sm" href="simulador.html">Simulador</a>
+  </header>
+
+  <main class="eg en">
+    <p class="eyebrow">Módulo ENARM</p>
+    <h1>Tu preparación para el ENARM en 6 meses</h1>
+    <p class="lead">Cinco meses para recorrer las áreas de la medicina general con los cursos de KronosMedicine y un mes intensivo final con simuladores cada semana.</p>
+
+    <nav class="en-nav">
+      <a href="#plan">🗓️ Plan</a>
+      <a href="#areas">🎯 Áreas</a>
+      <a href="#casos">🧩 Casos complejos</a>
+      <a href="simulador.html">⏱️ Simulador</a>
+    </nav>
+
+    <!-- HOY -->
+    <section class="en-hoy" id="hoy" aria-live="polite"></section>
+
+    <!-- PLAN -->
+    <section id="plan">
+      <h2>Plan de 6 meses</h2>
+      <div class="en-inicio">
+        <label for="fechaInicio">¿Cuándo empiezas?</label>
+        <input type="date" id="fechaInicio">
+        <span class="muted" id="fechaExamen"></span>
+      </div>
+      <ol class="en-meses" id="meses"></ol>
+      <div class="en-semana">
+        <h3>Cada semana</h3>
+        <ul>
+          <li>📄 Termina la ruta de estudio del curso de la semana.</li>
+          <li>🃏 Repasa todos los días las flash cards "Para repasar hoy" (vuelven al día siguiente, a los 3 y a los 7 días).</li>
+          <li>⏱️ Haz el examen cronometrado del curso al cerrarlo.</li>
+          <li>🧩 Resuelve un caso de alta complejidad.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section id="areas">
+      <h2>Áreas y temas prioritarios</h2>
+      <p class="muted">Empieza por los temas más frecuentes en la consulta en México y en las Guías de Práctica Clínica. Las áreas sin curso todavía se practican con los casos de egreso y el simulador.</p>
+      <div class="en-areas" id="listaAreas"></div>
+    </section>
+
+    <!-- CASOS -->
+    <section id="casos">
+      <h2>Casos de alta complejidad</h2>
+      <p class="muted">Casos de diagnóstico difícil con tres preguntas en secuencia: qué tiene, cómo lo confirmas y qué haces. Al contestar ves la explicación.</p>
+      <div class="en-casos" id="listaCasos"></div>
+      <div class="en-caso" id="caso" hidden></div>
+    </section>
+
+    <p class="nota">Material de práctica de KronosMedicine. No es un curso oficial ni está avalado por el CIFRHS, y no garantiza un resultado en el examen.</p>
+  </main>
+
+  <script src="assets/js/enarm.js?v=20261217b"></script>
+  <script src="assets/js/terminos.js?v=20261215f"></script>
+  <script src="assets/js/proteccion.js"></script>
+</body>
+</html>

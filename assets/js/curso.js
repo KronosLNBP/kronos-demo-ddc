@@ -66,6 +66,7 @@ function init(data) {
   setupGym();
   setupExamen();
   setupDrawer();
+  setupEscuchar();
   actualizarAvance();
 
   window.addEventListener('hashchange', mostrarSeccion);
@@ -87,6 +88,22 @@ function setupDrawer() {
 function abrirDrawer() { document.body.classList.add('menu-open'); $('scrim').hidden = false; $('burger').setAttribute('aria-expanded', 'true'); }
 function cerrarDrawer() { document.body.classList.remove('menu-open'); $('scrim').hidden = true; $('burger').setAttribute('aria-expanded', 'false'); }
 
+// La Dra. Torres lee en voz alta la explicación de la sección (voz del dispositivo, en español).
+function setupEscuchar() {
+  const b = $('escucharIntro');
+  if (!window.speechSynthesis) return;
+  b.addEventListener('click', () => {
+    if (speechSynthesis.speaking) { speechSynthesis.cancel(); b.textContent = '🔊 Escuchar'; return; }
+    const u = new SpeechSynthesisUtterance($('seccionIntro').textContent);
+    const voces = speechSynthesis.getVoices();
+    u.voice = voces.find((v) => /es[-_]MX/i.test(v.lang)) || voces.find((v) => /^es/i.test(v.lang)) || null;
+    u.lang = (u.voice && u.voice.lang) || 'es-MX';
+    u.onend = u.onerror = () => { b.textContent = '🔊 Escuchar'; };
+    b.textContent = '⏹ Detener';
+    speechSynthesis.speak(u);
+  });
+}
+
 let seccionActual = null;
 function mostrarSeccion() {
   const [id, param] = decodeURIComponent(location.hash.slice(1)).split('/');
@@ -104,6 +121,8 @@ function mostrarSeccion() {
       ? `<video src="${esc(s.video)}" poster="${esc(s.poster || '')}" controls preload="metadata" playsinline title="Dra. Torres: ${esc(s.titulo)}"></video>` : '';
     $('explainer').hidden = !s.intro;
     $('explainer').classList.toggle('no-video', !s.video);
+    if (window.speechSynthesis) { speechSynthesis.cancel(); $('escucharIntro').textContent = '🔊 Escuchar'; }
+    $('escucharIntro').hidden = !(s.intro && window.speechSynthesis);
   }
   seccionActual = s.id;
 
@@ -287,32 +306,69 @@ function renderDescargas() {
   });
 }
 
+/* ---------- Repaso en 7 días ----------
+   Cada tarjeta que marcas "La sé" vuelve al día siguiente, a los 3 días y a los 7 días.
+   Si la aciertas las tres veces queda dominada; si marcas "Repasar después", empieza de nuevo.
+   Se guarda en este navegador (kronos-<curso>-repaso). */
+const REPASO_KEY = `kronos-${CURSO}-repaso`;
+const INTERVALOS = [1, 2, 4]; // días entre repasos: día 1, día 3 y día 7
+const hoyMX = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Mexico_City' }).format(d);
+const sumarDias = (n) => hoyMX(new Date(Date.now() + n * 864e5));
+let repaso = {};
+try { repaso = JSON.parse(localStorage.getItem(REPASO_KEY) || '{}') || {}; } catch (e) { repaso = {}; }
+const guardarRepaso = () => { try { localStorage.setItem(REPASO_KEY, JSON.stringify(repaso)); } catch (e) { /* sin almacenamiento */ } };
+const claveCard = (c) => { let h = 0; const s = c.frente; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return `c${(h >>> 0).toString(36)}`; };
+const tocaHoy = (c) => { const r = repaso[claveCard(c)]; return r && !r.dominada && r.proxima <= hoyMX(); };
+function marcarRepaso(c, sabe) {
+  const k = claveCard(c);
+  const r = repaso[k] || { nivel: 0 };
+  if (sabe) {
+    if (r.nivel >= INTERVALOS.length) { r.dominada = true; delete r.proxima; } else { r.proxima = sumarDias(INTERVALOS[r.nivel]); r.nivel++; }
+  } else {
+    r.nivel = 0; r.dominada = false; r.proxima = hoyMX();
+  }
+  repaso[k] = r; guardarRepaso();
+}
+function resumenRepaso() {
+  const cards = DATA.flashcards;
+  const hoy = cards.filter(tocaHoy).length;
+  const dominadas = cards.filter((c) => (repaso[claveCard(c)] || {}).dominada).length;
+  const enPlan = cards.filter((c) => repaso[claveCard(c)] && !repaso[claveCard(c)].dominada).length;
+  const b = document.querySelector('.chip-btn[data-tema="__hoy"]');
+  if (b) { b.textContent = `📅 Para repasar hoy (${hoy})`; b.hidden = !hoy && fc.tema !== '__hoy'; }
+  $('repasoPlan').innerHTML = (enPlan || dominadas)
+    ? `<strong>Plan de 7 días:</strong> ${hoy ? `hoy te tocan <strong>${hoy}</strong> tarjeta${hoy === 1 ? '' : 's'}` : 'hoy no te toca repasar ninguna'} · ${enPlan} en repaso · ${dominadas} dominadas de ${cards.length}`
+    : '<strong>Plan de 7 días:</strong> cada tarjeta que marques "La sé" vuelve mañana, a los 3 días y a los 7 días. Al acertarla las tres veces queda dominada.';
+}
+
 /* ---------- Flash cards ---------- */
 let fc = { mazo: [], i: 0, sabidas: 0, total: 0, tema: '' };
 function setupFlashcards() {
   const temas = [...new Set(DATA.flashcards.map((c) => c.tema))];
-  $('filtros').innerHTML = ['', ...temas].map((t) => `<button class="chip-btn" data-tema="${esc(t)}">${t ? esc(t) : 'Todas'}</button>`).join('');
+  $('filtros').innerHTML = `<button class="chip-btn chip-hoy" data-tema="__hoy" hidden></button>` + ['', ...temas].map((t) => `<button class="chip-btn" data-tema="${esc(t)}">${t ? esc(t) : 'Todas'}</button>`).join('');
   $('filtros').addEventListener('click', (e) => { const b = e.target.closest('[data-tema]'); if (b) location.hash = `flashcards/${b.dataset.tema}`; });
   const card = $('card');
   card.addEventListener('click', () => { if (fc.mazo.length) card.classList.toggle('flipped'); });
   card.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); card.click(); } });
-  $('lase').addEventListener('click', () => { if (!fc.mazo.length) return; fc.mazo.splice(fc.i, 1); fc.sabidas++; fc.i = fc.mazo.length ? fc.i % fc.mazo.length : 0; pintarCard(); });
-  $('repasar').addEventListener('click', () => { if (!fc.mazo.length) return; fc.i = (fc.i + 1) % fc.mazo.length; pintarCard(); });
+  $('lase').addEventListener('click', () => { if (!fc.mazo.length) return; marcarRepaso(fc.mazo[fc.i], true); fc.mazo.splice(fc.i, 1); fc.sabidas++; fc.i = fc.mazo.length ? fc.i % fc.mazo.length : 0; pintarCard(); });
+  $('repasar').addEventListener('click', () => { if (!fc.mazo.length) return; marcarRepaso(fc.mazo[fc.i], false); fc.i = (fc.i + 1) % fc.mazo.length; pintarCard(); });
   $('reiniciar').addEventListener('click', () => filtrarFlashcards(fc.tema));
-  filtrarFlashcards('');
+  filtrarFlashcards(DATA.flashcards.some(tocaHoy) ? '__hoy' : '');
 }
 function filtrarFlashcards(tema) {
-  fc = { mazo: DATA.flashcards.filter((c) => !tema || c.tema === tema), i: 0, sabidas: 0, tema };
+  const mazo = tema === '__hoy' ? DATA.flashcards.filter(tocaHoy) : DATA.flashcards.filter((c) => !tema || c.tema === tema);
+  fc = { mazo, i: 0, sabidas: 0, tema };
   fc.total = fc.mazo.length;
   document.querySelectorAll('.chip-btn').forEach((b) => b.classList.toggle('active', b.dataset.tema === tema));
   pintarCard();
 }
 function pintarCard() {
   $('card').classList.remove('flipped');
-  $('progreso').textContent = `${fc.sabidas}/${fc.total} dominadas`;
+  resumenRepaso();
+  $('progreso').textContent = `${fc.sabidas}/${fc.total} ${fc.tema === '__hoy' ? 'repasadas' : 'dominadas'}`;
   if (!fc.mazo.length) {
     $('cardTema').textContent = '';
-    $('cardFront').textContent = '¡Mazo terminado! Repásalo de nuevo en unos días.';
+    $('cardFront').textContent = fc.tema === '__hoy' ? '¡Listo por hoy! Las siguientes te tocan en los próximos días.' : '¡Mazo terminado! Las tarjetas que marcaste vuelven mañana, a los 3 y a los 7 días.';
     $('cardBack').textContent = '';
     return;
   }
@@ -411,6 +467,13 @@ function setupExamen() {
         porTema: Object.fromEntries(Object.entries(temas).map(([k, v]) => [k, { ok: v.ok, n: v.n }])),
       });
     }
+
+    // Copia en este navegador para "Mi avance" (la de la cuenta ya la guardó KronosCuenta).
+    import('./historial.js').then((H) => H.registrar({
+      curso: CURSO, cursoTitulo: DATA.titulo, modo, correctas: ok, incorrectas: mal, sinResponder: sin, total: res.length, porcentaje: pct, aprobado,
+      segundos: Math.min(usados, segundosTotal ?? usados),
+      porTema: Object.fromEntries(Object.entries(temas).map(([k, v]) => [k, { ok: v.ok, n: v.n }])),
+    }, { nube: false })).catch(() => {});
 
     if (modo === 'cronometrado') {
       DATA.modulos.forEach((m) => m.actividades.forEach((a, ai) => { if (a.tipo === 'examen') marcar(`${m.id}-${ai}`, true); }));

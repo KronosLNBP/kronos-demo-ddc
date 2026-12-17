@@ -156,3 +156,12 @@
 - Cursos nuevos: Neumología (17 módulos) y Endocrinología (18 módulos).
 - Cirugía General +9 módulos (25) y Dermatología +5 módulos (25).
 - Corrección de la duración mostrada en las páginas de curso.
+
+## 2026-12-17 · Versión 7.0 (pedido de Manuel, a partir de la carpeta Drive "KRONOS / Información general / Documentación")
+- Repaso de flash cards en 7 días (curso.js): "La sé" programa la tarjeta al día 1, 3 y 7; chip "📅 Para repasar hoy". Se guarda en `kronos-<curso>-repaso`.
+- Dra. Torres: botón "🔊 Escuchar" (voz del dispositivo) en la explicación de cada sección. Los videos de 1 minuto por pestaña requieren grabación humana.
+- Inicio del curso: "Cómo estudiar con KronosMedicine" (comprende → repasa → integra → pruébate → mide tu agilidad).
+- simulador.html: 100 preguntas en 100 minutos, modo ENARM (bancos de los cursos + casos clínicos de egreso) y tipo profesional (egreso). Gratis; sin cobro por examen.
+- enarm.html + content/enarm.json: plan de 6 meses con intensivo, áreas y temas prioritarios, 6 casos de alta complejidad.
+- app.html "Mi avance" (assets/js/avance.js) e historial de exámenes (assets/js/historial.js), también desde egreso y simulador.
+- Descartado por Manuel: cobro por examen, alianzas con universidades, shorts y materias de la lista de videos. No copiar frases sin respaldo ("40 % más rápido", "la más importante", "récord Guinness", "30 médicos y 20 ingenieros").

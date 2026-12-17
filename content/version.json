@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "6.21",
+  "actual": "7.0",
   "historial": [
+    {
+      "version": "7.0",
+      "fecha": "17 de diciembre de 2026",
+      "cambios": "Módulo ENARM (plan de 6 meses con intensivo final, áreas y temas prioritarios, y casos de alta complejidad), simulador de 100 preguntas (ENARM y tipo profesional), \"Mi avance\" con gráfica y temas a reforzar, repaso de flash cards en 7 días, guía \"Cómo estudiar\" en cada curso y la Dra. Torres en voz alta."
+    },
     {
       "version": "6.21",
       "fecha": "17 de diciembre de 2026",

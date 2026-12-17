@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Preparación para tus exámenes de egreso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261217a">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261217b">
   <style>
     .eg { max-width: 860px; margin: 0 auto; padding: 24px 18px 80px; }
     .eg-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
@@ -262,6 +262,12 @@
           '<p class="r">✓ ' + esc(x.ops[x.ok]) + '</p><p class="e">' + esc(x.q.explicacion) + '</p></li>';
       }).join('');
       mostrar('resultado');
+      // Guarda el resultado para "Mi avance" (y en la cuenta si hay sesión).
+      var porTema = {};
+      lista.forEach(function (x, j) { var t = porTema[x.q.area] || (porTema[x.q.area] = { ok: 0, n: 0 }); t.n++; if (resp[j] === x.ok) t.ok++; });
+      import('./assets/js/historial.js').then(function (H) {
+        H.registrar({ curso: 'egreso', cursoTitulo: 'Exámenes de egreso', modo: 'egreso', correctas: bien, incorrectas: mal, sinResponder: sin, total: lista.length, porcentaje: pct, aprobado: pct >= 70, porTema: porTema });
+      }).catch(function () {});
     }
 
     $('comenzar').addEventListener('click', comenzar);
