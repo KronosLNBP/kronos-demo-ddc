@@ -29,8 +29,11 @@ img, video { max-width: 100%; }
 .btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
 .btn.ghost { background: var(--surface-2); color: var(--text); }
 .btn.sm { padding: 8px 14px; font-size: .85rem; border-radius: 10px; }
+/* 2026-12-17: los <button> usan la misma letra que los enlaces y todos los botones miden al menos 44 px, también con ratón */
+.btn, .chip-btn, input, select, textarea { font-family: inherit; }
+.btn, .chip-btn { min-height: 44px; box-sizing: border-box; }
 .btn:disabled { opacity: .4; cursor: not-allowed; transform: none; }
-.link { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; font: inherit; }
+.link { min-height: 44px; background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; font: inherit; }
 .badge { display: inline-block; background: var(--surface-2); color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
 .badge.ok { background: rgba(72,187,120,.15); color: var(--ok); }
 .eyebrow { color: var(--accent); font-weight: 800; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 8px; }
@@ -48,7 +51,7 @@ img, video { max-width: 100%; }
 .toplinks { margin-left: auto; display: flex; align-items: center; gap: 22px; }
 .toplinks a:not(.btn) { color: var(--muted); text-decoration: none; font-weight: 600; }
 .toplinks a:not(.btn):hover { color: var(--text); }
-.burger { width: 42px; height: 42px; border: 0; border-radius: 10px; background: var(--surface); cursor: pointer; display: grid; place-content: center; gap: 5px; flex: none; }
+.burger { width: 44px; height: 44px; border: 0; border-radius: 10px; background: var(--surface); cursor: pointer; display: grid; place-content: center; gap: 5px; flex: none; }
 .burger span { display: block; width: 20px; height: 2px; background: var(--text); border-radius: 2px; transition: transform .25s, opacity .25s; }
 .menu-open .burger span:nth-child(1), .nav-open .burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .menu-open .burger span:nth-child(2), .nav-open .burger span:nth-child(2) { opacity: 0; }

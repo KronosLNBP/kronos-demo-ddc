@@ -1105,7 +1105,7 @@
         "Tratamiento: 1) líquidos (solución salina 0.9 % 1–1.5 L la primera hora, luego según el estado de hidratación y el sodio corregido); 2) potasio: si K < 3.5 mEq/L reponerlo y NO iniciar insulina hasta que lo supere (consenso 2024; guías previas y la GPC usan 3.3); con K menor de 5.0 agregar potasio a los líquidos para mantenerlo entre 4 y 5; 3) insulina regular IV 0.1 U/kg/h; agregar glucosa al 5–10 % cuando la glucemia baje de 250 mg/dL. Bicarbonato solo si el pH es < 7.0.",
         "Resolución de la CAD: cetonas < 0.6 mmol/L y pH ≥ 7.3 o bicarbonato ≥ 18 mEq/L. Antes de suspender la insulina IV se aplica insulina basal subcutánea (1–2 h antes) para evitar el rebote."
       ],
-      "perla": "Antes de la insulina, mide el potasio: con K < 3.5 (consenso 2024) primero reponer, porque la insulina lo mete a las células y puede causar arritmias."
+      "perla": "Antes de la insulina, mide el potasio: con K < 3.5 (consenso 2024) primero reponer, porque la insulina lo introduce a las células y puede causar arritmias."
     },
     {
       "id": "m19",

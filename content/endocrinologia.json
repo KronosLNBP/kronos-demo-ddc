@@ -855,7 +855,7 @@
         "La adenohipófisis secreta GH, PRL, ACTH, TSH, FSH y LH; la neurohipófisis solo almacena ADH y oxitocina, producidas en los núcleos supraóptico y paraventricular del hipotálamo.",
         "Adenomas: microadenoma < 10 mm, macroadenoma ≥ 10 mm. Efecto de masa: cefalea y hemianopsia bitemporal por compresión del quiasma; en el seno cavernoso, afección de pares III, IV y VI. Estudio de imagen: resonancia magnética con gadolinio.",
         "Prolactinoma (el adenoma funcional más frecuente): amenorrea, galactorrea e infertilidad en mujeres; disfunción eréctil y baja libido en hombres. Descartar embarazo, hipotiroidismo y fármacos (antipsicóticos, metoclopramida). Tratamiento de elección: agonistas dopaminérgicos (cabergolina), aun en macroadenomas.",
-        "Acromegalia (exceso de GH en el adulto): crecimiento de manos, pies y mandíbula, macroglosia, sudoración, DM e HTA. Tamizaje con IGF-1; confirmación con falta de supresión de GH tras carga de glucosa. Tratamiento: cirugía transesfenoidal.",
+        "Acromegalia (exceso de GH en el adulto): crecimiento de manos, pies y mandíbula, macroglosia, sudoración, DM y HTA. Tamizaje con IGF-1; confirmación con falta de supresión de GH tras carga de glucosa. Tratamiento: cirugía transesfenoidal.",
         "Hipopituitarismo: se pierden en orden GH, LH/FSH, TSH y al final ACTH. Síndrome de Sheehan: necrosis hipofisaria por hemorragia obstétrica (falla de lactancia, amenorrea). MEN 1: paratiroides, páncreas e hipófisis (las 3 P)."
       ],
       "perla": "Hemianopsia bitemporal = compresión del quiasma (macroadenoma). Prolactinoma: cabergolina antes que cirugía."
@@ -877,7 +877,7 @@
       "titulo": "Obesidad",
       "puntos": [
         "Enfermedad crónica, multifactorial: genética (genes FTO y MC4R), dieta hipercalórica, sedentarismo, falta de sueño y alteración del ritmo circadiano, fármacos y microbiota.",
-        "IMC: sobrepeso 25–29.9; obesidad ≥ 30 (grado I 30–34.9, II 35–39.9, III ≥ 40). En México, la NOM usa ≥ 27 (≥ 25 en talla baja). Obesidad abdominal: cintura ≥ 90 cm en hombres y ≥ 80 cm en mujeres (criterios para población mexicana); índice cintura/talla > 0.5 indica riesgo.",
+        "IMC: sobrepeso 25–29.9; obesidad ≥ 30 (grado I 30–34.9, II 35–39.9, III ≥ 40). En México, la NOM-008-SSA3-2017 usa los mismos puntos de corte, pero en talla baja (mujer < 1.50 m, hombre < 1.60 m) hay obesidad desde 25. Obesidad abdominal: cintura ≥ 90 cm en hombres y ≥ 80 cm en mujeres (criterios para población mexicana); índice cintura/talla > 0.5 indica riesgo.",
         "Se asocia a DM2, HTA, dislipidemia, hígado graso, SAOS, artrosis, enfermedad cardiovascular y varios cánceres.",
         "Tratamiento base: déficit de 500–750 kcal/día, actividad física ≥ 150 min/semana y terapia conductual; meta inicial: perder 5–10 % del peso en 6 meses. Fármacos si IMC ≥ 30 o ≥ 27 con comorbilidad: arGLP-1 (semaglutida, liraglutida, los más eficaces), orlistat, fentermina por poco tiempo.",
         "Cirugía bariátrica: IMC ≥ 40, o ≥ 35 con comorbilidades (y en guías recientes ≥ 30–35 con DM2 mal controlada). Es el tratamiento más eficaz para la pérdida de peso sostenida y la remisión de la diabetes."
@@ -924,13 +924,13 @@
       "id": "m7",
       "titulo": "Complicaciones agudas de la diabetes",
       "puntos": [
-        "Cetoacidosis (más en DM1): glucosa > 250, pH < 7.3, bicarbonato < 18, cetonas positivas y anión gap elevado. Clínica: náusea, vómito, dolor abdominal, respiración de Kussmaul, aliento afrutado. Desencadenantes: infección (el más común) y suspensión de la insulina.",
+        "Cetoacidosis (más en DM1): glucosa ≥ 200 mg/dL o diabetes ya conocida, cetonas elevadas (≥ 3 mmol/L en sangre o ≥ 2+ en orina) y pH < 7.3 o bicarbonato < 18 (consenso 2024). Clínica: náusea, vómito, dolor abdominal, respiración de Kussmaul, aliento afrutado. Desencadenantes: infección (el más común) y suspensión de la insulina.",
         "Estado hiperosmolar (DM2, ancianos): glucosa > 600, osmolaridad > 320 mOsm/kg, sin acidosis importante, deshidratación grave y alteración neurológica; mayor mortalidad.",
-        "Tratamiento: 1) solución salina 0.9 % 1–1.5 L en la primera hora; 2) potasio: si es < 3.3 reponerlo ANTES de la insulina; 3) insulina regular IV 0.1 U/kg/h; 4) agregar glucosa cuando baje a ~200–250 mg/dL. Bicarbonato solo si pH < 6.9.",
-        "Resolución de la CAD: glucosa < 200 con dos de estos: bicarbonato ≥ 15, pH > 7.3, anión gap ≤ 12. Traslapar insulina subcutánea 1–2 h antes de suspender la IV.",
+        "Tratamiento: 1) solución salina 0.9 % 1–1.5 L en la primera hora; 2) potasio: si es < 3.5 reponerlo ANTES de la insulina (guías previas usaban 3.3); 3) insulina regular IV 0.1 U/kg/h; 4) agregar glucosa al 5–10 % cuando la glucemia baje de 250 mg/dL. Bicarbonato solo si pH < 7.0.",
+        "Resolución de la CAD: cetonas < 0.6 mmol/L y pH ≥ 7.3 o bicarbonato ≥ 18; de preferencia con glucosa < 200. Traslapar insulina subcutánea 1–2 h antes de suspender la IV.",
         "Hipoglucemia: < 70 mg/dL (grave: requiere ayuda de otra persona). Consciente: 15–20 g de glucosa oral y revalorar a los 15 min (regla 15/15). Inconsciente: glucosa IV al 50 % o glucagón IM."
       ],
-      "perla": "En CAD el potasio manda: si está < 3.3, primero potasio y después insulina."
+      "perla": "En CAD el potasio manda: si está < 3.5, primero potasio y después insulina."
     },
     {
       "id": "m8",
@@ -1203,7 +1203,7 @@
     {
       "tema": "Crisis hiperglucémicas",
       "frente": "Criterios de cetoacidosis",
-      "reverso": "Glucosa > 250, pH < 7.3, HCO3 < 18 y cetonas positivas."
+      "reverso": "Glucosa ≥ 200 o diabetes conocida, cetonas elevadas y pH < 7.3 o HCO3 < 18."
     },
     {
       "tema": "Crisis hiperglucémicas",
@@ -1213,7 +1213,7 @@
     {
       "tema": "Crisis hiperglucémicas",
       "frente": "Potasio por debajo del cual se retrasa la insulina en CAD",
-      "reverso": "3.3 mEq/L."
+      "reverso": "3.5 mEq/L (consenso 2024)."
     },
     {
       "tema": "Crisis hiperglucémicas",
@@ -1822,7 +1822,7 @@
           "Reponer potasio antes de iniciar la insulina"
         ],
         "correcta": 3,
-        "explicacion": "Con K < 3.3 la insulina provocaría hipopotasemia grave: primero potasio."
+        "explicacion": "Con K < 3.5 la insulina provocaría hipopotasemia grave: primero potasio."
       },
       {
         "tema": "Crisis hiperglucémicas",

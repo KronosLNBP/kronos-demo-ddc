@@ -624,7 +624,7 @@
     "Solo analgésico y revaloración en una semana"
    ],
    "correcta": 0,
-   "explicacion": "Otitis media aguda con fiebre ≥ 39 °C en menor de 2 años: antibiótico inmediato, amoxicilina en dosis altas."
+   "explicacion": "La fiebre de 39 °C o más es dato de otitis media aguda grave: se inicia antibiótico de inmediato, con amoxicilina en dosis altas."
   },
   {
    "n": 49,
@@ -1529,7 +1529,7 @@
    "caso": "Hombre de 58 años con dispepsia que no mejora, tabaquismo y obesidad. Su madre tuvo cáncer gástrico.",
    "pregunta": "¿Qué acción previene mejor el cáncer gástrico en él?",
    "opciones": [
-    "Serie esófago-gastroduodenal anual",
+    "Serie esofagogastroduodenal anual",
     "Endoscopia y erradicación de H. pylori si está presente",
     "Solo antiácidos por tiempo indefinido"
    ],
@@ -2067,7 +2067,7 @@
     "Furosemida por vía oral"
    ],
    "correcta": 1,
-   "explicacion": "Con hiperpotasemia y cambios en el ECG, el calcio intravenoso estabiliza la membrana del miocardio en minutos; después se mete potasio a la célula (insulina con glucosa, salbutamol) y se elimina."
+   "explicacion": "Con hiperpotasemia y cambios en el ECG, el calcio intravenoso estabiliza la membrana del miocardio en minutos; después se introduce el potasio a la célula (insulina con glucosa, salbutamol) y se elimina."
   },
   {
    "n": 160,
@@ -2202,7 +2202,7 @@
   {
    "n": 170,
    "area": "Neumología",
-   "caso": "Hombre de 66 años con EPOC que desde hace 3 días tiene más falta de aire, más flema y la flema cambió de blanca a verde. Saturación de 91 % al aire ambiente, sin datos de choque.",
+   "caso": "Hombre de 66 años con EPOC que desde hace 3 días tiene más falta de aire y más flema, que cambió de blanca a verde. Saturación de 91 % al aire ambiente, sin datos de choque.",
    "pregunta": "¿Qué hallazgo justifica agregar un antibiótico a su tratamiento?",
    "opciones": [
     "El aumento de la disnea junto con más esputo y esputo purulento",
@@ -2241,7 +2241,7 @@
   {
    "n": 173,
    "area": "Cirugía",
-   "caso": "Hombre de 52 años con una hernia inguinal derecha conocida que desde hace 8 horas está dura, muy dolorosa y no se puede meter. Tiene vómito, distensión abdominal, la piel encima está enrojecida y presenta fiebre de 38.3 °C.",
+   "caso": "Hombre de 52 años con una hernia inguinal derecha conocida que desde hace 8 horas está dura, muy dolorosa y no se puede reducir. Tiene vómito, distensión abdominal y fiebre de 38.3 °C, y la piel sobre la hernia está enrojecida.",
    "pregunta": "¿Cuál es la conducta correcta?",
    "opciones": [
     "Reducción manual forzada y alta con faja",

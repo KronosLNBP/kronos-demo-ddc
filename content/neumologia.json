@@ -697,7 +697,7 @@
         },
         {
           "tipo": "lectura",
-          "titulo": "Resumen: TEP e HAP",
+          "titulo": "Resumen: TEP y HAP",
           "minutos": 5,
           "destino": "m15"
         },
@@ -709,9 +709,9 @@
         },
         {
           "tipo": "flashcards",
-          "titulo": "Flash cards: TEP e HAP",
+          "titulo": "Flash cards: TEP y HAP",
           "minutos": 3,
-          "destino": "TEP e HAP"
+          "destino": "TEP y HAP"
         }
       ]
     },
@@ -850,7 +850,7 @@
         "Obstrucción crónica, progresiva y no reversible por exposición a tabaco (principal), humo de leña o biomasa (muy importante en mujeres mexicanas) y, rara vez, déficit de alfa-1 antitripsina (enfisema panacinar en jóvenes, de bases).",
         "Bronquitis crónica: tos con expectoración ≥ 3 meses al año durante ≥ 2 años consecutivos. Enfisema: destrucción de paredes alveolares por desequilibrio proteasa-antiproteasa.",
         "Diagnóstico: síntomas + exposición + espirometría con VEF1/CVF < 0.70 posbroncodilatador. La gravedad (GOLD 1–4) se mide con el VEF1; el tratamiento se elige por síntomas y exacerbaciones.",
-        "Tratamiento estable: dejar de fumar (lo único, junto con el oxígeno, que cambia la mortalidad), vacunas (influenza, neumococo), rehabilitación pulmonar (4–12 semanas; mejora disnea y calidad de vida) y broncodilatadores de acción larga (LAMA y/o LABA); esteroide inhalado si hay eosinófilos altos y exacerbaciones.",
+        "Tratamiento estable: dejar de fumar (la medida que más cambia la evolución), vacunas (influenza, neumococo), rehabilitación pulmonar (4–12 semanas; mejora disnea y calidad de vida) y broncodilatadores de acción larga (LAMA y/o LABA); esteroide inhalado si hay eosinófilos altos y exacerbaciones (la triple terapia reduce la mortalidad en ese grupo).",
         "Exacerbación: broncodilatadores de acción corta, prednisona 40 mg 5 días, antibiótico si aumenta la purulencia del esputo; oxígeno con meta de SatO2 88–92 % y ventilación no invasiva si hay acidosis respiratoria. Oxígeno crónico si PaO2 ≤ 55 mmHg o SatO2 ≤ 88 %."
       ],
       "perla": "Lo que alarga la vida en la EPOC: dejar de fumar y el oxígeno domiciliario ≥ 15 h/día cuando está indicado."
@@ -1308,22 +1308,22 @@
       "reverso": "Neumonitis por hipersensibilidad (heno húmedo con actinomicetos)."
     },
     {
-      "tema": "TEP e HAP",
+      "tema": "TEP y HAP",
       "frente": "Alteración más frecuente en el ECG de la TEP",
       "reverso": "Taquicardia sinusal."
     },
     {
-      "tema": "TEP e HAP",
+      "tema": "TEP y HAP",
       "frente": "Estudio de elección para confirmar TEP",
       "reverso": "Angiotomografía pulmonar."
     },
     {
-      "tema": "TEP e HAP",
+      "tema": "TEP y HAP",
       "frente": "Indicación de trombólisis en TEP",
       "reverso": "TEP de alto riesgo: hipotensión o choque."
     },
     {
-      "tema": "TEP e HAP",
+      "tema": "TEP y HAP",
       "frente": "Definición hemodinámica actual de hipertensión pulmonar",
       "reverso": "Presión media de la arteria pulmonar > 20 mmHg por cateterismo."
     },
@@ -2068,7 +2068,7 @@
         "explicacion": "La silicosis altera al macrófago y aumenta el riesgo de tuberculosis."
       },
       {
-        "tema": "TEP e HAP",
+        "tema": "TEP y HAP",
         "modulo": "m15",
         "caso": "Mujer de 35 años con disnea leve tras un viaje en avión. Wells de baja probabilidad y dímero D normal.",
         "pregunta": "¿Cuál es la conducta?",
@@ -2082,7 +2082,7 @@
         "explicacion": "Probabilidad baja con dímero D negativo excluye TEP."
       },
       {
-        "tema": "TEP e HAP",
+        "tema": "TEP y HAP",
         "modulo": "m15",
         "caso": "Hombre de 60 años operado de cadera hace 10 días con disnea súbita, TA 78/50 y dilatación del VD en el ecocardiograma; no tiene contraindicaciones.",
         "pregunta": "¿Qué tratamiento está indicado?",
@@ -2096,7 +2096,7 @@
         "explicacion": "TEP masiva con choque: trombólisis."
       },
       {
-        "tema": "TEP e HAP",
+        "tema": "TEP y HAP",
         "modulo": "m15",
         "caso": "Mujer de 40 años con disnea de esfuerzo progresiva, síncope al subir escaleras, P2 reforzado y soplo tricuspídeo.",
         "pregunta": "¿Qué estudio confirma la sospecha diagnóstica?",
