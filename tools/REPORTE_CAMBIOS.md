@@ -1,5 +1,14 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-16 (automática, miércoles)
+- Curso nuevo: **Embriología** (19 módulos, 76 flash cards, 57 preguntas, ~7.4 h, infografía, diagrama de flujo «Del cigoto al recién nacido» y 5 PDF). Corrige varios errores del mapa; la lista completa está al inicio de `tools/cursos/embriologia.py` (p. ej., los cromosomas se alinean en el ecuador en la metafase, la notocorda induce las vértebras pero no las forma, el cordón tiene 2 arterias y 1 vena, y dosis de ácido fólico según la NOM-034-SSA2-2013). Se agregaron corazón, digestivo, urogenital, cara y teratología, que el mapa casi no trata.
+- **Pendiente del equipo:** dar "Publicar" a Embriología en admin.html. Ya aparece en inicio, pero `catalogo.html` lee solo Firestore y no la mostrará hasta entonces (tampoco como "Próximamente").
+- Glosario: 30 términos nuevos (312 en total), con la categoría nueva Embriología. Fuentes agregadas en Términos.
+- Revisión de la página: 190 vistas en 375 y 1280 px (11 páginas y las 7 secciones de los 12 cursos) con sesión simulada, sin errores de consola, 404 locales, `undefined`/`NaN`, desbordes ni JSON inválido; protección presente en las 8 páginas de alumnos. Corregido: títulos que se salían de su tarjeta en la infografía de 7 cursos (Cardiología, Circulación, Cirugía, Dermatología, Metabolismo, Microbiología y Neumología; SVG y PDF).
+- Siguen faltando los 9 videos 3D reportados el 15 de diciembre (`assets/videos/3d/`).
+- `AUTOMATIZACION.md`: se aclara de dónde lee el catálogo y cómo probar con sesión simulada.
+- Versión 6.20.
+
 ## 2026-12-16 (mejora nocturna)
 - Ortografía y redacción: 14 correcciones. "Tríada" con acento en 9 lugares (Cirugía, Endocrinología, Neumología y egreso, caso 46); 4 notas internas del tipo "(Corrección: …)" que todavía veía el alumno en Control de la circulación, convertidas en explicación normal; y "e Hospital" → "y Hospital" en Historia de la medicina.
 - Contenido, Historia de la medicina: 2 datos precisados. El Proyecto Genoma Humano concluyó en 2003 con casi todo el genoma (las últimas regiones se completaron en 2022), y en el experimento de Lind los marineros con cítricos se recuperaron con rapidez (antes decía que fueron los únicos que mejoraron). Se regeneraron la infografía (SVG y PDF) y los PDF de flash cards de Historia, Cirugía, Endocrinología y Neumología.

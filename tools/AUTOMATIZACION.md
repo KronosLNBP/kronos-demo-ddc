@@ -104,7 +104,10 @@ Cuando ya no haya mapas pendientes (o Manuel lo pida), mejorar un curso por corr
 No borrar módulos ni preguntas: corregirlos o agregar. Registrar en el reporte qué curso se mejoró y en qué.
 
 ## Recordatorio para el reporte final
-Los cursos nuevos ya salen en el catálogo (lee `content/catalogo.json`), pero la copia en Firestore se actualiza solo cuando un administrador da "Publicar todos" en admin.html: mencionarlo cuando se agregue un curso.
+Los cursos nuevos salen de inmediato en inicio (lee `content/plataforma.json`) y abren con `curso.html?id=<id>`, pero `catalogo.html` lee SOLO Firestore: el curso no aparece ahí hasta que un administrador da "Publicar" o "Publicar todos" en admin.html (que toma los datos de `content/catalogo.json`). Mencionarlo siempre que se agregue un curso.
+
+## Prueba con sesión simulada (2026-12-16)
+En el entorno de la tarea no hay acceso a gstatic.com ni al CDN de Tailwind: sin simularlos, curso, catálogo, perfil, aula, planes y shorts quedan ocultos o sin estilos y la revisión no ve nada. Interceptar esas direcciones con `page.route` de Playwright (solo en la prueba, nunca en el repositorio) y confirmar que `#app-body` está visible.
 
 ## Racha y referidos (no romper)
 - `assets/js/logros.js` maneja la racha de estudio (localStorage + users/{uid}.racha) y el programa "Invita a un amigo" (código KR + 6 caracteres del uid). Se usa en curso.html, egreso.html, app.html y planes.html; `terminos.js` guarda `?ref=` en localStorage. No quitar ni cambiar el monto ($10 MXN) sin pedido del equipo. La acreditación la hace el webhook en `functions/index.js`.

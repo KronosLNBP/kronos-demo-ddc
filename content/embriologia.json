@@ -1,0 +1,2470 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "embriologia",
+  "titulo": "Embriología",
+  "subtitulo": "De la gametogénesis al nacimiento: fecundación, implantación, gastrulación, neurulación, organogénesis, placenta, periodo fetal y defectos congénitos con enfoque clínico y ENARM",
+  "especialidad": "Ciencias básicas",
+  "duracionMin": 444,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "Gametogénesis y meiosis",
+    "Fecundación e implantación",
+    "Gastrulación",
+    "Notocorda y tubo neural",
+    "Derivados de las capas germinativas",
+    "Circulación fetal",
+    "Placenta y cordón umbilical",
+    "Teratógenos y defectos congénitos"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Etapas del desarrollo y cómo se calcula la edad",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Distinguir los periodos del desarrollo prenatal",
+        "Diferenciar la edad de fecundación de la edad gestacional"
+      ],
+      "temas": [
+        "Periodos preembrionario, embrionario y fetal",
+        "Edad gestacional y edad de fecundación",
+        "Longitud cráneo-caudal",
+        "Estadios de Carnegie"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Etapas del desarrollo y cómo se calcula la edad",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Etapas y edad",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Embriología de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: ¿Cuántas semanas tiene? La edad embrionaria y la gestacional",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Etapas y edad",
+          "minutos": 3,
+          "destino": "Etapas y edad"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Gametogénesis: meiosis, espermatozoides y ovocitos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir lo que ocurre en cada división de la meiosis",
+        "Comparar la espermatogénesis con la ovogénesis"
+      ],
+      "temas": [
+        "Meiosis I y II",
+        "Espermatogénesis y espermiogénesis",
+        "Ovogénesis y sus dos pausas",
+        "No disyunción"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Gametogénesis: meiosis, espermatozoides y ovocitos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Gametogénesis",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Cómo se fabrica un gameto: la meiosis sin enredos",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Gametogénesis",
+          "minutos": 3,
+          "destino": "Gametogénesis"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Ciclo ovárico y ciclo endometrial",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el control hormonal del desarrollo folicular",
+        "Relacionar las fases del ovario con las del endometrio"
+      ],
+      "temas": [
+        "GnRH, FSH y LH",
+        "Folículo: teca, granulosa y antro",
+        "Pico de LH y cuerpo lúteo",
+        "Capas del endometrio y sus arterias"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Ciclo ovárico y ciclo endometrial",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Ciclo ovárico y endometrio",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: 28 días: el diálogo entre hipotálamo, ovario y útero",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Ciclo ovárico y endometrio",
+          "minutos": 3,
+          "destino": "Ciclo ovárico y endometrio"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Transporte de gametos y fecundación",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Ordenar las fases de la fecundación",
+        "Explicar cómo se evita la entrada de más de un espermatozoide"
+      ],
+      "temas": [
+        "Trompa uterina y ampolla",
+        "Capacitación y reacción acrosómica",
+        "Reacción cortical y bloqueo de la polispermia",
+        "Anticoncepción de emergencia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Transporte de gametos y fecundación",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Fecundación",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: El encuentro en la ampolla: las fases de la fecundación",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Fecundación",
+          "minutos": 3,
+          "destino": "Fecundación"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Primera semana: de la segmentación al blastocisto",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Ordenar los eventos de la primera semana",
+        "Explicar el origen del mosaicismo y de los gemelos"
+      ],
+      "temas": [
+        "Segmentación y compactación",
+        "Mórula y blastocisto",
+        "Embrioblasto y trofoblasto",
+        "Mosaicismo, gemelos y aborto temprano"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Primera semana: de la segmentación al blastocisto",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Primera semana",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: De una célula a cien: mórula, blastocisto y llegada al útero",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Primera semana",
+          "minutos": 3,
+          "destino": "Primera semana"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Segunda semana: implantación y disco de dos capas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la implantación y el inicio de la circulación uteroplacentaria",
+        "Reconocer los sitios anormales de implantación"
+      ],
+      "temas": [
+        "Epiblasto e hipoblasto",
+        "Amnios y vesícula umbilical",
+        "Lagunas y circulación uteroplacentaria",
+        "hCG y embarazo ectópico"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Segunda semana: implantación y disco de dos capas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Segunda semana",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: La semana de los dos: dos capas, dos cavidades y la hCG",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Segunda semana",
+          "minutos": 3,
+          "destino": "Segunda semana"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Tercera semana: la gastrulación",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar cómo el disco de dos capas pasa a tener tres",
+        "Relacionar los errores de la línea primitiva con sus consecuencias"
+      ],
+      "temas": [
+        "Línea, nodo y surco primitivos",
+        "Ectodermo, mesodermo y endodermo",
+        "Señales: BMP, Nodal, WNT y SHH",
+        "Teratoma sacrococcígeo, regresión caudal y situs inversus"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tercera semana: la gastrulación",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Gastrulación",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Tres capas para construir todo: la gastrulación",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Gastrulación",
+          "minutos": 3,
+          "destino": "Gastrulación"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Notocorda y formación del tubo neural",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar el papel inductor de la notocorda",
+        "Describir el cierre del tubo neural y sus fechas"
+      ],
+      "temas": [
+        "Proceso notocordal y placa notocordal",
+        "Placa, pliegues y surco neural",
+        "Neuroporos craneal y caudal",
+        "Núcleo pulposo, cordoma y alantoides"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Notocorda y formación del tubo neural",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Notocorda y neurulación",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: El tubo neural se cierra en 28 días",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Notocorda y neurulación",
+          "minutos": 3,
+          "destino": "Notocorda y neurulación"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Mesodermo, somitas y primeros vasos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar las partes del mesodermo y lo que originan",
+        "Describir el inicio de los vasos y de la sangre"
+      ],
+      "temas": [
+        "Mesodermo paraxial, intermedio y lateral",
+        "Esclerotoma, miotoma y dermatoma",
+        "Celoma intraembrionario",
+        "Vasculogénesis, angiogénesis y hematopoyesis"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Mesodermo, somitas y primeros vasos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Somitas y vasos",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Los bloques del cuerpo: somitas, músculos y sangre",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Somitas y vasos",
+          "minutos": 3,
+          "destino": "Somitas y vasos"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Plegamiento del embrión, cavidades y diafragma",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar lo que logra cada pliegue del embrión",
+        "Reconocer las fallas de la pared corporal y del diafragma"
+      ],
+      "temas": [
+        "Pliegues craneal, caudal y laterales",
+        "Intestino primitivo",
+        "Componentes del diafragma",
+        "Hernia diafragmática, gastrosquisis y onfalocele"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Plegamiento del embrión, cavidades y diafragma",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Plegamiento y diafragma",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: De un disco plano a un cuerpo: los pliegues del embrión",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Plegamiento y diafragma",
+          "minutos": 3,
+          "destino": "Plegamiento y diafragma"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Derivados de las capas germinativas y cresta neural",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar los órganos según su capa de origen",
+        "Reconocer las enfermedades por falla de la cresta neural"
+      ],
+      "temas": [
+        "Ectodermo superficial y neuroectodermo",
+        "Derivados del mesodermo",
+        "Derivados del endodermo",
+        "Cresta neural y neurocristopatías"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Derivados de las capas germinativas y cresta neural",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Capas y cresta neural",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: ¿De dónde viene cada órgano? Ectodermo, mesodermo, endodermo y cresta",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Capas y cresta neural",
+          "minutos": 3,
+          "destino": "Capas y cresta neural"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Desarrollo del corazón y circulación fetal",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la formación del corazón y de sus tabiques",
+        "Explicar los tres atajos de la circulación fetal y su cierre"
+      ],
+      "temas": [
+        "Tubo cardiaco y asa cardiaca",
+        "Tabicación de aurículas, ventrículos y salida",
+        "Conducto venoso, foramen oval y conducto arterioso",
+        "Cardiopatías congénitas frecuentes"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Desarrollo del corazón y circulación fetal",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Corazón y circulación fetal",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Un tubo que late desde el día 22",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Corazón y circulación fetal",
+          "minutos": 3,
+          "destino": "Corazón y circulación fetal"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Desarrollo del aparato digestivo y respiratorio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar los derivados del intestino primitivo",
+        "Relacionar las etapas del pulmón con la sobrevida del prematuro"
+      ],
+      "temas": [
+        "Intestino anterior, medio y posterior",
+        "Hernia fisiológica y rotación",
+        "Atresias y divertículo de Meckel",
+        "Etapas del pulmón y surfactante"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Desarrollo del aparato digestivo y respiratorio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Digestivo y respiratorio",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Un tubo que gira 270 grados y unos pulmones que tardan en madurar",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Digestivo y respiratorio",
+          "minutos": 3,
+          "destino": "Digestivo y respiratorio"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Desarrollo urogenital y de las extremidades",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar cómo se forman el riñón definitivo y los genitales internos",
+        "Reconocer el periodo crítico de las extremidades"
+      ],
+      "temas": [
+        "Pronefros, mesonefros y metanefros",
+        "SRY, hormona antimülleriana y testosterona",
+        "Conductos de Müller y de Wolff",
+        "Brotes de las extremidades y cadera"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Desarrollo urogenital y de las extremidades",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Urogenital y extremidades",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Tres riñones, dos conductos y cuatro brotes",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Urogenital y extremidades",
+          "minutos": 3,
+          "destino": "Urogenital y extremidades"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Cara, cuello y arcos faríngeos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Relacionar cada arco faríngeo con su nervio",
+        "Explicar el origen del labio y el paladar hendidos"
+      ],
+      "temas": [
+        "Arcos faríngeos y sus nervios",
+        "Bolsas faríngeas, tiroides y quistes del cuello",
+        "Procesos faciales y paladar",
+        "Labio y paladar hendidos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Cara, cuello y arcos faríngeos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Cara y arcos faríngeos",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: Cómo se arma una cara en cinco semanas",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Cara y arcos faríngeos",
+          "minutos": 3,
+          "destino": "Cara y arcos faríngeos"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Placenta, membranas y cordón umbilical",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las partes materna y fetal de la placenta",
+        "Explicar sus funciones y las alteraciones más importantes"
+      ],
+      "temas": [
+        "Vellosidades primarias, secundarias y terciarias",
+        "Decidua basal, capsular y parietal",
+        "Transferencia y hormonas",
+        "Cordón umbilical, placenta previa y acretismo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Placenta, membranas y cordón umbilical",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Placenta y cordón",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Un órgano de dos: cómo trabaja la placenta",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Placenta y cordón",
+          "minutos": 3,
+          "destino": "Placenta y cordón"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Periodo fetal: de la semana 9 al nacimiento",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Ordenar los hitos del crecimiento fetal",
+        "Relacionar la edad gestacional con la viabilidad y los cambios maternos"
+      ],
+      "temas": [
+        "Hitos por trimestre",
+        "Movimientos, vérnix y lanugo",
+        "Viabilidad y maduración pulmonar",
+        "Cambios en la madre"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Periodo fetal: de la semana 9 al nacimiento",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Periodo fetal",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Crecer y madurar: el feto mes a mes",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Periodo fetal",
+          "minutos": 3,
+          "destino": "Periodo fetal"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Defectos del tubo neural, hidrocefalia y microcefalia",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Distinguir los tipos de defectos del tubo neural",
+        "Indicar la dosis preventiva de ácido fólico"
+      ],
+      "temas": [
+        "Anencefalia y encefalocele",
+        "Espina bífida oculta, meningocele y mielomeningocele",
+        "Hidrocefalia según el sitio de obstrucción",
+        "Microcefalia y Zika"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Defectos del tubo neural, hidrocefalia y microcefalia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Tubo neural y cráneo",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: Anencefalia, espina bífida e hidrocefalia: prevenir y detectar",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Tubo neural y cráneo",
+          "minutos": 3,
+          "destino": "Tubo neural y cráneo"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "Teratógenos, defectos congénitos y diagnóstico prenatal",
+      "minutos": 45,
+      "video": "",
+      "objetivos": [
+        "Aplicar los principios de la teratología",
+        "Elegir la prueba prenatal adecuada según la edad gestacional"
+      ],
+      "temas": [
+        "Periodos críticos",
+        "Medicamentos, alcohol e infecciones",
+        "Malformación, deformación, disrupción y secuencia",
+        "Tamiz y diagnóstico prenatal"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Teratógenos, defectos congénitos y diagnóstico prenatal",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Teratógenos y diagnóstico",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: del cigoto al recién nacido",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: Qué, cuánto y cuándo: los teratógenos",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Teratógenos y diagnóstico",
+          "minutos": 3,
+          "destino": "Teratógenos y diagnóstico"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Etapas del desarrollo y cómo se calcula la edad",
+      "puntos": [
+        "El desarrollo prenatal se divide en tres etapas: las dos primeras semanas (del cigoto al disco de dos capas), el periodo embrionario (semanas 3 a 8, cuando se forman los órganos) y el periodo fetal (de la semana 9 al nacimiento, cuando crecen y maduran).",
+        "La edad gestacional se cuenta desde el primer día de la última menstruación; la edad de fecundación empieza unas 2 semanas después. Un embarazo a término dura 40 semanas de gestación, que equivalen a 38 de desarrollo. En este curso, las semanas embrionarias se cuentan desde la fecundación.",
+        "La medida más exacta para fechar el embarazo es la longitud cráneo-caudal (de la coronilla a las nalgas) por ultrasonido en el primer trimestre, hasta la semana 13.6 de gestación. Después se usan diámetro biparietal, perímetro cefálico, circunferencia abdominal y longitud del fémur.",
+        "Los 23 estadios de Carnegie clasifican a los embriones de las primeras 8 semanas por sus características externas e internas, no solo por su tamaño.",
+        "El desarrollo no termina al nacer: el periodo neonatal abarca los primeros 28 días. Es temprano hasta cumplir 7 días y tardío del día 7 al 28."
+      ],
+      "perla": "Edad gestacional = edad de fecundación + 2 semanas. Para fechar, la mejor medida es la longitud cráneo-caudal del primer trimestre."
+    },
+    {
+      "id": "m2",
+      "titulo": "Gametogénesis: meiosis, espermatozoides y ovocitos",
+      "puntos": [
+        "La meiosis convierte una célula de 46 cromosomas en gametos de 23. En la primera división se separan los cromosomas homólogos (baja el número a la mitad) y en la segunda se separan las cromátidas hermanas.",
+        "En la profase I los homólogos se emparejan e intercambian segmentos (entrecruzamiento), lo que crea variación genética. El X y el Y solo se emparejan en sus regiones pseudoautosómicas, en los extremos. En la metafase los cromosomas se alinean en el ecuador y en la anafase viajan a los polos.",
+        "La espermatogénesis inicia en la pubertad, en los túbulos seminíferos, y tarda alrededor de 64 días por ciclo (cerca de 74 con la maduración): espermatogonia, espermatocito primario, secundario, espermátide y espermatozoide. La espermiogénesis es el cambio final de forma: aparecen acrosoma y flagelo. Las células de Sertoli los nutren.",
+        "La ovogénesis empieza antes de nacer y se detiene dos veces: el ovocito primario queda en profase I desde la vida fetal hasta poco antes de su ovulación (a partir de la pubertad), y el secundario en metafase II hasta que lo penetra un espermatozoide.",
+        "Si los cromosomas no se separan (no disyunción) resultan trisomías o monosomías. El riesgo aumenta con la edad materna, sobre todo por errores en la meiosis I del ovocito."
+      ],
+      "perla": "Ovocito: primera pausa en PROFASE I (hasta la ovulación) y segunda en METAFASE II (hasta la fecundación)."
+    },
+    {
+      "id": "m3",
+      "titulo": "Ciclo ovárico y ciclo endometrial",
+      "puntos": [
+        "El hipotálamo libera GnRH en pulsos y la hipófisis responde con FSH y LH. La FSH hace crecer entre 5 y 12 folículos por ciclo, de los que por lo general solo uno domina.",
+        "En el folículo, la teca interna produce andrógenos y la granulosa los convierte en estradiol. Al madurar aparece el antro, una cavidad con líquido, y el ovocito queda rodeado por el cúmulo ovígero.",
+        "El estradiol alto y sostenido dispara el pico de LH, y la ovulación ocurre entre 24 y 36 horas después de que empieza. Lo que queda del folículo se vuelve cuerpo lúteo y secreta progesterona, con su máximo 7 a 8 días después de ovular.",
+        "El endometrio tiene dos partes. La capa funcional (compacta y esponjosa) se desprende en la menstruación y la irrigan las arterias espirales; la capa basal permanece, la irrigan las arterias rectas y de ella se regenera lo demás.",
+        "Fases: menstrual, proliferativa (estrógenos: crecen glándulas y estroma) y secretora (progesterona: glándulas tortuosas con glucógeno). Sin embarazo, el cuerpo lúteo involuciona, cae la progesterona, las arterias espirales se contraen y la capa funcional se desprende."
+      ],
+      "perla": "Proliferativa = ESTRÓGENOS. Secretora = PROGESTERONA. La capa BASAL no se desprende: de ella se regenera el endometrio."
+    },
+    {
+      "id": "m4",
+      "titulo": "Transporte de gametos y fecundación",
+      "puntos": [
+        "La trompa mide unos 10 cm y tiene infundíbulo con fimbrias, ampolla, istmo y porción uterina. La fecundación ocurre casi siempre en la ampolla, dentro de las primeras 24 horas después de ovular; los espermatozoides pueden sobrevivir hasta 5 días en el aparato genital femenino.",
+        "El espermatozoide recién eyaculado todavía no puede fecundar. En el útero y la trompa pasa por la capacitación, de unas 7 horas, que elimina glucoproteínas y colesterol de la membrana que cubre al acrosoma.",
+        "Fases: 1) paso por la corona radiada; 2) unión a la zona pelúcida (ZP3) y reacción acrosómica, que libera acrosina, esterasas y neuraminidasa; 3) fusión de las membranas plasmáticas del ovocito y del espermatozoide.",
+        "Al entrar el primer espermatozoide hay una despolarización rápida y después la reacción cortical: los gránulos vierten enzimas al espacio perivitelino y endurecen la zona pelúcida. Así se bloquea la polispermia.",
+        "El ovocito termina la meiosis II, se forman los pronúcleos femenino y masculino y se mezclan los cromosomas: nace el cigoto, con 46 cromosomas y el sexo ya definido. Las mitocondrias son de origen materno, porque las paternas se degradan."
+      ],
+      "perla": "Las pastillas de emergencia (levonorgestrel 1.5 mg o ulipristal 30 mg) evitan o retrasan la ovulación. No interrumpen un embarazo ya establecido (OMS)."
+    },
+    {
+      "id": "m5",
+      "titulo": "Primera semana: de la segmentación al blastocisto",
+      "puntos": [
+        "El cigoto se divide por mitosis mientras baja por la trompa. Las células, llamadas blastómeros, son cada vez más pequeñas porque el tamaño total no cambia: la zona pelúcida lo limita.",
+        "Al tercer o cuarto día es una mórula de 12 a 32 blastómeros que entra al útero. Después se llena de líquido y se vuelve blastocisto, con embrioblasto (dará al embrión), trofoblasto (dará parte de la placenta) y una cavidad o blastocele.",
+        "Hacia el día 5 el blastocisto sale de la zona pelúcida y cerca del día 6 se adhiere al epitelio del endometrio. El trofoblasto se separa en citotrofoblasto (interno, con divisiones) y sincitiotrofoblasto (externo, invasor).",
+        "El mosaicismo es tener dos o más líneas celulares con distinto número de cromosomas que provienen del mismo cigoto. Aparece por un error de mitosis en las primeras divisiones. En cambio, si todas las células tienen la misma alteración, el error venía de un gameto o de la fecundación.",
+        "Las alteraciones cromosómicas son la causa más común de aborto espontáneo temprano: cerca de la mitad de los casos. Los gemelos monocigóticos surgen al dividirse un solo embrión; si ocurre en los primeros 3 días, cada uno tiene su corion y su amnios."
+      ],
+      "perla": "Error en la MEIOSIS = todas las células alteradas. Error en la MITOSIS del embrión = MOSAICO."
+    },
+    {
+      "id": "m6",
+      "titulo": "Segunda semana: implantación y disco de dos capas",
+      "puntos": [
+        "Es la semana de los dos: el trofoblasto ya tiene dos capas, el embrioblasto forma dos (epiblasto e hipoblasto) y hay dos cavidades (amniótica y vesícula umbilical). El epiblasto es el piso del amnios; el hipoblasto, el techo de la vesícula umbilical.",
+        "El sincitiotrofoblasto invade el endometrio. Las células del estroma se llenan de glucógeno y lípidos (reacción decidual) y sirven de primer alimento. Hacia el día 10 el embrión está dentro del endometrio y un tapón cierra la entrada.",
+        "En el sincitiotrofoblasto se abren lagunas que se llenan de sangre materna de los capilares y las arterias espirales: es el inicio de la circulación uteroplacentaria.",
+        "La hCG del sincitiotrofoblasto mantiene vivo al cuerpo lúteo y, con él, la progesterona. Se detecta en sangre unos 8 a 10 días después de la fecundación. La placenta toma el relevo entre las semanas 8 y 10 de gestación.",
+        "El mesodermo extraembrionario se abre y forma el celoma extraembrionario, futura cavidad coriónica. El sitio normal de implantación es la parte alta del útero, más a menudo en la pared posterior. Fuera del útero es ectópico: cerca del 95 % está en la trompa, sobre todo en la ampolla."
+      ],
+      "perla": "Dolor abdominal + sangrado + retraso menstrual = embarazo ECTÓPICO hasta demostrar lo contrario. El sitio más común es la ampolla de la trompa."
+    },
+    {
+      "id": "m7",
+      "titulo": "Tercera semana: la gastrulación",
+      "puntos": [
+        "La gastrulación convierte el disco de dos capas en uno de tres y fija los ejes del cuerpo. Su primer signo es la línea primitiva, en la parte caudal del epiblasto, hacia el día 15. Coincide con la primera falta menstrual.",
+        "Las células del epiblasto migran por la línea primitiva: unas desplazan al hipoblasto y forman el endodermo; otras quedan en medio y son el mesodermo; las que no migran son el ectodermo. Así, las tres capas vienen del epiblasto.",
+        "En el extremo craneal de la línea está el nodo primitivo. De ahí avanza el proceso notocordal hasta la placa precordal, donde se formará la membrana orofaríngea, futura boca. En el extremo caudal queda la membrana cloacal.",
+        "Señales principales: BMP4, Nodal (familia TGF-β) y WNT dirigen la formación de capas; SHH participa en el patrón y en la lateralidad. Los cilios del nodo empujan señales a la izquierda; si fallan, los órganos pueden quedar en espejo (situs inversus).",
+        "La línea primitiva debe desaparecer hacia el final de la cuarta semana. Si quedan restos puede aparecer un teratoma sacrococcígeo, el tumor más frecuente del recién nacido. Si falta mesodermo caudal hay regresión caudal, asociada a diabetes materna mal controlada."
+      ],
+      "perla": "Las TRES capas vienen del EPIBLASTO. Restos de la línea primitiva = teratoma sacrococcígeo."
+    },
+    {
+      "id": "m8",
+      "titulo": "Notocorda y formación del tubo neural",
+      "puntos": [
+        "La notocorda define el eje del embrión e induce al ectodermo que la cubre a engrosarse y formar la placa neural. También envía señales para que se formen las vértebras, pero no se convierte en ellas.",
+        "La neurulación ocurre entre las semanas 3 y 4: placa neural, surco con dos pliegues y fusión de los pliegues, que inicia en la región cervical y avanza hacia ambos extremos.",
+        "El neuroporo craneal se cierra hacia el día 25 y el caudal hacia el día 28. Muchas mujeres aún no saben que están embarazadas, por eso el ácido fólico debe empezar antes de la concepción.",
+        "La señal SHH de la notocorda y la placa del piso forma las neuronas motoras ventrales; las BMP del techo, las sensitivas dorsales. El tubo origina encéfalo, médula espinal y retina.",
+        "En el adulto la notocorda persiste como núcleo pulposo del disco intervertebral. De sus restos puede surgir un cordoma, tumor maligno de crecimiento lento del sacro o la base del cráneo; se trata con cirugía y, a menudo, radioterapia. La alantoides deja el uraco, que en el adulto es el ligamento umbilical mediano."
+      ],
+      "perla": "Neuroporo craneal: día 25 (si falla, ANENCEFALIA). Neuroporo caudal: día 28 (si falla, MIELOMENINGOCELE)."
+    },
+    {
+      "id": "m9",
+      "titulo": "Mesodermo, somitas y primeros vasos",
+      "puntos": [
+        "El mesodermo se organiza en tres franjas: paraxial (somitas), intermedio (riñones y gónadas) y lateral, que se abre en una hoja somática, junto al ectodermo, y otra esplácnica, junto al endodermo.",
+        "Los somitas aparecen desde el día 20, de la región occipital hacia abajo. Al final de la quinta semana hay 42 a 44 pares, y contarlos ayuda a estimar la edad del embrión.",
+        "Cada somita se divide en esclerotoma (vértebras y costillas), miotoma (músculo estriado del tronco y las extremidades) y dermatoma (dermis del dorso).",
+        "El espacio entre las dos hojas del mesodermo lateral es el celoma intraembrionario. De él salen las cavidades pericárdica, pleurales y peritoneal.",
+        "Vasculogénesis: los angioblastos forman vasos nuevos desde cero. Angiogénesis: brotan ramas de vasos existentes. La sangre se forma primero en la vesícula umbilical (tercera semana), después en el hígado y el bazo, y al final en la médula ósea, que predomina desde el tercer trimestre."
+      ],
+      "perla": "Esclerotoma = vértebras y costillas. Miotoma = músculo. Dermatoma = dermis. Mesodermo INTERMEDIO = riñón y gónadas."
+    },
+    {
+      "id": "m10",
+      "titulo": "Plegamiento del embrión, cavidades y diafragma",
+      "puntos": [
+        "En la cuarta semana el disco plano se dobla y se vuelve un cuerpo cilíndrico. El pliegue craneal lleva el corazón y el septo transverso hacia el tórax; el caudal coloca la cloaca y el tallo de conexión; los laterales cierran la pared ventral.",
+        "Al doblarse, parte de la vesícula umbilical queda dentro y forma el intestino primitivo: anterior, medio y posterior. El amnios rodea al embrión y cubre el cordón umbilical.",
+        "El diafragma se arma con cuatro piezas: septo transverso (centro tendinoso), membranas pleuroperitoneales, mesenterio dorsal del esófago (pilares) y músculo de la pared corporal. Lo inerva el frénico (C3–C5) porque empezó a formarse en el cuello.",
+        "Si no se cierra la membrana pleuroperitoneal hay hernia diafragmática congénita (Bochdalek), más a menudo posterolateral izquierda. El problema mayor no es el intestino en el tórax, sino el pulmón hipoplásico y la hipertensión pulmonar.",
+        "Gastrosquisis: el intestino sale sin membrana, casi siempre a la derecha del ombligo. Onfalocele: sale por el anillo umbilical cubierto por peritoneo y amnios, y se asocia a trisomías 13 y 18, cardiopatías y síndrome de Beckwith-Wiedemann."
+      ],
+      "perla": "OnfalOcele = cubiertO y con Otras malformaciones. Gastrosquisis = sin cubierta, a la derecha del ombligo y casi siempre aislada."
+    },
+    {
+      "id": "m11",
+      "titulo": "Derivados de las capas germinativas y cresta neural",
+      "puntos": [
+        "Ectodermo superficial: epidermis, pelo, uñas, glándulas mamarias, esmalte dental, cristalino, oído interno y adenohipófisis. Neuroectodermo: encéfalo, médula espinal, retina, glándula pineal y neurohipófisis.",
+        "Mesodermo: músculo, hueso, cartílago, tejido conjuntivo, corazón, vasos, sangre, riñones, gónadas, bazo, dermis y corteza suprarrenal.",
+        "Endodermo: epitelio del tubo digestivo y de las vías respiratorias, hígado, páncreas, vejiga y mayor parte de la uretra, tiroides, paratiroides, timo, amígdalas, trompa auditiva y oído medio.",
+        "La cresta neural se separa del borde de los pliegues neurales y migra por todo el cuerpo. Origina ganglios sensitivos y autónomos, células de Schwann, melanocitos, médula suprarrenal, células C de la tiroides, huesos de la cara, leptomeninges y el tabique que divide la salida del corazón.",
+        "Cuando la cresta neural falla aparecen enfermedades en sitios muy distintos: enfermedad de Hirschsprung (recto sin ganglios), síndrome de DiGeorge (deleción 22q11.2), neuroblastoma, feocromocitoma y síndrome de Waardenburg."
+      ],
+      "perla": "Suprarrenal de dos orígenes: CORTEZA = mesodermo; MÉDULA = cresta neural."
+    },
+    {
+      "id": "m12",
+      "titulo": "Desarrollo del corazón y circulación fetal",
+      "puntos": [
+        "El aparato cardiovascular es el primero que funciona. Dos tubos endocárdicos se fusionan, el corazón empieza a latir hacia el día 22 y en la cuarta semana se dobla a la derecha para formar el asa cardiaca.",
+        "Entre las semanas 4 y 8 se forman los tabiques: el septum primum y el secundum dividen las aurículas, los cojines endocárdicos separan aurículas y ventrículos, y el tabique en espiral (con cresta neural) separa aorta y pulmonar.",
+        "La sangre oxigenada llega por la vena umbilical y usa tres atajos: el conducto venoso evita el hígado; el foramen oval pasa sangre de la aurícula derecha a la izquierda; el conducto arterioso la lleva de la pulmonar a la aorta.",
+        "Al nacer, el pulmón se llena de aire, baja su resistencia y sube el retorno a la aurícula izquierda: se cierra el foramen oval. El oxígeno y la caída de prostaglandinas cierran el conducto arterioso en 1 a 3 días.",
+        "La comunicación interventricular es la cardiopatía congénita más frecuente. Si el tabique de salida no gira bien resultan transposición de grandes vasos, tronco arterioso o tetralogía de Fallot. En cardiopatías que dependen del conducto se mantiene abierto con prostaglandina E1; para cerrarlo en prematuros se usan ibuprofeno, indometacina o paracetamol."
+      ],
+      "perla": "Prostaglandina E1 ABRE el conducto arterioso; los AINE lo CIERRAN. Evítalos en el tercer trimestre."
+    },
+    {
+      "id": "m13",
+      "titulo": "Desarrollo del aparato digestivo y respiratorio",
+      "puntos": [
+        "Intestino anterior (tronco celiaco): faringe, esófago, estómago, primera parte del duodeno, hígado, vía biliar y páncreas. Medio (mesentérica superior): del duodeno distal a los dos tercios proximales del colon transverso. Posterior (mesentérica inferior): desde ahí hasta la parte alta del canal anal.",
+        "El intestino medio crece tanto que sale al cordón umbilical en la semana 6 y regresa hacia la 10 de desarrollo, con un giro total de 270° contra las manecillas del reloj. Si no regresa hay onfalocele; si gira mal, malrotación con riesgo de vólvulo: vómito biliar en un recién nacido es una urgencia.",
+        "El divertículo de Meckel es un resto del conducto onfalomesentérico: está presente en cerca del 2 % de las personas, a unos 60 cm de la válvula ileocecal, y puede sangrar sin dolor por mucosa gástrica ectópica.",
+        "El esbozo del pulmón brota del intestino anterior en la cuarta semana. Si el tabique traqueoesofágico falla hay atresia de esófago; la forma más común (cerca del 85 %) tiene atresia proximal y fístula distal.",
+        "Etapas del pulmón en semanas de gestación: embrionaria, pseudoglandular (hasta la 16), canalicular (16–26), sacular (26–36) y alveolar (36 a la infancia). Los neumocitos tipo II empiezan a producir surfactante hacia las 22–24 semanas y es suficiente cerca de las 35."
+      ],
+      "perla": "Vómito BILIAR en un recién nacido = malrotación con vólvulo hasta demostrar lo contrario. Doble burbuja = atresia duodenal; búscale trisomía 21."
+    },
+    {
+      "id": "m14",
+      "titulo": "Desarrollo urogenital y de las extremidades",
+      "puntos": [
+        "Hay tres riñones sucesivos: pronefros (desaparece), mesonefros (temporal) y metanefros (definitivo), que empieza en la quinta semana cuando la yema ureteral se une al blastema metanéfrico. El riñón asciende de la pelvis al abdomen; si los polos inferiores se fusionan, la arteria mesentérica inferior lo detiene: riñón en herradura.",
+        "La orina fetal forma la mayor parte del líquido amniótico desde el segundo trimestre. Si no hay riñones hay oligohidramnios grave, pulmones hipoplásicos y deformidades por compresión: secuencia de Potter.",
+        "Hasta la semana 6 las gónadas son iguales. El gen SRY del cromosoma Y inicia el testículo: las células de Sertoli secretan hormona antimülleriana (borra los conductos de Müller) y las de Leydig testosterona (mantiene los de Wolff). La dihidrotestosterona forma los genitales externos masculinos.",
+        "Sin esas señales, los conductos de Müller forman trompas, útero y parte superior de la vagina. Si no se fusionan bien hay útero bicorne o didelfo; si no se reabsorbe el tabique, útero septado. Los testículos llegan al escroto entre las semanas 28 y 35.",
+        "Los brotes de los brazos aparecen hacia el día 26 y los de las piernas 1 a 2 días después. Los dedos se separan por muerte celular programada en la octava semana: si falla hay sindactilia. La displasia de cadera es más frecuente en niñas, primer hijo y presentación pélvica."
+      ],
+      "perla": "Sertoli = hormona antimülleriana (quita Müller). Leydig = testosterona (conserva Wolff). Sin SRY, los genitales internos siguen la vía femenina."
+    },
+    {
+      "id": "m15",
+      "titulo": "Cara, cuello y arcos faríngeos",
+      "puntos": [
+        "Los arcos faríngeos aparecen en la cuarta semana, cada uno con su nervio: primero, trigémino (V: masticación, martillo y yunque); segundo, facial (VII: expresión facial y estribo); tercero, glosofaríngeo (IX); cuarto y sexto, vago (X: faringe y laringe).",
+        "Bolsas faríngeas: la primera forma el oído medio y la trompa auditiva; la segunda, la amígdala palatina; la tercera, paratiroides inferiores y timo; la cuarta, paratiroides superiores. La tiroides baja desde la base de la lengua (agujero ciego).",
+        "Quistes del cuello: el tirogloso está en la línea media y sube al tragar o sacar la lengua; el branquial (hendidura) es lateral, por delante del esternocleidomastoideo.",
+        "La cara se forma entre las semanas 4 y 8 de cinco procesos: uno frontonasal, dos maxilares y dos mandibulares. Si el proceso maxilar no se une al nasal medial hay labio hendido; si no se fusionan las crestas palatinas (semanas 7 a 12) hay paladar hendido.",
+        "El labio y paladar hendidos son multifactoriales. Afectan alimentación, audición (otitis con derrame) y habla, por lo que necesitan un equipo: cirugía, foniatría, ortodoncia, audiología y psicología. El labio suele repararse en los primeros meses de vida y el paladar entre los 9 y 18 meses, antes de que se consolide el lenguaje."
+      ],
+      "perla": "Quiste en la LÍNEA MEDIA que sube al sacar la lengua = tirogloso. Quiste LATERAL = branquial."
+    },
+    {
+      "id": "m16",
+      "titulo": "Placenta, membranas y cordón umbilical",
+      "puntos": [
+        "Vellosidades coriónicas: primarias (trofoblasto, fin de la segunda semana), secundarias (con mesénquima) y terciarias (con vasos, al final de la tercera). La sangre de la madre y la del feto no se mezclan: el intercambio ocurre en el espacio intervelloso a través de la barrera placentaria.",
+        "La decidua es el endometrio del embarazo: basal (bajo el embrión, forma la parte materna de la placenta), capsular (cubre al saco) y parietal (el resto). La parte fetal es el corion velloso; las vellosidades que pierden su riego dejan el corion liso.",
+        "Pasan gases, agua, glucosa (GLUT1), aminoácidos, vitaminas, hormonas esteroideas e IgG. También cruzan alcohol, muchos fármacos, rubéola, citomegalovirus, Zika, sífilis y toxoplasma. No pasan la heparina, la insulina ni la IgM.",
+        "Hormonas: hCG, lactógeno placentario (provoca resistencia a la insulina en la madre), progesterona y estrógenos. La síntesis de estriol necesita andrógenos de las suprarrenales del feto.",
+        "El cordón tiene dos arterias, una vena y gelatina de Wharton. Una sola arteria umbilical obliga a buscar malformaciones, sobre todo renales y cardiacas. Placenta previa: cubre el orificio cervical y sangra sin dolor. Acretismo: las vellosidades se adhieren al miometrio porque falta decidua basal, en especial con cesáreas previas."
+      ],
+      "perla": "Cordón umbilical: 2 ARTERIAS (sangre con poco oxígeno) y 1 VENA (sangre oxigenada). Sangrado SIN dolor en el tercer trimestre = placenta previa: no hagas tacto vaginal."
+    },
+    {
+      "id": "m17",
+      "titulo": "Periodo fetal: de la semana 9 al nacimiento",
+      "puntos": [
+        "Al empezar el periodo fetal la cabeza mide casi la mitad del cuerpo; al nacer, cerca de una cuarta parte. Hacia las 12 semanas hay centros de osificación, el intestino ya regresó al abdomen y el feto produce orina.",
+        "Segundo trimestre: crece rápido, los genitales externos se distinguen y aparecen lanugo (vello fino) y vérnix caseosa (capa grasa que protege la piel). La madre suele sentir los movimientos entre las semanas 16 y 20 de gestación; las primerizas, más cerca de la 20.",
+        "Entre las semanas 22 y 25 se abren los párpados, crecen las uñas y empieza el surfactante. Es el límite de la viabilidad: el pronóstico cambia semana a semana y depende del cuidado intensivo neonatal.",
+        "Tercer trimestre: aumenta la grasa blanca, aparece el reflejo pupilar (cerca de la semana 30), madura el pulmón y la mayoría se coloca de cabeza. El parto a término ocurre de la semana 37 a la 41.6, con un peso promedio de 3,000 a 3,400 g.",
+        "Cambios maternos: náusea, sueño y orina frecuente en el primer trimestre; más energía y crecimiento del abdomen en el segundo; dolor de espalda, insomnio y contracciones de Braxton Hicks (irregulares, sin dilatar el cuello) en el tercero."
+      ],
+      "perla": "Primeros movimientos percibidos: semanas 16–20. Menos movimientos de lo habitual en el tercer trimestre es motivo de valoración el MISMO día."
+    },
+    {
+      "id": "m18",
+      "titulo": "Defectos del tubo neural, hidrocefalia y microcefalia",
+      "puntos": [
+        "Anencefalia: no cierra el neuroporo craneal, faltan bóveda y gran parte del encéfalo, y no es compatible con la vida prolongada. Se detecta por ultrasonido desde las 11–14 semanas de gestación. Como la mayoría de los defectos del tubo neural, es multifactorial.",
+        "Espina bífida: oculta (solo falta el arco vertebral; a veces hay un mechón de pelo), meningocele (salen meninges) y mielomeningocele (salen meninges y tejido nervioso, con déficit motor, vejiga neurogénica y, a menudo, Chiari II e hidrocefalia). Las formas abiertas elevan la alfafetoproteína materna.",
+        "Prevención (NOM-034-SSA2-2013): 0.4 mg (400 µg) al día de ácido fólico en toda mujer en edad fértil, y 4 mg al día desde antes de la concepción si hay antecedente de un defecto del tubo neural. La cirugía fetal del mielomeningocele antes de la semana 26 reduce la necesidad de derivación, pero aumenta el parto prematuro.",
+        "Hidrocefalia: acúmulo de LCR con ventrículos dilatados. Un agujero de Monro tapado dilata un ventrículo lateral; ambos, los dos laterales; el acueducto de Silvio, los laterales y el tercero (la causa congénita más común); y los agujeros de Luschka y Magendie, los cuatro.",
+        "Microcefalia: perímetro cefálico más de 2 desviaciones estándar por debajo de la media para edad y sexo; es grave si son más de 3. Causas: Zika, citomegalovirus, rubéola, toxoplasmosis, alcohol, alteraciones genéticas y desnutrición grave. Se mide al nacer y de nuevo a las 24 horas."
+      ],
+      "perla": "Ácido fólico: 0.4 mg al día para todas; 4 mg al día si hubo un defecto del tubo neural. Siempre desde ANTES de embarazarse."
+    },
+    {
+      "id": "m19",
+      "titulo": "Teratógenos, defectos congénitos y diagnóstico prenatal",
+      "puntos": [
+        "El daño depende del agente, la dosis, la susceptibilidad genética y, sobre todo, del momento. En las primeras 2 semanas rige el todo o nada (aborto o recuperación completa); de la 3 a la 8 hay mayor riesgo de malformaciones; después predominan problemas de crecimiento y función.",
+        "Fármacos que debes reconocer: isotretinoína (cara, corazón y SNC), ácido valproico (tubo neural), warfarina (nariz pequeña y epífisis punteadas), talidomida (extremidades), IECA y ARA II (riñón fetal), tetraciclinas (dientes) y litio (cardiopatías, con riesgo absoluto bajo).",
+        "El alcohol es un teratógeno prevenible y no hay cantidad segura en el embarazo. El síndrome alcohólico fetal tiene hendiduras palpebrales cortas, filtrum liso, labio superior delgado, talla baja y daño neurológico.",
+        "Infecciones: rubéola (cataratas, sordera y conducto arterioso), citomegalovirus (la infección congénita más común; calcificaciones alrededor de los ventrículos), toxoplasma (calcificaciones dispersas, hidrocefalia y coriorretinitis), Zika (microcefalia) y sífilis. La vacuna contra rubéola se aplica antes del embarazo, no durante.",
+        "El tamiz estima el riesgo: ultrasonido con translucencia nucal (11–13.6 semanas), marcadores en sangre y ADN fetal libre (desde la 10). El diagnóstico se confirma con células del feto o la placenta: biopsia de vellosidades coriales (semanas 10–13) o amniocentesis (desde la 15)."
+      ],
+      "perla": "El TAMIZ no diagnostica: un ADN fetal libre positivo se confirma con biopsia corial o amniocentesis."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Embriología de un vistazo",
+      "imagen": "assets/img/infografias/embriologia-infografia.svg",
+      "alt": "Infografía de Embriología: la idea clave de cada tema, de la gametogénesis a los defectos congénitos"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: del cigoto al recién nacido",
+      "imagen": "assets/img/infografias/embriologia-algoritmo.svg",
+      "alt": "Secuencia del desarrollo humano: fecundación, blastocisto, implantación, gastrulación, neurulación, organogénesis y periodo fetal"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Etapas y edad",
+      "frente": "Semanas que abarca el periodo embrionario",
+      "reverso": "De la 3 a la 8 desde la fecundación: se forman los órganos."
+    },
+    {
+      "tema": "Etapas y edad",
+      "frente": "Desde cuándo se cuenta la edad gestacional",
+      "reverso": "Desde el primer día de la última menstruación."
+    },
+    {
+      "tema": "Etapas y edad",
+      "frente": "Mejor medida para fechar el embarazo",
+      "reverso": "Longitud cráneo-caudal por ultrasonido, hasta la semana 13.6."
+    },
+    {
+      "tema": "Etapas y edad",
+      "frente": "Cuántos estadios de Carnegie hay y qué cubren",
+      "reverso": "23 estadios; cubren las primeras 8 semanas de desarrollo."
+    },
+    {
+      "tema": "Gametogénesis",
+      "frente": "Qué se separa en la meiosis I y qué en la II",
+      "reverso": "En la I, los cromosomas homólogos; en la II, las cromátidas hermanas."
+    },
+    {
+      "tema": "Gametogénesis",
+      "frente": "Etapa en que se detiene el ovocito secundario",
+      "reverso": "Metafase II; termina solo si hay fecundación."
+    },
+    {
+      "tema": "Gametogénesis",
+      "frente": "Espermiogénesis",
+      "reverso": "Transformación de la espermátide redonda en espermatozoide con acrosoma y flagelo."
+    },
+    {
+      "tema": "Gametogénesis",
+      "frente": "Células que sostienen y nutren a los espermatozoides en formación",
+      "reverso": "Células de Sertoli."
+    },
+    {
+      "tema": "Ciclo ovárico y endometrio",
+      "frente": "Hormona que desencadena la ovulación",
+      "reverso": "El pico de LH; la ovulación sigue en 24–36 h."
+    },
+    {
+      "tema": "Ciclo ovárico y endometrio",
+      "frente": "Qué produce el cuerpo lúteo",
+      "reverso": "Progesterona (y algo de estradiol)."
+    },
+    {
+      "tema": "Ciclo ovárico y endometrio",
+      "frente": "Capa del endometrio que no se desprende",
+      "reverso": "La basal, irrigada por arterias rectas."
+    },
+    {
+      "tema": "Ciclo ovárico y endometrio",
+      "frente": "Papel de la teca interna y de la granulosa",
+      "reverso": "La teca produce andrógenos; la granulosa los convierte en estradiol."
+    },
+    {
+      "tema": "Fecundación",
+      "frente": "Sitio habitual de la fecundación",
+      "reverso": "La ampolla de la trompa uterina."
+    },
+    {
+      "tema": "Fecundación",
+      "frente": "Capacitación",
+      "reverso": "Cambio de unas 7 h que prepara al espermatozoide para fecundar."
+    },
+    {
+      "tema": "Fecundación",
+      "frente": "Reacción cortical",
+      "reverso": "Liberación de enzimas del ovocito que endurece la zona pelúcida y bloquea la polispermia."
+    },
+    {
+      "tema": "Fecundación",
+      "frente": "Origen de las mitocondrias del embrión",
+      "reverso": "Materno: las del espermatozoide se degradan."
+    },
+    {
+      "tema": "Primera semana",
+      "frente": "Partes del blastocisto",
+      "reverso": "Embrioblasto, trofoblasto y cavidad (blastocele)."
+    },
+    {
+      "tema": "Primera semana",
+      "frente": "Día en que inicia la implantación",
+      "reverso": "Alrededor del día 6 después de la fecundación."
+    },
+    {
+      "tema": "Primera semana",
+      "frente": "Causa más frecuente de aborto espontáneo temprano",
+      "reverso": "Alteraciones cromosómicas numéricas."
+    },
+    {
+      "tema": "Primera semana",
+      "frente": "División gemelar en los días 4 a 8",
+      "reverso": "Gemelos monocoriales biamnióticos (una placenta, dos amnios)."
+    },
+    {
+      "tema": "Segunda semana",
+      "frente": "Las dos capas del disco embrionario bilaminar",
+      "reverso": "Epiblasto e hipoblasto."
+    },
+    {
+      "tema": "Segunda semana",
+      "frente": "Qué célula produce la hCG",
+      "reverso": "El sincitiotrofoblasto."
+    },
+    {
+      "tema": "Segunda semana",
+      "frente": "Función de la hCG al inicio del embarazo",
+      "reverso": "Mantener al cuerpo lúteo para que siga dando progesterona."
+    },
+    {
+      "tema": "Segunda semana",
+      "frente": "Sitio más frecuente de embarazo ectópico",
+      "reverso": "La ampolla de la trompa uterina."
+    },
+    {
+      "tema": "Gastrulación",
+      "frente": "Primer signo de la gastrulación",
+      "reverso": "La línea primitiva en el epiblasto (hacia el día 15)."
+    },
+    {
+      "tema": "Gastrulación",
+      "frente": "Origen de las tres capas germinativas",
+      "reverso": "El epiblasto."
+    },
+    {
+      "tema": "Gastrulación",
+      "frente": "Tumor que se forma de restos de la línea primitiva",
+      "reverso": "Teratoma sacrococcígeo."
+    },
+    {
+      "tema": "Gastrulación",
+      "frente": "Malformación caudal ligada a diabetes materna",
+      "reverso": "Síndrome de regresión caudal (agenesia sacra)."
+    },
+    {
+      "tema": "Notocorda y neurulación",
+      "frente": "Resto de la notocorda en el adulto",
+      "reverso": "El núcleo pulposo del disco intervertebral."
+    },
+    {
+      "tema": "Notocorda y neurulación",
+      "frente": "Días de cierre de los neuroporos",
+      "reverso": "Craneal hacia el día 25; caudal hacia el día 28."
+    },
+    {
+      "tema": "Notocorda y neurulación",
+      "frente": "Tumor de restos notocordales",
+      "reverso": "Cordoma, en sacro o base del cráneo."
+    },
+    {
+      "tema": "Notocorda y neurulación",
+      "frente": "Resto del uraco en el adulto",
+      "reverso": "Ligamento umbilical mediano."
+    },
+    {
+      "tema": "Somitas y vasos",
+      "frente": "Derivados del esclerotoma",
+      "reverso": "Vértebras y costillas."
+    },
+    {
+      "tema": "Somitas y vasos",
+      "frente": "Derivados del mesodermo intermedio",
+      "reverso": "Riñones, gónadas y sus conductos."
+    },
+    {
+      "tema": "Somitas y vasos",
+      "frente": "Vasculogénesis y angiogénesis",
+      "reverso": "Vasculogénesis: vasos nuevos a partir de angioblastos. Angiogénesis: ramas de vasos ya formados."
+    },
+    {
+      "tema": "Somitas y vasos",
+      "frente": "Primer sitio de formación de sangre",
+      "reverso": "La vesícula umbilical, en la tercera semana."
+    },
+    {
+      "tema": "Plegamiento y diafragma",
+      "frente": "Nervio y raíces que inervan el diafragma",
+      "reverso": "Nervio frénico, C3, C4 y C5."
+    },
+    {
+      "tema": "Plegamiento y diafragma",
+      "frente": "Sitio más frecuente de la hernia de Bochdalek",
+      "reverso": "Posterolateral izquierdo."
+    },
+    {
+      "tema": "Plegamiento y diafragma",
+      "frente": "Derivado del septo transverso",
+      "reverso": "El centro tendinoso del diafragma."
+    },
+    {
+      "tema": "Plegamiento y diafragma",
+      "frente": "Diferencia entre onfalocele y gastrosquisis",
+      "reverso": "El onfalocele tiene membrana y sale por el ombligo; la gastrosquisis no tiene y sale a un lado."
+    },
+    {
+      "tema": "Capas y cresta neural",
+      "frente": "Origen embrionario de los melanocitos",
+      "reverso": "La cresta neural."
+    },
+    {
+      "tema": "Capas y cresta neural",
+      "frente": "Origen de la corteza y de la médula suprarrenal",
+      "reverso": "Corteza: mesodermo. Médula: cresta neural."
+    },
+    {
+      "tema": "Capas y cresta neural",
+      "frente": "Origen del epitelio digestivo y respiratorio",
+      "reverso": "El endodermo."
+    },
+    {
+      "tema": "Capas y cresta neural",
+      "frente": "Origen de las dos partes de la hipófisis",
+      "reverso": "Adenohipófisis: ectodermo oral (bolsa de Rathke). Neurohipófisis: neuroectodermo."
+    },
+    {
+      "tema": "Corazón y circulación fetal",
+      "frente": "Día en que empieza a latir el corazón",
+      "reverso": "Alrededor del día 22 de desarrollo."
+    },
+    {
+      "tema": "Corazón y circulación fetal",
+      "frente": "Los tres atajos de la circulación fetal",
+      "reverso": "Conducto venoso, foramen oval y conducto arterioso."
+    },
+    {
+      "tema": "Corazón y circulación fetal",
+      "frente": "Vaso con la sangre más oxigenada del feto",
+      "reverso": "La vena umbilical."
+    },
+    {
+      "tema": "Corazón y circulación fetal",
+      "frente": "Cardiopatía congénita más frecuente",
+      "reverso": "La comunicación interventricular."
+    },
+    {
+      "tema": "Digestivo y respiratorio",
+      "frente": "Giro total del intestino medio",
+      "reverso": "270° en sentido contrario a las manecillas del reloj."
+    },
+    {
+      "tema": "Digestivo y respiratorio",
+      "frente": "Resto embrionario que forma el divertículo de Meckel",
+      "reverso": "El conducto onfalomesentérico (vitelino)."
+    },
+    {
+      "tema": "Digestivo y respiratorio",
+      "frente": "Tipo más común de atresia de esófago",
+      "reverso": "Atresia proximal con fístula traqueoesofágica distal."
+    },
+    {
+      "tema": "Digestivo y respiratorio",
+      "frente": "Célula que produce surfactante",
+      "reverso": "Neumocito tipo II."
+    },
+    {
+      "tema": "Urogenital y extremidades",
+      "frente": "Estructura que forma el riñón definitivo",
+      "reverso": "Metanefros: yema ureteral más blastema metanéfrico."
+    },
+    {
+      "tema": "Urogenital y extremidades",
+      "frente": "Derivados de los conductos de Müller",
+      "reverso": "Trompas, útero y parte superior de la vagina."
+    },
+    {
+      "tema": "Urogenital y extremidades",
+      "frente": "Secuencia de Potter",
+      "reverso": "Sin riñones hay oligohidramnios, hipoplasia pulmonar y deformidades."
+    },
+    {
+      "tema": "Urogenital y extremidades",
+      "frente": "Causa embriológica de la sindactilia",
+      "reverso": "Falla de la apoptosis entre los dedos."
+    },
+    {
+      "tema": "Cara y arcos faríngeos",
+      "frente": "Nervio del primer arco faríngeo",
+      "reverso": "Trigémino (V)."
+    },
+    {
+      "tema": "Cara y arcos faríngeos",
+      "frente": "Nervio del segundo arco faríngeo",
+      "reverso": "Facial (VII)."
+    },
+    {
+      "tema": "Cara y arcos faríngeos",
+      "frente": "Falla que produce el labio hendido",
+      "reverso": "Falta de fusión del proceso maxilar con el nasal medial."
+    },
+    {
+      "tema": "Cara y arcos faríngeos",
+      "frente": "Derivados de la tercera bolsa faríngea",
+      "reverso": "Paratiroides inferiores y timo."
+    },
+    {
+      "tema": "Placenta y cordón",
+      "frente": "Vasos del cordón umbilical",
+      "reverso": "Dos arterias y una vena, rodeadas de gelatina de Wharton."
+    },
+    {
+      "tema": "Placenta y cordón",
+      "frente": "Inmunoglobulina que cruza la placenta",
+      "reverso": "IgG."
+    },
+    {
+      "tema": "Placenta y cordón",
+      "frente": "Hormona placentaria que causa resistencia a la insulina",
+      "reverso": "Lactógeno placentario."
+    },
+    {
+      "tema": "Placenta y cordón",
+      "frente": "Anticoagulante que no cruza la placenta",
+      "reverso": "La heparina."
+    },
+    {
+      "tema": "Periodo fetal",
+      "frente": "Vérnix caseosa",
+      "reverso": "Capa de grasa y células que protege la piel del feto."
+    },
+    {
+      "tema": "Periodo fetal",
+      "frente": "Semanas en que la madre percibe movimientos",
+      "reverso": "Entre la 16 y la 20 de gestación."
+    },
+    {
+      "tema": "Periodo fetal",
+      "frente": "Parto a término",
+      "reverso": "De la semana 37.0 a la 41.6 de gestación."
+    },
+    {
+      "tema": "Periodo fetal",
+      "frente": "Contracciones de Braxton Hicks",
+      "reverso": "Irregulares, poco dolorosas y sin cambios en el cuello uterino."
+    },
+    {
+      "tema": "Tubo neural y cráneo",
+      "frente": "Dosis de ácido fólico en toda mujer en edad fértil",
+      "reverso": "0.4 mg (400 µg) al día."
+    },
+    {
+      "tema": "Tubo neural y cráneo",
+      "frente": "Dosis con antecedente de defecto del tubo neural",
+      "reverso": "4 mg al día, desde antes de la concepción."
+    },
+    {
+      "tema": "Tubo neural y cráneo",
+      "frente": "Hidrocefalia triventricular: sitio de la obstrucción",
+      "reverso": "El acueducto de Silvio."
+    },
+    {
+      "tema": "Tubo neural y cráneo",
+      "frente": "Definición de microcefalia",
+      "reverso": "Perímetro cefálico más de 2 desviaciones estándar por debajo de la media."
+    },
+    {
+      "tema": "Teratógenos y diagnóstico",
+      "frente": "Periodo de mayor riesgo de malformaciones",
+      "reverso": "Semanas 3 a 8 de desarrollo (organogénesis)."
+    },
+    {
+      "tema": "Teratógenos y diagnóstico",
+      "frente": "Tríada clásica de la rubéola congénita",
+      "reverso": "Cataratas, sordera y cardiopatía (conducto arterioso)."
+    },
+    {
+      "tema": "Teratógenos y diagnóstico",
+      "frente": "Desde qué semana se hace la amniocentesis",
+      "reverso": "Desde la 15 de gestación."
+    },
+    {
+      "tema": "Teratógenos y diagnóstico",
+      "frente": "Malformación y deformación",
+      "reverso": "Malformación: el órgano se forma mal desde el inicio. Deformación: una fuerza mecánica altera lo ya formado."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "¿Cuántas semanas tiene? La edad embrionaria y la gestacional",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Cómo se fabrica un gameto: la meiosis sin enredos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "28 días: el diálogo entre hipotálamo, ovario y útero",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "El encuentro en la ampolla: las fases de la fecundación",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "De una célula a cien: mórula, blastocisto y llegada al útero",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "La semana de los dos: dos capas, dos cavidades y la hCG",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Tres capas para construir todo: la gastrulación",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "El tubo neural se cierra en 28 días",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Los bloques del cuerpo: somitas, músculos y sangre",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "De un disco plano a un cuerpo: los pliegues del embrión",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "¿De dónde viene cada órgano? Ectodermo, mesodermo, endodermo y cresta",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Un tubo que late desde el día 22",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Un tubo que gira 270 grados y unos pulmones que tardan en madurar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Tres riñones, dos conductos y cuatro brotes",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "Cómo se arma una cara en cinco semanas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Un órgano de dos: cómo trabaja la placenta",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Crecer y madurar: el feto mes a mes",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "Anencefalia, espina bífida e hidrocefalia: prevenir y detectar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "Qué, cuánto y cuándo: los teratógenos",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Etapas y edad",
+        "modulo": "m1",
+        "caso": "Mujer de 26 años con 10 semanas de gestación calculadas por última menstruación confiable y ciclos de 28 días.",
+        "pregunta": "¿Qué edad de fecundación tiene el embrión?",
+        "opciones": [
+          "10 semanas",
+          "8 semanas",
+          "12 semanas",
+          "6 semanas"
+        ],
+        "correcta": 1,
+        "explicacion": "La fecundación ocurre unas 2 semanas después de la última menstruación: 10 − 2 = 8 semanas."
+      },
+      {
+        "tema": "Etapas y edad",
+        "modulo": "m1",
+        "caso": "Mujer de 22 años que no recuerda su última menstruación acude por prueba de embarazo positiva; el ultrasonido muestra un embrión con latido.",
+        "pregunta": "¿Qué medida estima mejor la edad gestacional en el primer trimestre?",
+        "opciones": [
+          "Longitud cráneo-caudal",
+          "Longitud del fémur",
+          "Circunferencia abdominal",
+          "Altura del fondo uterino"
+        ],
+        "correcta": 0,
+        "explicacion": "En el primer trimestre los embriones crecen a un ritmo muy parecido, por lo que esta medida tiene el menor margen de error."
+      },
+      {
+        "tema": "Etapas y edad",
+        "modulo": "m1",
+        "caso": "Recién nacida de 12 días de vida con buena succión y peso adecuado.",
+        "pregunta": "¿En qué etapa se encuentra?",
+        "opciones": [
+          "Periodo neonatal tardío",
+          "Periodo neonatal temprano",
+          "Periodo perinatal temprano",
+          "Lactante menor"
+        ],
+        "correcta": 0,
+        "explicacion": "El periodo neonatal tardío va del día 7 al 28 de vida."
+      },
+      {
+        "tema": "Gametogénesis",
+        "modulo": "m2",
+        "caso": "Mujer de 41 años con un recién nacido con trisomía 21 libre confirmada por cariotipo.",
+        "pregunta": "¿Qué mecanismo explica con más frecuencia esta alteración?",
+        "opciones": [
+          "No disyunción en la meiosis II paterna",
+          "Translocación robertsoniana heredada",
+          "No disyunción en la meiosis I materna",
+          "Entrada de dos espermatozoides al ovocito"
+        ],
+        "correcta": 2,
+        "explicacion": "Cerca del 95 % de los casos es trisomía libre, casi siempre por no disyunción materna en la meiosis I."
+      },
+      {
+        "tema": "Gametogénesis",
+        "modulo": "m2",
+        "caso": "En una clínica de fertilidad se recupera un ovocito recién ovulado.",
+        "pregunta": "¿En qué etapa de la meiosis se espera encontrarlo?",
+        "opciones": [
+          "Profase I",
+          "Metafase II",
+          "Anafase I",
+          "Telofase II"
+        ],
+        "correcta": 1,
+        "explicacion": "Poco antes de la ovulación se completa la meiosis I y el ovocito secundario se detiene en metafase II."
+      },
+      {
+        "tema": "Gametogénesis",
+        "modulo": "m2",
+        "caso": "Hombre de 34 años recibió un fármaco tóxico para las espermatogonias y pregunta cuándo repetir el espermograma.",
+        "pregunta": "¿Cuánto tiempo conviene esperar para valorar un ciclo nuevo completo?",
+        "opciones": [
+          "Alrededor de 1 semana",
+          "Alrededor de 3 semanas",
+          "Alrededor de 3 meses",
+          "Alrededor de 12 meses"
+        ],
+        "correcta": 2,
+        "explicacion": "Formar y madurar espermatozoides toma unos 74 días, por eso se revalora cerca de los 3 meses."
+      },
+      {
+        "tema": "Ciclo ovárico y endometrio",
+        "modulo": "m3",
+        "caso": "Mujer de 29 años con ciclos de 28 días; una biopsia de endometrio muestra glándulas tortuosas llenas de secreción.",
+        "pregunta": "¿Qué hormona predomina en esta fase?",
+        "opciones": [
+          "Estradiol",
+          "Progesterona",
+          "FSH",
+          "Inhibina B"
+        ],
+        "correcta": 1,
+        "explicacion": "Es la fase secretora, dirigida por la progesterona del cuerpo lúteo."
+      },
+      {
+        "tema": "Ciclo ovárico y endometrio",
+        "modulo": "m3",
+        "caso": "Mujer de 33 años con amenorrea después de un legrado enérgico; las pruebas hormonales son normales y hay adherencias uterinas.",
+        "pregunta": "¿Qué capa del endometrio se dañó?",
+        "opciones": [
+          "La compacta",
+          "La esponjosa",
+          "El perimetrio",
+          "La basal"
+        ],
+        "correcta": 3,
+        "explicacion": "Sin la capa basal el endometrio no se regenera y se forman adherencias (síndrome de Asherman)."
+      },
+      {
+        "tema": "Ciclo ovárico y endometrio",
+        "modulo": "m3",
+        "caso": "Mujer de 27 años usa tiras de orina que detectan LH y hoy salió positiva.",
+        "pregunta": "¿Cuándo es más probable que ovule?",
+        "opciones": [
+          "En 7 a 8 días",
+          "Ya ovuló hace 3 días",
+          "En las próximas 24 a 36 horas",
+          "Al inicio de la siguiente menstruación"
+        ],
+        "correcta": 2,
+        "explicacion": "El ascenso de LH antecede a la ovulación por 1 a 1.5 días."
+      },
+      {
+        "tema": "Fecundación",
+        "modulo": "m4",
+        "caso": "Mujer de 21 años tuvo una relación sin protección hace 20 horas y pide orientación sobre la pastilla de emergencia con levonorgestrel.",
+        "pregunta": "¿Cómo actúa principalmente?",
+        "opciones": [
+          "Desprende al embrión implantado",
+          "Destruye a los espermatozoides",
+          "Suspende la producción de hCG",
+          "Evita o retrasa la ovulación"
+        ],
+        "correcta": 3,
+        "explicacion": "Según la OMS, evita o retrasa la ovulación y no provoca un aborto. Es más eficaz cuanto antes se tome, dentro de los primeros 5 días."
+      },
+      {
+        "tema": "Fecundación",
+        "modulo": "m4",
+        "caso": "Un producto de aborto tiene 69 cromosomas (triploidía) con dos juegos paternos distintos.",
+        "pregunta": "¿Qué mecanismo de la fecundación falló?",
+        "opciones": [
+          "La capacitación espermática",
+          "El transporte por las fimbrias",
+          "La formación del acrosoma",
+          "El bloqueo de la polispermia"
+        ],
+        "correcta": 3,
+        "explicacion": "Si la zona pelúcida no se endurece a tiempo pueden entrar dos espermatozoides (dispermia)."
+      },
+      {
+        "tema": "Fecundación",
+        "modulo": "m4",
+        "caso": "Mujer con visión borrosa progresiva por una enfermedad de ADN mitocondrial; su esposo es sano.",
+        "pregunta": "¿Qué hijos pueden heredar la mutación?",
+        "opciones": [
+          "Solo los hombres",
+          "Solo las mujeres",
+          "Todos, hombres y mujeres",
+          "Ninguno, si el padre es sano"
+        ],
+        "correcta": 2,
+        "explicacion": "El ADN mitocondrial se hereda de la madre a toda su descendencia; que se manifieste depende de la proporción de mitocondrias mutadas."
+      },
+      {
+        "tema": "Primera semana",
+        "modulo": "m5",
+        "caso": "Niña con talla baja; el cariotipo muestra 45,X en 60 % de las células y 46,XX en 40 %.",
+        "pregunta": "¿En qué momento ocurrió el error?",
+        "opciones": [
+          "En la meiosis I materna",
+          "En una mitosis después de la fecundación",
+          "En la meiosis II paterna",
+          "Durante la capacitación"
+        ],
+        "correcta": 1,
+        "explicacion": "Dos líneas celulares de un mismo cigoto indican un error mitótico temprano: mosaicismo."
+      },
+      {
+        "tema": "Primera semana",
+        "modulo": "m5",
+        "caso": "Embarazo gemelar con una sola placenta y dos sacos amnióticos separados por una membrana delgada.",
+        "pregunta": "¿Cuándo se dividió el embrión?",
+        "opciones": [
+          "Entre los días 4 y 8",
+          "Entre los días 1 y 3",
+          "Entre los días 9 y 12",
+          "Después del día 13"
+        ],
+        "correcta": 0,
+        "explicacion": "Días 1–3: bicorial biamniótico. Días 4–8: monocorial biamniótico. Días 9–12: monoamniótico. Después del 13: unidos."
+      },
+      {
+        "tema": "Primera semana",
+        "modulo": "m5",
+        "caso": "Mujer de 30 años con aborto espontáneo a las 8 semanas, el primero, pregunta la razón más probable.",
+        "pregunta": "¿Qué le explicas?",
+        "opciones": [
+          "Una alteración cromosómica numérica del embrión",
+          "Una malformación uterina",
+          "El ejercicio moderado de esa semana",
+          "Una infección urinaria previa"
+        ],
+        "correcta": 0,
+        "explicacion": "Alrededor de la mitad de los abortos tempranos tiene una alteración cromosómica, casi siempre por azar."
+      },
+      {
+        "tema": "Segunda semana",
+        "modulo": "m6",
+        "caso": "Mujer de 28 años con 7 semanas de amenorrea, dolor en fosa iliaca derecha, sangrado escaso y útero vacío en el ultrasonido; hCG de 4,200 mUI/mL.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Embarazo normal muy temprano",
+          "Mola completa",
+          "Embarazo ectópico tubario",
+          "Quiste simple de ovario"
+        ],
+        "correcta": 2,
+        "explicacion": "Con hCG por arriba de 3,500 mUI/mL debería verse un saco dentro del útero; si no se ve, y hay dolor y sangrado, se sospecha ectópico."
+      },
+      {
+        "tema": "Segunda semana",
+        "modulo": "m6",
+        "caso": "Mujer de 25 años a la que se le extirpó el cuerpo lúteo a las 6 semanas de gestación por una torsión.",
+        "pregunta": "¿Qué hormona debe reponerse para sostener el embarazo?",
+        "opciones": [
+          "hCG",
+          "FSH",
+          "Prolactina",
+          "Progesterona"
+        ],
+        "correcta": 3,
+        "explicacion": "Antes de las semanas 8–10 la progesterona depende del cuerpo lúteo; la placenta la produce después."
+      },
+      {
+        "tema": "Segunda semana",
+        "modulo": "m6",
+        "caso": "En una prueba de histología se observa la capa que forma el piso de la cavidad amniótica en el día 9.",
+        "pregunta": "¿Cuál es?",
+        "opciones": [
+          "Hipoblasto",
+          "Citotrofoblasto",
+          "Epiblasto",
+          "Mesodermo paraxial"
+        ],
+        "correcta": 2,
+        "explicacion": "El epiblasto, de células cilíndricas, queda junto al amnios y dará las tres capas del embrión."
+      },
+      {
+        "tema": "Gastrulación",
+        "modulo": "m7",
+        "caso": "Recién nacida con una masa grande en la región sacrococcígea que contiene tejido de varias capas.",
+        "pregunta": "¿De qué estructura embrionaria se origina?",
+        "opciones": [
+          "Restos de la notocorda",
+          "Restos de la línea primitiva",
+          "Cresta neural sacra",
+          "Alantoides persistente"
+        ],
+        "correcta": 1,
+        "explicacion": "La línea primitiva conserva células pluripotentes; si no desaparece puede originar un teratoma."
+      },
+      {
+        "tema": "Gastrulación",
+        "modulo": "m7",
+        "caso": "Recién nacido con sacro ausente e hipoplasia de extremidades inferiores.",
+        "pregunta": "¿Qué antecedente materno buscas?",
+        "opciones": [
+          "Diabetes pregestacional mal controlada",
+          "Hipotiroidismo subclínico",
+          "Consumo de ácido fólico",
+          "Asma leve"
+        ],
+        "correcta": 0,
+        "explicacion": "La regresión caudal es rara, pero mucho más frecuente en hijos de madres con diabetes mal controlada."
+      },
+      {
+        "tema": "Gastrulación",
+        "modulo": "m7",
+        "caso": "Hombre de 24 años con bronquiectasias, sinusitis crónica y corazón del lado derecho.",
+        "pregunta": "¿Qué alteración del desarrollo explica la posición de sus órganos?",
+        "opciones": [
+          "Falta de migración de la cresta neural",
+          "Cierre temprano del neuroporo craneal",
+          "Cilios inmóviles en el nodo primitivo",
+          "Persistencia de la membrana cloacal"
+        ],
+        "correcta": 2,
+        "explicacion": "En la discinesia ciliar primaria con situs inversus (síndrome de Kartagener) los cilios del nodo no reparten las señales de lateralidad."
+      },
+      {
+        "tema": "Notocorda y neurulación",
+        "modulo": "m8",
+        "caso": "Hombre de 55 años con dolor sacro crónico y una masa que destruye el hueso; la biopsia muestra células vacuoladas de estirpe notocordal.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Teratoma sacrococcígeo",
+          "Mieloma múltiple",
+          "Cordoma",
+          "Osteosarcoma"
+        ],
+        "correcta": 2,
+        "explicacion": "El cordoma surge de restos de la notocorda y predomina en el sacro y la base del cráneo."
+      },
+      {
+        "tema": "Notocorda y neurulación",
+        "modulo": "m8",
+        "caso": "Recién nacido con salida de orina por el ombligo.",
+        "pregunta": "¿Qué estructura embrionaria quedó abierta?",
+        "opciones": [
+          "El conducto onfalomesentérico",
+          "La vena umbilical",
+          "El neuroporo caudal",
+          "El uraco"
+        ],
+        "correcta": 3,
+        "explicacion": "El uraco une la vejiga con el ombligo; si no se cierra sale orina. Si lo que sale es materia fecal, se piensa en el conducto onfalomesentérico."
+      },
+      {
+        "tema": "Notocorda y neurulación",
+        "modulo": "m8",
+        "caso": "Mujer de 24 años planea embarazarse y pregunta por qué tomar ácido fólico desde ahora.",
+        "pregunta": "¿Cuál es la razón embriológica?",
+        "opciones": [
+          "El tubo neural se cierra en la cuarta semana, antes de que muchas sepan del embarazo",
+          "El tubo neural se cierra en el tercer trimestre",
+          "El ácido fólico evita las trisomías por no disyunción",
+          "La placenta no absorbe ácido fólico durante el embarazo"
+        ],
+        "correcta": 0,
+        "explicacion": "El cierre termina hacia el día 28 de desarrollo; empezar tras el diagnóstico suele ser tarde."
+      },
+      {
+        "tema": "Somitas y vasos",
+        "modulo": "m9",
+        "caso": "Recién nacida con una hemivértebra torácica y fusión de dos costillas.",
+        "pregunta": "¿Qué parte del somita se desarrolló mal?",
+        "opciones": [
+          "Miotoma",
+          "Esclerotoma",
+          "Dermatoma",
+          "Mesodermo intermedio"
+        ],
+        "correcta": 1,
+        "explicacion": "Las vértebras y las costillas provienen del esclerotoma."
+      },
+      {
+        "tema": "Somitas y vasos",
+        "modulo": "m9",
+        "caso": "Recién nacido con ausencia de un riñón y anomalías del conducto deferente del mismo lado.",
+        "pregunta": "¿Qué tejido embrionario comparten estas estructuras?",
+        "opciones": [
+          "Mesodermo intermedio",
+          "Mesodermo paraxial",
+          "Mesodermo lateral esplácnico",
+          "Endodermo de la cloaca"
+        ],
+        "correcta": 0,
+        "explicacion": "El mesodermo intermedio forma el riñón, las gónadas y el conducto mesonéfrico."
+      },
+      {
+        "tema": "Somitas y vasos",
+        "modulo": "m9",
+        "caso": "Un feto de 14 semanas con anemia; se revisa dónde produce la mayoría de su sangre.",
+        "pregunta": "¿Cuál es el órgano principal a esa edad?",
+        "opciones": [
+          "Médula ósea",
+          "Vesícula umbilical",
+          "Timo",
+          "Hígado"
+        ],
+        "correcta": 3,
+        "explicacion": "El hígado domina la hematopoyesis en el segundo trimestre; la médula ósea toma el relevo después."
+      },
+      {
+        "tema": "Plegamiento y diafragma",
+        "modulo": "m10",
+        "caso": "Recién nacido con dificultad respiratoria grave, abdomen excavado y ruidos intestinales en el hemitórax izquierdo.",
+        "pregunta": "¿Qué estructura no cerró?",
+        "opciones": [
+          "Septo transverso",
+          "Membrana pleuroperitoneal",
+          "Membrana orofaríngea",
+          "Tabique traqueoesofágico"
+        ],
+        "correcta": 1,
+        "explicacion": "Es una hernia diafragmática de Bochdalek. Se intuba y se descomprime el estómago; se evita ventilar con bolsa y mascarilla."
+      },
+      {
+        "tema": "Plegamiento y diafragma",
+        "modulo": "m10",
+        "caso": "Recién nacida con asas intestinales expuestas, sin membrana, a la derecha de un cordón umbilical normal; madre de 18 años.",
+        "pregunta": "¿Cuál es el diagnóstico?",
+        "opciones": [
+          "Gastrosquisis",
+          "Onfalocele",
+          "Hernia umbilical",
+          "Persistencia del uraco"
+        ],
+        "correcta": 0,
+        "explicacion": "La falta de cubierta y la salida a la derecha del cordón definen la gastrosquisis, más común en madres jóvenes."
+      },
+      {
+        "tema": "Plegamiento y diafragma",
+        "modulo": "m10",
+        "caso": "Feto con onfalocele detectado por ultrasonido a las 18 semanas de gestación.",
+        "pregunta": "¿Qué estudio adicional es prioritario?",
+        "opciones": [
+          "Radiografía materna de abdomen",
+          "Solo repetir el ultrasonido al término",
+          "Cariotipo y ecocardiograma fetal",
+          "Cultivo de líquido amniótico"
+        ],
+        "correcta": 2,
+        "explicacion": "El onfalocele se asocia con trisomías y cardiopatías, lo que cambia el pronóstico y la asesoría."
+      },
+      {
+        "tema": "Capas y cresta neural",
+        "modulo": "m11",
+        "caso": "Recién nacido que no evacúa meconio en 48 horas, con distensión; la biopsia rectal no muestra células ganglionares.",
+        "pregunta": "¿Qué células no migraron?",
+        "opciones": [
+          "Células de la cresta neural",
+          "Células del miotoma",
+          "Células del endodermo caudal",
+          "Angioblastos"
+        ],
+        "correcta": 0,
+        "explicacion": "Es la enfermedad de Hirschsprung: faltan los plexos entéricos, que vienen de la cresta neural."
+      },
+      {
+        "tema": "Capas y cresta neural",
+        "modulo": "m11",
+        "caso": "Lactante con hipocalcemia, infecciones repetidas, tetralogía de Fallot y facies peculiar.",
+        "pregunta": "¿Qué alteración sospechas?",
+        "opciones": [
+          "Trisomía 21",
+          "Síndrome de Turner",
+          "Síndrome de Marfan",
+          "Deleción 22q11.2 (síndrome de DiGeorge)"
+        ],
+        "correcta": 3,
+        "explicacion": "Se afectan las bolsas faríngeas 3 y 4 y la cresta neural: faltan timo y paratiroides, y hay cardiopatía conotruncal."
+      },
+      {
+        "tema": "Capas y cresta neural",
+        "modulo": "m11",
+        "caso": "Niño de 10 años con visión en túnel y calcificaciones en la región selar.",
+        "pregunta": "¿De qué tejido embrionario deriva el tumor más probable?",
+        "opciones": [
+          "Notocorda",
+          "Endodermo faríngeo",
+          "Mesodermo paraxial",
+          "Ectodermo oral de la bolsa de Rathke"
+        ],
+        "correcta": 3,
+        "explicacion": "El craneofaringioma surge de restos de la bolsa de Rathke y suele calcificarse."
+      },
+      {
+        "tema": "Corazón y circulación fetal",
+        "modulo": "m12",
+        "caso": "Recién nacido con cianosis intensa desde las primeras horas que no mejora con oxígeno; el ecocardiograma muestra transposición de grandes vasos.",
+        "pregunta": "¿Qué medicamento se inicia mientras se planea la corrección?",
+        "opciones": [
+          "Indometacina",
+          "Furosemida",
+          "Digoxina",
+          "Prostaglandina E1"
+        ],
+        "correcta": 3,
+        "explicacion": "Mantener abierto el conducto arterioso permite que se mezclen las dos circulaciones."
+      },
+      {
+        "tema": "Corazón y circulación fetal",
+        "modulo": "m12",
+        "caso": "Prematura de 27 semanas con soplo continuo y pulsos amplios.",
+        "pregunta": "¿Qué estructura fetal sigue abierta?",
+        "opciones": [
+          "Conducto venoso",
+          "Uraco",
+          "Conducto arterioso",
+          "Vena umbilical"
+        ],
+        "correcta": 2,
+        "explicacion": "El soplo continuo con pulsos saltones es típico del conducto arterioso persistente, frecuente en prematuros."
+      },
+      {
+        "tema": "Corazón y circulación fetal",
+        "modulo": "m12",
+        "caso": "Adulto de 35 años con infarto cerebral sin factores de riesgo; el ecocardiograma con burbujas muestra paso de derecha a izquierda.",
+        "pregunta": "¿Qué falló después del nacimiento?",
+        "opciones": [
+          "La migración de la cresta neural",
+          "La fusión del septum primum con el secundum",
+          "El giro del asa cardiaca",
+          "El cierre del conducto venoso"
+        ],
+        "correcta": 1,
+        "explicacion": "El foramen oval permeable persiste en cerca de una cuarta parte de los adultos y puede dejar pasar un émbolo."
+      },
+      {
+        "tema": "Digestivo y respiratorio",
+        "modulo": "m13",
+        "caso": "Recién nacido con sialorrea, tos al primer alimento y una sonda que no pasa al estómago; hay aire en el abdomen.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Estenosis hipertrófica del píloro",
+          "Atresia duodenal",
+          "Reflujo gastroesofágico",
+          "Atresia de esófago con fístula distal"
+        ],
+        "correcta": 3,
+        "explicacion": "La sonda que se detiene indica atresia, y el aire en el estómago confirma que hay una fístula distal con la tráquea."
+      },
+      {
+        "tema": "Digestivo y respiratorio",
+        "modulo": "m13",
+        "caso": "Recién nacida de 3 días con vómito verde y llanto; el abdomen está sensible.",
+        "pregunta": "¿Qué debes descartar de inmediato?",
+        "opciones": [
+          "Estenosis hipertrófica del píloro",
+          "Malrotación intestinal con vólvulo",
+          "Cólico del lactante",
+          "Intolerancia a la lactosa"
+        ],
+        "correcta": 1,
+        "explicacion": "El vólvulo puede necrosar el intestino medio en horas; se estudia con serie esofagogastroduodenal y se opera con urgencia."
+      },
+      {
+        "tema": "Digestivo y respiratorio",
+        "modulo": "m13",
+        "caso": "Mujer con 30 semanas de gestación y trabajo de parto prematuro.",
+        "pregunta": "¿Qué tratamiento acelera la maduración pulmonar fetal?",
+        "opciones": [
+          "Surfactante intravenoso materno",
+          "Ampicilina oral",
+          "Betametasona o dexametasona intramuscular",
+          "Progesterona vaginal"
+        ],
+        "correcta": 2,
+        "explicacion": "Los corticoides prenatales estimulan a los neumocitos tipo II y reducen dificultad respiratoria, hemorragia cerebral y muerte."
+      },
+      {
+        "tema": "Urogenital y extremidades",
+        "modulo": "m14",
+        "caso": "Feto de 24 semanas sin líquido amniótico, sin vejiga visible y con tórax pequeño.",
+        "pregunta": "¿Cuál es la causa más probable de la hipoplasia pulmonar?",
+        "opciones": [
+          "Atresia de esófago",
+          "Comunicación interventricular",
+          "Agenesia renal bilateral",
+          "Atresia duodenal"
+        ],
+        "correcta": 2,
+        "explicacion": "Sin orina fetal no hay líquido amniótico y el pulmón no crece. La atresia digestiva alta causa lo contrario: polihidramnios."
+      },
+      {
+        "tema": "Urogenital y extremidades",
+        "modulo": "m14",
+        "caso": "Mujer de 17 años con desarrollo mamario y vello púbico normales, amenorrea primaria, útero ausente y cariotipo 46,XX.",
+        "pregunta": "¿Qué estructuras no se desarrollaron?",
+        "opciones": [
+          "Conductos de Wolff",
+          "Conductos de Müller",
+          "Gónadas",
+          "Seno urogenital completo"
+        ],
+        "correcta": 1,
+        "explicacion": "La agenesia mülleriana (Mayer-Rokitansky-Küster-Hauser) afecta útero y vagina alta con ovarios normales."
+      },
+      {
+        "tema": "Urogenital y extremidades",
+        "modulo": "m14",
+        "caso": "Niño de 8 meses con testículo derecho que no se palpa en el escroto.",
+        "pregunta": "¿Qué conducta es adecuada?",
+        "opciones": [
+          "Enviarlo a cirugía pediátrica para orquidopexia entre los 6 y 18 meses",
+          "Esperar hasta la pubertad",
+          "Dar testosterona por 2 años",
+          "Vigilar hasta los 6 años"
+        ],
+        "correcta": 0,
+        "explicacion": "Después de los 6 meses el descenso espontáneo es raro; operar temprano protege la fertilidad y facilita vigilar el riesgo de cáncer."
+      },
+      {
+        "tema": "Cara y arcos faríngeos",
+        "modulo": "m15",
+        "caso": "Niña de 6 años con una masa indolora en la línea media del cuello que se eleva al sacar la lengua.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Quiste del conducto tirogloso",
+          "Quiste branquial",
+          "Higroma quístico",
+          "Adenopatía reactiva"
+        ],
+        "correcta": 0,
+        "explicacion": "Se mueve porque sigue unido a la base de la lengua por el trayecto de descenso de la tiroides."
+      },
+      {
+        "tema": "Cara y arcos faríngeos",
+        "modulo": "m15",
+        "caso": "Recién nacido con mandíbula muy pequeña, lengua hacia atrás, paladar hendido en U y dificultad para respirar.",
+        "pregunta": "¿Qué medida inicial ayuda a abrir la vía aérea?",
+        "opciones": [
+          "Colocarlo boca arriba con el cuello flexionado",
+          "Colocarlo boca abajo (decúbito prono), con vigilancia",
+          "Iniciar broncodilatador",
+          "Cerrar el paladar de urgencia"
+        ],
+        "correcta": 1,
+        "explicacion": "Es la secuencia de Pierre Robin (primer arco). En prono la lengua cae hacia adelante; si no basta, se asegura la vía aérea."
+      },
+      {
+        "tema": "Cara y arcos faríngeos",
+        "modulo": "m15",
+        "caso": "Lactante con labio y paladar hendidos unilaterales; los padres preguntan por qué habrá foniatría y audiología además de la cirugía.",
+        "pregunta": "¿Qué les explicas?",
+        "opciones": [
+          "La cirugía daña siempre el oído",
+          "El paladar hendido altera el habla y favorece la otitis con derrame",
+          "El labio hendido causa discapacidad intelectual",
+          "La terapia sustituye a la cirugía"
+        ],
+        "correcta": 1,
+        "explicacion": "El músculo que abre la trompa auditiva se inserta en el paladar, por eso se acumula líquido en el oído medio."
+      },
+      {
+        "tema": "Placenta y cordón",
+        "modulo": "m16",
+        "caso": "Mujer de 34 años con 31 semanas de gestación, dos cesáreas previas y sangrado rojo brillante sin dolor.",
+        "pregunta": "¿Cuál es el primer paso para el diagnóstico?",
+        "opciones": [
+          "Tacto vaginal inmediato",
+          "Inducir el parto",
+          "Ultrasonido para localizar la placenta",
+          "Esperar 48 horas en casa"
+        ],
+        "correcta": 2,
+        "explicacion": "Se sospecha placenta previa: el tacto puede provocar hemorragia grave. Con cesáreas previas también se busca acretismo."
+      },
+      {
+        "tema": "Placenta y cordón",
+        "modulo": "m16",
+        "caso": "Recién nacida con una sola arteria umbilical al revisar el cordón; la exploración es normal.",
+        "pregunta": "¿Qué haces?",
+        "opciones": [
+          "Buscar malformaciones asociadas, sobre todo renales y cardiacas",
+          "Tranquilizar a los padres, es la anatomía normal",
+          "Indicar transfusión",
+          "Iniciar antibiótico"
+        ],
+        "correcta": 0,
+        "explicacion": "Lo normal son dos arterias y una vena; con una sola arteria aumenta la frecuencia de malformaciones."
+      },
+      {
+        "tema": "Placenta y cordón",
+        "modulo": "m16",
+        "caso": "Mujer embarazada con trombosis venosa profunda en el primer trimestre.",
+        "pregunta": "¿Qué anticoagulante se prefiere y por qué?",
+        "opciones": [
+          "Warfarina, porque no cruza la placenta",
+          "Heparina de bajo peso molecular, porque no cruza la placenta",
+          "Rivaroxabán, porque es seguro en el feto",
+          "Ninguno, porque todos cruzan la placenta"
+        ],
+        "correcta": 1,
+        "explicacion": "La warfarina sí cruza y es teratógena, y los anticoagulantes orales directos no se recomiendan en el embarazo."
+      },
+      {
+        "tema": "Periodo fetal",
+        "modulo": "m17",
+        "caso": "Primigesta de 23 años con 17 semanas de gestación, preocupada porque no siente movimientos; el corazón fetal late a 148 por minuto.",
+        "pregunta": "¿Qué le explicas?",
+        "opciones": [
+          "Necesita una cesárea",
+          "El feto aún no tiene músculos",
+          "Es normal: suele percibirlos más cerca de la semana 20",
+          "Debe guardar reposo absoluto"
+        ],
+        "correcta": 2,
+        "explicacion": "El feto ya se mueve, pero en el primer embarazo se percibe más tarde. El latido normal confirma vitalidad."
+      },
+      {
+        "tema": "Periodo fetal",
+        "modulo": "m17",
+        "caso": "Mujer de 35 semanas nota contracciones irregulares que ceden al caminar; el cuello está cerrado y formado.",
+        "pregunta": "¿Cuál es la causa más probable?",
+        "opciones": [
+          "Trabajo de parto activo",
+          "Desprendimiento de placenta",
+          "Infección amniótica",
+          "Contracciones de Braxton Hicks"
+        ],
+        "correcta": 3,
+        "explicacion": "Son irregulares, ceden con el cambio de actividad y no modifican el cuello uterino."
+      },
+      {
+        "tema": "Periodo fetal",
+        "modulo": "m17",
+        "caso": "Mujer con 33 semanas de gestación refiere que desde la mañana el bebé se mueve mucho menos.",
+        "pregunta": "¿Qué conducta es correcta?",
+        "opciones": [
+          "Citarla en 2 semanas",
+          "Explicarle que es normal al final del embarazo",
+          "Indicar un laxante",
+          "Valorarla hoy mismo con prueba de bienestar fetal"
+        ],
+        "correcta": 3,
+        "explicacion": "La disminución de movimientos puede anunciar hipoxia fetal; se valora el mismo día con cardiotocografía y ultrasonido."
+      },
+      {
+        "tema": "Tubo neural y cráneo",
+        "modulo": "m18",
+        "caso": "Mujer de 29 años con un hijo previo con mielomeningocele desea otro embarazo.",
+        "pregunta": "¿Qué dosis diaria de ácido fólico se indica?",
+        "opciones": [
+          "0.4 mg al confirmar el embarazo",
+          "1 mg desde el segundo trimestre",
+          "4 mg desde antes de la concepción",
+          "0.1 mg desde antes de la concepción"
+        ],
+        "correcta": 2,
+        "explicacion": "El antecedente eleva el riesgo; la NOM-034 indica 4 mg diarios desde la etapa preconcepcional."
+      },
+      {
+        "tema": "Tubo neural y cráneo",
+        "modulo": "m18",
+        "caso": "Lactante de 3 meses con cabeza que crece rápido, fontanela tensa y mirada hacia abajo; la imagen muestra dilatados los ventrículos laterales y el tercero, con cuarto normal.",
+        "pregunta": "¿Dónde está la obstrucción?",
+        "opciones": [
+          "Acueducto de Silvio",
+          "Un agujero de Monro",
+          "Agujeros de Luschka y Magendie",
+          "Vellosidades aracnoideas"
+        ],
+        "correcta": 0,
+        "explicacion": "El cuarto ventrículo normal con dilatación de los tres anteriores ubica el bloqueo en el acueducto."
+      },
+      {
+        "tema": "Tubo neural y cráneo",
+        "modulo": "m18",
+        "caso": "Recién nacido con un saco lumbar abierto con tejido nervioso visible y piernas sin movimiento.",
+        "pregunta": "¿Cuál es el cuidado inicial de la lesión?",
+        "opciones": [
+          "Puncionar el saco",
+          "Cubrirla con apósito estéril húmedo y colocarlo boca abajo",
+          "Dejarla descubierta para que seque",
+          "Colocarlo boca arriba con vendaje apretado"
+        ],
+        "correcta": 1,
+        "explicacion": "Es un mielomeningocele abierto: se protege de infección y desecación, y se cierra de preferencia en las primeras 48 a 72 horas."
+      },
+      {
+        "tema": "Teratógenos y diagnóstico",
+        "modulo": "m19",
+        "caso": "Mujer de 38 años con 12 semanas de gestación y ADN fetal libre con alto riesgo de trisomía 21; quiere confirmar lo antes posible.",
+        "pregunta": "¿Qué estudio le ofreces?",
+        "opciones": [
+          "Biopsia de vellosidades coriales",
+          "Amniocentesis hoy mismo",
+          "Repetir el ADN fetal libre",
+          "Alfafetoproteína materna"
+        ],
+        "correcta": 0,
+        "explicacion": "A las 12 semanas la prueba diagnóstica disponible es la biopsia corial; la amniocentesis se hace desde la 15."
+      },
+      {
+        "tema": "Teratógenos y diagnóstico",
+        "modulo": "m19",
+        "caso": "Mujer de 25 años con epilepsia tratada con ácido valproico planea embarazarse.",
+        "pregunta": "¿Qué defecto congénito es más característico de este fármaco?",
+        "opciones": [
+          "Coloración de los dientes",
+          "Focomelia",
+          "Defecto del tubo neural",
+          "Sordera aislada"
+        ],
+        "correcta": 2,
+        "explicacion": "El valproato eleva el riesgo de espina bífida y de alteraciones del neurodesarrollo; se busca otra opción antes del embarazo, sin suspenderlo de golpe."
+      },
+      {
+        "tema": "Teratógenos y diagnóstico",
+        "modulo": "m19",
+        "caso": "Niño de 5 años con talla baja, hendiduras palpebrales cortas, filtrum liso, labio superior delgado y problemas de aprendizaje.",
+        "pregunta": "¿Qué exposición prenatal lo explica mejor?",
+        "opciones": [
+          "Tetraciclina",
+          "Warfarina",
+          "Ácido fólico",
+          "Alcohol"
+        ],
+        "correcta": 3,
+        "explicacion": "Son los rasgos del síndrome alcohólico fetal, que se previene evitando por completo el alcohol en el embarazo."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/embriologia_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/embriologia_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/embriologia_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/embriologia_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/embriologia_hoja.pdf"
+      }
+    ]
+  }
+}

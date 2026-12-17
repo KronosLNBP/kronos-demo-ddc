@@ -94,6 +94,17 @@ FLUJOS = {
         ("Agregar glucosa al 5–10 % sin suspender la insulina IV", 'box', None),
         ("Resuelta: cetonas < 0.6 mmol/L y pH ≥ 7.3 o HCO₃ ≥ 18 → insulina basal SC 1–2 h antes de retirar la IV", 'end', None),
     ]),
+    'embriologia': ("Del cigoto al recién nacido", [
+        ("Día 1: fecundación en la ampolla de la trompa → cigoto de 46 cromosomas", 'box', None),
+        ("Días 3–5: mórula y después blastocisto (embrioblasto y trofoblasto)", 'box', None),
+        ("Días 6–10: implantación en la parte alta del útero", 'act', None),
+        ("¿Se implantó dentro del útero?", 'dec', "No: embarazo ectópico; el sitio más común es la ampolla"),
+        ("Semana 2: disco de dos capas, amnios y hCG detectable", 'box', None),
+        ("Semana 3: gastrulación → ectodermo, mesodermo y endodermo; el corazón late hacia el día 22", 'act', None),
+        ("¿Cierran los neuroporos? (días 25 y 28)", 'dec', "No: anencefalia (craneal) o mielomeningocele (caudal). Prevención: ácido fólico antes del embarazo"),
+        ("Semanas 4–8: plegamiento y formación de órganos; mayor riesgo por teratógenos", 'box', None),
+        ("Semana 9 al nacimiento: crecimiento y maduración; surfactante suficiente cerca de las 35 semanas de gestación", 'end', None),
+    ]),
     'historia-medicina': ("Línea del tiempo de la medicina", [
         ("Prehistoria: trepanación · Egipto: papiros Edwin Smith y Ebers", 'box', None),
         ("Siglo V a. C.: Hipócrates, causas naturales y cuatro humores", 'box', None),
@@ -163,7 +174,7 @@ def infografia_svg(d):
     for i, r in enumerate(d['resumen']):
         c = colY.index(min(colY)); x = pad + c * (cw + gap); y = colY[c]
         col = COLS[i % len(COLS)]
-        tl = wrap(r['titulo'], 34); pl = wrap(r['perla'], 46)
+        tl = wrap(r['titulo'], 30); pl = wrap(r['perla'], 46)
         h = 70 + 30 * len(tl) + 26 * len(pl) + 18
         s = [f'<rect x="{x}" y="{y}" width="{cw}" height="{h}" rx="18" fill="#141b33"/>',
              f'<rect x="{x}" y="{y}" width="8" height="{h}" rx="4" fill="{col}"/>',

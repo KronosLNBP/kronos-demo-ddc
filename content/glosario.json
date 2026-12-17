@@ -2849,6 +2849,293 @@
         "bimaristanes"
       ],
       "definicion": "Hospital del mundo islámico medieval. Atendía a enfermos en salas separadas según su padecimiento, tenía farmacia y servía para enseñar medicina."
+    },
+    {
+      "id": "gameto",
+      "termino": "Gameto",
+      "categoria": "Embriología",
+      "formas": [
+        "gameto",
+        "gametos"
+      ],
+      "definicion": "Célula sexual: el óvulo en la mujer y el espermatozoide en el hombre. Lleva la mitad de los cromosomas para que, al unirse dos, el embrión tenga el número completo."
+    },
+    {
+      "id": "meiosis",
+      "termino": "Meiosis",
+      "categoria": "Embriología",
+      "formas": [
+        "meiosis"
+      ],
+      "definicion": "Forma de división que solo usan las células que darán óvulos o espermatozoides. Son dos divisiones seguidas que dejan 23 cromosomas en lugar de 46."
+    },
+    {
+      "id": "mitosis",
+      "termino": "Mitosis",
+      "categoria": "Conceptos",
+      "formas": [
+        "mitosis"
+      ],
+      "definicion": "División en la que una célula produce dos iguales, con los mismos cromosomas. Así crece el cuerpo y se reparan los tejidos."
+    },
+    {
+      "id": "cromosoma",
+      "termino": "Cromosoma",
+      "categoria": "Conceptos",
+      "formas": [
+        "cromosoma",
+        "cromosomas",
+        "cromosómica",
+        "cromosómicas",
+        "cromosómico"
+      ],
+      "definicion": "Paquete de ADN que contiene muchos genes. Las personas suelen tener 46: 23 de la madre y 23 del padre."
+    },
+    {
+      "id": "trisomia",
+      "termino": "Trisomía",
+      "categoria": "Embriología",
+      "formas": [
+        "trisomía",
+        "trisomías"
+      ],
+      "definicion": "Tener tres copias de un cromosoma en lugar de dos. La más conocida es la trisomía 21, que causa el síndrome de Down."
+    },
+    {
+      "id": "mosaicismo",
+      "termino": "Mosaicismo",
+      "categoria": "Embriología",
+      "formas": [
+        "mosaicismo"
+      ],
+      "definicion": "Cuando una persona tiene células con distinto número de cromosomas, aunque todas vengan del mismo óvulo fecundado."
+    },
+    {
+      "id": "cigoto",
+      "termino": "Cigoto",
+      "categoria": "Embriología",
+      "formas": [
+        "cigoto"
+      ],
+      "definicion": "La primera célula de un nuevo ser, que resulta de la unión del óvulo con el espermatozoide."
+    },
+    {
+      "id": "blastocisto",
+      "termino": "Blastocisto",
+      "categoria": "Embriología",
+      "formas": [
+        "blastocisto"
+      ],
+      "definicion": "Embrión de unos cinco días: una esfera hueca de células. Una parte formará al bebé y otra, la placenta."
+    },
+    {
+      "id": "trofoblasto",
+      "termino": "Trofoblasto",
+      "categoria": "Embriología",
+      "formas": [
+        "trofoblasto",
+        "citotrofoblasto",
+        "sincitiotrofoblasto"
+      ],
+      "definicion": "Capa externa de células del embrión temprano. Se fija al útero y forma buena parte de la placenta."
+    },
+    {
+      "id": "endometrio",
+      "termino": "Endometrio",
+      "categoria": "Anatomía",
+      "formas": [
+        "endometrio",
+        "endometrial"
+      ],
+      "definicion": "Capa que recubre el útero por dentro. Se engrosa cada mes para recibir un embarazo y, si no ocurre, se desprende como menstruación."
+    },
+    {
+      "id": "cuerpo-luteo",
+      "termino": "Cuerpo lúteo",
+      "categoria": "Fisiología",
+      "formas": [
+        "cuerpo lúteo"
+      ],
+      "definicion": "Lo que queda del folículo del ovario después de soltar el óvulo. Produce progesterona para sostener el inicio del embarazo."
+    },
+    {
+      "id": "hcg",
+      "termino": "hCG",
+      "categoria": "Laboratorio",
+      "formas": [
+        "hCG",
+        "gonadotropina coriónica humana"
+      ],
+      "definicion": "Hormona que produce el embrión al implantarse. Es la que detectan las pruebas de embarazo."
+    },
+    {
+      "id": "embarazo-ectopico",
+      "termino": "Embarazo ectópico",
+      "categoria": "Clínica",
+      "formas": [
+        "embarazo ectópico"
+      ],
+      "definicion": "Embarazo que crece fuera del útero, casi siempre en la trompa. Puede romperla y causar una hemorragia grave; es una urgencia."
+    },
+    {
+      "id": "gastrulacion",
+      "termino": "Gastrulación",
+      "categoria": "Embriología",
+      "formas": [
+        "gastrulación"
+      ],
+      "definicion": "Etapa de la tercera semana en la que el embrión pasa de dos a tres capas, de las que saldrán todos los órganos."
+    },
+    {
+      "id": "ectodermo",
+      "termino": "Ectodermo",
+      "categoria": "Embriología",
+      "formas": [
+        "ectodermo",
+        "neuroectodermo"
+      ],
+      "definicion": "Capa externa del embrión. Forma la piel, el cerebro y la médula espinal, entre otros."
+    },
+    {
+      "id": "mesodermo",
+      "termino": "Mesodermo",
+      "categoria": "Embriología",
+      "formas": [
+        "mesodermo"
+      ],
+      "definicion": "Capa media del embrión. Forma huesos, músculos, corazón, vasos, sangre y riñones."
+    },
+    {
+      "id": "endodermo",
+      "termino": "Endodermo",
+      "categoria": "Embriología",
+      "formas": [
+        "endodermo"
+      ],
+      "definicion": "Capa interna del embrión. Forma el recubrimiento del tubo digestivo y de los pulmones, además del hígado y el páncreas."
+    },
+    {
+      "id": "notocorda",
+      "termino": "Notocorda",
+      "categoria": "Embriología",
+      "formas": [
+        "notocorda"
+      ],
+      "definicion": "Cordón que marca el eje del embrión y le indica dónde formar el sistema nervioso. En el adulto queda en el centro de los discos de la columna."
+    },
+    {
+      "id": "tubo-neural",
+      "termino": "Tubo neural",
+      "categoria": "Embriología",
+      "formas": [
+        "tubo neural"
+      ],
+      "definicion": "Estructura del embrión que se convierte en el cerebro y la médula espinal. Se cierra en la cuarta semana de desarrollo."
+    },
+    {
+      "id": "cresta-neural",
+      "termino": "Cresta neural",
+      "categoria": "Embriología",
+      "formas": [
+        "cresta neural"
+      ],
+      "definicion": "Grupo de células que sale del borde del tubo neural y viaja por todo el cuerpo. Forma nervios, pigmento de la piel y huesos de la cara, entre otros."
+    },
+    {
+      "id": "somita",
+      "termino": "Somita",
+      "categoria": "Embriología",
+      "formas": [
+        "somita",
+        "somitas"
+      ],
+      "definicion": "Bloques de tejido a los lados del eje del embrión. De ellos salen vértebras, costillas, músculos y parte de la piel."
+    },
+    {
+      "id": "placenta",
+      "termino": "Placenta",
+      "categoria": "Anatomía",
+      "formas": [
+        "placenta",
+        "placentaria",
+        "placentario"
+      ],
+      "definicion": "Órgano que se forma en el embarazo y une a la madre con el feto. Le lleva oxígeno y alimento, y produce hormonas."
+    },
+    {
+      "id": "liquido-amniotico",
+      "termino": "Líquido amniótico",
+      "categoria": "Anatomía",
+      "formas": [
+        "líquido amniótico"
+      ],
+      "definicion": "Líquido que rodea al feto dentro del útero. Lo protege de golpes y permite que crezcan sus pulmones. En su mayor parte es orina fetal."
+    },
+    {
+      "id": "teratogeno",
+      "termino": "Teratógeno",
+      "categoria": "Embriología",
+      "formas": [
+        "teratógeno",
+        "teratógenos",
+        "teratógena"
+      ],
+      "definicion": "Sustancia, infección o factor físico que puede dañar el desarrollo del bebé durante el embarazo; por ejemplo, el alcohol."
+    },
+    {
+      "id": "espina-bifida",
+      "termino": "Espina bífida",
+      "categoria": "Clínica",
+      "formas": [
+        "espina bífida",
+        "mielomeningocele"
+      ],
+      "definicion": "Defecto en el que la columna no cierra por completo. En su forma grave, el mielomeningocele, la médula queda expuesta y puede haber parálisis."
+    },
+    {
+      "id": "anencefalia",
+      "termino": "Anencefalia",
+      "categoria": "Clínica",
+      "formas": [
+        "anencefalia"
+      ],
+      "definicion": "Defecto grave en el que no se forman la parte superior del cráneo ni gran parte del cerebro. El bebé no puede sobrevivir mucho tiempo."
+    },
+    {
+      "id": "hidrocefalia",
+      "termino": "Hidrocefalia",
+      "categoria": "Clínica",
+      "formas": [
+        "hidrocefalia"
+      ],
+      "definicion": "Exceso de líquido dentro del cerebro que ensancha sus cavidades y puede aumentar la presión en la cabeza."
+    },
+    {
+      "id": "microcefalia",
+      "termino": "Microcefalia",
+      "categoria": "Clínica",
+      "formas": [
+        "microcefalia"
+      ],
+      "definicion": "Cabeza mucho más pequeña de lo esperado para la edad y el sexo, por lo general porque el cerebro creció menos."
+    },
+    {
+      "id": "surfactante",
+      "termino": "Surfactante pulmonar",
+      "categoria": "Fisiología",
+      "formas": [
+        "surfactante"
+      ],
+      "definicion": "Sustancia que evita que los alvéolos se cierren al sacar el aire. A los bebés muy prematuros les falta."
+    },
+    {
+      "id": "amniocentesis",
+      "termino": "Amniocentesis",
+      "categoria": "Procedimientos",
+      "formas": [
+        "amniocentesis"
+      ],
+      "definicion": "Estudio en el que se toma un poco del líquido que rodea al feto, con una aguja y guía de ultrasonido, para analizar sus cromosomas."
     }
   ]
 }

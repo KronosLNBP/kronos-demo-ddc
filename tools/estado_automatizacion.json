@@ -1,11 +1,6 @@
 {
  "lucid_pendientes": [
   {
-   "id": "embriologia",
-   "titulo": "Embriología",
-   "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
-  },
-  {
    "id": "investigacion",
    "titulo": "Fundamentos de la investigación",
    "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"
@@ -43,10 +38,14 @@
   {
    "id": "metabolismo",
    "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
+  },
+  {
+   "id": "embriologia",
+   "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
   }
  ],
  "egreso_preguntas": 195,
- "ultima_corrida": "2026-12-15",
+ "ultima_corrida": "2026-12-16",
  "glosario_cursos": [
   "cardiologia",
   "endocrinologia",
@@ -58,7 +57,8 @@
   "alergologia",
   "ddc",
   "metabolismo",
-  "historia-medicina"
+  "historia-medicina",
+  "embriologia"
  ],
  "ultima_mejora_nocturna": "2026-12-16",
  "cursos_sin_mapa": [

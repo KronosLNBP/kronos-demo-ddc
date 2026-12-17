@@ -109,11 +109,23 @@
       "flashcards": 76
     },
     {
+      "id": "embriologia",
+      "titulo": "Embriología",
+      "descripcion": "De la gametogénesis al nacimiento: fecundación, implantación, gastrulación, neurulación, organogénesis, placenta, periodo fetal y defectos congénitos con enfoque clínico y ENARM",
+      "especialidad": "Ciencias básicas",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-embriologia.jpg",
+      "modulos": 19,
+      "horas": 7.4,
+      "preguntas": 57,
+      "flashcards": 76
+    },
+    {
       "id": "historia-medicina",
-      "titulo": "Historia de la medicina (experimental)",
+      "titulo": "Historia de la medicina",
       "descripcion": "Curso experimental de introducción: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
       "especialidad": "Humanidades médicas",
-      "nivel": "CURSO EXPERIMENTAL",
+      "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-historia-medicina.jpg",
       "modulos": 14,
       "horas": 5.5,
