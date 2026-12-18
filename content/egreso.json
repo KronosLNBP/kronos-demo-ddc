@@ -2756,7 +2756,7 @@
     "Anticoagulante oral"
    ],
    "correcta": 2,
-   "explicacion": "Su puntaje CHA2DS2-VASc es de 4 (edad, sexo femenino, hipertensión y diabetes), con riesgo alto de embolia cerebral. Se indica anticoagulación oral, de preferencia con un anticoagulante directo; la aspirina no protege lo suficiente."
+   "explicacion": "Su puntaje CHA2DS2-VASc es de 4 (edad de 65 a 74 años, sexo femenino, hipertensión y diabetes); con la escala CHA2DS2-VA de la guía europea de 2024, que ya no suma el sexo, es de 3. En ambos casos el riesgo de embolia cerebral es alto: se indica anticoagulación oral, de preferencia con un anticoagulante directo; la aspirina no protege lo suficiente."
   },
   {
    "n": 213,

@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.2",
+  "actual": "7.3",
   "historial": [
+    {
+      "version": "7.3",
+      "fecha": "18 de diciembre de 2026",
+      "cambios": "Correcciones: redacción de la definición de vacuna en el glosario, explicación del caso de anticoagulación en fibrilación auricular de egreso con la escala CHA2DS2-VA de la guía europea de 2024, y chips de cursos del módulo ENARM con área táctil de 44 px en celular."
+    },
     {
       "version": "7.2",
       "fecha": "18 de diciembre de 2026",

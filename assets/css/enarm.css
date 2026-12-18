@@ -39,3 +39,5 @@
 .en-caso { margin-top: 16px; }
 .en-caso .paso { color: var(--muted); font-weight: 700; margin: 0 0 8px; }
 .en-caso .cerrar { margin-top: 12px; }
+/* 2026-12-18: chips de cursos con área táctil de 44 px en pantallas táctiles */
+@media (pointer: coarse) { .en-chips a, .en-chips span { min-height: 44px; } }

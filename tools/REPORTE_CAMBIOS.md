@@ -1,5 +1,13 @@
 # Reporte de cambios de KronosMedicine
 
+## 2026-12-18 (mejora nocturna)
+- Ortografía y redacción: 1 corrección ("le enseña a las defensas" → "les enseña" en la definición de vacuna del glosario). Corrector ortográfico sobre todos los textos de `content/`, las páginas y los textos de la interfaz; lectura completa de lo nuevo desde la noche anterior: casos 196–215 de egreso, los 6 casos de alta complejidad y el plan de `enarm.json`, y los textos de `enarm.html` y `simulador.html`. Las faltas del caso 151 de egreso son intencionales (distractor de redacción).
+- Contenido médico: egreso, caso 212 (fibrilación auricular): la explicación conserva CHA2DS2-VASc = 4 y agrega que con la escala CHA2DS2-VA de la guía europea de 2024 (sin el sexo) suma 3; en ambos casos está indicada la anticoagulación. Se revisó Alergología completa sin errores.
+- Glosario: 0 términos nuevos; los 12 cursos publicados ya están en `glosario_cursos`. Sigue el próximo curso que se publique.
+- Diseño: 146 vistas en 375 (táctil) y 1280 px (13 páginas, incluidas enarm y simulador, y las 5 secciones de los 12 cursos) con sesión simulada y el CSS de Tailwind generado solo en la prueba, más examen y resultado de egreso, simulador (ENARM y tipo profesional) y casos complejos de ENARM: sin desbordes, errores de consola, 404 locales, `undefined`/`NaN` ni contraste bajo. Corregido: los chips de cursos del módulo ENARM medían 36 px en celular; ahora 44 px (enarm.css?v=20261218a). Nosotros y el pie de página no se tocaron.
+- Pruebas: los 12 cursos abren con todos sus módulos y términos subrayados; el término abre glosario.html con su definición; egreso inicia y califica; JSON válidos.
+- Versión 7.3.
+
 ## 2026-12-17 (automática, jueves)
 - Egreso: 20 casos clínicos nuevos (n 196–215; 215 en total), de las áreas con menos preguntas: farmacología 2 (intoxicación por paracetamol, toxicidad por digoxina), nefrología 2 (lesión renal aguda prerrenal, clasificación KDIGO), salud ocupacional 2 (hipoacusia por ruido, accidente de trayecto), epidemiología 2 (casos y controles, riesgo relativo), calidad 2 (ciclo PHVA, evento centinela), oncología 2 (LEIAG en citología, lisis tumoral), urología 2 (hiperplasia prostática, torsión testicular), y 1 de hematología (PTI), gastroenterología (hepatitis A), cardiología (anticoagulación en fibrilación auricular), nutrición (kwashiorkor), bioestadística (variable ordinal) y adicciones (encefalopatía de Wernicke). Respuesta correcta repartida: 7 en A, 6 en B y 7 en C.
 - Prueba de egreso: inicia, muestra primero los casos nuevos, explica cada respuesta y califica bien (10 preguntas, 5/5); la opción "Todas" ya dice 215 preguntas.
