@@ -2536,6 +2536,266 @@
    ],
    "correcta": 1,
    "explicacion": "La tristeza pasajera aparece en los primeros días y se quita en unas dos semanas. Si los síntomas duran más y afectan el cuidado propio o del bebé, se sospecha depresión posparto, que requiere tratamiento y seguimiento."
+  },
+  {
+   "n": 196,
+   "area": "Farmacología",
+   "caso": "Mujer de 19 años que llega a urgencias 6 horas después de tomar 30 tabletas de paracetamol de 500 mg tras una discusión familiar. Tiene náusea leve; sus signos vitales son normales. La concentración sérica de paracetamol a las 4 horas estaba por arriba de la línea de tratamiento del nomograma.",
+   "pregunta": "¿Cuál es el antídoto indicado?",
+   "opciones": [
+    "Flumazenil",
+    "N-acetilcisteína",
+    "Naloxona"
+   ],
+   "correcta": 1,
+   "explicacion": "La N-acetilcisteína repone el glutatión y evita el daño hepático; protege más si se inicia en las primeras 8 horas. Además, toda intoxicación intencional requiere valoración por salud mental."
+  },
+  {
+   "n": 197,
+   "area": "Farmacología",
+   "caso": "Hombre de 78 años con fibrilación auricular que toma digoxina. Hace 10 días empezó un diurético de asa por edema. Llega con náusea, vómito, visión amarillenta y frecuencia cardiaca de 48 lpm.",
+   "pregunta": "¿Qué alteración de laboratorio favorece más este cuadro?",
+   "opciones": [
+    "Hipopotasemia",
+    "Hipernatremia",
+    "Hipercloremia"
+   ],
+   "correcta": 0,
+   "explicacion": "El cuadro sugiere intoxicación digitálica. El potasio bajo, frecuente con diuréticos de asa, aumenta la unión de la digoxina a la bomba sodio-potasio y facilita la toxicidad."
+  },
+  {
+   "n": 198,
+   "area": "Nefrología",
+   "caso": "Hombre de 72 años con diarrea abundante de 4 días y poca ingesta de líquidos. Tiene mucosas secas, TA de 95/60 mmHg, creatinina de 2.4 mg/dL (la basal era de 1.0), relación BUN/creatinina mayor de 20 y fracción excretada de sodio menor de 1 %.",
+   "pregunta": "¿Cuál es el manejo inicial más adecuado?",
+   "opciones": [
+    "Hemodiálisis urgente",
+    "Furosemida intravenosa",
+    "Soluciones cristaloides intravenosas"
+   ],
+   "correcta": 2,
+   "explicacion": "Los datos apuntan a lesión renal aguda prerrenal por pérdida de volumen. Se corrige reponiendo líquidos; el diurético empeoraría la hipovolemia y no hay indicación de diálisis."
+  },
+  {
+   "n": 199,
+   "area": "Nefrología",
+   "caso": "Mujer de 60 años con diabetes tipo 2. En dos controles separados por seis meses tiene una tasa de filtración glomerular estimada de 38 mL/min/1.73 m² y una relación albúmina/creatinina en orina de 45 mg/g.",
+   "pregunta": "Según KDIGO, ¿cómo se clasifica su enfermedad renal crónica?",
+   "opciones": [
+    "G3a A1",
+    "G3b A2",
+    "G4 A2"
+   ],
+   "correcta": 1,
+   "explicacion": "Una filtración de 30 a 44 corresponde a G3b, y una albuminuria de 30 a 300 mg/g a A2. Ambos datos persisten más de tres meses, lo que confirma enfermedad renal crónica."
+  },
+  {
+   "n": 200,
+   "area": "Salud ocupacional",
+   "caso": "Hombre de 45 años que trabaja desde hace 15 años en una fábrica textil con telares muy ruidosos y casi nunca usa protección auditiva. Refiere que le cuesta entender conversaciones. La audiometría muestra pérdida bilateral y simétrica con una caída marcada en 4000 Hz.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Hipoacusia inducida por ruido",
+    "Presbiacusia",
+    "Otosclerosis"
+   ],
+   "correcta": 0,
+   "explicacion": "La exposición prolongada a ruido daña primero las células ciliadas que captan alrededor de 4000 Hz. Es una enfermedad de trabajo prevenible con control del ruido y protección auditiva."
+  },
+  {
+   "n": 201,
+   "area": "Salud ocupacional",
+   "caso": "Una trabajadora de 29 años sale de su casa rumbo a la fábrica por el camino de siempre. A media cuadra de la empresa la atropella una motocicleta y sufre fractura de tibia.",
+   "pregunta": "Según la Ley Federal del Trabajo, ¿cómo se clasifica este evento?",
+   "opciones": [
+    "Accidente de trabajo",
+    "Enfermedad de trabajo",
+    "Accidente no laboral"
+   ],
+   "correcta": 0,
+   "explicacion": "La ley considera accidente de trabajo el que ocurre en el trayecto directo del domicilio al trabajo o de regreso, por lo que es un riesgo de trabajo."
+  },
+  {
+   "n": 202,
+   "area": "Epidemiología",
+   "caso": "Para estudiar si el tabaquismo se relaciona con el cáncer de páncreas, se eligen 100 pacientes con ese cáncer y 200 personas sin él, de edad y sexo parecidos, y se les pregunta cuánto fumaron en los años previos.",
+   "pregunta": "¿Qué tipo de estudio es?",
+   "opciones": [
+    "Cohorte prospectiva",
+    "Ensayo clínico",
+    "Casos y controles"
+   ],
+   "correcta": 2,
+   "explicacion": "Se parte de la enfermedad (casos) y de personas sin ella (controles) y se busca hacia atrás la exposición. Su medida de asociación es la razón de momios."
+  },
+  {
+   "n": 203,
+   "area": "Epidemiología",
+   "caso": "En una cohorte se siguen 400 trabajadores expuestos a un solvente y 600 no expuestos durante 10 años. Enferman 40 de los expuestos y 12 de los no expuestos.",
+   "pregunta": "¿Cuál es el riesgo relativo?",
+   "opciones": [
+    "2",
+    "5",
+    "8"
+   ],
+   "correcta": 1,
+   "explicacion": "El riesgo en expuestos es 40/400 = 10 % y en no expuestos 12/600 = 2 %. El riesgo relativo es 10 entre 2, es decir, 5: los expuestos tienen cinco veces más riesgo."
+  },
+  {
+   "n": 204,
+   "area": "Calidad",
+   "caso": "En un hospital aumentaron las infecciones asociadas a catéter central. El comité diseña un paquete de medidas, lo aplica durante tres meses en terapia intensiva y ahora compara la tasa de infecciones antes y después.",
+   "pregunta": "¿En qué fase del ciclo de mejora continua (PHVA) se encuentra?",
+   "opciones": [
+    "Verificar",
+    "Hacer",
+    "Actuar"
+   ],
+   "correcta": 0,
+   "explicacion": "Planear es diseñar la medida, Hacer es aplicarla, Verificar es medir si funcionó y Actuar es estandarizarla o ajustarla. Comparar resultados corresponde a Verificar."
+  },
+  {
+   "n": 205,
+   "area": "Calidad",
+   "caso": "A un hombre de 58 años lo operan de la rodilla derecha cuando la lesión estaba en la izquierda. No se marcó el sitio ni se hizo la pausa quirúrgica antes de la incisión.",
+   "pregunta": "¿Cómo se clasifica este evento?",
+   "opciones": [
+    "Cuasifalla",
+    "Evento adverso leve",
+    "Evento centinela"
+   ],
+   "correcta": 2,
+   "explicacion": "La cirugía en el sitio equivocado es un evento centinela: un hecho inesperado y grave que exige análisis de causa raíz. Se previene con la lista de verificación de cirugía segura y el marcado del sitio."
+  },
+  {
+   "n": 206,
+   "area": "Oncología",
+   "caso": "Mujer de 32 años, asintomática, cuya citología cervical de tamizaje reporta lesión escamosa intraepitelial de alto grado.",
+   "pregunta": "¿Cuál es la conducta indicada?",
+   "opciones": [
+    "Repetir la citología en un año",
+    "Colposcopia con biopsia dirigida",
+    "Histerectomía total"
+   ],
+   "correcta": 1,
+   "explicacion": "Toda lesión de alto grado en la citología se envía a colposcopia para tomar biopsia y confirmar el diagnóstico antes de decidir el tratamiento, que suele ser conservador en mujeres jóvenes."
+  },
+  {
+   "n": 207,
+   "area": "Oncología",
+   "caso": "Hombre de 25 años con linfoma de Burkitt que inició quimioterapia hace 48 horas. Tiene oliguria, calambres y en los laboratorios ácido úrico, potasio y fósforo elevados, calcio bajo y creatinina en ascenso.",
+   "pregunta": "¿Cuál es el diagnóstico?",
+   "opciones": [
+    "Síndrome de lisis tumoral",
+    "Hipercalcemia de origen maligno",
+    "Secreción inadecuada de hormona antidiurética"
+   ],
+   "correcta": 0,
+   "explicacion": "La destrucción rápida de células tumorales libera potasio, fósforo y ácido úrico, y el fósforo arrastra al calcio. Se previene con hidratación abundante y alopurinol o rasburicasa en tumores de alto riesgo."
+  },
+  {
+   "n": 208,
+   "area": "Urología",
+   "caso": "Hombre de 66 años con chorro débil, pujo y nicturia de un año que le molestan de forma moderada. El tacto rectal muestra una próstata aumentada de tamaño, lisa y sin nódulos; el antígeno prostático está en rango normal para su edad y el examen de orina es normal.",
+   "pregunta": "¿Cuál es el tratamiento inicial más adecuado?",
+   "opciones": [
+    "Prostatectomía radical",
+    "Antibiótico por 4 semanas",
+    "Alfabloqueador, como tamsulosina"
+   ],
+   "correcta": 2,
+   "explicacion": "Es hiperplasia prostática benigna con síntomas moderados. Se inicia un alfabloqueador, que relaja el cuello vesical; si la próstata es grande se puede agregar un inhibidor de la 5-alfa reductasa."
+  },
+  {
+   "n": 209,
+   "area": "Urología",
+   "caso": "Adolescente de 14 años con dolor intenso y súbito en el testículo izquierdo desde hace 3 horas, con náusea y vómito. El testículo está elevado y horizontal, y el reflejo cremastérico está ausente.",
+   "pregunta": "¿Cuál es la conducta correcta?",
+   "opciones": [
+    "Analgésico y reposo",
+    "Antibiótico por probable epididimitis",
+    "Exploración quirúrgica urgente"
+   ],
+   "correcta": 2,
+   "explicacion": "El cuadro es de torsión testicular. Con sospecha clínica alta no se debe retrasar la cirugía por estudios: si se destuerce en las primeras 6 horas, el testículo casi siempre se salva."
+  },
+  {
+   "n": 210,
+   "area": "Hematología",
+   "caso": "Niña de 5 años con petequias y algunos moretones que aparecieron dos semanas después de una infección de vías respiratorias. Está activa, sin sangrado de mucosas ni crecimiento de hígado, bazo o ganglios. Tiene 15,000 plaquetas/µL; la hemoglobina, los leucocitos y el frotis son normales.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Transfusión de plaquetas",
+    "Observación con vigilancia cercana",
+    "Esplenectomía"
+   ],
+   "correcta": 1,
+   "explicacion": "Es una trombocitopenia inmune primaria típica de la infancia. Si solo hay sangrado en piel, se vigila sin tratamiento, porque la mayoría se resuelve sola; los esteroides o la inmunoglobulina se reservan para sangrado importante."
+  },
+  {
+   "n": 211,
+   "area": "Gastroenterología",
+   "caso": "Niño de 8 años con fiebre, náusea y dolor abdominal de una semana, y desde hace dos días ojos amarillos y orina oscura. En su escuela hay otros niños con el mismo cuadro. La ALT es de 1,800 U/L.",
+   "pregunta": "¿Qué estudio confirma el diagnóstico más probable?",
+   "opciones": [
+    "IgG contra el virus de la hepatitis A",
+    "IgM contra el virus de la hepatitis A",
+    "Antígeno de superficie de la hepatitis B"
+   ],
+   "correcta": 1,
+   "explicacion": "Un brote escolar con hepatitis aguda sugiere hepatitis A, de transmisión fecal-oral. La IgM indica infección actual; la IgG solo muestra infección pasada o vacunación."
+  },
+  {
+   "n": 212,
+   "area": "Cardiología",
+   "caso": "Mujer de 72 años, hipertensa y diabética, a quien se le detecta fibrilación auricular no valvular en una consulta de rutina. No tiene antecedentes de sangrado.",
+   "pregunta": "¿Cuál es el tratamiento antitrombótico indicado?",
+   "opciones": [
+    "Ácido acetilsalicílico",
+    "Ningún tratamiento antitrombótico",
+    "Anticoagulante oral"
+   ],
+   "correcta": 2,
+   "explicacion": "Su puntaje CHA2DS2-VASc es de 4 (edad, sexo femenino, hipertensión y diabetes), con riesgo alto de embolia cerebral. Se indica anticoagulación oral, de preferencia con un anticoagulante directo; la aspirina no protege lo suficiente."
+  },
+  {
+   "n": 213,
+   "area": "Nutrición",
+   "caso": "Niño de 2 años que dejó el pecho hace seis meses y desde entonces come casi solo atole y tortilla. Tiene edema en piernas y cara, cabello delgado y descolorido, lesiones descamativas en la piel, hígado grande y albúmina baja. Su peso no parece tan bajo por el edema.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Kwashiorkor",
+    "Marasmo",
+    "Síndrome nefrótico"
+   ],
+   "correcta": 0,
+   "explicacion": "El kwashiorkor es una desnutrición con falta grave de proteínas: produce edema, cambios en piel y cabello e hígado graso. En el marasmo predomina la emaciación sin edema."
+  },
+  {
+   "n": 214,
+   "area": "Bioestadística",
+   "caso": "En un estudio se registra la intensidad del dolor después de una cirugía como leve, moderado o intenso.",
+   "pregunta": "¿Qué tipo de variable es?",
+   "opciones": [
+    "Cuantitativa continua",
+    "Cualitativa nominal",
+    "Cualitativa ordinal"
+   ],
+   "correcta": 2,
+   "explicacion": "Es cualitativa porque se expresa en categorías y ordinal porque esas categorías tienen un orden; no es cuantitativa porque la distancia entre ellas no es medible."
+  },
+  {
+   "n": 215,
+   "area": "Adicciones",
+   "caso": "Hombre de 50 años que bebe alcohol a diario desde hace 20 años y come poco. Lo traen por confusión, marcha inestable y movimientos anormales de los ojos (nistagmo). Su glucosa capilar es de 70 mg/dL.",
+   "pregunta": "¿Cuál es el primer tratamiento?",
+   "opciones": [
+    "Tiamina intravenosa, antes o junto con la glucosa",
+    "Solución glucosada sola",
+    "Haloperidol intramuscular"
+   ],
+   "correcta": 0,
+   "explicacion": "La tríada sugiere encefalopatía de Wernicke por falta de tiamina. Dar glucosa sin tiamina puede agravarla, por eso la tiamina se aplica primero o al mismo tiempo."
   }
  ]
 }
