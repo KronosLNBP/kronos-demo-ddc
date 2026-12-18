@@ -213,6 +213,24 @@
       if ((p.get('invitado') === '1' || yaInvitado) && (p.get('id') || 'ddc') === 'ddc') invitado();
       // Si Firebase no carga (sin conexión a sus servidores), el curso demo sigue disponible como invitado.
       if ((p.get('id') || 'ddc') === 'ddc') setTimeout(function () { if (document.getElementById('app-body').classList.contains('hidden') && !window.KronosCuenta) invitado(); }, 8000);
+      // Cursos Premium: si en 12 s no se confirma la sesión (Firebase no respondió), avisar en lugar de dejar la página en blanco.
+      else setTimeout(function () {
+        var body = document.getElementById('app-body');
+        if (!body.classList.contains('hidden') || window.KronosCuenta) return;
+        var aviso = document.createElement('div');
+        aviso.id = 'sinSesion';
+        aviso.setAttribute('role', 'alert');
+        aviso.style.cssText = 'position:fixed;inset:0;z-index:9999;background:#0b1020;color:#e6e9f5;display:grid;place-items:center;padding:24px;text-align:center;font-family:system-ui,sans-serif';
+        aviso.innerHTML = '<div style="max-width:420px"><p style="font-size:2.4rem;margin:0">⏳</p><h1 style="font-size:1.4rem;margin:8px 0">No pudimos confirmar tu sesión</h1>' +
+          '<p style="color:#9aa4c7;margin:0 0 20px">La conexión con el servidor de cuentas tardó demasiado. Revisa tu internet y vuelve a intentarlo.</p>' +
+          '<p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0"><button type="button" id="sinSesionReintentar" style="min-height:44px;padding:0 20px;border:0;border-radius:12px;background:#4fd1c5;color:#0b1020;font-weight:700;cursor:pointer">Reintentar</button>' +
+          '<a href="login.html?next=' + encodeURIComponent(location.pathname.split('/').pop() + location.search) + '" style="min-height:44px;display:inline-flex;align-items:center;padding:0 20px;border-radius:12px;border:1px solid #26305a;color:#e6e9f5;text-decoration:none;font-weight:700">Iniciar sesión</a></p></div>';
+        body.classList.remove('hidden');
+        body.appendChild(aviso);
+        document.getElementById('sinSesionReintentar').onclick = function () { location.reload(); };
+        // Si la sesión llega después, quitar el aviso.
+        var t = setInterval(function () { if (window.KronosCuenta) { clearInterval(t); aviso.remove(); } }, 500);
+      }, 12000);
     })();
   </script>
   <script type="module">
