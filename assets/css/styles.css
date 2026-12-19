@@ -481,3 +481,6 @@ body.course { overflow-x: clip; }
 .chip-btn.chip-hoy.active { background: #f6ad55; color: #0b1020; }
 .repaso-plan { max-width: 560px; margin: 4px auto 0; text-align: center; color: var(--muted); font-size: .9rem; }
 .enarm-link { margin-top: 22px; color: var(--muted); } .enarm-link a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+
+/* 2026-12-19: la marca de agua de los videos no debe salirse de su recuadro (causaba desplazamiento horizontal en celular) */
+.v3d-item, .capsula { overflow: hidden; }

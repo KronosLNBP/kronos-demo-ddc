@@ -90,7 +90,7 @@ MODULOS = [
   "flash": [("Qué es la saturación teórica", "El punto en que nuevas entrevistas u observaciones ya no aportan ideas nuevas en un estudio cualitativo."),
             ("Diseño cualitativo que estudia la experiencia vivida", "Fenomenología."),
             ("Qué es la triangulación", "Contrastar varias fuentes, métodos o investigadores para dar credibilidad a los hallazgos cualitativos."),
-            ("Tipo de muestreo típico del enfoque cualitativo", "Intencional (por conveniencia teórica o bola de nieve), no probabilístico.")],
+            ("Tipo de muestreo típico del enfoque cualitativo", "Intencional (por ejemplo, teórico o en bola de nieve), no probabilístico.")],
   "preguntas": [
    ("Una enfermera quiere entender cómo viven las madres la hospitalización de su bebé prematuro en terapia intensiva.", "¿Qué enfoque es el más adecuado?", ["Cualitativo, con entrevistas a profundidad", "Cuantitativo con ensayo clínico", "Estudio de cohorte", "Metaanálisis"], 0, "Para comprender experiencias y significados se usa el enfoque cualitativo, por ejemplo con diseño fenomenológico."),
    ("En un estudio con entrevistas, a partir de la entrevista 14 ya no aparecen temas nuevos.", "¿Cómo se llama este punto?", ["Saturación teórica", "Poder estadístico", "Significancia estadística", "Tamaño del efecto"], 0, "La saturación indica que la muestra cualitativa ya es suficiente."),
@@ -176,7 +176,7 @@ MODULOS = [
   ],
   "perla": "La confusora se asocia a la exposición y al desenlace sin estar en el camino causal; el estadio de un cáncer es ordinal.",
   "flash": [("Escala de un grupo sanguíneo", "Nominal."),
-            ("Escala de la escala de Glasgow o el estadio de un tumor", "Ordinal."),
+            ("Escala de medición del puntaje de Glasgow o del estadio de un tumor", "Ordinal."),
             ("Diferencia entre intervalo y razón", "La de razón tiene cero absoluto (peso); la de intervalo, cero arbitrario (°C)."),
             ("Qué es una definición operacional", "La forma exacta y medible en que se registrará una variable en el estudio.")],
   "preguntas": [
@@ -226,7 +226,7 @@ MODULOS = [
   "preguntas": [
    ("Se estudian 80 niños con un tumor raro y 160 niños sin el tumor, y se pregunta a las madres por exposición a plaguicidas en el embarazo.", "¿Qué diseño es y qué medida usa?", ["Casos y controles; razón de momios", "Cohorte; riesgo relativo", "Transversal; prevalencia", "Ensayo clínico; NNT"], 0, "Parte de la enfermedad y busca la exposición hacia atrás: casos y controles con OR."),
    ("Se sigue durante 20 años a 10 000 trabajadores de una mina expuestos y no expuestos al sílice para ver quiénes desarrollan cáncer de pulmón, tuberculosis o EPOC.", "¿Qué diseño es?", ["Cohorte prospectiva", "Casos y controles", "Ecológico", "Serie de casos"], 0, "Parte de la exposición, sigue en el tiempo y permite estudiar varios desenlaces: cohorte."),
-   ("En el estudio anterior, las madres de los niños con tumor recordaron con más detalle los plaguicidas que las madres de los controles.", "¿Qué sesgo es?", ["Sesgo de memoria", "Sesgo de selección por pérdidas", "Falacia ecológica", "Sesgo de publicación"], 0, "Quien tiene la enfermedad recuerda más sus exposiciones: es un sesgo de información (memoria)."),
+   ("En un estudio de casos y controles sobre un tumor infantil raro, las madres de los niños con tumor recordaron con más detalle los plaguicidas que las madres de los controles.", "¿Qué sesgo es?", ["Sesgo de memoria", "Sesgo de selección por pérdidas", "Falacia ecológica", "Sesgo de publicación"], 0, "Quien tiene la enfermedad recuerda más sus exposiciones: es un sesgo de información (memoria)."),
   ]},
 
  {"titulo": "El ensayo clínico aleatorizado", "corto": "Ensayo clínico",
@@ -259,7 +259,7 @@ MODULOS = [
    "La población es el total de personas a las que se quiere aplicar el resultado; la muestra es la parte que se estudia. Debe definirse con claridad con criterios de inclusión, exclusión y eliminación (este último para quienes salen durante el estudio).",
    "Muestreo probabilístico (todos tienen una probabilidad conocida de ser elegidos): aleatorio simple, sistemático (cada k personas), estratificado (por subgrupos, como sexo o edad) y por conglomerados (se sortean grupos completos, como escuelas o colonias). Permite que la muestra sea representativa.",
    "Muestreo no probabilístico: por conveniencia (los pacientes que llegan a la consulta), por cuotas, intencional y bola de nieve (un participante recomienda a otro; útil en poblaciones difíciles de encontrar). Es más fácil, pero limita la generalización.",
-   "El tamaño de muestra depende del nivel de confianza o error alfa (casi siempre 5 %), del poder deseado (casi siempre 80 % o 90 %), de la variabilidad del desenlace y del tamaño del efecto que se quiere detectar: entre más pequeño el efecto, más pacientes se necesitan. Se suma un porcentaje por posibles pérdidas.",
+   "El tamaño de muestra depende del error alfa (casi siempre 5 %, es decir, un nivel de confianza de 95 %), del poder deseado (casi siempre 80 % o 90 %), de la variabilidad del desenlace y del tamaño del efecto que se quiere detectar: entre más pequeño el efecto, más pacientes se necesitan. Se suma un porcentaje por posibles pérdidas.",
    "Una muestra muy pequeña puede no encontrar una diferencia que sí existe (falta de poder); una gigante puede volver 'significativa' una diferencia sin importancia clínica.",
   ],
   "perla": "Para detectar un efecto pequeño se necesita una muestra grande; el muestreo probabilístico permite generalizar.",
@@ -370,7 +370,7 @@ MODULOS = [
    "Sensibilidad = VP / (VP + FN): la capacidad de detectar a los enfermos. Especificidad = VN / (VN + FP): la capacidad de identificar a los sanos. Ambas dependen de la prueba, no de la prevalencia.",
    "Una prueba muy sensible, si sale negativa, descarta la enfermedad (útil para tamizaje). Una muy específica, si sale positiva, la confirma. En inglés se resume como SnNout y SpPin.",
    "Valor predictivo positivo = VP / (VP + FP): probabilidad de estar enfermo si la prueba es positiva. Valor predictivo negativo = VN / (VN + FN). Dependen de la prevalencia: si la prevalencia sube, el VPP sube y el VPN baja.",
-   "Razón de verosimilitud positiva = sensibilidad / (1 − especificidad); cuanto mayor de 10, mejor confirma. La negativa = (1 − sensibilidad) / especificidad; cuanto menor de 0.1, mejor descarta. La curva ROC compara puntos de corte: entre más área bajo la curva (cerca de 1), mejor la prueba.",
+   "Razón de verosimilitud positiva = sensibilidad / (1 − especificidad); entre más alta, mejor confirma (más de 10 es muy útil). La negativa = (1 − sensibilidad) / especificidad; entre más baja, mejor descarta (menos de 0.1 es muy útil). La curva ROC compara puntos de corte: entre más área bajo la curva (cerca de 1), mejor la prueba.",
   ],
   "perla": "Sensible y negativa descarta (tamizaje); específica y positiva confirma. Los valores predictivos cambian con la prevalencia.",
   "flash": [("Fórmula de sensibilidad", "VP / (VP + FN)."),
@@ -401,7 +401,7 @@ MODULOS = [
             ("Cuándo el OR se parece al RR", "Cuando la enfermedad es rara (prevalencia baja, menor de 10 %).")],
   "preguntas": [
    ("En un ensayo, 10 % del grupo placebo y 6 % del grupo de estatina tuvieron un infarto a 5 años.", "¿Cuál es el NNT?", ["25", "4", "40", "10"], 0, "RAR = 10 % − 6 % = 4 % = 0.04; NNT = 1 / 0.04 = 25 pacientes tratados 5 años para evitar un infarto."),
-   ("En el mismo ensayo, ¿cuál es la reducción relativa del riesgo?", "Elige el valor correcto.", ["40 %", "4 %", "60 %", "25 %"], 0, "RRR = RAR / riesgo del control = 4 / 10 = 40 % (o 1 − RR, con RR = 0.6)."),
+   ("En un ensayo, 10 % del grupo placebo y 6 % del grupo de estatina tuvieron un infarto a 5 años.", "¿Cuál es la reducción relativa del riesgo?", ["40 %", "4 %", "60 %", "25 %"], 0, "RRR = RAR / riesgo del control = 4 / 10 = 40 % (o 1 − RR, con RR = 0.6)."),
    ("En una cohorte, la incidencia de cáncer de vejiga es 30 por 1 000 en fumadores y 10 por 1 000 en no fumadores.", "¿Cuál es el riesgo relativo?", ["3", "20", "0.33", "2"], 0, "RR = 30 / 10 = 3: los fumadores tienen el triple de riesgo; el riesgo atribuible es 20 por 1 000."),
   ]},
 

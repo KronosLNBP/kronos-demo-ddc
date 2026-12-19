@@ -1,106 +1,106 @@
 {
- "lucid_pendientes": [],
- "lucid_hechos": [
-  {
-   "id": "neumologia",
-   "lucid": "c240f8d7-6954-4d49-901d-f3228e45496e"
-  },
-  {
-   "id": "endocrinologia",
-   "lucid": "1f51d3f4-4c06-453f-a69f-20dfeee03343"
-  },
-  {
-   "id": "cirugia",
-   "lucid": "41632807-b0c8-4132-89d9-29d070ab1e85"
-  },
-  {
-   "id": "dermatologia",
-   "lucid": "ecccfc2a-a885-4efd-bb0d-90694b981c75"
-  },
-  {
-   "id": "cardiologia",
-   "lucid": "e8dd0fba-2395-4b0e-9cfa-8f08a687cf6b"
-  },
-  {
-   "id": "microbiologia",
-   "lucid": "d3637942-a0c8-4f9e-9eca-2ca20d5b3929"
-  },
-  {
-   "id": "circulacion",
-   "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"
-  },
-  {
-   "id": "metabolismo",
-   "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
-  },
-  {
-   "id": "embriologia",
-   "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
-  },
-  {
-   "id": "investigacion",
-   "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"
-  }
- ],
- "egreso_preguntas": 215,
- "ultima_corrida": "2026-12-18",
- "glosario_cursos": [
-  "cardiologia",
-  "endocrinologia",
-  "circulacion",
-  "neumologia",
-  "microbiologia",
-  "cirugia",
-  "dermatologia",
-  "alergologia",
-  "ddc",
-  "metabolismo",
-  "historia-medicina",
-  "embriologia",
-  "investigacion"
- ],
- "ultima_mejora_nocturna": "2026-12-18",
- "cursos_sin_mapa": [
-  {
-   "id": "medicina-basica",
-   "titulo": "Medicina básica",
-   "aprobado": true,
-   "experimental": true,
-   "fecha": "lunes 21 de diciembre",
-   "nota": "Curso experimental de introducción para quien va a estudiar medicina o algo relacionado: qué es la medicina y cómo se estudia, terminología médica, niveles de organización del cuerpo, anatomía y fisiología básicas por aparatos y sistemas, signos vitales, historia clínica y exploración física, bioseguridad e higiene de manos, primeros auxilios y RCP básica, farmacología básica, ética, el sistema de salud en México y cómo leer una guía de práctica clínica. Obligatorio, pedido por Manuel (2026-12-14)."
-  },
-  {
-   "id": "medicina-deportiva",
-   "titulo": "Medicina deportiva",
-   "aprobado": false,
-   "experimental": true,
-   "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
-   "a_pedido": true
-  },
-  {
-   "id": "psicologia",
-   "titulo": "Psicología",
-   "aprobado": false,
-   "experimental": true,
-   "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
-   "a_pedido": true
-  },
-  {
-   "id": "primeros-auxilios",
-   "titulo": "Primeros auxilios",
-   "aprobado": false,
-   "a_pedido": true,
-   "experimental": true,
-   "nota": "Curso experimental sin mapa (pedido de Manuel, 2026-12-15). NO entra en el calendario automático: se hace solo cuando Manuel lo ordene, sin mover el orden base. Basado en las guías vigentes de reanimación y primeros auxilios (AHA, ERC, Cruz Roja Mexicana): evaluación de la escena, llamar al 911, RCP de alta calidad y uso del DEA, atragantamiento, hemorragias, quemaduras, fracturas, convulsiones, golpe de calor e hipotermia, intoxicaciones y mordeduras. Aclarar que no sustituye un curso práctico certificado."
-  }
- ],
- "cursos_hechos_sin_mapa": [
-  {
-   "id": "historia-medicina",
-   "titulo": "Historia de la medicina",
-   "experimental": true,
-   "a_pedido": true,
-   "fecha": "2026-12-15"
-  }
- ]
+  "lucid_pendientes": [],
+  "lucid_hechos": [
+    {
+      "id": "neumologia",
+      "lucid": "c240f8d7-6954-4d49-901d-f3228e45496e"
+    },
+    {
+      "id": "endocrinologia",
+      "lucid": "1f51d3f4-4c06-453f-a69f-20dfeee03343"
+    },
+    {
+      "id": "cirugia",
+      "lucid": "41632807-b0c8-4132-89d9-29d070ab1e85"
+    },
+    {
+      "id": "dermatologia",
+      "lucid": "ecccfc2a-a885-4efd-bb0d-90694b981c75"
+    },
+    {
+      "id": "cardiologia",
+      "lucid": "e8dd0fba-2395-4b0e-9cfa-8f08a687cf6b"
+    },
+    {
+      "id": "microbiologia",
+      "lucid": "d3637942-a0c8-4f9e-9eca-2ca20d5b3929"
+    },
+    {
+      "id": "circulacion",
+      "lucid": "6d5b60f2-e312-41df-82f6-ffc17e332d06"
+    },
+    {
+      "id": "metabolismo",
+      "lucid": "c7752d6e-175d-43cc-aa59-fa817bb651f4"
+    },
+    {
+      "id": "embriologia",
+      "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
+    },
+    {
+      "id": "investigacion",
+      "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"
+    }
+  ],
+  "egreso_preguntas": 215,
+  "ultima_corrida": "2026-12-18",
+  "glosario_cursos": [
+    "cardiologia",
+    "endocrinologia",
+    "circulacion",
+    "neumologia",
+    "microbiologia",
+    "cirugia",
+    "dermatologia",
+    "alergologia",
+    "ddc",
+    "metabolismo",
+    "historia-medicina",
+    "embriologia",
+    "investigacion"
+  ],
+  "ultima_mejora_nocturna": "2026-12-19",
+  "cursos_sin_mapa": [
+    {
+      "id": "medicina-basica",
+      "titulo": "Medicina básica",
+      "aprobado": true,
+      "experimental": true,
+      "fecha": "lunes 21 de diciembre",
+      "nota": "Curso experimental de introducción para quien va a estudiar medicina o algo relacionado: qué es la medicina y cómo se estudia, terminología médica, niveles de organización del cuerpo, anatomía y fisiología básicas por aparatos y sistemas, signos vitales, historia clínica y exploración física, bioseguridad e higiene de manos, primeros auxilios y RCP básica, farmacología básica, ética, el sistema de salud en México y cómo leer una guía de práctica clínica. Obligatorio, pedido por Manuel (2026-12-14)."
+    },
+    {
+      "id": "medicina-deportiva",
+      "titulo": "Medicina deportiva",
+      "aprobado": false,
+      "experimental": true,
+      "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
+      "a_pedido": true
+    },
+    {
+      "id": "psicologia",
+      "titulo": "Psicología",
+      "aprobado": false,
+      "experimental": true,
+      "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
+      "a_pedido": true
+    },
+    {
+      "id": "primeros-auxilios",
+      "titulo": "Primeros auxilios",
+      "aprobado": false,
+      "a_pedido": true,
+      "experimental": true,
+      "nota": "Curso experimental sin mapa (pedido de Manuel, 2026-12-15). NO entra en el calendario automático: se hace solo cuando Manuel lo ordene, sin mover el orden base. Basado en las guías vigentes de reanimación y primeros auxilios (AHA, ERC, Cruz Roja Mexicana): evaluación de la escena, llamar al 911, RCP de alta calidad y uso del DEA, atragantamiento, hemorragias, quemaduras, fracturas, convulsiones, golpe de calor e hipotermia, intoxicaciones y mordeduras. Aclarar que no sustituye un curso práctico certificado."
+    }
+  ],
+  "cursos_hechos_sin_mapa": [
+    {
+      "id": "historia-medicina",
+      "titulo": "Historia de la medicina",
+      "experimental": true,
+      "a_pedido": true,
+      "fecha": "2026-12-15"
+    }
+  ]
 }

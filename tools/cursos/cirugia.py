@@ -80,7 +80,7 @@ MODULOS = [
         ],
         "preguntas": [
             ("Mujer de 60 años con fiebre, ictericia y dolor en hipocondrio derecho; colédoco de 10 mm en el ultrasonido.", "¿Cuál es el diagnóstico?", ["Colangitis aguda", "Cólico biliar", "Hepatitis viral", "Pancreatitis crónica"], 0, "Tríada de Charcot con colédoco dilatado: colangitis por obstrucción."),
-            ("La paciente anterior evoluciona con hipotensión y confusión pese a antibióticos.", "¿Cuál es la conducta?", ["Drenaje biliar urgente por CPRE", "Seguir solo con antibióticos", "Colecistectomía electiva en 6 semanas", "Alta"], 0, "Péntada de Reynolds (colangitis grave): drenaje biliar urgente."),
+            ("Mujer de 60 años con colangitis aguda (fiebre, ictericia, dolor en hipocondrio derecho y colédoco dilatado) que evoluciona con hipotensión y confusión pese a antibióticos.", "¿Cuál es la conducta?", ["Drenaje biliar urgente por CPRE", "Seguir solo con antibióticos", "Colecistectomía electiva en 6 semanas", "Alta"], 0, "Péntada de Reynolds (colangitis grave): drenaje biliar urgente."),
             ("Mujer de 78 años con oclusión intestinal; la radiografía muestra aire en la vía biliar y una imagen cálcica en fosa iliaca derecha.", "¿Cuál es el diagnóstico?", ["Íleo biliar", "Vólvulo de sigmoides", "Apendicitis", "Cáncer de colon"], 0, "Neumobilia + oclusión + lito ectópico (tríada de Rigler) = íleo biliar."),
         ],
     },
@@ -149,7 +149,7 @@ MODULOS = [
         ],
         "preguntas": [
             ("Hombre de 80 años con estreñimiento crónico, distensión importante y radiografía con asa en 'grano de café'.", "¿Cuál es el manejo inicial si no hay datos de isquemia?", ["Destorsión endoscópica", "Laparotomía inmediata", "Laxantes orales", "Antibióticos solos"], 0, "Vólvulo de sigmoides no complicado: destorsión endoscópica."),
-            ("Tras la destorsión exitosa del paciente anterior.", "¿Qué se recomienda?", ["Sigmoidectomía electiva", "Nada más", "Colocación de sonda permanente", "Dieta rica en fibra únicamente"], 0, "La recurrencia es alta; se programa sigmoidectomía."),
+            ("Hombre de 80 años con vólvulo de sigmoides no complicado al que se le hizo una destorsión endoscópica exitosa.", "¿Qué se recomienda?", ["Sigmoidectomía electiva", "Nada más", "Colocación de sonda permanente", "Dieta rica en fibra únicamente"], 0, "La recurrencia es alta; se programa sigmoidectomía."),
             ("Mujer de 40 años con oclusión; la radiografía muestra un ciego muy dilatado desplazado al cuadrante superior izquierdo.", "¿Cuál es el tratamiento?", ["Cirugía (hemicolectomía derecha)", "Destorsión endoscópica", "Enema", "Observación"], 0, "El vólvulo de ciego se trata quirúrgicamente."),
         ],
     },

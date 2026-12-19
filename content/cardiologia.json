@@ -2115,7 +2115,7 @@
       {
         "tema": "TSV",
         "modulo": "m11",
-        "caso": "La paciente anterior no responde a la maniobra de Valsalva.",
+        "caso": "Mujer de 28 años con taquicardia supraventricular estable (FC 190, QRS estrecho regular, TA normal) que no responde a la maniobra de Valsalva.",
         "pregunta": "¿Qué fármaco administras?",
         "opciones": [
           "Lidocaína",
@@ -2451,7 +2451,7 @@
       {
         "tema": "Coartación aórtica",
         "modulo": "m19",
-        "caso": "En la radiografía de tórax del paciente anterior se esperan muescas en las costillas.",
+        "caso": "Joven de 17 años con coartación de la aorta; en su radiografía de tórax se ven muescas en el borde inferior de las costillas.",
         "pregunta": "¿Qué las produce?",
         "opciones": [
           "Metástasis óseas",

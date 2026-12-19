@@ -1028,7 +1028,7 @@
         "La población es el total de personas a las que se quiere aplicar el resultado; la muestra es la parte que se estudia. Debe definirse con claridad con criterios de inclusión, exclusión y eliminación (este último para quienes salen durante el estudio).",
         "Muestreo probabilístico (todos tienen una probabilidad conocida de ser elegidos): aleatorio simple, sistemático (cada k personas), estratificado (por subgrupos, como sexo o edad) y por conglomerados (se sortean grupos completos, como escuelas o colonias). Permite que la muestra sea representativa.",
         "Muestreo no probabilístico: por conveniencia (los pacientes que llegan a la consulta), por cuotas, intencional y bola de nieve (un participante recomienda a otro; útil en poblaciones difíciles de encontrar). Es más fácil, pero limita la generalización.",
-        "El tamaño de muestra depende del nivel de confianza o error alfa (casi siempre 5 %), del poder deseado (casi siempre 80 % o 90 %), de la variabilidad del desenlace y del tamaño del efecto que se quiere detectar: entre más pequeño el efecto, más pacientes se necesitan. Se suma un porcentaje por posibles pérdidas.",
+        "El tamaño de muestra depende del error alfa (casi siempre 5 %, es decir, un nivel de confianza de 95 %), del poder deseado (casi siempre 80 % o 90 %), de la variabilidad del desenlace y del tamaño del efecto que se quiere detectar: entre más pequeño el efecto, más pacientes se necesitan. Se suma un porcentaje por posibles pérdidas.",
         "Una muestra muy pequeña puede no encontrar una diferencia que sí existe (falta de poder); una gigante puede volver 'significativa' una diferencia sin importancia clínica."
       ],
       "perla": "Para detectar un efecto pequeño se necesita una muestra grande; el muestreo probabilístico permite generalizar."
@@ -1089,7 +1089,7 @@
         "Sensibilidad = VP / (VP + FN): la capacidad de detectar a los enfermos. Especificidad = VN / (VN + FP): la capacidad de identificar a los sanos. Ambas dependen de la prueba, no de la prevalencia.",
         "Una prueba muy sensible, si sale negativa, descarta la enfermedad (útil para tamizaje). Una muy específica, si sale positiva, la confirma. En inglés se resume como SnNout y SpPin.",
         "Valor predictivo positivo = VP / (VP + FP): probabilidad de estar enfermo si la prueba es positiva. Valor predictivo negativo = VN / (VN + FN). Dependen de la prevalencia: si la prevalencia sube, el VPP sube y el VPN baja.",
-        "Razón de verosimilitud positiva = sensibilidad / (1 − especificidad); cuanto mayor de 10, mejor confirma. La negativa = (1 − sensibilidad) / especificidad; cuanto menor de 0.1, mejor descarta. La curva ROC compara puntos de corte: entre más área bajo la curva (cerca de 1), mejor la prueba."
+        "Razón de verosimilitud positiva = sensibilidad / (1 − especificidad); entre más alta, mejor confirma (más de 10 es muy útil). La negativa = (1 − sensibilidad) / especificidad; entre más baja, mejor descarta (menos de 0.1 es muy útil). La curva ROC compara puntos de corte: entre más área bajo la curva (cerca de 1), mejor la prueba."
       ],
       "perla": "Sensible y negativa descarta (tamizaje); específica y positiva confirma. Los valores predictivos cambian con la prevalencia."
     },
@@ -1203,7 +1203,7 @@
     {
       "tema": "Enfoques de investigación",
       "frente": "Tipo de muestreo típico del enfoque cualitativo",
-      "reverso": "Intencional (por conveniencia teórica o bola de nieve), no probabilístico."
+      "reverso": "Intencional (por ejemplo, teórico o en bola de nieve), no probabilístico."
     },
     {
       "tema": "Problema y pregunta PICO",
@@ -1272,7 +1272,7 @@
     },
     {
       "tema": "Variables y medición",
-      "frente": "Escala de la escala de Glasgow o el estadio de un tumor",
+      "frente": "Escala de medición del puntaje de Glasgow o del estadio de un tumor",
       "reverso": "Ordinal."
     },
     {
@@ -2016,7 +2016,7 @@
       {
         "tema": "Casos y controles y cohortes",
         "modulo": "m9",
-        "caso": "En el estudio anterior, las madres de los niños con tumor recordaron con más detalle los plaguicidas que las madres de los controles.",
+        "caso": "En un estudio de casos y controles sobre un tumor infantil raro, las madres de los niños con tumor recordaron con más detalle los plaguicidas que las madres de los controles.",
         "pregunta": "¿Qué sesgo es?",
         "opciones": [
           "Sesgo de selección por pérdidas",
@@ -2338,8 +2338,8 @@
       {
         "tema": "Medidas de riesgo e impacto",
         "modulo": "m17",
-        "caso": "En el mismo ensayo, ¿cuál es la reducción relativa del riesgo?",
-        "pregunta": "Elige el valor correcto.",
+        "caso": "En un ensayo, 10 % del grupo placebo y 6 % del grupo de estatina tuvieron un infarto a 5 años.",
+        "pregunta": "¿Cuál es la reducción relativa del riesgo?",
         "opciones": [
           "4 %",
           "40 %",

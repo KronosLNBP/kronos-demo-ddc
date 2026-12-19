@@ -264,7 +264,7 @@ MODULOS = [
         ],
         "preguntas": [
             ("Mujer de 28 años con palpitaciones de inicio súbito, FC 190, QRS estrecho regular, TA normal.", "¿Cuál es el primer paso?", ["Maniobras vagales", "Cardioversión eléctrica", "Amiodarona IV", "Digoxina"], 0, "En TSV estable se inicia con maniobras vagales."),
-            ("La paciente anterior no responde a la maniobra de Valsalva.", "¿Qué fármaco administras?", ["Adenosina 6 mg IV en bolo rápido", "Lidocaína", "Atropina", "Furosemida"], 0, "La adenosina es el fármaco de elección tras fallar las maniobras vagales."),
+            ("Mujer de 28 años con taquicardia supraventricular estable (FC 190, QRS estrecho regular, TA normal) que no responde a la maniobra de Valsalva.", "¿Qué fármaco administras?", ["Adenosina 6 mg IV en bolo rápido", "Lidocaína", "Atropina", "Furosemida"], 0, "La adenosina es el fármaco de elección tras fallar las maniobras vagales."),
             ("Paciente con TSV recurrente que no desea medicación diaria.", "¿Qué tratamiento definitivo se ofrece?", ["Ablación con catéter", "Marcapasos", "Anticoagulación", "Cirugía de revascularización"], 0, "La ablación elimina el circuito de reentrada con alta tasa de curación."),
         ],
     },
@@ -448,7 +448,7 @@ MODULOS = [
         ],
         "preguntas": [
             ("Joven de 17 años con HTA en brazos, pulsos femorales débiles y soplo interescapular.", "¿Cuál es el diagnóstico más probable?", ["Coartación de la aorta", "HTA esencial", "Feocromocitoma", "Estenosis renal"], 0, "Diferencia de TA y pulsos entre extremidades superiores e inferiores sugiere coartación."),
-            ("En la radiografía de tórax del paciente anterior se esperan muescas en las costillas.", "¿Qué las produce?", ["Circulación colateral por arterias intercostales", "Metástasis óseas", "Fracturas antiguas", "Osteoporosis"], 0, "Las intercostales dilatadas erosionan el borde inferior de las costillas."),
+            ("Joven de 17 años con coartación de la aorta; en su radiografía de tórax se ven muescas en el borde inferior de las costillas.", "¿Qué las produce?", ["Circulación colateral por arterias intercostales", "Metástasis óseas", "Fracturas antiguas", "Osteoporosis"], 0, "Las intercostales dilatadas erosionan el borde inferior de las costillas."),
             ("Adolescente con talla baja, cuello alado y HTA en brazos.", "¿Qué alteración cardiovascular es la más probable?", ["Coartación de la aorta", "Tetralogía de Fallot", "Transposición de grandes vasos", "Canal AV"], 0, "El síndrome de Turner se asocia con coartación aórtica y válvula bicúspide."),
         ],
     },

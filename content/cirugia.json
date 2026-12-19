@@ -2184,7 +2184,7 @@
       {
         "tema": "Complicaciones biliares",
         "modulo": "m3",
-        "caso": "La paciente anterior evoluciona con hipotensión y confusión pese a antibióticos.",
+        "caso": "Mujer de 60 años con colangitis aguda (fiebre, ictericia, dolor en hipocondrio derecho y colédoco dilatado) que evoluciona con hipotensión y confusión pese a antibióticos.",
         "pregunta": "¿Cuál es la conducta?",
         "opciones": [
           "Seguir solo con antibióticos",
@@ -2310,7 +2310,7 @@
       {
         "tema": "Vólvulo",
         "modulo": "m6",
-        "caso": "Tras la destorsión exitosa del paciente anterior.",
+        "caso": "Hombre de 80 años con vólvulo de sigmoides no complicado al que se le hizo una destorsión endoscópica exitosa.",
         "pregunta": "¿Qué se recomienda?",
         "opciones": [
           "Nada más",
