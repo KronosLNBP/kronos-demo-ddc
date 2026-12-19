@@ -131,6 +131,18 @@
       "horas": 5.5,
       "preguntas": 42,
       "flashcards": 56
+    },
+    {
+      "id": "investigacion",
+      "titulo": "Fundamentos de la investigación",
+      "descripcion": "Método científico, pregunta PICO, diseños de estudio, muestreo, bioestadística, sesgos, pruebas diagnósticas, medicina basada en evidencia y ética en investigación con enfoque clínico y ENARM",
+      "especialidad": "Metodología",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-investigacion.jpg",
+      "modulos": 19,
+      "horas": 7.4,
+      "preguntas": 57,
+      "flashcards": 76
     }
   ]
 }

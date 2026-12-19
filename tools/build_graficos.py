@@ -105,6 +105,17 @@ FLUJOS = {
         ("Semanas 4–8: plegamiento y formación de órganos; mayor riesgo por teratógenos", 'box', None),
         ("Semana 9 al nacimiento: crecimiento y maduración; surfactante suficiente cerca de las 35 semanas de gestación", 'end', None),
     ]),
+    'investigacion': ("El proceso de investigación", [
+        ("Observación y problema: pregunta específica con formato PICO y criterios FINER", 'box', None),
+        ("Marco teórico: búsqueda en PubMed, LILACS o Cochrane con MeSH/DeCS y operadores booleanos", 'box', None),
+        ("Hipótesis (H0 y H1) y objetivos con verbo en infinitivo", 'box', None),
+        ("¿La intervención la asigna el investigador?", 'dec', "No: Estudio observacional (transversal, casos y controles o cohorte)"),
+        ("Ensayo clínico con asignación aleatoria, ocultamiento y cegamiento", 'act', None),
+        ("Muestra: criterios de selección, muestreo y tamaño de muestra (alfa 5 %, poder 80 %)", 'box', None),
+        ("¿Lo aprobó el Comité de Ética en Investigación?", 'dec', "No: No se inicia; se corrige el protocolo y el consentimiento informado"),
+        ("Recolección con instrumentos válidos y confiables; análisis con la prueba estadística adecuada", 'act', None),
+        ("Conclusión y publicación en formato IMRyD con su guía de reporte (CONSORT, STROBE, PRISMA)", 'end', None),
+    ]),
     'historia-medicina': ("Línea del tiempo de la medicina", [
         ("Prehistoria: trepanación · Egipto: papiros Edwin Smith y Ebers", 'box', None),
         ("Siglo V a. C.: Hipócrates, causas naturales y cuatro humores", 'box', None),

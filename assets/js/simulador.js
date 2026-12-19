@@ -20,6 +20,7 @@
     'Obstetricia': 'Ginecología y obstetricia', 'Ginecología': 'Ginecología y obstetricia', 'Embriología': 'Ginecología y obstetricia',
     'Cirugía': 'Cirugía y urgencias', 'Cirugía General': 'Cirugía y urgencias', 'Urgencias': 'Cirugía y urgencias', 'Urología': 'Cirugía y urgencias', 'Otorrinolaringología': 'Cirugía y urgencias',
     'Salud pública': 'Salud pública', 'Medicina preventiva': 'Salud pública', 'Epidemiología': 'Salud pública', 'Medicina familiar': 'Salud pública',
+    'Fundamentos de la investigación': 'Salud pública', 'Metodología': 'Salud pública', 'Bioestadística': 'Salud pública',
   };
   const areaEnarm = (a) => AREA_ENARM[a] || (/cirug/i.test(a) ? 'Cirugía y urgencias' : /pediatr|cadera/i.test(a) ? 'Pediatría' : 'Medicina interna');
   // Casos de egreso que sí entran al simulador ENARM (clínicos).

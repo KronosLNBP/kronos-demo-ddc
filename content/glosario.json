@@ -3136,6 +3136,297 @@
         "amniocentesis"
       ],
       "definicion": "Estudio en el que se toma un poco del líquido que rodea al feto, con una aguja y guía de ultrasonido, para analizar sus cromosomas."
+    },
+    {
+      "id": "sesgo",
+      "termino": "Sesgo",
+      "categoria": "Investigación",
+      "formas": [
+        "sesgo",
+        "sesgos"
+      ],
+      "definicion": "Error sistemático en cómo se elige a los participantes o se miden los datos de un estudio, que desvía los resultados siempre hacia un lado. A diferencia del azar, no se corrige con más pacientes."
+    },
+    {
+      "id": "placebo",
+      "termino": "Placebo",
+      "categoria": "Investigación",
+      "formas": [
+        "placebo",
+        "placebos"
+      ],
+      "definicion": "Sustancia o procedimiento sin efecto real, con la misma apariencia que el tratamiento, que se da al grupo de comparación para saber cuánto del efecto se debe al fármaco."
+    },
+    {
+      "id": "aleatorizacion",
+      "termino": "Aleatorización",
+      "categoria": "Investigación",
+      "formas": [
+        "aleatorización",
+        "asignación aleatoria",
+        "aleatorizado",
+        "aleatorizados"
+      ],
+      "definicion": "Repartir a los participantes de un estudio en los grupos por azar, como con un sorteo, para que los grupos queden parecidos en todo excepto en el tratamiento."
+    },
+    {
+      "id": "cegamiento",
+      "termino": "Cegamiento",
+      "categoria": "Investigación",
+      "formas": [
+        "cegamiento",
+        "doble ciego",
+        "simple ciego"
+      ],
+      "definicion": "Ocultar qué tratamiento recibe cada participante. En el doble ciego no lo saben ni el paciente ni quien lo atiende o evalúa, para que sus expectativas no cambien los resultados."
+    },
+    {
+      "id": "metaanalisis",
+      "termino": "Metaanálisis",
+      "categoria": "Investigación",
+      "formas": [
+        "metaanálisis"
+      ],
+      "definicion": "Método estadístico que combina los resultados de varios estudios sobre la misma pregunta para obtener una estimación más precisa del efecto."
+    },
+    {
+      "id": "prevalencia",
+      "termino": "Prevalencia",
+      "categoria": "Investigación",
+      "formas": [
+        "prevalencia"
+      ],
+      "definicion": "Proporción de personas de una población que tienen una enfermedad en un momento dado, sumando los casos nuevos y los que ya existían."
+    },
+    {
+      "id": "incidencia",
+      "termino": "Incidencia",
+      "categoria": "Investigación",
+      "formas": [
+        "incidencia"
+      ],
+      "definicion": "Número de casos nuevos de una enfermedad que aparecen en una población en riesgo durante un periodo de tiempo."
+    },
+    {
+      "id": "cohorte",
+      "termino": "Estudio de cohorte",
+      "categoria": "Investigación",
+      "formas": [
+        "cohorte",
+        "cohortes"
+      ],
+      "definicion": "Estudio que sigue en el tiempo a un grupo de personas expuestas y no expuestas a un factor para ver quiénes desarrollan una enfermedad."
+    },
+    {
+      "id": "casos-y-controles",
+      "termino": "Estudio de casos y controles",
+      "categoria": "Investigación",
+      "formas": [
+        "casos y controles"
+      ],
+      "definicion": "Estudio que compara a personas que ya tienen una enfermedad (casos) con personas que no la tienen (controles) y busca hacia atrás qué exposiciones tuvieron."
+    },
+    {
+      "id": "hipotesis-nula",
+      "termino": "Hipótesis nula",
+      "categoria": "Investigación",
+      "formas": [
+        "hipótesis nula"
+      ],
+      "definicion": "Suposición de partida de un estudio que dice que no hay diferencia ni relación entre los grupos o variables. La estadística decide si hay pruebas para rechazarla."
+    },
+    {
+      "id": "valor-p",
+      "termino": "Valor p",
+      "categoria": "Investigación",
+      "formas": [
+        "valor p"
+      ],
+      "definicion": "Probabilidad de obtener un resultado como el observado, o más extremo, si en realidad no hubiera ninguna diferencia. Si es menor de 0.05 suele llamarse estadísticamente significativo."
+    },
+    {
+      "id": "intervalo-confianza",
+      "termino": "Intervalo de confianza",
+      "categoria": "Investigación",
+      "formas": [
+        "intervalo de confianza",
+        "intervalos de confianza"
+      ],
+      "definicion": "Rango de valores en el que probablemente está el efecto real. Entre más estrecho, más preciso es el resultado."
+    },
+    {
+      "id": "razon-momios",
+      "termino": "Razón de momios",
+      "categoria": "Investigación",
+      "formas": [
+        "razón de momios"
+      ],
+      "definicion": "Medida (OR, por sus siglas en inglés) que compara las posibilidades de haber estado expuesto entre enfermos y sanos. Se usa sobre todo en estudios de casos y controles."
+    },
+    {
+      "id": "riesgo-relativo",
+      "termino": "Riesgo relativo",
+      "categoria": "Investigación",
+      "formas": [
+        "riesgo relativo"
+      ],
+      "definicion": "Cuántas veces es más (o menos) probable enfermar en las personas expuestas que en las no expuestas. Un valor de 1 significa que no hay diferencia."
+    },
+    {
+      "id": "nnt",
+      "termino": "Número necesario a tratar",
+      "categoria": "Investigación",
+      "formas": [
+        "número necesario a tratar",
+        "NNT"
+      ],
+      "definicion": "Cuántos pacientes hay que tratar para evitar un evento malo en uno de ellos. Se calcula como 1 entre la reducción absoluta del riesgo; entre más bajo, mejor."
+    },
+    {
+      "id": "variable-confusora",
+      "termino": "Variable confusora",
+      "categoria": "Investigación",
+      "formas": [
+        "variable confusora",
+        "variables confusoras",
+        "confusora",
+        "confusor",
+        "confusores"
+      ],
+      "definicion": "Factor que se relaciona tanto con la exposición como con el desenlace y puede hacer creer que existe una relación causa-efecto que no es real, o esconder una que sí existe."
+    },
+    {
+      "id": "muestreo",
+      "termino": "Muestreo",
+      "categoria": "Investigación",
+      "formas": [
+        "muestreo"
+      ],
+      "definicion": "Forma de elegir a las personas que participarán en un estudio a partir de la población total. Si es al azar, la muestra suele representar mejor a la población."
+    },
+    {
+      "id": "tamano-muestra",
+      "termino": "Tamaño de muestra",
+      "categoria": "Investigación",
+      "formas": [
+        "tamaño de muestra"
+      ],
+      "definicion": "Número de participantes que necesita un estudio para poder detectar una diferencia real si existe. Se calcula antes de empezar."
+    },
+    {
+      "id": "poder-estadistico",
+      "termino": "Poder estadístico",
+      "categoria": "Investigación",
+      "formas": [
+        "poder estadístico"
+      ],
+      "definicion": "Probabilidad de que un estudio detecte un efecto que sí existe. Se busca que sea de 80 % o más; con pocos participantes el poder es bajo."
+    },
+    {
+      "id": "desviacion-estandar",
+      "termino": "Desviación estándar",
+      "categoria": "Investigación",
+      "formas": [
+        "desviación estándar",
+        "desviaciones estándar"
+      ],
+      "definicion": "Medida de qué tanto se alejan los datos de su promedio. Si es pequeña, los valores están agrupados; si es grande, están dispersos."
+    },
+    {
+      "id": "valor-predictivo",
+      "termino": "Valor predictivo",
+      "categoria": "Investigación",
+      "formas": [
+        "valor predictivo positivo",
+        "valor predictivo negativo",
+        "valores predictivos",
+        "valor predictivo"
+      ],
+      "definicion": "Probabilidad de tener realmente la enfermedad si una prueba sale positiva (positivo) o de no tenerla si sale negativa (negativo). Cambia según qué tan frecuente sea la enfermedad."
+    },
+    {
+      "id": "estandar-oro",
+      "termino": "Estándar de oro",
+      "categoria": "Investigación",
+      "formas": [
+        "estándar de oro",
+        "estándar de referencia"
+      ],
+      "definicion": "La mejor prueba disponible para saber si alguien tiene una enfermedad; contra ella se comparan las pruebas nuevas."
+    },
+    {
+      "id": "tamizaje",
+      "termino": "Tamizaje",
+      "categoria": "Investigación",
+      "formas": [
+        "tamizaje"
+      ],
+      "definicion": "Aplicación de una prueba a personas sin síntomas para detectar una enfermedad a tiempo. Un resultado positivo siempre se confirma con otra prueba."
+    },
+    {
+      "id": "saturacion-teorica",
+      "termino": "Saturación teórica",
+      "categoria": "Investigación",
+      "formas": [
+        "saturación teórica"
+      ],
+      "definicion": "En la investigación cualitativa, momento en que nuevas entrevistas u observaciones ya no aportan ideas nuevas, lo que indica que la muestra es suficiente."
+    },
+    {
+      "id": "triangulacion",
+      "termino": "Triangulación",
+      "categoria": "Investigación",
+      "formas": [
+        "triangulación"
+      ],
+      "definicion": "Estrategia de la investigación cualitativa que compara varias fuentes, métodos o investigadores para comprobar que los hallazgos son creíbles."
+    },
+    {
+      "id": "alfa-cronbach",
+      "termino": "Alfa de Cronbach",
+      "categoria": "Investigación",
+      "formas": [
+        "alfa de Cronbach"
+      ],
+      "definicion": "Número de 0 a 1 que indica qué tan consistentes son entre sí las preguntas de un cuestionario. Un valor de 0.7 o más suele considerarse aceptable."
+    },
+    {
+      "id": "descriptores-mesh",
+      "termino": "Descriptores MeSH y DeCS",
+      "categoria": "Investigación",
+      "formas": [
+        "MeSH",
+        "DeCS"
+      ],
+      "definicion": "Listas de términos controlados que usan las bases de datos médicas (MeSH en inglés, DeCS en español) para clasificar artículos y encontrarlos aunque usen sinónimos."
+    },
+    {
+      "id": "farmacovigilancia",
+      "termino": "Farmacovigilancia",
+      "categoria": "Investigación",
+      "formas": [
+        "farmacovigilancia"
+      ],
+      "definicion": "Vigilancia de los efectos adversos de los medicamentos después de que salen a la venta, para detectar riesgos raros que no aparecieron en los ensayos."
+    },
+    {
+      "id": "comite-etica-investigacion",
+      "termino": "Comité de Ética en Investigación",
+      "categoria": "Investigación",
+      "formas": [
+        "Comité de Ética en Investigación",
+        "comités de ética"
+      ],
+      "definicion": "Grupo de profesionales y miembros de la comunidad que revisa y aprueba los estudios en personas antes de que empiecen, para proteger sus derechos, su seguridad y su bienestar."
+    },
+    {
+      "id": "plagio",
+      "termino": "Plagio",
+      "categoria": "Investigación",
+      "formas": [
+        "plagio"
+      ],
+      "definicion": "Presentar como propias las palabras, ideas o datos de otra persona sin citarla. Es una falta grave a la integridad científica."
     }
   ]
 }

@@ -1,0 +1,2480 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "investigacion",
+  "titulo": "Fundamentos de la investigación",
+  "subtitulo": "Método científico, pregunta PICO, diseños de estudio, muestreo, bioestadística, sesgos, pruebas diagnósticas, medicina basada en evidencia y ética en investigación con enfoque clínico y ENARM",
+  "especialidad": "Metodología",
+  "duracionMin": 444,
+  "nivel": "Pregrado, internado y preparación ENARM",
+  "palabrasClave": [
+    "Método científico",
+    "Pregunta PICO e hipótesis",
+    "Diseños de estudio",
+    "Muestreo y tamaño de muestra",
+    "Bioestadística",
+    "Sesgos y confusión",
+    "Pruebas diagnósticas y NNT",
+    "Ética en investigación"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Qué es la investigación científica y el método científico",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Definir la investigación científica y sus características",
+        "Ordenar las etapas del método científico"
+      ],
+      "temas": [
+        "Conocimiento común y conocimiento científico",
+        "Características de la investigación",
+        "Etapas del método científico",
+        "Investigación básica, clínica y epidemiológica"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Qué es la investigación científica y el método científico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Método científico",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Fundamentos de la investigación de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: ¿Por qué investigar? Del consultorio a la evidencia",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Método científico",
+          "minutos": 3,
+          "destino": "Método científico"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Tipos de investigación según su alcance",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar los alcances exploratorio, descriptivo, correlacional y explicativo",
+        "Reconocer que asociación no es lo mismo que causalidad"
+      ],
+      "temas": [
+        "Investigación exploratoria",
+        "Investigación descriptiva",
+        "Investigación correlacional",
+        "Investigación explicativa o causal y experimental"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Tipos de investigación según su alcance",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Alcance de la investigación",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Explorar, describir, relacionar o explicar",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Alcance de la investigación",
+          "minutos": 3,
+          "destino": "Alcance de la investigación"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Enfoques cuantitativo, cualitativo y mixto",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Comparar el enfoque cuantitativo con el cualitativo",
+        "Identificar cuándo conviene un enfoque mixto"
+      ],
+      "temas": [
+        "Enfoque cuantitativo",
+        "Enfoque cualitativo",
+        "Diseños cualitativos principales",
+        "Enfoque mixto"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Enfoques cuantitativo, cualitativo y mixto",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Enfoques de investigación",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: Números y palabras: dos formas de conocer",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Enfoques de investigación",
+          "minutos": 3,
+          "destino": "Enfoques de investigación"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "El problema de investigación y la pregunta PICO",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Plantear un problema de investigación relevante y específico",
+        "Estructurar una pregunta clínica con el formato PICO"
+      ],
+      "temas": [
+        "Planteamiento del problema",
+        "Justificación",
+        "Criterios FINER",
+        "Formato PICO(T)"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: El problema de investigación y la pregunta PICO",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Problema y pregunta PICO",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: Una buena pregunta es la mitad de la respuesta",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Problema y pregunta PICO",
+          "minutos": 3,
+          "destino": "Problema y pregunta PICO"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Marco teórico y búsqueda de información",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar la función del marco teórico",
+        "Realizar una búsqueda bibliográfica con descriptores y operadores booleanos"
+      ],
+      "temas": [
+        "Funciones del marco teórico",
+        "Fuentes primarias, secundarias y terciarias",
+        "Bases de datos y descriptores MeSH/DeCS",
+        "Operadores booleanos",
+        "Citas y referencias"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Marco teórico y búsqueda de información",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Marco teórico y búsqueda",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: Cómo buscar en PubMed sin perderse",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Marco teórico y búsqueda",
+          "minutos": 3,
+          "destino": "Marco teórico y búsqueda"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Hipótesis y objetivos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Formular hipótesis de investigación, nula y alterna",
+        "Redactar objetivos generales y específicos"
+      ],
+      "temas": [
+        "Qué es una hipótesis",
+        "Hipótesis nula y alterna",
+        "Hipótesis de una y dos colas",
+        "Objetivos general y específicos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Hipótesis y objetivos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hipótesis y objetivos",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: La hipótesis nula: la que intentamos rechazar",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hipótesis y objetivos",
+          "minutos": 3,
+          "destino": "Hipótesis y objetivos"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Variables y escalas de medición",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar las variables por su función en el estudio",
+        "Identificar las escalas de medición y su tipo de dato"
+      ],
+      "temas": [
+        "Variable independiente y dependiente",
+        "Variables confusoras y modificadoras",
+        "Escalas nominal, ordinal, de intervalo y de razón",
+        "Definición operacional"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Variables y escalas de medición",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Variables y medición",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Independiente, dependiente y la que confunde",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Variables y medición",
+          "minutos": 3,
+          "destino": "Variables y medición"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Diseños descriptivos: reporte de caso, transversal y ecológico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Distinguir los diseños descriptivos más usados",
+        "Diferenciar prevalencia de incidencia"
+      ],
+      "temas": [
+        "Clasificación de los diseños de estudio",
+        "Reporte y serie de casos",
+        "Estudio transversal",
+        "Estudio ecológico",
+        "Prevalencia e incidencia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diseños descriptivos: reporte de caso, transversal y ecológico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Diseños descriptivos",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: La foto del momento: estudios transversales",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Diseños descriptivos",
+          "minutos": 3,
+          "destino": "Diseños descriptivos"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Diseños analíticos: casos y controles y cohortes",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Comparar los estudios de casos y controles y de cohorte",
+        "Elegir la medida de asociación de cada diseño"
+      ],
+      "temas": [
+        "Estudio de casos y controles",
+        "Estudio de cohorte prospectivo y retrospectivo",
+        "Razón de momios y riesgo relativo",
+        "Criterios de causalidad de Bradford Hill"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Diseños analíticos: casos y controles y cohortes",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Casos y controles y cohortes",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: De la enfermedad a la causa y de la causa a la enfermedad",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Casos y controles y cohortes",
+          "minutos": 3,
+          "destino": "Casos y controles y cohortes"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "El ensayo clínico aleatorizado",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir los elementos de un ensayo clínico aleatorizado",
+        "Identificar las fases de la investigación de un fármaco"
+      ],
+      "temas": [
+        "Aleatorización y ocultamiento de la asignación",
+        "Cegamiento y placebo",
+        "Análisis por intención de tratar",
+        "Fases I a IV",
+        "Ensayos de no inferioridad"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: El ensayo clínico aleatorizado",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Ensayo clínico",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Azar, ciego y placebo: el estándar de oro",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Ensayo clínico",
+          "minutos": 3,
+          "destino": "Ensayo clínico"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Población, muestra y muestreo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar los tipos de muestreo probabilístico y no probabilístico",
+        "Reconocer qué determina el tamaño de muestra"
+      ],
+      "temas": [
+        "Población, población de estudio y muestra",
+        "Criterios de selección",
+        "Muestreo probabilístico",
+        "Muestreo no probabilístico",
+        "Tamaño de muestra"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Población, muestra y muestreo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Muestra y muestreo",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: ¿A cuántos y a quiénes estudiar?",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Muestra y muestreo",
+          "minutos": 3,
+          "destino": "Muestra y muestreo"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Recolección de datos: instrumentos, validez y confiabilidad",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Elegir la técnica de recolección adecuada para cada enfoque",
+        "Diferenciar validez de confiabilidad de un instrumento"
+      ],
+      "temas": [
+        "Encuestas y cuestionarios",
+        "Entrevistas y grupos focales",
+        "Observación y análisis de documentos",
+        "Validez y confiabilidad",
+        "Prueba piloto"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Recolección de datos: instrumentos, validez y confiabilidad",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Recolección de datos",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Encuestas, entrevistas y la prueba de que miden bien",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Recolección de datos",
+          "minutos": 3,
+          "destino": "Recolección de datos"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Estadística descriptiva",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Elegir medidas de tendencia central y de dispersión",
+        "Interpretar la distribución normal"
+      ],
+      "temas": [
+        "Tendencia central: media, mediana y moda",
+        "Dispersión: rango, desviación estándar y rango intercuartílico",
+        "Distribución normal y sesgada",
+        "Tablas y gráficas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Estadística descriptiva",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Estadística descriptiva",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Media, mediana y la campana de Gauss",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Estadística descriptiva",
+          "minutos": 3,
+          "destino": "Estadística descriptiva"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Estadística inferencial: valor p, intervalos de confianza y pruebas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Interpretar el valor p, el intervalo de confianza y los errores tipo I y II",
+        "Elegir la prueba estadística según el tipo de variable"
+      ],
+      "temas": [
+        "Valor p y significancia",
+        "Intervalo de confianza",
+        "Errores tipo I y II y poder",
+        "Pruebas paramétricas y no paramétricas",
+        "Correlación y regresión"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Estadística inferencial: valor p, intervalos de confianza y pruebas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Estadística inferencial",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Qué significa realmente p < 0.05",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Estadística inferencial",
+          "minutos": 3,
+          "destino": "Estadística inferencial"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Sesgos, confusión y validez de un estudio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Clasificar los sesgos de selección, de información y la confusión",
+        "Diferenciar validez interna y externa"
+      ],
+      "temas": [
+        "Error aleatorio y error sistemático",
+        "Sesgos de selección",
+        "Sesgos de información",
+        "Confusión y cómo controlarla",
+        "Validez interna y externa"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sesgos, confusión y validez de un estudio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Sesgos y validez",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: Los enemigos silenciosos de un buen estudio",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Sesgos y validez",
+          "minutos": 3,
+          "destino": "Sesgos y validez"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Pruebas diagnósticas",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Calcular sensibilidad, especificidad y valores predictivos",
+        "Explicar cómo influye la prevalencia en los valores predictivos"
+      ],
+      "temas": [
+        "Tabla de 2 × 2 y estándar de oro",
+        "Sensibilidad y especificidad",
+        "Valores predictivos y prevalencia",
+        "Razones de verosimilitud",
+        "Curva ROC"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Pruebas diagnósticas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Pruebas diagnósticas",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Sensibilidad, especificidad y la tabla de 2 × 2",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Pruebas diagnósticas",
+          "minutos": 3,
+          "destino": "Pruebas diagnósticas"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Medidas de riesgo y de impacto: RR, OR, RAR y NNT",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Calcular el riesgo relativo, la razón de momios y la reducción absoluta del riesgo",
+        "Interpretar el número necesario a tratar y a dañar"
+      ],
+      "temas": [
+        "Riesgo relativo y razón de momios",
+        "Reducción absoluta y relativa del riesgo",
+        "NNT y NND",
+        "Riesgo atribuible"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Medidas de riesgo y de impacto: RR, OR, RAR y NNT",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Medidas de riesgo e impacto",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: ¿A cuántos pacientes hay que tratar?",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Medidas de riesgo e impacto",
+          "minutos": 3,
+          "destino": "Medidas de riesgo e impacto"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Medicina basada en evidencia, revisiones sistemáticas y guías",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Jerarquizar los diseños según la solidez de su evidencia",
+        "Interpretar la calidad de la evidencia y la fuerza de una recomendación con GRADE"
+      ],
+      "temas": [
+        "Los cinco pasos de la medicina basada en evidencia",
+        "Pirámide de la evidencia",
+        "Revisión sistemática y metaanálisis",
+        "Sistema GRADE y Guías de Práctica Clínica",
+        "Lectura crítica y guías de reporte"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Medicina basada en evidencia, revisiones sistemáticas y guías",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Medicina basada en evidencia",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama de flujo: el proceso de investigación",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: La pirámide de la evidencia y el sistema GRADE",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Medicina basada en evidencia",
+          "minutos": 3,
+          "destino": "Medicina basada en evidencia"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "Ética en investigación, protocolo y publicación",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Aplicar los principios éticos y la normativa mexicana de investigación en seres humanos",
+        "Describir la estructura de un protocolo y de un artículo científico"
+      ],
+      "temas": [
+        "Núremberg, Helsinki y Belmont",
+        "Consentimiento informado y comités",
+        "Normativa mexicana y clasificación del riesgo",
+        "Integridad científica",
+        "Estructura IMRyD y publicación"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Ética en investigación, protocolo y publicación",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Ética y publicación",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: De Núremberg al consentimiento informado",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Ética y publicación",
+          "minutos": 3,
+          "destino": "Ética y publicación"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Qué es la investigación científica y el método científico",
+      "puntos": [
+        "Investigar es generar conocimiento nuevo de forma sistemática (sigue pasos ordenados), rigurosa (con métodos que otros pueden revisar) y empírica (basada en datos observados o medidos, no solo en opiniones).",
+        "El método científico avanza así: observar un fenómeno, plantear un problema, revisar lo que ya se sabe, formular una hipótesis, diseñar cómo probarla, recolectar y analizar datos, concluir y comunicar los resultados para que otros los repitan o refuten.",
+        "Una buena investigación es reproducible: otra persona, con el mismo método, debería obtener resultados parecidos. Por eso el método se describe con detalle antes de empezar (protocolo).",
+        "En salud hay tres grandes áreas: la investigación básica (mecanismos en células, tejidos o modelos animales), la clínica (en pacientes: diagnóstico, tratamiento y pronóstico) y la epidemiológica o de salud pública (frecuencia, causas y control de las enfermedades en poblaciones).",
+        "Para el médico, la investigación no es solo producirla: también es saber leerla y aplicarla. La medicina basada en evidencia une la mejor evidencia disponible con la experiencia clínica y los valores del paciente."
+      ],
+      "perla": "El orden del método científico: problema → marco teórico → hipótesis → diseño → datos → análisis → conclusión y publicación."
+    },
+    {
+      "id": "m2",
+      "titulo": "Tipos de investigación según su alcance",
+      "puntos": [
+        "Exploratoria: se usa cuando un tema es nuevo o casi no se ha estudiado; busca familiarizarse con él y generar preguntas e hipótesis para estudios posteriores. Ejemplo: describir los primeros casos de una enfermedad emergente.",
+        "Descriptiva: detalla cómo es un fenómeno (quién, dónde, cuándo, cuánto). Mide características y frecuencias, como la prevalencia de diabetes en una comunidad, pero no prueba relaciones causa-efecto.",
+        "Correlacional: mide el grado de asociación entre dos o más variables (por ejemplo, horas de pantalla e índice de masa corporal). Que dos variables cambien juntas NO demuestra que una cause la otra: puede haber una tercera variable (confusora) o causalidad inversa.",
+        "Explicativa o causal: busca por qué ocurre un fenómeno. El diseño que mejor demuestra causa-efecto es el experimental: el investigador manipula la variable independiente (la intervención), asigna a los participantes al azar y controla las demás variables para medir el efecto en la variable dependiente.",
+        "Un mismo proyecto puede empezar como exploratorio y terminar siendo explicativo. El alcance se elige según lo que ya se sabe del tema y la pregunta que se quiere responder."
+      ],
+      "perla": "Correlación no es causalidad: la prueba más fuerte de causa-efecto es el experimento con asignación aleatoria."
+    },
+    {
+      "id": "m3",
+      "titulo": "Enfoques cuantitativo, cualitativo y mixto",
+      "puntos": [
+        "Cuantitativo: mide variables con números, parte de hipótesis, usa muestras representativas y analiza con estadística (pruebas de hipótesis, correlación, regresión, ANOVA). Busca generalizar los resultados a la población.",
+        "Cualitativo: estudia significados, experiencias y percepciones con datos no numéricos (palabras, relatos, observaciones). Se usa para comprender un fenómeno a profundidad; las hipótesis suelen surgir durante el estudio y no se busca generalizar estadísticamente.",
+        "Diseños cualitativos frecuentes: fenomenología (la experiencia vivida, por ejemplo cómo viven los pacientes la diálisis), teoría fundamentada (construir una teoría a partir de los datos), etnografía (la cultura de un grupo) y estudio de caso (análisis profundo de un caso, una persona, un servicio o una institución).",
+        "En lo cualitativo, la muestra es intencional y se deja de entrevistar cuando ya no aparecen ideas nuevas (saturación teórica). La credibilidad se refuerza con triangulación: comparar varias fuentes, métodos o investigadores.",
+        "Mixto: combina ambos en un mismo estudio. Por ejemplo, una encuesta mide cuántos pacientes abandonan su tratamiento y entrevistas a profundidad explican por qué lo hacen."
+      ],
+      "perla": "Cuantitativo = medir y generalizar con estadística; cualitativo = comprender significados con palabras, hasta la saturación."
+    },
+    {
+      "id": "m4",
+      "titulo": "El problema de investigación y la pregunta PICO",
+      "puntos": [
+        "El problema de investigación es el punto de partida: lo que no se sabe y vale la pena saber. Debe ser relevante, justificarse con argumentos teóricos y prácticos, y ser específico (no 'estudiar la diabetes', sino una pregunta concreta y medible).",
+        "La justificación explica por qué importa: magnitud del problema, a quién beneficia, qué vacío de conocimiento llena y si es factible hacerlo.",
+        "Los criterios FINER ayudan a evaluar una pregunta: Factible (tiempo, dinero, pacientes), Interesante, Novedosa, Ética y Relevante.",
+        "La pregunta clínica se estructura con PICO: P = paciente o población, I = intervención o exposición, C = comparación y O = desenlace (outcome). A veces se añade T = tiempo.",
+        "Ejemplo: en adultos con fibrilación auricular (P), ¿los anticoagulantes orales directos (I), comparados con warfarina (C), reducen el evento vascular cerebral (O) a un año (T)? Una pregunta bien hecha facilita buscar la literatura y elegir el diseño."
+      ],
+      "perla": "PICO = Paciente, Intervención, Comparación y desenlace (Outcome); FINER = Factible, Interesante, Novedosa, Ética y Relevante."
+    },
+    {
+      "id": "m5",
+      "titulo": "Marco teórico y búsqueda de información",
+      "puntos": [
+        "El marco teórico es el conjunto de teorías, conceptos y estudios previos que dan una base sólida a la investigación. Sirve para no repetir lo ya hecho, afinar la pregunta, formular hipótesis y luego interpretar los resultados.",
+        "Se construye con una revisión crítica de la literatura: buscar, seleccionar y evaluar lo publicado. Debe ser relevante, actual, coherente, consistente y claro. Esta revisión no es lo mismo que una revisión sistemática formal, que es un diseño de investigación con protocolo propio.",
+        "Fuentes primarias: artículos originales con datos propios. Secundarias: revisiones, guías y metaanálisis que resumen las primarias. Terciarias: libros de texto y enciclopedias.",
+        "Bases de datos útiles: PubMed/MEDLINE, Biblioteca Cochrane, LILACS y SciELO (Latinoamérica). Los descriptores MeSH (en inglés) y DeCS (en español) son términos controlados que encuentran artículos aunque usen sinónimos.",
+        "Operadores booleanos: AND une conceptos y reduce resultados; OR suma sinónimos y amplía resultados; NOT excluye un término. En medicina se usa mucho el estilo de citas Vancouver (referencias numeradas en orden de aparición). Citar siempre evita el plagio."
+      ],
+      "perla": "AND reduce, OR amplía y NOT excluye; los descriptores MeSH/DeCS encuentran sinónimos."
+    },
+    {
+      "id": "m6",
+      "titulo": "Hipótesis y objetivos",
+      "puntos": [
+        "Una hipótesis es una respuesta tentativa a la pregunta de investigación, que se puede poner a prueba con datos. Se formula después del marco teórico y antes de elegir el método.",
+        "La hipótesis nula (H0) dice que no hay diferencia ni asociación (por ejemplo, el fármaco y el placebo bajan igual la presión). La hipótesis alterna (H1) dice que sí la hay. La estadística no 'prueba' la H1: decide si hay suficiente evidencia para rechazar la H0.",
+        "Una hipótesis de dos colas solo dice que hay diferencia, sin dirección; una de una cola indica la dirección (el fármaco baja MÁS la presión). Las de dos colas son las más usadas.",
+        "No todos los estudios necesitan hipótesis: los exploratorios y los descriptivos que solo miden frecuencias pueden no tenerla. Los correlacionales y explicativos sí.",
+        "Los objetivos dicen qué se va a hacer: el general responde la pregunta completa y los específicos son los pasos medibles. Se redactan con un verbo en infinitivo (determinar, comparar, estimar, identificar)."
+      ],
+      "perla": "La estadística decide si se rechaza la hipótesis nula (H0: no hay diferencia); nunca 'prueba' la alterna."
+    },
+    {
+      "id": "m7",
+      "titulo": "Variables y escalas de medición",
+      "puntos": [
+        "La variable independiente es la causa supuesta, la exposición o la intervención; la dependiente es el efecto o desenlace que se mide. En un ensayo de un antihipertensivo, el fármaco es la independiente y la presión arterial la dependiente.",
+        "Una variable confusora se asocia con la exposición y también con el desenlace, sin ser un paso intermedio, y puede crear o esconder una asociación. Ejemplo: el tabaquismo confunde la relación entre consumo de café y cáncer de pulmón.",
+        "Escalas cualitativas: nominal (categorías sin orden: grupo sanguíneo, sexo) y ordinal (categorías con orden: estadio de un cáncer, escala de dolor leve-moderado-grave). Las dicotómicas tienen solo dos categorías (vivo o muerto).",
+        "Escalas cuantitativas: de intervalo (tiene cero arbitrario, como la temperatura en °C) y de razón (tiene cero absoluto, como el peso o la glucosa). Pueden ser discretas (número de hijos) o continuas (estatura).",
+        "La definición operacional dice exactamente cómo se medirá cada variable. Por ejemplo, 'hipertensión' = presión ≥ 130/80 mm Hg en dos mediciones o uso de antihipertensivos, según la guía que se elija."
+      ],
+      "perla": "La confusora se asocia a la exposición y al desenlace sin estar en el camino causal; el estadio de un cáncer es ordinal."
+    },
+    {
+      "id": "m8",
+      "titulo": "Diseños descriptivos: reporte de caso, transversal y ecológico",
+      "puntos": [
+        "Los diseños se dividen en observacionales (el investigador solo observa) y experimentales (el investigador asigna la intervención). Los observacionales pueden ser descriptivos o analíticos.",
+        "Reporte de caso: describe a un paciente con algo inusual; una serie de casos describe varios. Son útiles para alertar sobre enfermedades nuevas o efectos adversos raros, pero no tienen grupo control.",
+        "Transversal: mide exposición y enfermedad al mismo tiempo, como una fotografía. Es rápido y barato, estima la prevalencia y genera hipótesis, pero no permite saber qué fue primero (temporalidad).",
+        "Ecológico: la unidad de análisis es un grupo (país, estado, ciudad) y no la persona. Por ejemplo, comparar consumo de sal y mortalidad cardiovascular por país. Su riesgo principal es la falacia ecológica: atribuir a las personas lo que se observó en grupos.",
+        "Prevalencia = casos existentes / población en un momento (se obtiene del estudio transversal). Incidencia = casos nuevos / población en riesgo durante un periodo (requiere seguimiento, como en las cohortes)."
+      ],
+      "perla": "El transversal mide prevalencia pero no establece temporalidad; el ecológico arriesga la falacia ecológica."
+    },
+    {
+      "id": "m9",
+      "titulo": "Diseños analíticos: casos y controles y cohortes",
+      "puntos": [
+        "Casos y controles: parte del desenlace. Se eligen personas con la enfermedad (casos) y sin ella (controles) y se busca hacia atrás quiénes estuvieron expuestos. Es rápido, barato e ideal para enfermedades raras o de latencia larga. Su medida es la razón de momios (OR).",
+        "Debilidades de casos y controles: sesgo de memoria (los enfermos recuerdan más sus exposiciones) y dificultad para elegir controles comparables. No permite calcular incidencia.",
+        "Cohorte: parte de la exposición. Se sigue en el tiempo a expuestos y no expuestos, sin la enfermedad al inicio, para ver quiénes la desarrollan. Calcula incidencia y riesgo relativo (RR), establece temporalidad y sirve para exposiciones raras y para varios desenlaces.",
+        "La cohorte puede ser prospectiva (se sigue hacia el futuro) o retrospectiva/histórica (se reconstruye con registros del pasado). Sus desventajas son el costo, el tiempo y las pérdidas en el seguimiento.",
+        "Los criterios de Bradford Hill ayudan a juzgar si una asociación es causal: fuerza, consistencia, especificidad, temporalidad (la única indispensable: la causa precede al efecto), gradiente dosis-respuesta, plausibilidad biológica, coherencia, evidencia experimental y analogía."
+      ],
+      "perla": "Enfermedad rara → casos y controles (OR); exposición rara o varios desenlaces → cohorte (RR). La temporalidad es el criterio indispensable de causalidad."
+    },
+    {
+      "id": "m10",
+      "titulo": "El ensayo clínico aleatorizado",
+      "puntos": [
+        "El ensayo clínico aleatorizado (ECA) es el diseño individual más sólido para evaluar una intervención: el investigador asigna el tratamiento y lo hace al azar, de modo que los grupos quedan parecidos también en las variables que no se midieron.",
+        "Ocultar la secuencia de asignación (que nadie sepa a qué grupo irá el siguiente paciente) evita sesgo de selección. El cegamiento evita sesgos al medir: simple ciego (el paciente no sabe), doble ciego (paciente e investigador no saben). El placebo es una sustancia inerte con la misma apariencia.",
+        "Análisis por intención de tratar: cada paciente se analiza en el grupo al que fue asignado, aunque haya abandonado o cambiado de tratamiento. Conserva el beneficio de la aleatorización y refleja la práctica real. El análisis por protocolo solo incluye a quienes cumplieron.",
+        "Fases de un fármaco: I (seguridad y dosis, pocas personas, a menudo voluntarios sanos), II (eficacia preliminar y efectos adversos, cientos de pacientes), III (comparación con el tratamiento estándar o placebo en cientos a miles, base para el registro sanitario) y IV (poscomercialización y farmacovigilancia). En México los ensayos requieren autorización de COFEPRIS y de comités.",
+        "Un ensayo de superioridad busca demostrar que algo es mejor; uno de no inferioridad, que no es peor que el estándar más allá de un margen aceptable (útil si el nuevo es más barato, seguro o cómodo). Los ensayos se registran antes de empezar y se reportan con la guía CONSORT."
+      ],
+      "perla": "La aleatorización controla confusores conocidos y desconocidos; el análisis por intención de tratar la conserva."
+    },
+    {
+      "id": "m11",
+      "titulo": "Población, muestra y muestreo",
+      "puntos": [
+        "La población es el total de personas a las que se quiere aplicar el resultado; la muestra es la parte que se estudia. Debe definirse con claridad con criterios de inclusión, exclusión y eliminación (este último para quienes salen durante el estudio).",
+        "Muestreo probabilístico (todos tienen una probabilidad conocida de ser elegidos): aleatorio simple, sistemático (cada k personas), estratificado (por subgrupos, como sexo o edad) y por conglomerados (se sortean grupos completos, como escuelas o colonias). Permite que la muestra sea representativa.",
+        "Muestreo no probabilístico: por conveniencia (los pacientes que llegan a la consulta), por cuotas, intencional y bola de nieve (un participante recomienda a otro; útil en poblaciones difíciles de encontrar). Es más fácil, pero limita la generalización.",
+        "El tamaño de muestra depende del nivel de confianza o error alfa (casi siempre 5 %), del poder deseado (casi siempre 80 % o 90 %), de la variabilidad del desenlace y del tamaño del efecto que se quiere detectar: entre más pequeño el efecto, más pacientes se necesitan. Se suma un porcentaje por posibles pérdidas.",
+        "Una muestra muy pequeña puede no encontrar una diferencia que sí existe (falta de poder); una gigante puede volver 'significativa' una diferencia sin importancia clínica."
+      ],
+      "perla": "Para detectar un efecto pequeño se necesita una muestra grande; el muestreo probabilístico permite generalizar."
+    },
+    {
+      "id": "m12",
+      "titulo": "Recolección de datos: instrumentos, validez y confiabilidad",
+      "puntos": [
+        "Técnicas principales: encuestas y cuestionarios (preguntas estandarizadas, sobre todo cuantitativas), entrevistas (estructuradas, semiestructuradas o a profundidad), grupos focales o de discusión (6–10 personas guiadas por un moderador), observación, análisis de documentos (expedientes, registros) y pruebas de desempeño o mediciones (laboratorio, escalas clínicas).",
+        "Validez: que el instrumento mida lo que dice medir. Tipos: de contenido (cubre todos los aspectos del tema, juzgado por expertos), de criterio (coincide con un estándar de referencia) y de constructo (se comporta como predice la teoría).",
+        "Confiabilidad: que mida de forma consistente. Se evalúa con test-retest (mismo resultado en dos momentos), consistencia interna (alfa de Cronbach; 0.7 o más suele considerarse aceptable) y concordancia entre observadores (índice kappa).",
+        "Un instrumento puede ser confiable pero no válido (una báscula que siempre marca 2 kg de más). Si no es confiable, tampoco puede ser válido. Se prefieren instrumentos ya validados en población mexicana; si se adapta uno, hay que traducirlo y validarlo.",
+        "Antes del estudio se hace una prueba piloto con pocas personas para detectar preguntas confusas, medir el tiempo y corregir la logística. Los datos se capturan en una base con códigos y se protegen para mantener la confidencialidad."
+      ],
+      "perla": "Validez = mide lo que debe; confiabilidad = mide siempre igual. Alfa de Cronbach para consistencia interna y kappa para concordancia entre observadores."
+    },
+    {
+      "id": "m13",
+      "titulo": "Estadística descriptiva",
+      "puntos": [
+        "Media: el promedio; se afecta mucho por valores extremos. Mediana: el valor central al ordenar los datos; resiste los extremos. Moda: el valor más frecuente.",
+        "Dispersión: el rango (máximo menos mínimo), la desviación estándar (cuánto se alejan los datos de la media, en las mismas unidades) y el rango intercuartílico (del percentil 25 al 75). Con datos normales se reporta media ± desviación estándar; con datos sesgados, mediana y rango intercuartílico.",
+        "En la distribución normal (campana de Gauss) la media, la mediana y la moda coinciden; cerca de 68 % de los datos cae a ±1 desviación estándar, 95 % a ±2 (exactamente ±1.96) y 99.7 % a ±3.",
+        "Si la cola se alarga a la derecha (sesgo positivo, como los ingresos o los días de hospitalización), la media queda por arriba de la mediana; si se alarga a la izquierda, por debajo.",
+        "Gráficas: barras para variables cualitativas, histograma para cuantitativas continuas, caja y bigotes para mostrar mediana y dispersión, y dispersión (puntos) para la relación entre dos variables cuantitativas."
+      ],
+      "perla": "Datos sesgados → mediana y rango intercuartílico; datos normales → media ± desviación estándar. ±1.96 DE abarca 95 %."
+    },
+    {
+      "id": "m14",
+      "titulo": "Estadística inferencial: valor p, intervalos de confianza y pruebas",
+      "puntos": [
+        "El valor p es la probabilidad de obtener un resultado igual o más extremo que el observado si la hipótesis nula fuera cierta. Si p < 0.05 (el alfa elegido), se rechaza la H0. No mide la importancia clínica ni la probabilidad de que la hipótesis sea verdadera.",
+        "El intervalo de confianza de 95 % es el rango de valores compatible con los datos para el efecto real. Si en una diferencia incluye el 0, o en un RR/OR incluye el 1, el resultado no es estadísticamente significativo. Su ancho muestra la precisión: más estrecho = más preciso.",
+        "Error tipo I (alfa): rechazar la H0 cuando es cierta (un falso positivo, encontrar un efecto que no existe). Error tipo II (beta): no rechazarla cuando es falsa (un falso negativo). El poder (1 − beta) es la probabilidad de detectar un efecto real; se busca 80 % o más.",
+        "Elegir la prueba: dos medias con datos normales → t de Student (pareada si son las mismas personas antes y después); tres o más medias → ANOVA; datos no normales u ordinales → U de Mann-Whitney, Wilcoxon o Kruskal-Wallis; proporciones o variables cualitativas → chi cuadrada (prueba exacta de Fisher si las frecuencias esperadas son pequeñas).",
+        "Correlación: Pearson para dos variables cuantitativas con relación lineal y Spearman para ordinales o no normales (r va de −1 a +1). Regresión: lineal para desenlaces cuantitativos, logística para dicotómicos (da OR ajustados) y de Cox para tiempo hasta un evento; la supervivencia se grafica con Kaplan-Meier."
+      ],
+      "perla": "IC 95 % de un RR u OR que cruza el 1 = no significativo. Error tipo I = falso positivo (alfa); tipo II = falso negativo (beta)."
+    },
+    {
+      "id": "m15",
+      "titulo": "Sesgos, confusión y validez de un estudio",
+      "puntos": [
+        "El error aleatorio (azar) se reduce aumentando la muestra y se expresa con el valor p y el intervalo de confianza. El sesgo es un error sistemático: desvía los resultados siempre hacia un lado y NO se corrige con más pacientes.",
+        "Sesgos de selección: cuando los participantes no representan a la población o los grupos difieren desde el inicio. Ejemplos: sesgo de Berkson (usar solo pacientes hospitalizados), del trabajador sano, del voluntario, y pérdidas desiguales en el seguimiento.",
+        "Sesgos de información o medición: cuando se mide mal la exposición o el desenlace. Ejemplos: sesgo de memoria, del entrevistador, efecto Hawthorne (las personas cambian su conducta al saberse observadas) y mala clasificación. El cegamiento y los instrumentos estandarizados los reducen.",
+        "La confusión se controla en el diseño (aleatorización, restricción, pareamiento) o en el análisis (estratificación y análisis multivariado o ajustado). Otros sesgos importantes son el de publicación (se publican más los estudios positivos) y, en tamizajes, el de tiempo de anticipación (adelantar el diagnóstico parece alargar la supervivencia).",
+        "Validez interna: que los resultados sean ciertos para los participantes del estudio (sin sesgos). Validez externa: que se puedan generalizar a otras poblaciones. Sin validez interna, la externa no importa."
+      ],
+      "perla": "Más pacientes reducen el error aleatorio, pero no el sesgo. La aleatorización es la mejor forma de controlar la confusión."
+    },
+    {
+      "id": "m16",
+      "titulo": "Pruebas diagnósticas",
+      "puntos": [
+        "Una prueba se evalúa contra un estándar de referencia (estándar de oro) en una tabla de 2 × 2: verdaderos positivos (VP), falsos positivos (FP), falsos negativos (FN) y verdaderos negativos (VN). Se reporta con la guía STARD.",
+        "Sensibilidad = VP / (VP + FN): la capacidad de detectar a los enfermos. Especificidad = VN / (VN + FP): la capacidad de identificar a los sanos. Ambas dependen de la prueba, no de la prevalencia.",
+        "Una prueba muy sensible, si sale negativa, descarta la enfermedad (útil para tamizaje). Una muy específica, si sale positiva, la confirma. En inglés se resume como SnNout y SpPin.",
+        "Valor predictivo positivo = VP / (VP + FP): probabilidad de estar enfermo si la prueba es positiva. Valor predictivo negativo = VN / (VN + FN). Dependen de la prevalencia: si la prevalencia sube, el VPP sube y el VPN baja.",
+        "Razón de verosimilitud positiva = sensibilidad / (1 − especificidad); cuanto mayor de 10, mejor confirma. La negativa = (1 − sensibilidad) / especificidad; cuanto menor de 0.1, mejor descarta. La curva ROC compara puntos de corte: entre más área bajo la curva (cerca de 1), mejor la prueba."
+      ],
+      "perla": "Sensible y negativa descarta (tamizaje); específica y positiva confirma. Los valores predictivos cambian con la prevalencia."
+    },
+    {
+      "id": "m17",
+      "titulo": "Medidas de riesgo y de impacto: RR, OR, RAR y NNT",
+      "puntos": [
+        "Riesgo relativo (RR) = incidencia en expuestos / incidencia en no expuestos. RR = 1: sin asociación; > 1: factor de riesgo; < 1: factor protector. Se calcula en cohortes y ensayos clínicos.",
+        "Razón de momios (OR) = (a × d) / (b × c) en la tabla de 2 × 2. Es la medida de los estudios de casos y controles y de la regresión logística; cuando la enfermedad es rara (menos de 10 %), se parece al RR.",
+        "Reducción absoluta del riesgo (RAR) = riesgo en el grupo control − riesgo en el grupo tratado. Reducción relativa del riesgo (RRR) = RAR / riesgo del control (o 1 − RR). La RRR suele sonar más impresionante; la RAR dice el beneficio real.",
+        "Número necesario a tratar (NNT) = 1 / RAR: cuántos pacientes hay que tratar para evitar un evento. Si la RAR es 5 % (0.05), el NNT es 20. El número necesario a dañar (NND) = 1 / aumento absoluto del riesgo de un efecto adverso. Se redondea hacia arriba.",
+        "Riesgo atribuible en expuestos = incidencia en expuestos − incidencia en no expuestos: cuánta enfermedad se debe a la exposición y se evitaría al eliminarla."
+      ],
+      "perla": "NNT = 1 / RAR. Una RRR de 50 % puede ser una RAR de solo 1 % (NNT 100)."
+    },
+    {
+      "id": "m18",
+      "titulo": "Medicina basada en evidencia, revisiones sistemáticas y guías",
+      "puntos": [
+        "La medicina basada en evidencia tiene cinco pasos: preguntar (PICO), buscar la mejor evidencia, evaluarla críticamente (validez, resultados y aplicabilidad), aplicarla con el paciente y evaluar el resultado.",
+        "Pirámide de la evidencia, de mayor a menor solidez para preguntas de tratamiento: revisiones sistemáticas y metaanálisis de ensayos clínicos, ensayos clínicos aleatorizados, cohortes, casos y controles, series y reportes de caso y, al final, la opinión de expertos.",
+        "Una revisión sistemática busca, selecciona y evalúa TODOS los estudios sobre una pregunta con un protocolo explícito y reproducible (se reporta con PRISMA). El metaanálisis combina estadísticamente sus resultados y se grafica en un diagrama de bosque (forest plot); la heterogeneidad se mide con I². El sesgo de publicación se explora con la gráfica de embudo (funnel plot).",
+        "El sistema GRADE califica la certeza de la evidencia como alta, moderada, baja o muy baja (los ECA empiezan en alta y los observacionales en baja, y bajan o suben según sus fallas o fortalezas) y da recomendaciones fuertes o débiles (condicionales). En México, las Guías de Práctica Clínica se publican en el catálogo del CENETEC.",
+        "Para leer críticamente se usan las guías de reporte: CONSORT (ensayos clínicos), STROBE (observacionales), PRISMA (revisiones sistemáticas), STARD (pruebas diagnósticas), CARE (reportes de caso) y COREQ (investigación cualitativa)."
+      ],
+      "perla": "Cima de la pirámide: revisión sistemática con metaanálisis de ECA. GRADE: certeza alta, moderada, baja o muy baja; recomendación fuerte o débil."
+    },
+    {
+      "id": "m19",
+      "titulo": "Ética en investigación, protocolo y publicación",
+      "puntos": [
+        "Hitos éticos: el Código de Núremberg (1947, tras los experimentos nazis) estableció el consentimiento voluntario; la Declaración de Helsinki de la Asociación Médica Mundial (1964, revisada por última vez en 2024) guía la investigación médica; el Informe Belmont (1979) definió tres principios: respeto a las personas, beneficencia y justicia.",
+        "El consentimiento informado debe ser voluntario, comprensible y por escrito: explica objetivos, procedimientos, riesgos, beneficios, alternativas, confidencialidad y el derecho a retirarse en cualquier momento sin perder la atención médica. En menores se pide permiso de los padres y el asentimiento del niño.",
+        "En México rigen la Ley General de Salud, su Reglamento en Materia de Investigación para la Salud y la NOM-012-SSA3-2012. El Reglamento clasifica los estudios como sin riesgo (por ejemplo, revisión de expedientes), de riesgo mínimo (como una toma de sangre) y de riesgo mayor que el mínimo (como un ensayo con fármacos). Todo protocolo debe aprobarlo un Comité de Ética en Investigación (registrado ante la CONBIOÉTICA) y un Comité de Investigación; los ensayos con medicamentos también requieren a COFEPRIS.",
+        "Faltas a la integridad científica: fabricación (inventar datos), falsificación (alterarlos), plagio, publicación duplicada, autoría injustificada y ocultar conflictos de interés. Los conflictos de interés se declaran siempre; los datos personales se protegen.",
+        "El protocolo incluye título, planteamiento, marco teórico, justificación, objetivos, hipótesis, metodología, análisis estadístico, aspectos éticos, cronograma y presupuesto. El artículo científico sigue el formato IMRyD: Introducción, Métodos, Resultados y Discusión, más resumen y referencias; se envía a revistas con revisión por pares."
+      ],
+      "perla": "Belmont: respeto a las personas, beneficencia y justicia. En México, todo protocolo pasa por un Comité de Ética en Investigación y el paciente puede retirarse sin perder su atención."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Fundamentos de la investigación de un vistazo",
+      "imagen": "assets/img/infografias/investigacion-infografia.svg",
+      "alt": "Infografía de Fundamentos de la investigación: la idea clave de cada tema, del método científico a la ética en investigación"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama de flujo: el proceso de investigación",
+      "imagen": "assets/img/infografias/investigacion-algoritmo.svg",
+      "alt": "Pasos de una investigación: problema, marco teórico, hipótesis, diseño, muestra, comité de ética, recolección, análisis y publicación"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Método científico",
+      "frente": "Tres características de la investigación científica",
+      "reverso": "Sistemática, rigurosa y empírica (además de reproducible)."
+    },
+    {
+      "tema": "Método científico",
+      "frente": "Qué estudia la investigación clínica",
+      "reverso": "Personas enfermas o sanas: diagnóstico, tratamiento, pronóstico y prevención."
+    },
+    {
+      "tema": "Método científico",
+      "frente": "Qué es el protocolo de investigación",
+      "reverso": "El documento que describe por adelantado la pregunta, el método, el análisis y los aspectos éticos del estudio."
+    },
+    {
+      "tema": "Método científico",
+      "frente": "Tres pilares de la medicina basada en evidencia",
+      "reverso": "Mejor evidencia disponible, experiencia clínica y valores y preferencias del paciente."
+    },
+    {
+      "tema": "Alcance de la investigación",
+      "frente": "Alcance para un tema casi no estudiado",
+      "reverso": "Exploratorio."
+    },
+    {
+      "tema": "Alcance de la investigación",
+      "frente": "Qué mide un estudio correlacional",
+      "reverso": "El grado de asociación entre variables, sin probar causalidad."
+    },
+    {
+      "tema": "Alcance de la investigación",
+      "frente": "Qué hace el investigador en un experimento",
+      "reverso": "Manipula la variable independiente, asigna al azar y controla las demás variables."
+    },
+    {
+      "tema": "Alcance de la investigación",
+      "frente": "Dos explicaciones de una asociación que no es causal",
+      "reverso": "Variable confusora y causalidad inversa (también el azar o un sesgo)."
+    },
+    {
+      "tema": "Enfoques de investigación",
+      "frente": "Qué es la saturación teórica",
+      "reverso": "El punto en que nuevas entrevistas u observaciones ya no aportan ideas nuevas en un estudio cualitativo."
+    },
+    {
+      "tema": "Enfoques de investigación",
+      "frente": "Diseño cualitativo que estudia la experiencia vivida",
+      "reverso": "Fenomenología."
+    },
+    {
+      "tema": "Enfoques de investigación",
+      "frente": "Qué es la triangulación",
+      "reverso": "Contrastar varias fuentes, métodos o investigadores para dar credibilidad a los hallazgos cualitativos."
+    },
+    {
+      "tema": "Enfoques de investigación",
+      "frente": "Tipo de muestreo típico del enfoque cualitativo",
+      "reverso": "Intencional (por conveniencia teórica o bola de nieve), no probabilístico."
+    },
+    {
+      "tema": "Problema y pregunta PICO",
+      "frente": "Qué significa la O de PICO",
+      "reverso": "Outcome: el desenlace que se quiere medir."
+    },
+    {
+      "tema": "Problema y pregunta PICO",
+      "frente": "Qué evalúan los criterios FINER",
+      "reverso": "Que la pregunta sea factible, interesante, novedosa, ética y relevante."
+    },
+    {
+      "tema": "Problema y pregunta PICO",
+      "frente": "Qué contiene la justificación",
+      "reverso": "Por qué importa el problema: magnitud, beneficio, vacío de conocimiento y factibilidad."
+    },
+    {
+      "tema": "Problema y pregunta PICO",
+      "frente": "Error común al plantear un problema",
+      "reverso": "Hacerlo demasiado amplio o vago, sin variables medibles."
+    },
+    {
+      "tema": "Marco teórico y búsqueda",
+      "frente": "Operador booleano para sumar sinónimos",
+      "reverso": "OR (amplía la búsqueda)."
+    },
+    {
+      "tema": "Marco teórico y búsqueda",
+      "frente": "Ejemplo de fuente primaria",
+      "reverso": "Un artículo original de un ensayo clínico o una cohorte."
+    },
+    {
+      "tema": "Marco teórico y búsqueda",
+      "frente": "Qué son los MeSH",
+      "reverso": "Descriptores controlados de PubMed/MEDLINE para indexar y buscar artículos."
+    },
+    {
+      "tema": "Marco teórico y búsqueda",
+      "frente": "Estilo de citas más usado en revistas médicas",
+      "reverso": "Vancouver: referencias numeradas en orden de aparición."
+    },
+    {
+      "tema": "Hipótesis y objetivos",
+      "frente": "Qué afirma la hipótesis nula",
+      "reverso": "Que no hay diferencia ni asociación entre los grupos o variables."
+    },
+    {
+      "tema": "Hipótesis y objetivos",
+      "frente": "Qué estudios pueden no tener hipótesis",
+      "reverso": "Los exploratorios y los descriptivos que solo miden frecuencias."
+    },
+    {
+      "tema": "Hipótesis y objetivos",
+      "frente": "Cómo se redacta un objetivo",
+      "reverso": "Con un verbo en infinitivo medible: determinar, comparar, estimar, identificar."
+    },
+    {
+      "tema": "Hipótesis y objetivos",
+      "frente": "Hipótesis de una cola",
+      "reverso": "La que indica la dirección de la diferencia (mayor o menor)."
+    },
+    {
+      "tema": "Variables y medición",
+      "frente": "Escala de un grupo sanguíneo",
+      "reverso": "Nominal."
+    },
+    {
+      "tema": "Variables y medición",
+      "frente": "Escala de la escala de Glasgow o el estadio de un tumor",
+      "reverso": "Ordinal."
+    },
+    {
+      "tema": "Variables y medición",
+      "frente": "Diferencia entre intervalo y razón",
+      "reverso": "La de razón tiene cero absoluto (peso); la de intervalo, cero arbitrario (°C)."
+    },
+    {
+      "tema": "Variables y medición",
+      "frente": "Qué es una definición operacional",
+      "reverso": "La forma exacta y medible en que se registrará una variable en el estudio."
+    },
+    {
+      "tema": "Diseños descriptivos",
+      "frente": "Qué mide un estudio transversal",
+      "reverso": "La prevalencia, porque mide exposición y enfermedad al mismo tiempo."
+    },
+    {
+      "tema": "Diseños descriptivos",
+      "frente": "Unidad de análisis de un estudio ecológico",
+      "reverso": "Grupos o poblaciones, no individuos."
+    },
+    {
+      "tema": "Diseños descriptivos",
+      "frente": "Fórmula de incidencia",
+      "reverso": "Casos nuevos / población en riesgo durante un periodo."
+    },
+    {
+      "tema": "Diseños descriptivos",
+      "frente": "Limitación principal del reporte de caso",
+      "reverso": "No tiene grupo de comparación ni permite inferir causalidad."
+    },
+    {
+      "tema": "Casos y controles y cohortes",
+      "frente": "Medida de asociación de casos y controles",
+      "reverso": "Razón de momios (OR)."
+    },
+    {
+      "tema": "Casos y controles y cohortes",
+      "frente": "Medida de asociación de una cohorte",
+      "reverso": "Riesgo relativo (RR), a partir de la incidencia."
+    },
+    {
+      "tema": "Casos y controles y cohortes",
+      "frente": "Sesgo típico de casos y controles",
+      "reverso": "Sesgo de memoria (recuerdo)."
+    },
+    {
+      "tema": "Casos y controles y cohortes",
+      "frente": "Único criterio de Bradford Hill indispensable",
+      "reverso": "Temporalidad: la causa debe preceder al efecto."
+    },
+    {
+      "tema": "Ensayo clínico",
+      "frente": "Qué controla la aleatorización",
+      "reverso": "Los confusores conocidos y desconocidos, al repartirlos por igual entre grupos."
+    },
+    {
+      "tema": "Ensayo clínico",
+      "frente": "Qué es el doble ciego",
+      "reverso": "Ni el paciente ni quien lo trata o evalúa saben qué tratamiento recibe."
+    },
+    {
+      "tema": "Ensayo clínico",
+      "frente": "Objetivo de la fase I",
+      "reverso": "Seguridad, tolerancia y dosis, en pocas personas."
+    },
+    {
+      "tema": "Ensayo clínico",
+      "frente": "Guía para reportar un ensayo clínico",
+      "reverso": "CONSORT."
+    },
+    {
+      "tema": "Muestra y muestreo",
+      "frente": "Muestreo que sortea escuelas completas",
+      "reverso": "Por conglomerados."
+    },
+    {
+      "tema": "Muestra y muestreo",
+      "frente": "Muestreo útil en poblaciones ocultas o difíciles de encontrar",
+      "reverso": "Bola de nieve."
+    },
+    {
+      "tema": "Muestra y muestreo",
+      "frente": "Cuatro datos para calcular el tamaño de muestra",
+      "reverso": "Error alfa, poder, variabilidad y tamaño del efecto esperado (más las pérdidas)."
+    },
+    {
+      "tema": "Muestra y muestreo",
+      "frente": "Muestreo con subgrupos y sorteo dentro de cada uno",
+      "reverso": "Estratificado."
+    },
+    {
+      "tema": "Recolección de datos",
+      "frente": "Qué evalúa el alfa de Cronbach",
+      "reverso": "La consistencia interna (confiabilidad) de un cuestionario."
+    },
+    {
+      "tema": "Recolección de datos",
+      "frente": "Qué mide el índice kappa",
+      "reverso": "La concordancia entre observadores más allá del azar."
+    },
+    {
+      "tema": "Recolección de datos",
+      "frente": "Báscula que siempre marca 2 kg de más",
+      "reverso": "Confiable (consistente) pero no válida (inexacta)."
+    },
+    {
+      "tema": "Recolección de datos",
+      "frente": "Para qué sirve la prueba piloto",
+      "reverso": "Detectar fallas del instrumento y de la logística antes del estudio."
+    },
+    {
+      "tema": "Estadística descriptiva",
+      "frente": "Medida de tendencia central que resiste valores extremos",
+      "reverso": "La mediana."
+    },
+    {
+      "tema": "Estadística descriptiva",
+      "frente": "Porcentaje de datos entre ±2 desviaciones estándar en una normal",
+      "reverso": "Alrededor de 95 %."
+    },
+    {
+      "tema": "Estadística descriptiva",
+      "frente": "En sesgo positivo, ¿dónde queda la media?",
+      "reverso": "Por arriba de la mediana."
+    },
+    {
+      "tema": "Estadística descriptiva",
+      "frente": "Gráfica para una variable cuantitativa continua",
+      "reverso": "Histograma."
+    },
+    {
+      "tema": "Estadística inferencial",
+      "frente": "Prueba para comparar tres o más medias",
+      "reverso": "ANOVA."
+    },
+    {
+      "tema": "Estadística inferencial",
+      "frente": "Prueba para comparar proporciones",
+      "reverso": "Chi cuadrada (exacta de Fisher si las frecuencias esperadas son pequeñas)."
+    },
+    {
+      "tema": "Estadística inferencial",
+      "frente": "Qué es el error tipo I",
+      "reverso": "Rechazar una hipótesis nula verdadera: encontrar un efecto que no existe (falso positivo)."
+    },
+    {
+      "tema": "Estadística inferencial",
+      "frente": "Cuándo un RR no es significativo según su IC 95 %",
+      "reverso": "Cuando el intervalo incluye el 1."
+    },
+    {
+      "tema": "Sesgos y validez",
+      "frente": "Qué es el efecto Hawthorne",
+      "reverso": "Cambio de conducta de las personas por saberse observadas."
+    },
+    {
+      "tema": "Sesgos y validez",
+      "frente": "Sesgo de usar solo pacientes hospitalizados",
+      "reverso": "Sesgo de Berkson (de selección)."
+    },
+    {
+      "tema": "Sesgos y validez",
+      "frente": "Dos formas de controlar la confusión en el análisis",
+      "reverso": "Estratificación y análisis multivariado (ajustado)."
+    },
+    {
+      "tema": "Sesgos y validez",
+      "frente": "Qué es la validez externa",
+      "reverso": "La posibilidad de generalizar los resultados a otras poblaciones."
+    },
+    {
+      "tema": "Pruebas diagnósticas",
+      "frente": "Fórmula de sensibilidad",
+      "reverso": "VP / (VP + FN)."
+    },
+    {
+      "tema": "Pruebas diagnósticas",
+      "frente": "Fórmula de especificidad",
+      "reverso": "VN / (VN + FP)."
+    },
+    {
+      "tema": "Pruebas diagnósticas",
+      "frente": "Qué le pasa al VPP si aumenta la prevalencia",
+      "reverso": "Aumenta (y el VPN disminuye)."
+    },
+    {
+      "tema": "Pruebas diagnósticas",
+      "frente": "Propiedad deseable en una prueba de tamizaje",
+      "reverso": "Alta sensibilidad, para no dejar enfermos sin detectar."
+    },
+    {
+      "tema": "Medidas de riesgo e impacto",
+      "frente": "Fórmula del NNT",
+      "reverso": "1 / reducción absoluta del riesgo."
+    },
+    {
+      "tema": "Medidas de riesgo e impacto",
+      "frente": "Fórmula de la razón de momios",
+      "reverso": "(a × d) / (b × c)."
+    },
+    {
+      "tema": "Medidas de riesgo e impacto",
+      "frente": "Qué significa un RR de 0.7",
+      "reverso": "Factor protector: 30 % menos riesgo relativo en los expuestos."
+    },
+    {
+      "tema": "Medidas de riesgo e impacto",
+      "frente": "Cuándo el OR se parece al RR",
+      "reverso": "Cuando la enfermedad es rara (prevalencia baja, menor de 10 %)."
+    },
+    {
+      "tema": "Medicina basada en evidencia",
+      "frente": "Gráfica que muestra los resultados de un metaanálisis",
+      "reverso": "Diagrama de bosque (forest plot)."
+    },
+    {
+      "tema": "Medicina basada en evidencia",
+      "frente": "Gráfica para explorar sesgo de publicación",
+      "reverso": "Gráfica de embudo (funnel plot)."
+    },
+    {
+      "tema": "Medicina basada en evidencia",
+      "frente": "Cuatro niveles de certeza de GRADE",
+      "reverso": "Alta, moderada, baja y muy baja."
+    },
+    {
+      "tema": "Medicina basada en evidencia",
+      "frente": "Guía de reporte de una revisión sistemática",
+      "reverso": "PRISMA."
+    },
+    {
+      "tema": "Ética y publicación",
+      "frente": "Tres principios del Informe Belmont",
+      "reverso": "Respeto a las personas, beneficencia y justicia."
+    },
+    {
+      "tema": "Ética y publicación",
+      "frente": "Qué es el formato IMRyD",
+      "reverso": "Introducción, Métodos, Resultados y Discusión: la estructura del artículo científico."
+    },
+    {
+      "tema": "Ética y publicación",
+      "frente": "Diferencia entre fabricación y falsificación",
+      "reverso": "Fabricar es inventar datos; falsificar es alterarlos o manipularlos."
+    },
+    {
+      "tema": "Ética y publicación",
+      "frente": "Ejemplo de investigación sin riesgo según el Reglamento mexicano",
+      "reverso": "Revisión de expedientes clínicos sin intervenir en los pacientes."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "¿Por qué investigar? Del consultorio a la evidencia",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Explorar, describir, relacionar o explicar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "Números y palabras: dos formas de conocer",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "Una buena pregunta es la mitad de la respuesta",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "Cómo buscar en PubMed sin perderse",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "La hipótesis nula: la que intentamos rechazar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Independiente, dependiente y la que confunde",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "La foto del momento: estudios transversales",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "De la enfermedad a la causa y de la causa a la enfermedad",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Azar, ciego y placebo: el estándar de oro",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "¿A cuántos y a quiénes estudiar?",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Encuestas, entrevistas y la prueba de que miden bien",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Media, mediana y la campana de Gauss",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Qué significa realmente p < 0.05",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "Los enemigos silenciosos de un buen estudio",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Sensibilidad, especificidad y la tabla de 2 × 2",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "¿A cuántos pacientes hay que tratar?",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "La pirámide de la evidencia y el sistema GRADE",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "De Núremberg al consentimiento informado",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Método científico",
+        "modulo": "m1",
+        "caso": "Un residente nota que varios pacientes con psoriasis de su consulta tienen hígado graso y quiere saber si la relación es real.",
+        "pregunta": "¿Cuál es el siguiente paso del método científico después de observar el fenómeno?",
+        "opciones": [
+          "Publicar la observación como hallazgo",
+          "Iniciar tratamiento para hígado graso a todos",
+          "Plantear el problema y revisar lo que ya se sabe",
+          "Calcular el valor p con sus pacientes"
+        ],
+        "correcta": 2,
+        "explicacion": "Tras la observación se plantea el problema y se revisa la literatura; después viene la hipótesis y el diseño."
+      },
+      {
+        "tema": "Método científico",
+        "modulo": "m1",
+        "caso": "Un grupo estudia en ratones cómo una proteína regula la secreción de insulina.",
+        "pregunta": "¿Qué tipo de investigación en salud es?",
+        "opciones": [
+          "Clínica",
+          "Epidemiológica",
+          "De servicios de salud",
+          "Básica"
+        ],
+        "correcta": 3,
+        "explicacion": "La investigación básica estudia mecanismos biológicos en células, tejidos o modelos animales."
+      },
+      {
+        "tema": "Método científico",
+        "modulo": "m1",
+        "caso": "Una médica decide el tratamiento de su paciente considerando un ensayo clínico reciente, su experiencia y lo que el paciente prefiere.",
+        "pregunta": "¿Qué enfoque está aplicando?",
+        "opciones": [
+          "Investigación básica",
+          "Medicina defensiva",
+          "Estudio ecológico",
+          "Medicina basada en evidencia"
+        ],
+        "correcta": 3,
+        "explicacion": "La medicina basada en evidencia integra evidencia, experiencia clínica y preferencias del paciente."
+      },
+      {
+        "tema": "Alcance de la investigación",
+        "modulo": "m2",
+        "caso": "Un estudio encuentra que las ciudades con más venta de helados tienen más ahogamientos.",
+        "pregunta": "¿Cuál es la interpretación más correcta?",
+        "opciones": [
+          "Los helados causan ahogamientos",
+          "Hay que prohibir la venta de helados",
+          "Es una asociación que probablemente explica una tercera variable, como el calor",
+          "Es un experimento que prueba causalidad"
+        ],
+        "correcta": 2,
+        "explicacion": "El calor aumenta tanto el consumo de helado como el uso de albercas: es una variable confusora."
+      },
+      {
+        "tema": "Alcance de la investigación",
+        "modulo": "m2",
+        "caso": "Se investiga por primera vez un síndrome recién descrito del que solo hay tres reportes en el mundo.",
+        "pregunta": "¿Qué alcance de investigación corresponde?",
+        "opciones": [
+          "Exploratorio",
+          "Explicativo",
+          "Correlacional",
+          "Experimental"
+        ],
+        "correcta": 0,
+        "explicacion": "Cuando el tema es casi desconocido, el alcance inicial es exploratorio y sirve para generar hipótesis."
+      },
+      {
+        "tema": "Alcance de la investigación",
+        "modulo": "m2",
+        "caso": "Investigadores asignan al azar a 400 adultos con hipertensión a un fármaco nuevo o a placebo y miden la presión a 12 semanas.",
+        "pregunta": "¿Qué tipo de investigación es?",
+        "opciones": [
+          "Experimental (explicativa)",
+          "Descriptiva",
+          "Correlacional",
+          "Exploratoria"
+        ],
+        "correcta": 0,
+        "explicacion": "El investigador manipula la intervención y asigna al azar: es un experimento, el diseño explicativo por excelencia."
+      },
+      {
+        "tema": "Enfoques de investigación",
+        "modulo": "m3",
+        "caso": "Una enfermera quiere entender cómo viven las madres la hospitalización de su bebé prematuro en terapia intensiva.",
+        "pregunta": "¿Qué enfoque es el más adecuado?",
+        "opciones": [
+          "Cuantitativo con ensayo clínico",
+          "Estudio de cohorte",
+          "Metaanálisis",
+          "Cualitativo, con entrevistas a profundidad"
+        ],
+        "correcta": 3,
+        "explicacion": "Para comprender experiencias y significados se usa el enfoque cualitativo, por ejemplo con diseño fenomenológico."
+      },
+      {
+        "tema": "Enfoques de investigación",
+        "modulo": "m3",
+        "caso": "En un estudio con entrevistas, a partir de la entrevista 14 ya no aparecen temas nuevos.",
+        "pregunta": "¿Cómo se llama este punto?",
+        "opciones": [
+          "Poder estadístico",
+          "Significancia estadística",
+          "Tamaño del efecto",
+          "Saturación teórica"
+        ],
+        "correcta": 3,
+        "explicacion": "La saturación indica que la muestra cualitativa ya es suficiente."
+      },
+      {
+        "tema": "Enfoques de investigación",
+        "modulo": "m3",
+        "caso": "Un equipo aplica una encuesta a 600 pacientes sobre adherencia y luego entrevista a 20 que abandonaron el tratamiento para saber por qué.",
+        "pregunta": "¿Qué enfoque utiliza?",
+        "opciones": [
+          "Mixto",
+          "Solo cuantitativo",
+          "Solo cualitativo",
+          "Experimental"
+        ],
+        "correcta": 0,
+        "explicacion": "Combinar medición numérica y entrevistas en el mismo estudio es un enfoque mixto."
+      },
+      {
+        "tema": "Problema y pregunta PICO",
+        "modulo": "m4",
+        "caso": "Pregunta: en niños con otitis media aguda, ¿la amoxicilina comparada con observación vigilante reduce la duración del dolor?",
+        "pregunta": "¿Qué elemento PICO es 'observación vigilante'?",
+        "opciones": [
+          "Comparación",
+          "Población",
+          "Intervención",
+          "Desenlace"
+        ],
+        "correcta": 0,
+        "explicacion": "La comparación es la alternativa contra la que se compara la intervención (amoxicilina)."
+      },
+      {
+        "tema": "Problema y pregunta PICO",
+        "modulo": "m4",
+        "caso": "Un estudiante quiere hacer su tesis sobre 'el cáncer en México'.",
+        "pregunta": "¿Cuál es el principal problema de su planteamiento?",
+        "opciones": [
+          "No es relevante",
+          "Es demasiado amplio y no es específico",
+          "No es ético",
+          "Ya está resuelto"
+        ],
+        "correcta": 1,
+        "explicacion": "Un problema debe ser concreto, con población, variables y desenlace definidos."
+      },
+      {
+        "tema": "Problema y pregunta PICO",
+        "modulo": "m4",
+        "caso": "Un proyecto propone seguir a 50 000 personas durante 30 años con un presupuesto de una beca de servicio social.",
+        "pregunta": "¿Qué criterio FINER no cumple?",
+        "opciones": [
+          "Ético",
+          "Factible",
+          "Novedoso",
+          "Interesante"
+        ],
+        "correcta": 1,
+        "explicacion": "Sin tiempo ni recursos suficientes, el estudio no es factible."
+      },
+      {
+        "tema": "Marco teórico y búsqueda",
+        "modulo": "m5",
+        "caso": "Una interna busca en PubMed 'metformin AND pregnancy', obtiene muy pocos artículos y quiere incluir también los que usan el término 'gestational diabetes'.",
+        "pregunta": "¿Qué operador debe usar para agregar el término equivalente?",
+        "opciones": [
+          "AND",
+          "NOT",
+          "Comillas",
+          "OR"
+        ],
+        "correcta": 3,
+        "explicacion": "OR suma términos equivalentes y amplía los resultados."
+      },
+      {
+        "tema": "Marco teórico y búsqueda",
+        "modulo": "m5",
+        "caso": "Un residente usa como base de su marco teórico un metaanálisis de 2023 que resume 15 ensayos clínicos.",
+        "pregunta": "¿Qué tipo de fuente es el metaanálisis?",
+        "opciones": [
+          "Secundaria",
+          "Primaria",
+          "Terciaria",
+          "Gris"
+        ],
+        "correcta": 0,
+        "explicacion": "Las revisiones y metaanálisis resumen estudios originales: son fuentes secundarias."
+      },
+      {
+        "tema": "Marco teórico y búsqueda",
+        "modulo": "m5",
+        "caso": "En una tesis se copian tres párrafos de un artículo sin comillas ni referencia.",
+        "pregunta": "¿Qué falta ética se cometió?",
+        "opciones": [
+          "Falsificación de datos",
+          "Plagio",
+          "Conflicto de interés",
+          "Autoría honoraria"
+        ],
+        "correcta": 1,
+        "explicacion": "Usar texto ajeno sin citarlo es plagio, aunque no se haya cambiado ningún dato."
+      },
+      {
+        "tema": "Hipótesis y objetivos",
+        "modulo": "m6",
+        "caso": "Un ensayo compara un analgésico nuevo con paracetamol en dolor posoperatorio.",
+        "pregunta": "¿Cuál es la hipótesis nula?",
+        "opciones": [
+          "El analgésico nuevo es mejor",
+          "El paracetamol es mejor",
+          "No hay diferencia en el dolor entre ambos analgésicos",
+          "Ambos son peores que el placebo"
+        ],
+        "correcta": 2,
+        "explicacion": "La H0 plantea ausencia de diferencia; el análisis decide si se rechaza."
+      },
+      {
+        "tema": "Hipótesis y objetivos",
+        "modulo": "m6",
+        "caso": "Un estudio solo pretende estimar la prevalencia de anemia en escolares de una alcaldía.",
+        "pregunta": "¿Necesita forzosamente una hipótesis?",
+        "opciones": [
+          "Sí, siempre se necesita",
+          "No, es descriptivo",
+          "Sí, de una cola",
+          "Solo si es cualitativo"
+        ],
+        "correcta": 1,
+        "explicacion": "Los estudios descriptivos que solo estiman frecuencias pueden no plantear hipótesis."
+      },
+      {
+        "tema": "Hipótesis y objetivos",
+        "modulo": "m6",
+        "caso": "¿Cuál de las siguientes está redactada como objetivo de investigación?",
+        "pregunta": "Elige la mejor opción.",
+        "opciones": [
+          "Comparar la HbA1c a 6 meses entre pacientes con y sin educación en diabetes",
+          "La educación en diabetes es importante",
+          "¿Sirve la educación en diabetes?",
+          "Educar a todos los pacientes con diabetes"
+        ],
+        "correcta": 0,
+        "explicacion": "Un objetivo usa un verbo en infinitivo y define qué, en quién y cuándo se mide."
+      },
+      {
+        "tema": "Variables y medición",
+        "modulo": "m7",
+        "caso": "En un estudio se observa que quienes beben café tienen más cáncer de pulmón, pero también fuman más.",
+        "pregunta": "¿Qué papel tiene el tabaquismo?",
+        "opciones": [
+          "Variable dependiente",
+          "Variable independiente",
+          "Variable de intervalo",
+          "Variable confusora"
+        ],
+        "correcta": 3,
+        "explicacion": "El tabaquismo se asocia al café y causa cáncer de pulmón: es un confusor."
+      },
+      {
+        "tema": "Variables y medición",
+        "modulo": "m7",
+        "caso": "Se clasifica la insuficiencia cardiaca con la clase funcional NYHA I a IV.",
+        "pregunta": "¿Qué escala de medición es?",
+        "opciones": [
+          "Nominal",
+          "De razón",
+          "Ordinal",
+          "De intervalo"
+        ],
+        "correcta": 2,
+        "explicacion": "Son categorías con orden, pero la distancia entre ellas no es igual: escala ordinal."
+      },
+      {
+        "tema": "Variables y medición",
+        "modulo": "m7",
+        "caso": "Un ensayo evalúa si un programa de ejercicio reduce la HbA1c en pacientes con diabetes tipo 2.",
+        "pregunta": "¿Cuál es la variable dependiente?",
+        "opciones": [
+          "El programa de ejercicio",
+          "La edad",
+          "La HbA1c",
+          "El sexo"
+        ],
+        "correcta": 2,
+        "explicacion": "El desenlace medido (HbA1c) es la variable dependiente; el ejercicio es la independiente."
+      },
+      {
+        "tema": "Diseños descriptivos",
+        "modulo": "m8",
+        "caso": "Durante un día se encuesta a 2 000 adultos de Puebla y se les mide la glucosa para saber cuántos tienen diabetes.",
+        "pregunta": "¿Qué diseño es?",
+        "opciones": [
+          "Cohorte",
+          "Casos y controles",
+          "Ensayo clínico",
+          "Transversal"
+        ],
+        "correcta": 3,
+        "explicacion": "Mide la enfermedad en un solo momento para estimar su prevalencia."
+      },
+      {
+        "tema": "Diseños descriptivos",
+        "modulo": "m8",
+        "caso": "Se compara el consumo promedio de bebidas azucaradas y la tasa de obesidad de 32 entidades federativas.",
+        "pregunta": "¿Cuál es el riesgo principal de este diseño?",
+        "opciones": [
+          "Falacia ecológica",
+          "Sesgo de memoria",
+          "Pérdidas en el seguimiento",
+          "Falta de cegamiento"
+        ],
+        "correcta": 0,
+        "explicacion": "En un estudio ecológico no se sabe si las personas que beben más son las que tienen obesidad."
+      },
+      {
+        "tema": "Diseños descriptivos",
+        "modulo": "m8",
+        "caso": "Un servicio describe a un paciente con una reacción adversa nunca antes reportada a un antibiótico.",
+        "pregunta": "¿Qué tipo de publicación es?",
+        "opciones": [
+          "Serie de casos",
+          "Estudio transversal",
+          "Cohorte retrospectiva",
+          "Reporte de caso"
+        ],
+        "correcta": 3,
+        "explicacion": "Un solo paciente con algo inusual es un reporte de caso, útil para alertar pero sin grupo control."
+      },
+      {
+        "tema": "Casos y controles y cohortes",
+        "modulo": "m9",
+        "caso": "Se estudian 80 niños con un tumor raro y 160 niños sin el tumor, y se pregunta a las madres por exposición a plaguicidas en el embarazo.",
+        "pregunta": "¿Qué diseño es y qué medida usa?",
+        "opciones": [
+          "Cohorte; riesgo relativo",
+          "Casos y controles; razón de momios",
+          "Transversal; prevalencia",
+          "Ensayo clínico; NNT"
+        ],
+        "correcta": 1,
+        "explicacion": "Parte de la enfermedad y busca la exposición hacia atrás: casos y controles con OR."
+      },
+      {
+        "tema": "Casos y controles y cohortes",
+        "modulo": "m9",
+        "caso": "Se sigue durante 20 años a 10 000 trabajadores de una mina expuestos y no expuestos al sílice para ver quiénes desarrollan cáncer de pulmón, tuberculosis o EPOC.",
+        "pregunta": "¿Qué diseño es?",
+        "opciones": [
+          "Casos y controles",
+          "Ecológico",
+          "Serie de casos",
+          "Cohorte prospectiva"
+        ],
+        "correcta": 3,
+        "explicacion": "Parte de la exposición, sigue en el tiempo y permite estudiar varios desenlaces: cohorte."
+      },
+      {
+        "tema": "Casos y controles y cohortes",
+        "modulo": "m9",
+        "caso": "En el estudio anterior, las madres de los niños con tumor recordaron con más detalle los plaguicidas que las madres de los controles.",
+        "pregunta": "¿Qué sesgo es?",
+        "opciones": [
+          "Sesgo de selección por pérdidas",
+          "Sesgo de memoria",
+          "Falacia ecológica",
+          "Sesgo de publicación"
+        ],
+        "correcta": 1,
+        "explicacion": "Quien tiene la enfermedad recuerda más sus exposiciones: es un sesgo de información (memoria)."
+      },
+      {
+        "tema": "Ensayo clínico",
+        "modulo": "m10",
+        "caso": "En un ECA, 20 % de los pacientes del grupo del fármaco lo suspendió por náusea; los investigadores los analizan dentro del grupo del fármaco.",
+        "pregunta": "¿Qué tipo de análisis hicieron?",
+        "opciones": [
+          "Por intención de tratar",
+          "Por protocolo",
+          "De subgrupos",
+          "Interino"
+        ],
+        "correcta": 0,
+        "explicacion": "Analizar a cada paciente en el grupo asignado, cumpla o no, es intención de tratar."
+      },
+      {
+        "tema": "Ensayo clínico",
+        "modulo": "m10",
+        "caso": "Un fármaco ya aprobado y en venta se vigila en 50 000 pacientes para detectar efectos adversos raros.",
+        "pregunta": "¿Qué fase es?",
+        "opciones": [
+          "Fase IV",
+          "Fase I",
+          "Fase II",
+          "Fase III"
+        ],
+        "correcta": 0,
+        "explicacion": "La fase IV es poscomercialización (farmacovigilancia)."
+      },
+      {
+        "tema": "Ensayo clínico",
+        "modulo": "m10",
+        "caso": "Un antibiótico oral nuevo, más barato, se compara con el estándar intravenoso para demostrar que no es peor por más de 5 %.",
+        "pregunta": "¿Qué tipo de ensayo es?",
+        "opciones": [
+          "De superioridad",
+          "De equivalencia de dosis",
+          "Cuasiexperimento",
+          "De no inferioridad"
+        ],
+        "correcta": 3,
+        "explicacion": "Demostrar que no es peor que el estándar dentro de un margen es un ensayo de no inferioridad."
+      },
+      {
+        "tema": "Muestra y muestreo",
+        "modulo": "m11",
+        "caso": "Para una encuesta nacional se sortean 200 municipios y dentro de ellos se encuesta a todos los hogares de manzanas elegidas al azar.",
+        "pregunta": "¿Qué tipo de muestreo predomina?",
+        "opciones": [
+          "Por conveniencia",
+          "Bola de nieve",
+          "Por cuotas",
+          "Por conglomerados"
+        ],
+        "correcta": 3,
+        "explicacion": "Se sortean grupos completos (municipios, manzanas): muestreo por conglomerados."
+      },
+      {
+        "tema": "Muestra y muestreo",
+        "modulo": "m11",
+        "caso": "Un residente incluye en su tesis a los primeros 60 pacientes con apendicitis que llegan a urgencias.",
+        "pregunta": "¿Qué muestreo usó?",
+        "opciones": [
+          "Aleatorio simple",
+          "No probabilístico por conveniencia (casos consecutivos)",
+          "Estratificado",
+          "Sistemático"
+        ],
+        "correcta": 1,
+        "explicacion": "Tomar a quienes llegan es un muestreo no probabilístico; los casos consecutivos reducen, pero no eliminan, el sesgo."
+      },
+      {
+        "tema": "Muestra y muestreo",
+        "modulo": "m11",
+        "caso": "Un ensayo no encontró diferencia entre dos fármacos; tenía solo 30 pacientes por grupo.",
+        "pregunta": "¿Cuál es la explicación más probable?",
+        "opciones": [
+          "Falta de poder estadístico (riesgo de error tipo II)",
+          "Error tipo I",
+          "Sesgo de memoria",
+          "Falacia ecológica"
+        ],
+        "correcta": 0,
+        "explicacion": "Con muestras pequeñas el poder es bajo y puede no detectarse una diferencia real (error tipo II)."
+      },
+      {
+        "tema": "Recolección de datos",
+        "modulo": "m12",
+        "caso": "Dos radiólogos leen las mismas 200 radiografías de tórax para decidir si hay neumonía.",
+        "pregunta": "¿Qué estadístico evalúa su concordancia?",
+        "opciones": [
+          "Alfa de Cronbach",
+          "Índice kappa",
+          "Riesgo relativo",
+          "Coeficiente de variación"
+        ],
+        "correcta": 1,
+        "explicacion": "Kappa mide el acuerdo entre observadores corrigiendo el que se daría por azar."
+      },
+      {
+        "tema": "Recolección de datos",
+        "modulo": "m12",
+        "caso": "Un cuestionario de calidad de vida da resultados muy parecidos al aplicarlo dos veces a los mismos pacientes estables con una semana de diferencia.",
+        "pregunta": "¿Qué propiedad demuestra?",
+        "opciones": [
+          "Confiabilidad test-retest",
+          "Validez de contenido",
+          "Validez de criterio",
+          "Sensibilidad"
+        ],
+        "correcta": 0,
+        "explicacion": "Resultados consistentes en dos momentos indican confiabilidad test-retest."
+      },
+      {
+        "tema": "Recolección de datos",
+        "modulo": "m12",
+        "caso": "Un equipo quiere conocer las opiniones de 8 parteras tradicionales sobre la atención del parto, conversando con ellas juntas guiadas por un moderador.",
+        "pregunta": "¿Qué técnica usarán?",
+        "opciones": [
+          "Encuesta",
+          "Grupo focal",
+          "Análisis de documentos",
+          "Prueba de desempeño"
+        ],
+        "correcta": 1,
+        "explicacion": "Una conversación guiada con un grupo pequeño es un grupo focal o de discusión."
+      },
+      {
+        "tema": "Estadística descriptiva",
+        "modulo": "m13",
+        "caso": "Los días de hospitalización de 9 pacientes son 2, 2, 3, 3, 3, 4, 4, 5 y 40.",
+        "pregunta": "¿Qué medida describe mejor el valor típico?",
+        "opciones": [
+          "Media (7.3 días)",
+          "Mediana (3 días)",
+          "Rango (38 días)",
+          "Desviación estándar"
+        ],
+        "correcta": 1,
+        "explicacion": "El valor extremo de 40 jala la media; la mediana representa mejor al paciente típico."
+      },
+      {
+        "tema": "Estadística descriptiva",
+        "modulo": "m13",
+        "caso": "La talla de adultos sigue una distribución normal con media 165 cm y desviación estándar 7 cm.",
+        "pregunta": "¿Entre qué valores está cerca del 95 % de las personas?",
+        "opciones": [
+          "158 y 172 cm",
+          "144 y 186 cm",
+          "160 y 170 cm",
+          "151 y 179 cm"
+        ],
+        "correcta": 3,
+        "explicacion": "Media ± 2 desviaciones estándar: 165 ± 14 = 151 a 179 cm."
+      },
+      {
+        "tema": "Estadística descriptiva",
+        "modulo": "m13",
+        "caso": "Se quiere mostrar la relación entre la edad y la presión sistólica de 300 pacientes.",
+        "pregunta": "¿Qué gráfica es la más adecuada?",
+        "opciones": [
+          "Gráfica de dispersión",
+          "Gráfica de pastel",
+          "Gráfica de barras",
+          "Pictograma"
+        ],
+        "correcta": 0,
+        "explicacion": "Para dos variables cuantitativas se usa la gráfica de dispersión (puntos)."
+      },
+      {
+        "tema": "Estadística inferencial",
+        "modulo": "m14",
+        "caso": "Un estudio reporta un RR de 1.4 con IC 95 % de 0.9 a 2.1 para infarto en usuarios de un fármaco.",
+        "pregunta": "¿Cómo se interpreta?",
+        "opciones": [
+          "El fármaco aumenta 40 % el riesgo de forma significativa",
+          "El fármaco protege contra infarto",
+          "El valor p es menor de 0.05",
+          "No es estadísticamente significativo porque el intervalo incluye el 1"
+        ],
+        "correcta": 3,
+        "explicacion": "Si el IC 95 % de un RR cruza el 1, los datos son compatibles con ausencia de efecto."
+      },
+      {
+        "tema": "Estadística inferencial",
+        "modulo": "m14",
+        "caso": "Se compara la hemoglobina promedio (distribución normal) entre tres grupos de embarazadas con distintos suplementos.",
+        "pregunta": "¿Qué prueba estadística corresponde?",
+        "opciones": [
+          "t de Student",
+          "ANOVA",
+          "Chi cuadrada",
+          "Correlación de Spearman"
+        ],
+        "correcta": 1,
+        "explicacion": "Tres o más medias de una variable cuantitativa normal se comparan con ANOVA."
+      },
+      {
+        "tema": "Estadística inferencial",
+        "modulo": "m14",
+        "caso": "Un ensayo concluye que un fármaco funciona (p = 0.03), pero estudios posteriores más grandes demuestran que en realidad no tiene efecto.",
+        "pregunta": "¿Qué error cometió el primer estudio?",
+        "opciones": [
+          "Error tipo II",
+          "Sesgo de memoria",
+          "Falta de poder",
+          "Error tipo I"
+        ],
+        "correcta": 3,
+        "explicacion": "Encontrar un efecto que no existe es un falso positivo: error tipo I (alfa)."
+      },
+      {
+        "tema": "Sesgos y validez",
+        "modulo": "m15",
+        "caso": "Un estudio de cohorte en trabajadores de una fábrica encuentra menos mortalidad que en la población general, aunque estuvieron expuestos a un tóxico.",
+        "pregunta": "¿Qué sesgo explica mejor el hallazgo?",
+        "opciones": [
+          "Sesgo de memoria",
+          "Sesgo de tiempo de anticipación",
+          "Sesgo del trabajador sano",
+          "Efecto Hawthorne"
+        ],
+        "correcta": 2,
+        "explicacion": "Quienes trabajan suelen estar más sanos que la población general, que incluye a enfermos e incapacitados."
+      },
+      {
+        "tema": "Sesgos y validez",
+        "modulo": "m15",
+        "caso": "Un programa de tamizaje de cáncer parece alargar la supervivencia, pero la edad de muerte no cambia; solo se diagnostica antes.",
+        "pregunta": "¿Qué sesgo es?",
+        "opciones": [
+          "Sesgo de Berkson",
+          "Sesgo del entrevistador",
+          "Sesgo de publicación",
+          "Sesgo de tiempo de anticipación"
+        ],
+        "correcta": 3,
+        "explicacion": "Adelantar el diagnóstico alarga el tiempo medido desde él, sin que la persona viva más."
+      },
+      {
+        "tema": "Sesgos y validez",
+        "modulo": "m15",
+        "caso": "Un ensayo se hizo solo en hombres de 40 a 60 años sin otras enfermedades, con resultados muy sólidos.",
+        "pregunta": "¿Qué tipo de validez queda limitada?",
+        "opciones": [
+          "Validez interna",
+          "Confiabilidad",
+          "Validez externa",
+          "Validez de contenido"
+        ],
+        "correcta": 2,
+        "explicacion": "Los resultados pueden ser ciertos en ese grupo (validez interna), pero difíciles de generalizar a mujeres, ancianos o pacientes con comorbilidades."
+      },
+      {
+        "tema": "Pruebas diagnósticas",
+        "modulo": "m16",
+        "caso": "Una prueba rápida se aplica a 100 personas con la enfermedad confirmada: 90 salen positivas. En 200 sanos, 180 salen negativas.",
+        "pregunta": "¿Cuál es su sensibilidad?",
+        "opciones": [
+          "90 %",
+          "80 %",
+          "95 %",
+          "50 %"
+        ],
+        "correcta": 0,
+        "explicacion": "Sensibilidad = VP / total de enfermos = 90 / 100 = 90 %; la especificidad también es 90 % (180 / 200)."
+      },
+      {
+        "tema": "Pruebas diagnósticas",
+        "modulo": "m16",
+        "caso": "La misma prueba, con la misma sensibilidad y especificidad, se usa en una población donde la enfermedad es mucho más frecuente.",
+        "pregunta": "¿Qué cambia?",
+        "opciones": [
+          "Aumenta la especificidad",
+          "Aumenta el valor predictivo positivo",
+          "Disminuye la sensibilidad",
+          "Aumenta el valor predictivo negativo"
+        ],
+        "correcta": 1,
+        "explicacion": "Con mayor prevalencia, un resultado positivo tiene más probabilidad de ser verdadero: sube el VPP."
+      },
+      {
+        "tema": "Pruebas diagnósticas",
+        "modulo": "m16",
+        "caso": "Se busca una prueba inicial para tamizaje neonatal de una enfermedad metabólica grave y tratable.",
+        "pregunta": "¿Qué característica es la más importante?",
+        "opciones": [
+          "Alta especificidad",
+          "Alto valor predictivo positivo",
+          "Alta sensibilidad",
+          "Bajo costo sin importar la sensibilidad"
+        ],
+        "correcta": 2,
+        "explicacion": "En tamizaje importa no dejar enfermos sin detectar; los positivos se confirman después con una prueba específica."
+      },
+      {
+        "tema": "Medidas de riesgo e impacto",
+        "modulo": "m17",
+        "caso": "En un ensayo, 10 % del grupo placebo y 6 % del grupo de estatina tuvieron un infarto a 5 años.",
+        "pregunta": "¿Cuál es el NNT?",
+        "opciones": [
+          "4",
+          "25",
+          "40",
+          "10"
+        ],
+        "correcta": 1,
+        "explicacion": "RAR = 10 % − 6 % = 4 % = 0.04; NNT = 1 / 0.04 = 25 pacientes tratados 5 años para evitar un infarto."
+      },
+      {
+        "tema": "Medidas de riesgo e impacto",
+        "modulo": "m17",
+        "caso": "En el mismo ensayo, ¿cuál es la reducción relativa del riesgo?",
+        "pregunta": "Elige el valor correcto.",
+        "opciones": [
+          "4 %",
+          "40 %",
+          "60 %",
+          "25 %"
+        ],
+        "correcta": 1,
+        "explicacion": "RRR = RAR / riesgo del control = 4 / 10 = 40 % (o 1 − RR, con RR = 0.6)."
+      },
+      {
+        "tema": "Medidas de riesgo e impacto",
+        "modulo": "m17",
+        "caso": "En una cohorte, la incidencia de cáncer de vejiga es 30 por 1 000 en fumadores y 10 por 1 000 en no fumadores.",
+        "pregunta": "¿Cuál es el riesgo relativo?",
+        "opciones": [
+          "20",
+          "0.33",
+          "2",
+          "3"
+        ],
+        "correcta": 3,
+        "explicacion": "RR = 30 / 10 = 3: los fumadores tienen el triple de riesgo; el riesgo atribuible es 20 por 1 000."
+      },
+      {
+        "tema": "Medicina basada en evidencia",
+        "modulo": "m18",
+        "caso": "Para decidir si un tratamiento reduce la mortalidad, una médica encuentra varios tipos de estudios.",
+        "pregunta": "¿Cuál aporta la evidencia más sólida?",
+        "opciones": [
+          "Un estudio de cohorte grande",
+          "Revisión sistemática con metaanálisis de ensayos clínicos aleatorizados",
+          "Una serie de casos de un hospital de referencia",
+          "La opinión de un comité de expertos"
+        ],
+        "correcta": 1,
+        "explicacion": "En la pirámide de evidencia para tratamiento, la cima son las revisiones sistemáticas de ECA."
+      },
+      {
+        "tema": "Medicina basada en evidencia",
+        "modulo": "m18",
+        "caso": "En un metaanálisis de 12 ensayos, los resultados de cada estudio son muy diferentes entre sí (I² = 85 %).",
+        "pregunta": "¿Qué indica el I² alto?",
+        "opciones": [
+          "Sesgo de memoria",
+          "Que el efecto es muy preciso",
+          "Heterogeneidad importante entre los estudios",
+          "Ausencia de sesgo de publicación"
+        ],
+        "correcta": 2,
+        "explicacion": "El I² mide qué tanto difieren los resultados más allá del azar; mayor de 75 % es heterogeneidad alta."
+      },
+      {
+        "tema": "Medicina basada en evidencia",
+        "modulo": "m18",
+        "caso": "Una guía recomienda una intervención con 'recomendación débil, certeza de evidencia baja' según GRADE.",
+        "pregunta": "¿Qué significa para el médico?",
+        "opciones": [
+          "Que la decisión depende más de los valores y circunstancias del paciente",
+          "Que la intervención está prohibida",
+          "Que debe usarse en todos los pacientes",
+          "Que no hay ningún estudio al respecto"
+        ],
+        "correcta": 0,
+        "explicacion": "Una recomendación débil o condicional indica que la mejor opción puede variar según el paciente y sus preferencias."
+      },
+      {
+        "tema": "Ética y publicación",
+        "modulo": "m19",
+        "caso": "Un paciente que aceptó participar en un ensayo clínico decide retirarse al tercer mes.",
+        "pregunta": "¿Qué corresponde hacer?",
+        "opciones": [
+          "Negarle la consulta por romper el acuerdo",
+          "Respetar su decisión y seguir dándole la atención médica que necesita",
+          "Pedirle que pague el fármaco recibido",
+          "Seguir registrando sus datos sin avisarle"
+        ],
+        "correcta": 1,
+        "explicacion": "El derecho a retirarse sin consecuencias en la atención es parte del consentimiento informado."
+      },
+      {
+        "tema": "Ética y publicación",
+        "modulo": "m19",
+        "caso": "Un residente quiere revisar 300 expedientes para describir las complicaciones de una cirugía, sin contactar a los pacientes.",
+        "pregunta": "¿Cómo se clasifica según el Reglamento mexicano?",
+        "opciones": [
+          "Riesgo mínimo",
+          "Riesgo mayor que el mínimo",
+          "No necesita ningún comité",
+          "Investigación sin riesgo"
+        ],
+        "correcta": 3,
+        "explicacion": "La revisión de expedientes es investigación sin riesgo, pero aun así la revisa el comité y se protege la confidencialidad."
+      },
+      {
+        "tema": "Ética y publicación",
+        "modulo": "m19",
+        "caso": "Un investigador cambia algunos valores de glucosa para que su resultado sea significativo.",
+        "pregunta": "¿Qué falta a la integridad cometió?",
+        "opciones": [
+          "Plagio",
+          "Publicación duplicada",
+          "Falsificación de datos",
+          "Conflicto de interés"
+        ],
+        "correcta": 2,
+        "explicacion": "Alterar datos reales es falsificación; inventarlos sería fabricación."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/investigacion_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/investigacion_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/investigacion_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/investigacion_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/investigacion_hoja.pdf"
+      }
+    ]
+  }
+}

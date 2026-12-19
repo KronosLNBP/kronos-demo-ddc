@@ -2,12 +2,6 @@
   "_nota": "Cursos en preparación que se muestran como 'Próximamente' en el catálogo y en inicio. Al publicar un curso, quitarlo de aquí.",
   "cursos": [
     {
-      "id": "investigacion",
-      "titulo": "Fundamentos de la investigación",
-      "especialidad": "Metodología",
-      "fecha": "viernes 18 de diciembre"
-    },
-    {
       "id": "medicina-basica",
       "titulo": "Medicina básica (experimental)",
       "especialidad": "Introducción a la medicina",

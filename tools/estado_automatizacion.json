@@ -1,11 +1,5 @@
 {
- "lucid_pendientes": [
-  {
-   "id": "investigacion",
-   "titulo": "Fundamentos de la investigación",
-   "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"
-  }
- ],
+ "lucid_pendientes": [],
  "lucid_hechos": [
   {
    "id": "neumologia",
@@ -42,10 +36,14 @@
   {
    "id": "embriologia",
    "lucid": "825c2ed1-3c15-4485-9c5a-af773961b046"
+  },
+  {
+   "id": "investigacion",
+   "lucid": "2d823684-e2bf-4a49-ab7c-faa2ba10408d"
   }
  ],
  "egreso_preguntas": 215,
- "ultima_corrida": "2026-12-17",
+ "ultima_corrida": "2026-12-18",
  "glosario_cursos": [
   "cardiologia",
   "endocrinologia",
@@ -58,7 +56,8 @@
   "ddc",
   "metabolismo",
   "historia-medicina",
-  "embriologia"
+  "embriologia",
+  "investigacion"
  ],
  "ultima_mejora_nocturna": "2026-12-18",
  "cursos_sin_mapa": [

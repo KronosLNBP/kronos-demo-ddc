@@ -36,7 +36,7 @@
       "id": "publica",
       "nombre": "Salud pública",
       "icono": "📊",
-      "cursos": [],
+      "cursos": ["investigacion"],
       "egreso": ["Salud pública", "Medicina preventiva", "Epidemiología", "Bioestadística", "Medicina familiar"],
       "prioridad": ["Niveles de prevención", "Medidas epidemiológicas", "Tipos de estudio y sesgos", "Normas Oficiales Mexicanas", "Determinantes sociales de la salud"]
     }
@@ -46,7 +46,7 @@
     { "mes": 2, "titulo": "Medicina interna II", "areas": ["interna"], "cursos": ["endocrinologia", "metabolismo", "dermatologia", "microbiologia"], "meta": "Un curso por semana. Al final del mes, tu primer simulador ENARM para medir tu punto de partida." },
     { "mes": 3, "titulo": "Cirugía y urgencias", "areas": ["cirugia"], "cursos": ["cirugia"], "meta": "Cirugía General en dos semanas; las otras dos, casos de egreso de cirugía y urgencias y dos casos de alta complejidad." },
     { "mes": 4, "titulo": "Pediatría", "areas": ["pediatria"], "cursos": ["ddc"], "meta": "Displasia del desarrollo de la cadera y casos de egreso de pediatría. Simulador ENARM al cierre del mes." },
-    { "mes": 5, "titulo": "Ginecología, obstetricia y salud pública", "areas": ["gineco", "publica"], "cursos": ["embriologia"], "meta": "Embriología, casos de egreso de obstetricia, ginecología y salud pública." },
+    { "mes": 5, "titulo": "Ginecología, obstetricia y salud pública", "areas": ["gineco", "publica"], "cursos": ["embriologia", "investigacion"], "meta": "Embriología y Fundamentos de la investigación, casos de egreso de obstetricia, ginecología y salud pública." },
     { "mes": 6, "titulo": "Intensivo final", "areas": ["interna", "pediatria", "gineco", "cirugia", "publica"], "cursos": [], "intensivo": true, "meta": "Un simulador ENARM cada semana, repaso diario de flash cards (las de hoy), todos los casos de alta complejidad y repaso de las áreas con menor porcentaje. La última semana, solo repaso ligero y descanso." }
   ],
   "casos": [
