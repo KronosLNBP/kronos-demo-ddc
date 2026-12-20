@@ -2540,7 +2540,7 @@
   {
    "n": 196,
    "area": "Farmacología",
-   "caso": "Mujer de 19 años que llega a urgencias 6 horas después de tomar 30 tabletas de paracetamol de 500 mg tras una discusión familiar. Tiene náusea leve; sus signos vitales son normales. La concentración sérica de paracetamol a las 4 horas estaba por arriba de la línea de tratamiento del nomograma.",
+   "caso": "Mujer de 19 años que llega a urgencias 6 horas después de tomar 30 tabletas de paracetamol de 500 mg tras una discusión familiar. Tiene náusea leve; sus signos vitales son normales. La concentración sérica de paracetamol que se mide a su llegada queda por arriba de la línea de tratamiento del nomograma.",
    "pregunta": "¿Cuál es el antídoto indicado?",
    "opciones": [
     "Flumazenil",

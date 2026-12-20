@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.7",
+  "actual": "7.8",
   "historial": [
+    {
+      "version": "7.8",
+      "fecha": "20 de diciembre de 2026",
+      "cambios": "Mejora nocturna: en el historial de versiones, la palabra \"experimental\" ya no hereda el tamaño ni el color de la fecha, y se corrigió la redacción de un caso de egreso (intoxicación por paracetamol)."
+    },
     {
       "version": "7.7",
       "fecha": "20 de diciembre de 2026",
