@@ -314,6 +314,15 @@
       "horas": "—",
       "recursos": [],
       "disponible": false
+    },
+    {
+      "id": "fisioterapia",
+      "titulo": "Fisioterapia (experimental)",
+      "especialidad": "Rehabilitación",
+      "fecha": "febrero de 2027",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false
     }
   ],
   "videos3d": [
@@ -435,7 +444,9 @@
       "especialidad": "Cómo estudiar en Kronos",
       "video": "assets/videos/intro-diagramas.mp4",
       "poster": "assets/img/posters/intro-diagramas.jpg",
-      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo."
+      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo.",
+      "paso": 3,
+      "soloCurso": true
     },
     {
       "id": "kronos-examenes",
@@ -443,7 +454,9 @@
       "especialidad": "Cómo estudiar en Kronos",
       "video": "assets/videos/intro-examenes.mp4",
       "poster": "assets/img/posters/intro-examenes.jpg",
-      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo."
+      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo.",
+      "paso": 5,
+      "soloCurso": true
     },
     {
       "id": "kronos-examenes-2",
@@ -451,7 +464,9 @@
       "especialidad": "Cómo estudiar en Kronos",
       "video": "assets/videos/intro-examenes-2.mp4",
       "poster": "assets/img/posters/intro-examenes-2.jpg",
-      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo."
+      "texto": "Así se estudia en KronosMedicine. Pruébalo gratis en el curso demo.",
+      "paso": 4,
+      "soloCurso": true
     }
   ]
 }

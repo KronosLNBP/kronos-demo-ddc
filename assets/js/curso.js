@@ -146,6 +146,20 @@ function mostrarSeccion() {
 /* ---------- Inicio ---------- */
 function renderVideos3d() {
   fetch('content/plataforma.json').then((r) => r.json()).then((d) => {
+    // Videos cortos de "Cómo estudiar": van junto a su paso (campo "paso" en plataforma.json).
+    (d.videos3d || []).filter((v) => v.paso).forEach((v) => {
+      const li = document.querySelectorAll('.pasos-estudio li')[v.paso - 1];
+      if (!li || li.querySelector('.paso-video')) return;
+      li.insertAdjacentHTML('beforeend', `<button type="button" class="paso-video" aria-expanded="false">▶ Ver video</button>
+        <video class="paso-reproductor" src="${esc(v.video)}" poster="${esc(v.poster)}" controls preload="none" playsinline hidden title="${esc(v.titulo)}"></video>`);
+      const b = li.querySelector('.paso-video'); const vid = li.querySelector('video');
+      b.addEventListener('click', () => {
+        const abrir = vid.hidden;
+        vid.hidden = !abrir; b.setAttribute('aria-expanded', String(abrir)); b.textContent = abrir ? '✕ Cerrar video' : '▶ Ver video';
+        if (abrir) vid.play().catch(() => {}); else vid.pause();
+      });
+      vid.addEventListener('error', () => { b.remove(); vid.remove(); });
+    });
     const lista = (d.videos3d || []).filter((v) => v.curso === CURSO);
     if (!lista.length) return;
     $('v3dLista').innerHTML = lista.map((v) => `

@@ -83,7 +83,9 @@
       "aprobado": false,
       "experimental": true,
       "nota": "Curso experimental sin mapa del Dr. Díaz Campuzano. NO entra en el calendario automático: se hace solo cuando Manuel lo ordene en el chat, el día que lo pida, sin mover el orden base (no cuenta como curso del día ni recorre los mapas pendientes ni Medicina básica).",
-      "a_pedido": true
+      "a_pedido": true,
+      "especial": true,
+      "respaldo": "Centro Psicológico Integral · Erika Rincón (https://centropsicolgicointegral.lovable.app/)"
     },
     {
       "id": "primeros-auxilios",
@@ -92,6 +94,15 @@
       "a_pedido": true,
       "experimental": true,
       "nota": "Curso experimental sin mapa (pedido de Manuel, 2026-12-15). NO entra en el calendario automático: se hace solo cuando Manuel lo ordene, sin mover el orden base. Basado en las guías vigentes de reanimación y primeros auxilios (AHA, ERC, Cruz Roja Mexicana): evaluación de la escena, llamar al 911, RCP de alta calidad y uso del DEA, atragantamiento, hemorragias, quemaduras, fracturas, convulsiones, golpe de calor e hipotermia, intoxicaciones y mordeduras. Aclarar que no sustituye un curso práctico certificado."
+    },
+    {
+      "id": "fisioterapia",
+      "titulo": "Fisioterapia (experimental)",
+      "fecha_fija": "2027-02-01",
+      "a_pedido": false,
+      "especial": true,
+      "respaldo": "@therapyandbody (https://www.instagram.com/therapyandbody/)",
+      "nota": "Se construye el lunes 1 de febrero de 2027 pase lo que pase con el calendario; además del curso del día. Videos: 3d-cartilago-articular y 3d-protesis-articular ya reservados con curso fisioterapia."
     }
   ],
   "cursos_hechos_sin_mapa": [

@@ -196,3 +196,10 @@
 - enarm.html + content/enarm.json: plan de 6 meses con intensivo, áreas y temas prioritarios, 6 casos de alta complejidad.
 - app.html "Mi avance" (assets/js/avance.js) e historial de exámenes (assets/js/historial.js), también desde egreso y simulador.
 - Descartado por Manuel: cobro por examen, alianzas con universidades, shorts y materias de la lista de videos. No copiar frases sin respaldo ("40 % más rápido", "la más importante", "récord Guinness", "30 médicos y 20 ingenieros").
+
+## 2026-12-20 · Experimentales, respaldos, Fisioterapia y videos en cursos (pedido de Manuel)
+- assets/js/experimental.js: "(experimental)" y "CURSO EXPERIMENTAL" se pintan con el color de la temporada (temas.js → window.KronosTema) o azul; Psicología y Fisioterapia siempre amarillo. Cargado en inicio, catálogo, curso, perfil y términos.
+- terminos.html#experimental: qué es un curso experimental; respaldo indirecto de Centro Psicológico Integral · Erika Rincón (Psicología) y @therapyandbody (Fisioterapia).
+- Fisioterapia (experimental) en Próximamente ("febrero de 2027"); se construye el 1 feb 2027 (estado_automatizacion.json, fecha_fija).
+- Videos de "Cómo estudiar" (kronos-diagramas, kronos-examenes, kronos-examenes-2) salen de inicio y se ven en cada curso junto a su paso (campos "paso" y "soloCurso" en plataforma.json).
+- Pendiente: los videos definitivos de Drive pesan más de 10 MB y el conector no permite bajarlos; se pidieron a Manuel por el chat.

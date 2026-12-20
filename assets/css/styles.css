@@ -484,3 +484,9 @@ body.course { overflow-x: clip; }
 
 /* 2026-12-19: la marca de agua de los videos no debe salirse de su recuadro (causaba desplazamiento horizontal en celular) */
 .v3d-item, .capsula { overflow: hidden; }
+/* 20 dic: video corto junto a cada paso de "Cómo estudiar" */
+.pasos-estudio li { display: flex; flex-direction: column; gap: 6px; }
+.pasos-estudio li > a { flex: 1; }
+.paso-video { min-height: 44px; border: 1px solid var(--line); background: var(--surface-2); color: var(--accent); border-radius: 10px; font: inherit; font-weight: 700; font-size: .85rem; cursor: pointer; }
+.paso-video:hover { border-color: var(--accent); }
+.paso-reproductor { width: 100%; max-height: 420px; border-radius: 12px; background: #000; }

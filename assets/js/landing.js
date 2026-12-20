@@ -47,7 +47,7 @@ function init(data) {
     if (b) abrirModal(data.secciones[Number(b.dataset.i)]);
   });
 
-  const v3d = data.videos3d || [];
+  const v3d = (data.videos3d || []).filter((v) => !v.soloCurso); // los videos soloCurso viven dentro de los cursos
   $('v3d').innerHTML = v3d.map((v, i) => `
     <button class="v3d" data-i="${i}" style="background-image:url('${esc(v.poster)}')" aria-label="Ver video: ${esc(v.titulo)}">
       <span class="play">▶</span>

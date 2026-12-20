@@ -17,13 +17,21 @@
       "id": "psicologia",
       "titulo": "Psicología (experimental)",
       "especialidad": "Psicología",
-      "fecha": "fecha por confirmar"
+      "fecha": "fecha por confirmar",
+      "respaldo": "Centro Psicológico Integral · Erika Rincón"
     },
     {
       "id": "primeros-auxilios",
       "titulo": "Primeros auxilios (experimental)",
       "especialidad": "Urgencias",
       "fecha": "fecha por confirmar"
+    },
+    {
+      "id": "fisioterapia",
+      "titulo": "Fisioterapia (experimental)",
+      "especialidad": "Rehabilitación",
+      "fecha": "febrero de 2027",
+      "respaldo": "@therapyandbody"
     }
   ]
 }

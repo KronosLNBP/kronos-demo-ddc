@@ -48,6 +48,8 @@
 
   // Solo en estas páginas (pedido de Manuel): inicio, glosario, nosotros y planes.
   var PAGINAS = ['', 'index.html', 'glosario.html', 'nosotros.html', 'planes.html'];
+  // Tema del día para otros scripts (experimental.js colorea las etiquetas "experimental" con la temporada).
+  try { window.KronosTema = temaDeHoy(); } catch (e) { window.KronosTema = null; }
   function aplicar() {
     var pagina = location.pathname.split('/').pop();
     if (PAGINAS.indexOf(pagina) < 0) return;
