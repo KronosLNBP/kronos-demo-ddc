@@ -151,14 +151,15 @@ function renderVideos3d() {
       const li = document.querySelectorAll('.pasos-estudio li')[v.paso - 1];
       if (!li || li.querySelector('.paso-video')) return;
       li.insertAdjacentHTML('beforeend', `<button type="button" class="paso-video" aria-expanded="false">▶ Ver video</button>
-        <video class="paso-reproductor" src="${esc(v.video)}" poster="${esc(v.poster)}" controls preload="none" playsinline hidden title="${esc(v.titulo)}"></video>`);
-      const b = li.querySelector('.paso-video'); const vid = li.querySelector('video');
+        <div class="paso-caja" hidden><video class="paso-reproductor" src="${esc(v.video)}" poster="${esc(v.poster)}" controls preload="none" playsinline title="${esc(v.titulo)}"></video></div>`);
+      // El video va dentro de su propia caja: así la marca de agua del alumno se queda dentro del video y se oculta con él.
+      const b = li.querySelector('.paso-video'); const caja = li.querySelector('.paso-caja'); const vid = caja.querySelector('video');
       b.addEventListener('click', () => {
-        const abrir = vid.hidden;
-        vid.hidden = !abrir; b.setAttribute('aria-expanded', String(abrir)); b.textContent = abrir ? '✕ Cerrar video' : '▶ Ver video';
+        const abrir = caja.hidden;
+        caja.hidden = !abrir; b.setAttribute('aria-expanded', String(abrir)); b.textContent = abrir ? '✕ Cerrar video' : '▶ Ver video';
         if (abrir) vid.play().catch(() => {}); else vid.pause();
       });
-      vid.addEventListener('error', () => { b.remove(); vid.remove(); });
+      vid.addEventListener('error', () => { b.remove(); caja.remove(); });
     });
     const lista = (d.videos3d || []).filter((v) => v.curso === CURSO);
     if (!lista.length) return;

@@ -344,13 +344,13 @@ MODULOS = [
         "puntos": [
             "Pericarditis aguda: la causa más común es viral o idiopática. Dolor torácico pleurítico que mejora al inclinarse hacia adelante y empeora en decúbito; frote pericárdico.",
             "ECG: elevación difusa del ST cóncava con depresión del PR (en aVR el inverso). Diagnóstico con 2 de 4: dolor típico, frote, cambios ECG, derrame.",
-            "Tratamiento: AINE (ibuprofeno) o aspirina + colchicina por 3 meses (reduce recurrencias). Esteroides solo en casos seleccionados.",
+            "Tratamiento: AINE (ibuprofeno) o aspirina por 1–2 semanas, con descenso gradual de la dosis, + colchicina por 3 meses (reduce recurrencias). Esteroides solo en casos seleccionados.",
             "Taponamiento: tríada de Beck (hipotensión, ingurgitación yugular, ruidos cardiacos apagados), pulso paradójico y complejos de bajo voltaje o alternancia eléctrica. Tratamiento: pericardiocentesis urgente.",
         ],
         "perla": "Elevación difusa del ST + depresión del PR que mejora al sentarse inclinado: pericarditis, no infarto.",
         "flash": [
             ("ECG de la pericarditis aguda", "Elevación difusa y cóncava del ST con depresión del PR."),
-            ("Tratamiento de la pericarditis aguda", "AINE o aspirina + colchicina (3 meses)."),
+            ("Tratamiento de la pericarditis aguda", "AINE o aspirina (1–2 semanas) + colchicina (3 meses)."),
             ("Tríada de Beck", "Hipotensión, ingurgitación yugular y ruidos cardiacos apagados."),
             ("Tratamiento del taponamiento cardiaco", "Pericardiocentesis urgente."),
         ],

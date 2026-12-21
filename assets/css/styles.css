@@ -489,4 +489,6 @@ body.course { overflow-x: clip; }
 .pasos-estudio li > a { flex: 1; }
 .paso-video { min-height: 44px; border: 1px solid var(--line); background: var(--surface-2); color: var(--accent); border-radius: 10px; font: inherit; font-weight: 700; font-size: .85rem; cursor: pointer; }
 .paso-video:hover { border-color: var(--accent); }
-.paso-reproductor { width: 100%; max-height: 420px; border-radius: 12px; background: #000; }
+.paso-caja { position: relative; overflow: hidden; border-radius: 12px; }
+.paso-caja[hidden] { display: none; }
+.paso-reproductor { display: block; width: 100%; max-height: 420px; border-radius: 12px; background: #000; }

@@ -3427,6 +3427,292 @@
         "plagio"
       ],
       "definicion": "Presentar como propias las palabras, ideas o datos de otra persona sin citarla. Es una falta grave a la integridad científica."
+    },
+    {
+      "id": "pulso-paradojico",
+      "termino": "Pulso paradójico",
+      "categoria": "Exploración",
+      "formas": [
+        "pulso paradójico"
+      ],
+      "definicion": "Caída exagerada de la presión sistólica (más de 10 mmHg) cuando el paciente inhala. Se nota porque el pulso se debilita en cada inspiración y es una pista clásica de taponamiento cardiaco."
+    },
+    {
+      "id": "preexcitacion",
+      "termino": "Preexcitación",
+      "categoria": "Clínica",
+      "formas": [
+        "preexcitación",
+        "preexcitada"
+      ],
+      "definicion": "Situación en la que parte de los ventrículos se activa antes de tiempo porque el impulso eléctrico toma un atajo y no espera al nodo AV. En el electrocardiograma se ve un PR corto y una onda delta, como en el síndrome de Wolff-Parkinson-White."
+    },
+    {
+      "id": "ablacion",
+      "termino": "Ablación",
+      "categoria": "Procedimientos",
+      "formas": [
+        "ablación"
+      ],
+      "definicion": "Destrucción controlada de un pedacito de tejido con calor, frío o láser. En el corazón se hace con un catéter que llega por una vena para eliminar el circuito eléctrico que causa una arritmia; también se usa para cerrar várices."
+    },
+    {
+      "id": "cardioversion",
+      "termino": "Cardioversión",
+      "categoria": "Procedimientos",
+      "formas": [
+        "cardioversión",
+        "cardiovertirse"
+      ],
+      "definicion": "Procedimiento para devolver el corazón a su ritmo normal. Puede ser eléctrica, con una descarga sincronizada con el latido, o con medicamentos. Se usa en arritmias rápidas como la fibrilación auricular."
+    },
+    {
+      "id": "onda-delta",
+      "termino": "Onda delta",
+      "categoria": "Estudios",
+      "formas": [
+        "onda delta"
+      ],
+      "definicion": "Inicio lento y \"empastado\" del complejo QRS en el electrocardiograma. Aparece cuando una vía accesoria activa los ventrículos antes de lo normal y es la marca típica de la preexcitación."
+    },
+    {
+      "id": "via-accesoria",
+      "termino": "Vía accesoria",
+      "categoria": "Anatomía",
+      "formas": [
+        "vía accesoria",
+        "haz de Kent"
+      ],
+      "definicion": "Hebra de músculo que conecta de más las aurículas con los ventrículos y deja pasar el impulso eléctrico sin pasar por el nodo AV. La más conocida es el haz de Kent, responsable del síndrome de Wolff-Parkinson-White."
+    },
+    {
+      "id": "fraccion-eyeccion",
+      "termino": "Fracción de eyección",
+      "categoria": "Fisiología",
+      "formas": [
+        "fracción de eyección",
+        "FEVI"
+      ],
+      "definicion": "Porcentaje de la sangre del ventrículo izquierdo que sale en cada latido. Lo normal es alrededor de 55 a 70 %; se mide con ecocardiograma y sirve para clasificar la insuficiencia cardiaca."
+    },
+    {
+      "id": "angioplastia",
+      "termino": "Angioplastia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "angioplastia",
+        "angioplastias"
+      ],
+      "definicion": "Procedimiento en el que se mete un catéter con un globo hasta una arteria estrecha o tapada y se infla para abrirla; casi siempre se deja una malla metálica (stent) para que no se vuelva a cerrar. Es el tratamiento preferido del infarto con elevación del ST."
+    },
+    {
+      "id": "estatina",
+      "termino": "Estatina",
+      "categoria": "Farmacología",
+      "formas": [
+        "estatina",
+        "estatinas"
+      ],
+      "definicion": "Grupo de medicamentos que bajan el colesterol LDL (el \"malo\") porque frenan su fabricación en el hígado. Reducen infartos y embolias cerebrales; ejemplos: atorvastatina y rosuvastatina."
+    },
+    {
+      "id": "bloqueo-av",
+      "termino": "Bloqueo auriculoventricular",
+      "categoria": "Clínica",
+      "formas": [
+        "bloqueo AV",
+        "bloqueo auriculoventricular",
+        "bloqueos AV"
+      ],
+      "definicion": "Retraso o interrupción del paso del impulso eléctrico de las aurículas a los ventrículos. Va de primer grado (solo lento) a tercer grado (completo), en el que aurículas y ventrículos laten cada uno por su lado y suele necesitarse marcapasos."
+    },
+    {
+      "id": "ortopnea",
+      "termino": "Ortopnea",
+      "categoria": "Clínica",
+      "formas": [
+        "ortopnea"
+      ],
+      "definicion": "Falta de aire que aparece al acostarse y mejora al sentarse o al usar varias almohadas. Es típica de la insuficiencia cardiaca, porque acostado regresa más sangre a los pulmones congestionados."
+    },
+    {
+      "id": "ingurgitacion-yugular",
+      "termino": "Ingurgitación yugular",
+      "categoria": "Exploración",
+      "formas": [
+        "ingurgitación yugular"
+      ],
+      "definicion": "Venas del cuello más llenas y visibles de lo normal, sobre todo con el paciente semisentado. Indica que la sangre se está acumulando antes del corazón derecho, como en la insuficiencia cardiaca o el taponamiento."
+    },
+    {
+      "id": "coartacion-aortica",
+      "termino": "Coartación de la aorta",
+      "categoria": "Clínica",
+      "formas": [
+        "coartación de la aorta",
+        "coartación aórtica",
+        "coartación"
+      ],
+      "definicion": "Estrechamiento de nacimiento en un segmento de la aorta, casi siempre después de la salida de la arteria del brazo izquierdo (subclavia). Causa presión alta en los brazos y pulsos débiles en las piernas."
+    },
+    {
+      "id": "vegetacion",
+      "termino": "Vegetación",
+      "categoria": "Patología",
+      "formas": [
+        "vegetación",
+        "vegetaciones"
+      ],
+      "definicion": "Masa pegada a una válvula del corazón formada por coágulo, plaquetas y microbios. Es la lesión característica de la endocarditis y se busca con ecocardiograma; si se desprende puede tapar arterias en otros órganos."
+    },
+    {
+      "id": "frote-pericardico",
+      "termino": "Frote pericárdico",
+      "categoria": "Exploración",
+      "formas": [
+        "frote pericárdico"
+      ],
+      "definicion": "Ruido áspero, como de cuero que roza, que se oye con el estetoscopio cuando las capas inflamadas del pericardio se tallan entre sí con cada latido. Es un dato típico de pericarditis."
+    },
+    {
+      "id": "revascularizacion",
+      "termino": "Revascularización",
+      "categoria": "Procedimientos",
+      "formas": [
+        "revascularización"
+      ],
+      "definicion": "Cualquier procedimiento que devuelve el flujo de sangre a un tejido con poca irrigación. En el corazón se hace con angioplastia o con cirugía de puentes (bypass) que rodean la arteria tapada."
+    },
+    {
+      "id": "inotropico",
+      "termino": "Inotrópico",
+      "categoria": "Farmacología",
+      "formas": [
+        "inotrópico",
+        "inotrópicos"
+      ],
+      "definicion": "Medicamento que aumenta la fuerza con la que se contrae el corazón, como la dobutamina. Se usa por vena en pacientes graves cuyo corazón no bombea lo suficiente."
+    },
+    {
+      "id": "vasopresor",
+      "termino": "Vasopresor",
+      "categoria": "Farmacología",
+      "formas": [
+        "vasopresor",
+        "vasopresores"
+      ],
+      "definicion": "Medicamento que cierra los vasos sanguíneos para subir la presión arterial, como la norepinefrina. Se usa en el estado de choque cuando los líquidos no bastan."
+    },
+    {
+      "id": "maniobras-vagales",
+      "termino": "Maniobras vagales",
+      "categoria": "Procedimientos",
+      "formas": [
+        "maniobras vagales",
+        "maniobra vagal"
+      ],
+      "definicion": "Acciones sencillas que estimulan el nervio vago y frenan el nodo AV, como pujar con la boca cerrada (Valsalva) o el masaje del cuello sobre la carótida. Son el primer paso para cortar una taquicardia supraventricular en un paciente estable."
+    },
+    {
+      "id": "fiebre-reumatica",
+      "termino": "Fiebre reumática",
+      "categoria": "Clínica",
+      "formas": [
+        "fiebre reumática"
+      ],
+      "definicion": "Reacción inflamatoria que aparece semanas después de una faringitis por estreptococo del grupo A no tratada. Las defensas atacan por error articulaciones, piel, cerebro y corazón, y puede dejar válvulas dañadas de por vida, sobre todo la mitral."
+    },
+    {
+      "id": "adenosina",
+      "termino": "Adenosina",
+      "categoria": "Farmacología",
+      "formas": [
+        "adenosina"
+      ],
+      "definicion": "Sustancia natural que dilata vasos y frena por unos segundos el nodo AV. Como medicamento se inyecta rápido por la vena para detener taquicardias supraventriculares; causa una pausa breve del latido que es esperada."
+    },
+    {
+      "id": "digoxina",
+      "termino": "Digoxina",
+      "categoria": "Farmacología",
+      "formas": [
+        "digoxina"
+      ],
+      "definicion": "Medicamento derivado de la planta digital que hace más lento el paso del impulso por el nodo AV y aumenta un poco la fuerza del corazón. Se usa en fibrilación auricular e insuficiencia cardiaca; su margen entre dosis útil y tóxica es estrecho."
+    },
+    {
+      "id": "nodulos-osler",
+      "termino": "Nódulos de Osler",
+      "categoria": "Exploración",
+      "formas": [
+        "nódulos de Osler"
+      ],
+      "definicion": "Bolitas pequeñas, rojizas y dolorosas en las yemas de los dedos que aparecen en la endocarditis. Se deben a la reacción de las defensas, a diferencia de las lesiones de Janeway, que no duelen."
+    },
+    {
+      "id": "lesiones-janeway",
+      "termino": "Lesiones de Janeway",
+      "categoria": "Exploración",
+      "formas": [
+        "lesiones de Janeway"
+      ],
+      "definicion": "Manchas planas, rojizas y sin dolor en las palmas y las plantas que aparecen en la endocarditis. Se deben a pequeños émbolos que se desprenden de las válvulas infectadas."
+    },
+    {
+      "id": "hemocultivo",
+      "termino": "Hemocultivo",
+      "categoria": "Laboratorio",
+      "formas": [
+        "hemocultivo",
+        "hemocultivos"
+      ],
+      "definicion": "Muestra de sangre que se pone en un medio especial para ver si crecen bacterias u hongos. Se toman varias de distintos sitios antes de dar antibiótico y son clave para diagnosticar endocarditis y sepsis."
+    },
+    {
+      "id": "tavi",
+      "termino": "TAVI",
+      "categoria": "Procedimientos",
+      "formas": [
+        "TAVI"
+      ],
+      "definicion": "Siglas en inglés del implante de válvula aórtica por catéter. Se coloca una válvula nueva a través de una arteria, casi siempre de la ingle, sin abrir el tórax; se prefiere en adultos mayores o con alto riesgo para la cirugía."
+    },
+    {
+      "id": "choque-cardiogenico",
+      "termino": "Choque cardiogénico",
+      "categoria": "Clínica",
+      "formas": [
+        "choque cardiogénico"
+      ],
+      "definicion": "Estado de choque en el que la causa es que el corazón no bombea suficiente sangre, a menudo por un infarto extenso. Hay presión baja, piel fría y daño en los órganos; requiere tratar la causa y apoyar el bombeo."
+    },
+    {
+      "id": "triada-beck",
+      "termino": "Tríada de Beck",
+      "categoria": "Exploración",
+      "formas": [
+        "tríada de Beck",
+        "triada de Beck"
+      ],
+      "definicion": "Tres datos que juntos hacen pensar en taponamiento cardiaco: presión arterial baja, venas del cuello distendidas y ruidos del corazón apagados al auscultar."
+    },
+    {
+      "id": "colchicina",
+      "termino": "Colchicina",
+      "categoria": "Farmacología",
+      "formas": [
+        "colchicina"
+      ],
+      "definicion": "Medicamento antiinflamatorio que frena a ciertos glóbulos blancos. Se usa en la gota y, junto con un antiinflamatorio, en la pericarditis, donde disminuye las recaídas."
+    },
+    {
+      "id": "chasquido-apertura",
+      "termino": "Chasquido de apertura",
+      "categoria": "Exploración",
+      "formas": [
+        "chasquido de apertura"
+      ],
+      "definicion": "Ruido seco y corto que se oye al inicio de la diástole cuando se abre una válvula mitral rígida. Es un hallazgo clásico de la estenosis mitral por fiebre reumática."
     }
   ]
 }

@@ -59,7 +59,7 @@
     "embriologia",
     "investigacion"
   ],
-  "ultima_mejora_nocturna": "2026-12-20",
+  "ultima_mejora_nocturna": "2026-12-21",
   "cursos_sin_mapa": [
     {
       "id": "medicina-basica",
@@ -112,6 +112,13 @@
       "experimental": true,
       "a_pedido": true,
       "fecha": "2026-12-15"
+    }
+  ],
+  "glosario_complementos": [
+    {
+      "curso": "cardiologia",
+      "fecha": "2026-12-21",
+      "terminos": 30
     }
   ]
 }
