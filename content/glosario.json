@@ -1166,7 +1166,8 @@
       "categoria": "Clínica",
       "formas": [
         "tromboembolia pulmonar",
-        "tromboembolias pulmonares"
+        "tromboembolias pulmonares",
+        "TEP"
       ],
       "definicion": "Bloqueo de una arteria del pulmón por un coágulo que casi siempre se formó en las venas de las piernas y viajó con la sangre. Causa falta de aire repentina y dolor en el pecho, y puede ser mortal si no se trata rápido."
     },
@@ -3994,6 +3995,285 @@
         "biodisponibilidad"
       ],
       "definicion": "Porcentaje de un medicamento que llega a la sangre sin cambios. Por la vena es del 100 %; por la boca suele ser menor."
+    },
+    {
+      "id": "matidez",
+      "termino": "Matidez",
+      "categoria": "Exploración",
+      "formas": [
+        "matidez"
+      ],
+      "definicion": "Sonido apagado, como el de golpear algo sólido, que se oye al percutir una zona donde hay líquido o tejido denso en lugar de aire. En el tórax sugiere derrame pleural o una neumonía (condensación)."
+    },
+    {
+      "id": "timpanismo",
+      "termino": "Timpanismo",
+      "categoria": "Exploración",
+      "formas": [
+        "timpanismo"
+      ],
+      "definicion": "Sonido hueco, parecido al de un tambor, que se oye al percutir una zona llena de aire. Es normal sobre el estómago; en el tórax puede indicar un neumotórax."
+    },
+    {
+      "id": "hiperresonancia",
+      "termino": "Hiperresonancia",
+      "categoria": "Exploración",
+      "formas": [
+        "hiperresonancia"
+      ],
+      "definicion": "Sonido más hueco y fuerte de lo normal al percutir el tórax, porque dentro hay más aire del habitual. Se encuentra en el neumotórax y en el enfisema."
+    },
+    {
+      "id": "trasudado",
+      "termino": "Trasudado",
+      "categoria": "Laboratorio",
+      "formas": [
+        "trasudado",
+        "trasudados"
+      ],
+      "definicion": "Líquido que se junta en una cavidad, como la pleura, por un problema de presión o de proteínas en la sangre y no por inflamación. Tiene pocas proteínas; la causa típica es la insuficiencia cardiaca."
+    },
+    {
+      "id": "criterios-light",
+      "termino": "Criterios de Light",
+      "categoria": "Laboratorio",
+      "formas": [
+        "criterios de Light"
+      ],
+      "definicion": "Reglas que comparan las proteínas y la DHL del líquido pleural con las de la sangre para saber si es un exudado o un trasudado. Basta cumplir uno para considerarlo exudado."
+    },
+    {
+      "id": "hemotorax",
+      "termino": "Hemotórax",
+      "categoria": "Clínica",
+      "formas": [
+        "hemotórax"
+      ],
+      "definicion": "Acumulación de sangre entre el pulmón y la pared del tórax, casi siempre por un golpe o una herida. Se drena con una sonda en el tórax y, si sigue sangrando mucho, se opera."
+    },
+    {
+      "id": "pleurodesis",
+      "termino": "Pleurodesis",
+      "categoria": "Procedimientos",
+      "formas": [
+        "pleurodesis"
+      ],
+      "definicion": "Procedimiento que pega las dos capas de la pleura, con una sustancia irritante como el talco o raspándolas, para que no vuelvan a acumularse aire o líquido entre ellas."
+    },
+    {
+      "id": "acropaquia",
+      "termino": "Acropaquia",
+      "categoria": "Exploración",
+      "formas": [
+        "acropaquia",
+        "hipocratismo digital"
+      ],
+      "definicion": "Engrosamiento de la punta de los dedos con uñas curvas y abombadas, como palillos de tambor. Aparece en enfermedades crónicas del pulmón o del corazón y en el cáncer de pulmón."
+    },
+    {
+      "id": "pneumocystis",
+      "termino": "Pneumocystis",
+      "categoria": "Microbiología",
+      "formas": [
+        "Pneumocystis"
+      ],
+      "definicion": "Hongo que causa una neumonía grave en personas con las defensas muy bajas, sobre todo con VIH y menos de 200 linfocitos CD4. Se trata y se previene con trimetoprim con sulfametoxazol."
+    },
+    {
+      "id": "aspergiloma",
+      "termino": "Aspergiloma",
+      "categoria": "Patología",
+      "formas": [
+        "aspergiloma"
+      ],
+      "definicion": "Bola de hongos del género Aspergillus que crece dentro de una cavidad del pulmón que ya existía, por ejemplo la que deja una tuberculosis antigua. Puede causar tos con sangre."
+    },
+    {
+      "id": "aspergilosis",
+      "termino": "Aspergilosis",
+      "categoria": "Microbiología",
+      "formas": [
+        "aspergilosis"
+      ],
+      "definicion": "Enfermedades causadas por el hongo Aspergillus, que se respira del ambiente. Van desde una reacción alérgica en personas con asma hasta una infección invasiva grave en pacientes con defensas muy bajas."
+    },
+    {
+      "id": "histoplasmosis",
+      "termino": "Histoplasmosis",
+      "categoria": "Microbiología",
+      "formas": [
+        "histoplasmosis"
+      ],
+      "definicion": "Infección por el hongo Histoplasma, que se adquiere al respirar polvo con excremento de murciélagos o de aves, como en cuevas o gallineros. Suele ser leve, pero en personas con VIH puede extenderse a todo el cuerpo."
+    },
+    {
+      "id": "complejo-ghon",
+      "termino": "Complejo de Ghon",
+      "categoria": "Patología",
+      "formas": [
+        "complejo de Ghon",
+        "foco de Ghon"
+      ],
+      "definicion": "Huella de la primera infección por tuberculosis: una pequeña lesión en el pulmón (foco de Ghon) junto con el crecimiento de los ganglios cercanos. Con el tiempo puede calcificarse y verse en la radiografía."
+    },
+    {
+      "id": "isoniazida",
+      "termino": "Isoniazida",
+      "categoria": "Farmacología",
+      "formas": [
+        "isoniazida"
+      ],
+      "definicion": "Antibiótico principal contra la tuberculosis. Puede dañar el hígado y los nervios, por eso se acompaña de vitamina B6 (piridoxina)."
+    },
+    {
+      "id": "taes",
+      "termino": "TAES",
+      "categoria": "Conceptos",
+      "formas": [
+        "TAES"
+      ],
+      "definicion": "Tratamiento acortado estrictamente supervisado: estrategia contra la tuberculosis en la que un trabajador de salud ve al paciente tomar cada dosis, para que complete el tratamiento y no aparezcan resistencias."
+    },
+    {
+      "id": "ppd",
+      "termino": "PPD (prueba de la tuberculina)",
+      "categoria": "Estudios",
+      "formas": [
+        "PPD",
+        "prueba de la tuberculina"
+      ],
+      "definicion": "Se inyecta bajo la piel del antebrazo una proteína del bacilo de la tuberculosis y a las 48–72 horas se mide la zona endurecida. Si es positiva, indica que la persona tuvo contacto con el bacilo, pero no confirma una enfermedad activa."
+    },
+    {
+      "id": "bronquiolitis",
+      "termino": "Bronquiolitis",
+      "categoria": "Clínica",
+      "formas": [
+        "bronquiolitis"
+      ],
+      "definicion": "Infección viral de los bronquios más pequeños en menores de 2 años, sobre todo por el virus sincicial respiratorio. Causa tos, sibilancias y dificultad para respirar; el tratamiento es de sostén: oxígeno si hace falta, líquidos y aspirar secreciones."
+    },
+    {
+      "id": "crup",
+      "termino": "Crup",
+      "categoria": "Clínica",
+      "formas": [
+        "crup",
+        "laringotraqueítis"
+      ],
+      "definicion": "Inflamación viral de la laringe y la tráquea en niños pequeños, casi siempre por parainfluenza. Produce tos «de perro», voz ronca y estridor; se trata con dexametasona y, en casos graves, adrenalina nebulizada."
+    },
+    {
+      "id": "cpap",
+      "termino": "CPAP",
+      "categoria": "Procedimientos",
+      "formas": [
+        "CPAP"
+      ],
+      "definicion": "Aparato que manda aire a presión constante por una mascarilla mientras la persona duerme, para mantener abierta la vía aérea. Es el tratamiento principal de la apnea obstructiva del sueño moderada o grave."
+    },
+    {
+      "id": "saos",
+      "termino": "SAOS",
+      "categoria": "Clínica",
+      "formas": [
+        "SAOS",
+        "apnea obstructiva del sueño"
+      ],
+      "definicion": "Síndrome de apnea obstructiva del sueño: la garganta se cierra una y otra vez al dormir, con ronquidos, pausas en la respiración y sueño durante el día. Se asocia a obesidad e hipertensión."
+    },
+    {
+      "id": "polisomnografia",
+      "termino": "Polisomnografía",
+      "categoria": "Estudios",
+      "formas": [
+        "polisomnografía"
+      ],
+      "definicion": "Estudio que se hace durante una noche de sueño y registra la respiración, el oxígeno, el corazón, la actividad del cerebro y los movimientos. Es la prueba de referencia para diagnosticar la apnea del sueño."
+    },
+    {
+      "id": "salbutamol",
+      "termino": "Salbutamol",
+      "categoria": "Farmacología",
+      "formas": [
+        "salbutamol"
+      ],
+      "definicion": "Broncodilatador inhalado de acción rápida que relaja el músculo de los bronquios en minutos. Es el medicamento de rescate en las crisis de asma y en las exacerbaciones de la EPOC."
+    },
+    {
+      "id": "vef1",
+      "termino": "VEF1",
+      "categoria": "Estudios",
+      "formas": [
+        "VEF1"
+      ],
+      "definicion": "Volumen espiratorio forzado en el primer segundo: aire que una persona saca en el primer segundo al soplar con toda su fuerza en la espirometría. Baja cuando los bronquios están obstruidos, como en el asma y la EPOC."
+    },
+    {
+      "id": "cvf",
+      "termino": "CVF",
+      "categoria": "Estudios",
+      "formas": [
+        "CVF"
+      ],
+      "definicion": "Capacidad vital forzada: todo el aire que se puede sacar soplando con fuerza después de llenar los pulmones al máximo. Si el cociente VEF1/CVF es menor de 0.70 hay obstrucción; una CVF baja con cociente normal sugiere un problema restrictivo."
+    },
+    {
+      "id": "vidrio-despulido",
+      "termino": "Vidrio despulido",
+      "categoria": "Estudios",
+      "formas": [
+        "vidrio despulido"
+      ],
+      "definicion": "Imagen de la tomografía en la que una zona del pulmón se ve como una neblina gris, más opaca de lo normal, pero deja ver los vasos. Aparece en neumonías virales, en la neumonía por Pneumocystis y en enfermedades intersticiales."
+    },
+    {
+      "id": "mediastino",
+      "termino": "Mediastino",
+      "categoria": "Anatomía",
+      "formas": [
+        "mediastino"
+      ],
+      "definicion": "Espacio en el centro del tórax, entre los dos pulmones, donde están el corazón, los grandes vasos, la tráquea, el esófago y el timo."
+    },
+    {
+      "id": "tumor-pancoast",
+      "termino": "Tumor de Pancoast",
+      "categoria": "Clínica",
+      "formas": [
+        "tumor de Pancoast",
+        "Pancoast"
+      ],
+      "definicion": "Cáncer de pulmón ubicado en la punta (vértice) del pulmón que invade los nervios y estructuras vecinas. Puede causar dolor de hombro y brazo y el síndrome de Horner: párpado caído, pupila pequeña y falta de sudor en ese lado de la cara."
+    },
+    {
+      "id": "curb-65",
+      "termino": "CURB-65",
+      "categoria": "Clínica",
+      "formas": [
+        "CURB-65"
+      ],
+      "definicion": "Escala para decidir dónde tratar una neumonía: suma un punto por confusión, urea alta, frecuencia respiratoria de 30 o más, presión baja y edad de 65 años o más. Con 0–1 puntos suele tratarse en casa; con 2 o más se valora hospitalizar."
+    },
+    {
+      "id": "nosocomial",
+      "termino": "Nosocomial",
+      "categoria": "Conceptos",
+      "formas": [
+        "nosocomial",
+        "nosocomiales"
+      ],
+      "definicion": "Se dice de la infección que se adquiere dentro del hospital: aparece 48 horas o más después del ingreso y no se estaba incubando al llegar."
+    },
+    {
+      "id": "nivel-hidroaereo",
+      "termino": "Nivel hidroaéreo",
+      "categoria": "Estudios",
+      "formas": [
+        "nivel hidroaéreo",
+        "niveles hidroaéreos"
+      ],
+      "definicion": "Línea horizontal que se ve en una radiografía donde se juntan líquido (abajo) y aire (arriba). En el pulmón sugiere un absceso dentro de una cavidad; en el abdomen, una oclusión intestinal."
     }
   ]
 }

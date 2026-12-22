@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.11",
+  "actual": "7.12",
   "historial": [
+    {
+      "version": "7.12",
+      "fecha": "22 de diciembre de 2026",
+      "cambios": "Mejora nocturna: 30 términos nuevos de Neumología en el glosario (matidez, trasudado, criterios de Light, complejo de Ghon, CURB-65, SAOS, CPAP, entre otros) y la abreviatura TEP ahora también abre la definición de tromboembolia pulmonar."
+    },
     {
       "version": "7.11",
       "fecha": "21 de diciembre de 2026",
