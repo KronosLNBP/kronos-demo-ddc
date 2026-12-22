@@ -143,6 +143,18 @@
       "horas": 7.4,
       "preguntas": 57,
       "flashcards": 76
+    },
+    {
+      "id": "medicina-basica",
+      "titulo": "Medicina básica (experimental)",
+      "descripcion": "Curso experimental de introducción para quien empieza a estudiar medicina o algo relacionado: terminología, el cuerpo por aparatos y sistemas, signos vitales, historia clínica, bioseguridad, RCP, farmacología, ética y el sistema de salud en México",
+      "especialidad": "Introducción a la medicina",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-medicina-basica.jpg",
+      "modulos": 19,
+      "horas": 7.3,
+      "preguntas": 57,
+      "flashcards": 76
     }
   ]
 }

@@ -127,6 +127,16 @@ FLUJOS = {
         ("1928 penicilina · 1943 IMSS · 1953 ADN · 1980 viruela erradicada", 'act', None),
         ("1947 Núremberg · 1990s medicina basada en evidencia · 2003 genoma humano", 'end', None),
     ]),
+    'medicina-basica': ("Adulto que no responde: RCP básica", [
+        ("Una persona se desvanece o está tirada en el suelo", 'box', None),
+        ("¿La escena es segura para ti?", 'dec', "No: no te acerques; llama al 911 y espera a los servicios de emergencia"),
+        ("Tócale los hombros y háblale fuerte: ¿responde?", 'dec', "Sí: quédate con ella, pide ayuda si la necesita y vigila que siga respirando"),
+        ("Pide ayuda: llama al 911 en altavoz y que alguien traiga el DEA", 'act', None),
+        ("¿Respira normal? (míralo 10 s como máximo)", 'dec', "Sí: colócala de lado (posición de recuperación) y vigila hasta que llegue la ayuda"),
+        ("No respira o solo jadea: compresiones en el centro del pecho, 100–120 por minuto y 5–6 cm de profundidad", 'act', None),
+        ("Si sabes ventilar: 30 compresiones y 2 ventilaciones; si no, solo compresiones sin parar", 'box', None),
+        ("Llega el DEA: enciéndelo, sigue sus instrucciones y reanuda las compresiones de inmediato", 'end', None),
+    ]),
 }
 
 

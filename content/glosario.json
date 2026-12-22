@@ -3713,6 +3713,287 @@
         "chasquido de apertura"
       ],
       "definicion": "Ruido seco y corto que se oye al inicio de la diástole cuando se abre una válvula mitral rígida. Es un hallazgo clásico de la estenosis mitral por fiebre reumática."
+    },
+    {
+      "id": "homeostasis",
+      "termino": "Homeostasis",
+      "categoria": "Fisiología",
+      "formas": [
+        "homeostasis"
+      ],
+      "definicion": "Capacidad del cuerpo de mantener estables sus condiciones internas, como la temperatura, la glucosa o el agua, aunque cambie el ambiente."
+    },
+    {
+      "id": "posicion-anatomica",
+      "termino": "Posición anatómica",
+      "categoria": "Anatomía",
+      "formas": [
+        "posición anatómica"
+      ],
+      "definicion": "Postura de referencia para describir el cuerpo: de pie, mirando al frente, con los brazos a los lados y las palmas hacia adelante."
+    },
+    {
+      "id": "proximal",
+      "termino": "Proximal y distal",
+      "categoria": "Anatomía",
+      "formas": [
+        "proximal",
+        "distal"
+      ],
+      "definicion": "Términos para ubicar algo en una extremidad: proximal es lo más cercano al tronco y distal lo más alejado. La muñeca es distal respecto al codo."
+    },
+    {
+      "id": "posicion-fowler",
+      "termino": "Posición de Fowler",
+      "categoria": "Procedimientos",
+      "formas": [
+        "Fowler"
+      ],
+      "definicion": "Posición semisentada en la cama, con la cabecera elevada de 45 a 60 grados. Facilita la respiración."
+    },
+    {
+      "id": "mitocondria",
+      "termino": "Mitocondria",
+      "categoria": "Fisiología",
+      "formas": [
+        "mitocondria",
+        "mitocondrias"
+      ],
+      "definicion": "Parte de la célula que produce la mayor parte de la energía que usa el cuerpo, en forma de una molécula llamada ATP."
+    },
+    {
+      "id": "tendon",
+      "termino": "Tendón",
+      "categoria": "Anatomía",
+      "formas": [
+        "tendón",
+        "tendones"
+      ],
+      "definicion": "Cordón fibroso y resistente que une un músculo con un hueso y le transmite la fuerza para moverlo."
+    },
+    {
+      "id": "ligamento",
+      "termino": "Ligamento",
+      "categoria": "Anatomía",
+      "formas": [
+        "ligamento",
+        "ligamentos"
+      ],
+      "definicion": "Banda de tejido fibroso que une un hueso con otro y da estabilidad a una articulación, como los ligamentos cruzados de la rodilla."
+    },
+    {
+      "id": "neurona",
+      "termino": "Neurona",
+      "categoria": "Fisiología",
+      "formas": [
+        "neurona",
+        "neuronas"
+      ],
+      "definicion": "Célula del sistema nervioso que recibe y transmite señales eléctricas y químicas."
+    },
+    {
+      "id": "sinapsis",
+      "termino": "Sinapsis",
+      "categoria": "Fisiología",
+      "formas": [
+        "sinapsis"
+      ],
+      "definicion": "Punto de comunicación entre una neurona y otra célula, donde se liberan sustancias químicas llamadas neurotransmisores."
+    },
+    {
+      "id": "cerebelo",
+      "termino": "Cerebelo",
+      "categoria": "Anatomía",
+      "formas": [
+        "cerebelo"
+      ],
+      "definicion": "Parte del encéfalo, debajo y detrás del cerebro, que coordina los movimientos y mantiene el equilibrio."
+    },
+    {
+      "id": "nodo-sinusal",
+      "termino": "Nodo sinusal",
+      "categoria": "Fisiología",
+      "formas": [
+        "nodo sinusal"
+      ],
+      "definicion": "Pequeño grupo de células en la aurícula derecha que inicia cada latido: es el marcapasos natural del corazón."
+    },
+    {
+      "id": "hemoglobina",
+      "termino": "Hemoglobina",
+      "categoria": "Laboratorio",
+      "formas": [
+        "hemoglobina"
+      ],
+      "definicion": "Proteína de los glóbulos rojos que transporta el oxígeno de los pulmones a los tejidos. Cuando está baja se habla de anemia."
+    },
+    {
+      "id": "eritrocito",
+      "termino": "Eritrocito",
+      "categoria": "Laboratorio",
+      "formas": [
+        "eritrocito",
+        "eritrocitos",
+        "glóbulos rojos"
+      ],
+      "definicion": "Glóbulo rojo: célula de la sangre que lleva oxígeno gracias a la hemoglobina."
+    },
+    {
+      "id": "plaqueta",
+      "termino": "Plaqueta",
+      "categoria": "Laboratorio",
+      "formas": [
+        "plaqueta",
+        "plaquetas"
+      ],
+      "definicion": "Fragmento celular de la sangre que se pega en las heridas y ayuda a formar el coágulo para detener el sangrado."
+    },
+    {
+      "id": "diafragma",
+      "termino": "Diafragma",
+      "categoria": "Anatomía",
+      "formas": [
+        "diafragma"
+      ],
+      "definicion": "Músculo en forma de cúpula que separa el tórax del abdomen. Es el principal músculo para respirar: al contraerse, entra el aire."
+    },
+    {
+      "id": "peristalsis",
+      "termino": "Peristalsis",
+      "categoria": "Fisiología",
+      "formas": [
+        "peristalsis"
+      ],
+      "definicion": "Ondas de contracción de los músculos del tubo digestivo que empujan el alimento hacia adelante."
+    },
+    {
+      "id": "factor-intrinseco",
+      "termino": "Factor intrínseco",
+      "categoria": "Fisiología",
+      "formas": [
+        "factor intrínseco"
+      ],
+      "definicion": "Proteína que produce el estómago y que es indispensable para absorber la vitamina B12 en el intestino."
+    },
+    {
+      "id": "nefrona",
+      "termino": "Nefrona",
+      "categoria": "Anatomía",
+      "formas": [
+        "nefrona",
+        "nefronas"
+      ],
+      "definicion": "Unidad microscópica del riñón que filtra la sangre y forma la orina. Cada riñón tiene alrededor de un millón."
+    },
+    {
+      "id": "eritropoyetina",
+      "termino": "Eritropoyetina",
+      "categoria": "Fisiología",
+      "formas": [
+        "eritropoyetina"
+      ],
+      "definicion": "Hormona que produce sobre todo el riñón y que estimula a la médula ósea para fabricar glóbulos rojos."
+    },
+    {
+      "id": "oliguria",
+      "termino": "Oliguria",
+      "categoria": "Clínica",
+      "formas": [
+        "oliguria"
+      ],
+      "definicion": "Producción de orina menor de lo normal: en el adulto, menos de 400 mL al día. Puede indicar deshidratación o daño en el riñón."
+    },
+    {
+      "id": "anamnesis",
+      "termino": "Anamnesis",
+      "categoria": "Exploración",
+      "formas": [
+        "anamnesis"
+      ],
+      "definicion": "Interrogatorio que hace el médico para conocer los síntomas y antecedentes del paciente. Es la base de la historia clínica."
+    },
+    {
+      "id": "palpacion",
+      "termino": "Palpación",
+      "categoria": "Exploración",
+      "formas": [
+        "palpación"
+      ],
+      "definicion": "Técnica de exploración en la que el médico toca con las manos para sentir el tamaño, la consistencia o el dolor de una zona."
+    },
+    {
+      "id": "percusion",
+      "termino": "Percusión",
+      "categoria": "Exploración",
+      "formas": [
+        "percusión"
+      ],
+      "definicion": "Técnica de exploración que consiste en dar golpes suaves con los dedos sobre el cuerpo para oír si suena hueco o macizo."
+    },
+    {
+      "id": "expediente-clinico",
+      "termino": "Expediente clínico",
+      "categoria": "Formación médica",
+      "formas": [
+        "expediente clínico"
+      ],
+      "definicion": "Conjunto de documentos con toda la información de la atención de un paciente. En México lo regula la NOM-004-SSA3-2012 y es confidencial."
+    },
+    {
+      "id": "rpbi",
+      "termino": "RPBI",
+      "categoria": "Procedimientos",
+      "formas": [
+        "RPBI"
+      ],
+      "definicion": "Residuos peligrosos biológico-infecciosos: materiales con sangre, tejidos o punzocortantes que se separan en bolsas y contenedores especiales para evitar contagios."
+    },
+    {
+      "id": "rcp",
+      "termino": "RCP",
+      "categoria": "Procedimientos",
+      "formas": [
+        "RCP",
+        "reanimación cardiopulmonar"
+      ],
+      "definicion": "Reanimación cardiopulmonar: compresiones en el pecho (y ventilaciones si se sabe darlas) que mantienen el paso de sangre al cerebro durante un paro cardiaco."
+    },
+    {
+      "id": "dea",
+      "termino": "DEA",
+      "categoria": "Procedimientos",
+      "formas": [
+        "DEA",
+        "desfibrilador externo automático"
+      ],
+      "definicion": "Desfibrilador externo automático: aparato portátil que analiza el ritmo del corazón y, si es necesario, da una descarga eléctrica. Da instrucciones de voz para usarlo."
+    },
+    {
+      "id": "farmacocinetica",
+      "termino": "Farmacocinética",
+      "categoria": "Farmacología",
+      "formas": [
+        "farmacocinética"
+      ],
+      "definicion": "Estudio de lo que el cuerpo le hace a un medicamento: cómo lo absorbe, lo distribuye, lo transforma y lo elimina."
+    },
+    {
+      "id": "vida-media",
+      "termino": "Vida media",
+      "categoria": "Farmacología",
+      "formas": [
+        "vida media"
+      ],
+      "definicion": "Tiempo que tarda la concentración de un medicamento en la sangre en bajar a la mitad. Tras 4 o 5 vidas medias casi se ha eliminado."
+    },
+    {
+      "id": "biodisponibilidad",
+      "termino": "Biodisponibilidad",
+      "categoria": "Farmacología",
+      "formas": [
+        "biodisponibilidad"
+      ],
+      "definicion": "Porcentaje de un medicamento que llega a la sangre sin cambios. Por la vena es del 100 %; por la boca suele ser menor."
     }
   ]
 }

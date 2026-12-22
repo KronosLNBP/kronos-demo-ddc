@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.10",
+  "actual": "7.11",
   "historial": [
+    {
+      "version": "7.11",
+      "fecha": "21 de diciembre de 2026",
+      "cambios": "Curso nuevo: Medicina básica (experimental), introducción para quien empieza a estudiar medicina o algo relacionado (19 módulos, 76 flash cards, 57 preguntas, infografía, diagrama de RCP básica y PDF). 30 términos nuevos en el glosario. En el historial de versiones, el número y la fecha ya no se leen pegados."
+    },
     {
       "version": "7.10",
       "fecha": "21 de diciembre de 2026",

@@ -1,0 +1,2474 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "medicina-basica",
+  "titulo": "Medicina básica (experimental)",
+  "subtitulo": "Curso experimental de introducción para quien empieza a estudiar medicina o algo relacionado: terminología, el cuerpo por aparatos y sistemas, signos vitales, historia clínica, bioseguridad, RCP, farmacología, ética y el sistema de salud en México",
+  "especialidad": "Introducción a la medicina",
+  "duracionMin": 441,
+  "nivel": "Introducción · curso experimental",
+  "palabrasClave": [
+    "Terminología médica",
+    "Posición anatómica",
+    "Homeostasis",
+    "Signos vitales",
+    "Historia clínica",
+    "5 momentos de higiene de manos",
+    "RCP de alta calidad"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Qué es la medicina y cómo se estudia",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Describir qué hace la medicina y cómo se organiza la carrera en México",
+        "Aplicar técnicas de estudio con evidencia"
+      ],
+      "temas": [
+        "Salud y enfermedad",
+        "Ciencias básicas y ciencias clínicas",
+        "La carrera en México: internado, servicio social y ENARM",
+        "Cómo estudiar: recuperación activa y repaso espaciado"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Qué es la medicina y cómo se estudia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Qué es la medicina",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Medicina básica de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: Tu primer día en medicina: qué te espera y cómo estudiar",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Qué es la medicina",
+          "minutos": 3,
+          "destino": "Qué es la medicina"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Terminología médica: raíces, prefijos y sufijos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Separar una palabra médica en prefijo, raíz y sufijo",
+        "Interpretar los términos más usados en la práctica"
+      ],
+      "temas": [
+        "Raíces de órganos",
+        "Prefijos de cantidad y posición",
+        "Sufijos de enfermedad y procedimiento",
+        "Abreviaturas y su uso seguro"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Terminología médica: raíces, prefijos y sufijos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Terminología médica",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Descifra cualquier palabra médica en segundos",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Terminología médica",
+          "minutos": 3,
+          "destino": "Terminología médica"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Posición anatómica, planos y regiones del cuerpo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la posición anatómica y los planos del cuerpo",
+        "Usar correctamente los términos de dirección y las regiones del abdomen"
+      ],
+      "temas": [
+        "Posición anatómica",
+        "Planos sagital, coronal y transversal",
+        "Términos de dirección",
+        "Posiciones del paciente",
+        "Cuadrantes y regiones abdominales"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Posición anatómica, planos y regiones del cuerpo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Posición anatómica",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: Arriba, abajo, adentro y afuera: el idioma de la anatomía",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Posición anatómica",
+          "minutos": 3,
+          "destino": "Posición anatómica"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Niveles de organización del cuerpo y homeostasis",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Enumerar los niveles de organización del cuerpo y los cuatro tejidos básicos",
+        "Explicar la homeostasis y los mecanismos de retroalimentación"
+      ],
+      "temas": [
+        "Niveles: químico, celular, tisular, órgano, sistema, organismo",
+        "La célula y sus organelos",
+        "Los cuatro tejidos",
+        "Homeostasis y retroalimentación",
+        "Agua corporal"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Niveles de organización del cuerpo y homeostasis",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Organización y homeostasis",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: De la célula al organismo y cómo el cuerpo se mantiene estable",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Organización y homeostasis",
+          "minutos": 3,
+          "destino": "Organización y homeostasis"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Piel, huesos, articulaciones y músculos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las capas y funciones de la piel",
+        "Reconocer los componentes del aparato locomotor y los tipos de músculo"
+      ],
+      "temas": [
+        "Capas y funciones de la piel",
+        "Huesos y médula ósea",
+        "Articulaciones, tendones y ligamentos",
+        "Tres tipos de músculo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Piel, huesos, articulaciones y músculos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Piel y aparato locomotor",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: La piel que te protege y el esqueleto que te mueve",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Piel y aparato locomotor",
+          "minutos": 3,
+          "destino": "Piel y aparato locomotor"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Sistema nervioso",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la organización del sistema nervioso",
+        "Diferenciar las funciones del simpático y el parasimpático"
+      ],
+      "temas": [
+        "Neurona y sinapsis",
+        "Sistema nervioso central y periférico",
+        "Lóbulos del cerebro, cerebelo y tronco encefálico",
+        "Sistema nervioso autónomo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sistema nervioso",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Sistema nervioso",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: Neuronas, cerebro y el piloto automático del cuerpo",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Sistema nervioso",
+          "minutos": 3,
+          "destino": "Sistema nervioso"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Corazón, vasos sanguíneos y sangre",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Seguir el recorrido de la sangre por el corazón y las circulaciones",
+        "Identificar los componentes de la sangre"
+      ],
+      "temas": [
+        "Cavidades y válvulas del corazón",
+        "Circulación pulmonar y sistémica",
+        "Arterias, venas y capilares",
+        "Sistema de conducción y gasto cardiaco",
+        "Componentes de la sangre y grupos sanguíneos"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Corazón, vasos sanguíneos y sangre",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Sistema cardiovascular",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: El viaje de una gota de sangre por el cuerpo",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Sistema cardiovascular",
+          "minutos": 3,
+          "destino": "Sistema cardiovascular"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Aparato respiratorio",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las partes de la vía aérea y los pulmones",
+        "Explicar la mecánica y el control de la respiración"
+      ],
+      "temas": [
+        "Vía aérea superior e inferior",
+        "Alvéolos e intercambio de gases",
+        "Diafragma y mecánica respiratoria",
+        "Control de la respiración"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Aparato respiratorio",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Aparato respiratorio",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Cómo entra el oxígeno y sale el dióxido de carbono",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Aparato respiratorio",
+          "minutos": 3,
+          "destino": "Aparato respiratorio"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Aparato digestivo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Ordenar los órganos del tubo digestivo y sus glándulas anexas",
+        "Explicar dónde se digieren y absorben los nutrientes"
+      ],
+      "temas": [
+        "Tubo digestivo",
+        "Estómago",
+        "Intestino delgado y grueso",
+        "Hígado, vesícula y páncreas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Aparato digestivo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Aparato digestivo",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Del primer bocado a la absorción",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Aparato digestivo",
+          "minutos": 3,
+          "destino": "Aparato digestivo"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Riñones y vías urinarias",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las partes del aparato urinario y la nefrona",
+        "Enumerar las funciones del riñón más allá de formar orina"
+      ],
+      "temas": [
+        "Riñón, uréteres, vejiga y uretra",
+        "La nefrona",
+        "Funciones del riñón",
+        "Volumen urinario normal"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Riñones y vías urinarias",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Aparato urinario",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: El filtro del cuerpo: cómo se forma la orina",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Aparato urinario",
+          "minutos": 3,
+          "destino": "Aparato urinario"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Sistema endocrino y aparato reproductor",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Identificar las principales glándulas endocrinas y sus hormonas",
+        "Describir las bases del aparato reproductor y del ciclo menstrual"
+      ],
+      "temas": [
+        "Eje hipotálamo-hipófisis",
+        "Tiroides, paratiroides y suprarrenales",
+        "Páncreas endocrino",
+        "Aparato reproductor femenino y masculino"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sistema endocrino y aparato reproductor",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Endocrino y reproductor",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: Hormonas: los mensajeros del cuerpo",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Endocrino y reproductor",
+          "minutos": 3,
+          "destino": "Endocrino y reproductor"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Sistema inmunitario: las defensas del cuerpo",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Diferenciar la inmunidad innata de la adaptativa",
+        "Explicar la inflamación y los tipos de inmunidad que dan las vacunas"
+      ],
+      "temas": [
+        "Barreras e inmunidad innata",
+        "Inflamación",
+        "Linfocitos B, T y anticuerpos",
+        "Órganos linfoides",
+        "Inmunidad activa y pasiva"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Sistema inmunitario: las defensas del cuerpo",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Sistema inmunitario",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Inmunidad innata, adaptativa y cómo funcionan las vacunas",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Sistema inmunitario",
+          "minutos": 3,
+          "destino": "Sistema inmunitario"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Signos vitales",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Medir correctamente los signos vitales",
+        "Reconocer los valores normales del adulto y cuándo están alterados"
+      ],
+      "temas": [
+        "Frecuencia cardiaca y pulso",
+        "Frecuencia respiratoria",
+        "Presión arterial",
+        "Temperatura y fiebre",
+        "Saturación de oxígeno y dolor"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Signos vitales",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Signos vitales",
+          "minutos": 5,
+          "destino": "m13"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: Pulso, respiración, presión, temperatura y oxigenación",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Signos vitales",
+          "minutos": 3,
+          "destino": "Signos vitales"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Historia clínica y exploración física",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Enumerar las partes de la historia clínica según la NOM-004",
+        "Aplicar las cuatro técnicas básicas de la exploración física"
+      ],
+      "temas": [
+        "El expediente clínico (NOM-004-SSA3-2012)",
+        "Interrogatorio o anamnesis",
+        "Inspección, palpación, percusión y auscultación",
+        "Signos y síntomas",
+        "Nota médica SOAP"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Historia clínica y exploración física",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Historia clínica",
+          "minutos": 5,
+          "destino": "m14"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 14: Preguntar, observar, tocar y escuchar",
+          "minutos": 6,
+          "destino": "p14"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Historia clínica",
+          "minutos": 3,
+          "destino": "Historia clínica"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Bioseguridad e higiene de manos",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Aplicar los 5 momentos de la higiene de manos de la OMS",
+        "Manejar correctamente punzocortantes, residuos y exposiciones accidentales"
+      ],
+      "temas": [
+        "Precauciones estándar",
+        "Los 5 momentos de la OMS",
+        "Técnica con alcohol y con agua y jabón",
+        "Equipo de protección personal",
+        "RPBI y accidentes con punzocortantes"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Bioseguridad e higiene de manos",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Bioseguridad",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: Cuidarte para cuidar: manos limpias y residuos en su lugar",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Bioseguridad",
+          "minutos": 3,
+          "destino": "Bioseguridad"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Primeros auxilios y RCP básica",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Aplicar la secuencia de la RCP básica en un adulto",
+        "Actuar ante el atragantamiento y una hemorragia grave"
+      ],
+      "temas": [
+        "Seguridad de la escena y llamada al 911",
+        "Compresiones de alta calidad",
+        "Uso del DEA",
+        "Atragantamiento",
+        "Control de hemorragias"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Primeros auxilios y RCP básica",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: RCP básica",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Tus manos pueden salvar una vida",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: RCP básica",
+          "minutos": 3,
+          "destino": "RCP básica"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Farmacología básica",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar farmacocinética y farmacodinamia",
+        "Aplicar los principios de la administración segura de medicamentos"
+      ],
+      "temas": [
+        "Nombre genérico y comercial",
+        "Farmacocinética: absorción, distribución, metabolismo y eliminación",
+        "Vida media y vías de administración",
+        "Farmacodinamia: agonistas y antagonistas",
+        "Uso seguro y farmacovigilancia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Farmacología básica",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Farmacología básica",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Qué le hace el cuerpo al fármaco y qué le hace el fármaco al cuerpo",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Farmacología básica",
+          "minutos": 3,
+          "destino": "Farmacología básica"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Ética y profesionalismo médico",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Aplicar los cuatro principios de la bioética",
+        "Reconocer los elementos del consentimiento informado y los derechos del paciente"
+      ],
+      "temas": [
+        "Principios de la bioética",
+        "Consentimiento informado",
+        "Confidencialidad y secreto profesional",
+        "Derechos de los pacientes",
+        "Profesionalismo y redes sociales"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Ética y profesionalismo médico",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Ética médica",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: Decidir bien: principios, consentimiento y confidencialidad",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Ética médica",
+          "minutos": 3,
+          "destino": "Ética médica"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "El sistema de salud en México y cómo leer una guía de práctica clínica",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Describir la organización del sistema de salud mexicano y sus niveles de atención y de prevención",
+        "Interpretar una guía de práctica clínica del CENETEC"
+      ],
+      "temas": [
+        "Derecho a la protección de la salud",
+        "Instituciones: seguridad social, IMSS-Bienestar y sector privado",
+        "Niveles de atención",
+        "Niveles de prevención",
+        "Guías de práctica clínica y niveles de evidencia"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: El sistema de salud en México y cómo leer una guía de práctica clínica",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Sistema de salud y GPC",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: Instituciones, niveles de atención y guías clínicas",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Sistema de salud y GPC",
+          "minutos": 3,
+          "destino": "Sistema de salud y GPC"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Qué es la medicina y cómo se estudia",
+      "puntos": [
+        "La OMS define la salud como un estado de completo bienestar físico, mental y social, y no solo como la ausencia de enfermedad. La medicina busca prevenir, diagnosticar, tratar y rehabilitar, y también acompañar cuando ya no es posible curar.",
+        "La formación empieza con las ciencias básicas (anatomía, fisiología, bioquímica, histología, microbiología, farmacología), que explican cómo funciona el cuerpo sano, y sigue con las ciencias clínicas (medicina interna, cirugía, pediatría, ginecología), que enseñan a atender al enfermo.",
+        "En México la licenciatura suele durar de 6 a 7 años: ciclos escolares, un año de internado de pregrado en un hospital y un año de servicio social. Con el título y la cédula profesional se puede presentar el ENARM para entrar a una residencia (especialidad).",
+        "Las técnicas de estudio con más respaldo son la recuperación activa (contestar preguntas o explicar sin ver tus notas) y el repaso espaciado (repasar en días separados). Releer y subrayar se siente productivo, pero deja menos aprendizaje.",
+        "Dormir bien consolida la memoria. Estudiar en bloques cortos con descansos, usar flash cards y resolver casos clínicos desde el principio prepara mejor para los exámenes y para la práctica."
+      ],
+      "perla": "Salud = bienestar físico, mental y social (OMS). Estudia con recuperación activa y repaso espaciado; releer y subrayar rinde poco."
+    },
+    {
+      "id": "m2",
+      "titulo": "Terminología médica: raíces, prefijos y sufijos",
+      "puntos": [
+        "Casi todas las palabras médicas vienen del griego o del latín y se arman como un rompecabezas: prefijo + raíz + sufijo. Ejemplo: gastr-itis = inflamación del estómago; hepat-o-megalia = hígado grande.",
+        "Raíces frecuentes: cardio (corazón), gastro (estómago), hepato (hígado), nefro o reno (riñón), neumo o pulmo (pulmón), osteo (hueso), dermo (piel), hemo o hemato (sangre), cefal (cabeza), mio (músculo), artro (articulación) y colecisto (vesícula biliar).",
+        "Prefijos: hiper (aumento), hipo (disminución), taqui (rápido), bradi (lento), a o an (sin), dis (alteración o dificultad), poli (muchos), peri (alrededor), endo (dentro) e intra (en el interior).",
+        "Sufijos: -itis (inflamación), -algia (dolor), -emia (en la sangre), -uria (en la orina), -oma (tumor), -patía (enfermedad), -megalia (crecimiento), -penia (disminución), -ectomía (extirpar), -tomía (cortar o abrir), -ostomía (crear una boca o abertura), -scopia (mirar por dentro) y -plastia (reparar).",
+        "Las abreviaturas ahorran tiempo pero causan errores: usa solo las aceptadas en tu hospital y escribe completas las que se prestan a confusión (por ejemplo, las unidades de insulina se escriben «unidades», no «U»)."
+      ],
+      "perla": "-ectomía = quitar; -tomía = cortar o abrir; -ostomía = crear una abertura. Taqui = rápido, bradi = lento; hiper = más, hipo = menos."
+    },
+    {
+      "id": "m3",
+      "titulo": "Posición anatómica, planos y regiones del cuerpo",
+      "puntos": [
+        "Posición anatómica: de pie, mirando al frente, brazos a los lados con las palmas hacia adelante y pies juntos apuntando al frente. Todo se describe desde ella y desde el punto de vista del paciente: su derecha es tu izquierda cuando lo tienes de frente.",
+        "Planos: el sagital divide en derecha e izquierda (el sagital medio, en dos mitades iguales); el coronal o frontal, en anterior y posterior; y el transversal o axial, en superior e inferior. Los cortes de una tomografía suelen ser axiales.",
+        "Términos de dirección: medial (hacia la línea media) y lateral (hacia afuera); proximal y distal (más cerca o más lejos del tronco, se usan en las extremidades); anterior o ventral y posterior o dorsal; superior o craneal e inferior o caudal; superficial y profundo; ipsilateral (mismo lado) y contralateral (lado opuesto).",
+        "Posiciones del paciente: decúbito supino (boca arriba), decúbito prono (boca abajo), decúbito lateral, Fowler (semisentado, de 45 a 60 grados, útil si le falta el aire) y Trendelenburg (cabeza más baja que los pies).",
+        "El abdomen se divide en 4 cuadrantes (superior e inferior, derecho e izquierdo) o en 9 regiones: hipocondrios, epigastrio, flancos, región umbilical o mesogastrio, fosas iliacas e hipogastrio. Ejemplo: el dolor de la apendicitis suele terminar en la fosa iliaca derecha."
+      ],
+      "perla": "Todo se describe desde la posición anatómica y desde el lado del paciente. Proximal/distal = cerca/lejos del tronco. Supino = boca arriba; prono = boca abajo."
+    },
+    {
+      "id": "m4",
+      "titulo": "Niveles de organización del cuerpo y homeostasis",
+      "puntos": [
+        "El cuerpo se organiza en niveles: químico (átomos y moléculas), celular, tisular (tejidos), órganos, aparatos y sistemas, y organismo completo. Cada nivel tiene funciones que no existen en el nivel anterior.",
+        "La célula es la unidad básica de la vida. El núcleo guarda el ADN; las mitocondrias producen la energía (ATP); los ribosomas fabrican proteínas; el retículo endoplásmico y el aparato de Golgi las procesan y empacan; los lisosomas digieren desechos; la membrana controla lo que entra y sale.",
+        "Hay cuatro tejidos básicos: epitelial (cubre y reviste, como la piel o el interior del intestino), conectivo (une y sostiene: hueso, cartílago, sangre, grasa), muscular (se contrae) y nervioso (transmite señales).",
+        "La homeostasis es la capacidad de mantener estable el medio interno (temperatura, glucosa, pH, agua). La mayoría de los controles son de retroalimentación negativa: si algo sube, el cuerpo lo baja (por ejemplo, la insulina baja la glucosa). La retroalimentación positiva amplifica un proceso hasta terminarlo, como las contracciones del parto con la oxitocina o la coagulación.",
+        "En el adulto, cerca del 60 % del peso es agua: dos terceras partes dentro de las células (líquido intracelular) y una tercera parte fuera (líquido extracelular: el intersticio y el plasma)."
+      ],
+      "perla": "Cuatro tejidos: epitelial, conectivo, muscular y nervioso. Retroalimentación negativa = estabilidad (glucosa, temperatura); positiva = amplifica (parto, coagulación)."
+    },
+    {
+      "id": "m5",
+      "titulo": "Piel, huesos, articulaciones y músculos",
+      "puntos": [
+        "La piel es el órgano más grande del cuerpo. Tiene tres capas: epidermis (barrera externa, sin vasos sanguíneos), dermis (vasos, nervios, glándulas y folículos pilosos) e hipodermis o tejido subcutáneo (grasa).",
+        "Funciones de la piel: barrera contra microbios y pérdida de agua, regulación de la temperatura (sudor y cambios en el flujo de sangre), sensibilidad (tacto, dolor, temperatura) y síntesis de vitamina D con la luz del sol.",
+        "El esqueleto del adulto tiene 206 huesos. Además de sostener y proteger, el hueso guarda calcio y fósforo, y la médula ósea roja fabrica las células de la sangre (hematopoyesis).",
+        "Los tendones unen el músculo con el hueso y los ligamentos unen un hueso con otro. Las articulaciones más móviles son las sinoviales (rodilla, hombro, cadera), cubiertas por cartílago y lubricadas por líquido sinovial.",
+        "Hay tres tipos de músculo: esquelético (estriado y voluntario), cardiaco (estriado e involuntario, solo en el corazón) y liso (involuntario, en las paredes de vasos, intestino, vejiga y bronquios)."
+      ],
+      "perla": "Tendón = músculo con hueso; ligamento = hueso con hueso. 206 huesos en el adulto. Músculo cardiaco: estriado pero involuntario."
+    },
+    {
+      "id": "m6",
+      "titulo": "Sistema nervioso",
+      "puntos": [
+        "La neurona es la célula que transmite señales eléctricas. Se comunica con otras células en la sinapsis mediante sustancias químicas llamadas neurotransmisores (acetilcolina, noradrenalina, dopamina, serotonina, entre otras).",
+        "El sistema nervioso central está formado por el encéfalo y la médula espinal, protegidos por hueso, meninges y líquido cefalorraquídeo. El periférico lo forman los 12 pares de nervios craneales y los 31 pares de nervios raquídeos.",
+        "Lóbulos del cerebro: frontal (movimiento voluntario, planeación, conducta y, en el hemisferio dominante, la expresión del lenguaje), parietal (sensibilidad), temporal (audición, memoria y comprensión del lenguaje) y occipital (visión). Cada hemisferio controla el lado opuesto del cuerpo.",
+        "El cerebelo coordina los movimientos y el equilibrio. El tronco encefálico (mesencéfalo, puente y bulbo) controla funciones vitales como la respiración, la frecuencia cardiaca y el estado de alerta.",
+        "El sistema nervioso autónomo funciona sin que lo pensemos. El simpático prepara para «luchar o huir»: acelera el corazón, dilata pupilas y bronquios y sube la glucosa. El parasimpático, sobre todo por el nervio vago, favorece el «reposo y la digestión»: baja la frecuencia cardiaca y activa el intestino."
+      ],
+      "perla": "SNC = encéfalo + médula espinal. 12 pares craneales y 31 raquídeos. Simpático = luchar o huir; parasimpático (vago) = reposo y digestión. Un hemisferio controla el lado contrario."
+    },
+    {
+      "id": "m7",
+      "titulo": "Corazón, vasos sanguíneos y sangre",
+      "puntos": [
+        "El corazón tiene cuatro cavidades: dos aurículas y dos ventrículos. Recorrido de la sangre: venas cavas → aurícula derecha → válvula tricúspide → ventrículo derecho → válvula pulmonar → arterias pulmonares → pulmones → venas pulmonares → aurícula izquierda → válvula mitral → ventrículo izquierdo → válvula aórtica → aorta.",
+        "Las arterias llevan la sangre desde el corazón y las venas la regresan a él; por eso la arteria pulmonar lleva sangre con poco oxígeno y las venas pulmonares, sangre oxigenada. El intercambio con los tejidos ocurre en los capilares.",
+        "El latido nace en el nodo sinusal (el marcapasos natural, en la aurícula derecha), pasa al nodo auriculoventricular y se reparte por los ventrículos. El gasto cardiaco es la sangre que bombea el corazón por minuto: frecuencia cardiaca × volumen latido, cerca de 5 litros por minuto en reposo.",
+        "La sangre es alrededor del 7 % del peso (unos 5 litros en un adulto). Tiene plasma y células: eritrocitos o glóbulos rojos (llevan oxígeno con la hemoglobina), leucocitos o glóbulos blancos (defensa) y plaquetas (coagulación).",
+        "Grupos sanguíneos ABO y Rh: el grupo O negativo puede donar eritrocitos a cualquier grupo en una urgencia y el AB positivo puede recibirlos de cualquier grupo. Antes de transfundir siempre se hacen pruebas de compatibilidad."
+      ],
+      "perla": "Arteria = sale del corazón (aunque lleve sangre sin oxígeno, como la pulmonar). Marcapasos natural = nodo sinusal. Gasto cardiaco = FC × volumen latido ≈ 5 L/min."
+    },
+    {
+      "id": "m8",
+      "titulo": "Aparato respiratorio",
+      "puntos": [
+        "La vía aérea superior (nariz, faringe y laringe) calienta, humedece y filtra el aire. La inferior es la tráquea, que se divide en bronquios, bronquiolos y, al final, en los alvéolos.",
+        "En los alvéolos, rodeados de capilares, el oxígeno pasa a la sangre y el dióxido de carbono sale de ella por difusión. El surfactante evita que los alvéolos se colapsen.",
+        "El pulmón derecho tiene tres lóbulos y el izquierdo dos (deja espacio al corazón). Ambos están cubiertos por la pleura.",
+        "El diafragma es el principal músculo de la inspiración: al contraerse baja y el aire entra. En reposo la espiración es pasiva, por la elasticidad de los pulmones.",
+        "El ritmo de la respiración lo marca el tronco encefálico (bulbo y puente). El estímulo más fuerte para respirar es el aumento del dióxido de carbono en la sangre, que baja el pH."
+      ],
+      "perla": "Pulmón derecho 3 lóbulos, izquierdo 2. Diafragma = músculo principal de la inspiración. El CO₂ alto es el principal estímulo para respirar."
+    },
+    {
+      "id": "m9",
+      "titulo": "Aparato digestivo",
+      "puntos": [
+        "El tubo digestivo va de la boca al ano: boca, faringe, esófago, estómago, intestino delgado (duodeno, yeyuno e íleon), intestino grueso (ciego con el apéndice, colon y recto) y ano. Avanza por ondas de contracción llamadas peristalsis.",
+        "El estómago mezcla los alimentos con ácido clorhídrico y pepsina (que empieza a digerir proteínas) y produce el factor intrínseco, necesario para absorber la vitamina B12 en el íleon.",
+        "La mayor parte de la digestión y la absorción ocurre en el intestino delgado, cuya superficie enorme (pliegues, vellosidades y microvellosidades) atrapa nutrientes. El colon absorbe agua y electrolitos y alberga la microbiota.",
+        "El hígado produce bilis (ayuda a digerir grasas), fabrica proteínas como la albúmina y los factores de la coagulación, guarda glucosa como glucógeno y transforma medicamentos y toxinas. La vesícula biliar almacena y concentra la bilis.",
+        "El páncreas tiene dos trabajos: exocrino, al liberar enzimas al duodeno (amilasa, lipasa y tripsina), y endocrino, al producir insulina y glucagón para controlar la glucosa."
+      ],
+      "perla": "La mayor absorción ocurre en el intestino delgado. Vitamina B12 = factor intrínseco del estómago + íleon terminal. El colon absorbe agua. El páncreas es exocrino y endocrino."
+    },
+    {
+      "id": "m10",
+      "titulo": "Riñones y vías urinarias",
+      "puntos": [
+        "El aparato urinario está formado por los dos riñones, los uréteres, la vejiga y la uretra. Los riñones están detrás del peritoneo, a los lados de la columna, a la altura de las últimas costillas.",
+        "La nefrona es la unidad funcional del riñón (alrededor de un millón por riñón). En el glomérulo se filtra la sangre y en los túbulos se reabsorbe lo útil (agua, glucosa, sodio) y se secreta lo que sobra.",
+        "Además de eliminar desechos como la urea y la creatinina, el riñón regula el agua, el sodio, el potasio y el pH; ayuda a controlar la presión arterial con la renina; produce eritropoyetina (estimula la formación de glóbulos rojos) y activa la vitamina D.",
+        "Dos hormonas ajustan la orina: la hormona antidiurética (ADH o vasopresina) hace que se retenga agua y la aldosterona hace que se retenga sodio (y se elimine potasio).",
+        "Un adulto orina en promedio de 0.5 a 1 mL por kilo por hora. Menos de 400 mL al día (o menos de 0.5 mL/kg/h) se llama oliguria y es una señal de alarma."
+      ],
+      "perla": "Nefrona = unidad funcional. Riñón: filtra, regula agua y electrolitos, renina (presión), eritropoyetina (glóbulos rojos) y vitamina D activa. Oliguria < 0.5 mL/kg/h."
+    },
+    {
+      "id": "m11",
+      "titulo": "Sistema endocrino y aparato reproductor",
+      "puntos": [
+        "Las hormonas son mensajeros químicos que viajan por la sangre. El hipotálamo controla a la hipófisis, y esta regula a otras glándulas (tiroides, suprarrenales y gónadas) con hormonas como TSH, ACTH, FSH y LH; también libera prolactina y hormona del crecimiento.",
+        "La tiroides produce T4 y T3, que regulan el metabolismo; las paratiroides producen la paratohormona (PTH), que sube el calcio en sangre. Las suprarrenales producen cortisol (estrés y glucosa), aldosterona (sodio y presión) y adrenalina.",
+        "En el páncreas, la insulina baja la glucosa al hacer que las células la usen o la guarden, y el glucagón la sube al liberarla del hígado. La falta de insulina o la resistencia a su acción produce diabetes.",
+        "El aparato reproductor femenino incluye ovarios, trompas uterinas, útero, cuello uterino y vagina. El ciclo menstrual dura en promedio 28 días (normal de 21 a 35); la ovulación ocurre unos 14 días antes de la siguiente menstruación y la fecundación suele darse en la trompa.",
+        "El masculino incluye testículos (producen espermatozoides y testosterona), epidídimo, conducto deferente, vesículas seminales, próstata y uretra."
+      ],
+      "perla": "Hipotálamo → hipófisis → glándulas. Insulina baja la glucosa; glucagón la sube. PTH sube el calcio. La ovulación ocurre unos 14 días antes de la menstruación siguiente."
+    },
+    {
+      "id": "m12",
+      "titulo": "Sistema inmunitario: las defensas del cuerpo",
+      "puntos": [
+        "La inmunidad innata es la primera línea: barreras (piel, mucosas, ácido del estómago), células como neutrófilos, macrófagos y células NK, y la inflamación. Responde rápido, igual ante cualquier amenaza y no deja memoria.",
+        "La inflamación tiene cinco signos clásicos: enrojecimiento (rubor), calor, hinchazón (tumor), dolor y pérdida de la función. Es una respuesta de defensa y reparación, aunque si se prolonga causa daño.",
+        "La inmunidad adaptativa es específica y tiene memoria. Los linfocitos B se convierten en células plasmáticas que producen anticuerpos; los linfocitos T CD4 coordinan la respuesta y los T CD8 destruyen células infectadas.",
+        "Órganos linfoides primarios: médula ósea y timo (donde nacen y maduran los linfocitos). Secundarios: ganglios linfáticos, bazo y tejido linfoide de las mucosas (donde los linfocitos se encuentran con los antígenos).",
+        "La inmunidad activa la genera el propio cuerpo, por una infección o por una vacuna, y dura más. La pasiva consiste en recibir anticuerpos ya hechos: de la madre por la placenta (IgG) o la leche materna (IgA), o con una inmunoglobulina; protege de inmediato pero dura poco."
+      ],
+      "perla": "Innata = rápida, no específica, sin memoria. Adaptativa = específica, con memoria (linfocitos B y T). Vacuna = inmunidad activa artificial; anticuerpos de la madre = pasiva natural."
+    },
+    {
+      "id": "m13",
+      "titulo": "Signos vitales",
+      "puntos": [
+        "Frecuencia cardiaca normal del adulto en reposo: 60 a 100 latidos por minuto (más de 100 es taquicardia y menos de 60, bradicardia; los deportistas pueden tener menos de 60 sin enfermedad). Se toma en la arteria radial; si el pulso es irregular, se cuenta un minuto completo.",
+        "Frecuencia respiratoria normal del adulto: 12 a 20 respiraciones por minuto. Conviene contarla sin avisar al paciente, porque al saberlo cambia su manera de respirar.",
+        "Presión arterial: en el adulto, menos de 120/80 mmHg es normal. Se mide con el paciente sentado, después de 5 minutos de reposo, con la espalda apoyada, el brazo a la altura del corazón y un brazalete del tamaño adecuado. Una sola cifra alta no basta para diagnosticar hipertensión: se confirma con varias mediciones (en México, la NOM-030 usa ≥ 140/90 mmHg; algunas guías internacionales, ≥ 130/80).",
+        "Temperatura corporal normal: alrededor de 36.5 a 37.5 °C (la axilar es algo más baja que la oral o la rectal). Se considera fiebre a partir de 38 °C, e hipotermia por debajo de 35 °C.",
+        "La saturación de oxígeno (oximetría de pulso) suele ser de 95 % o más al nivel del mar; en ciudades altas como la de México puede ser algo menor en personas sanas. El dolor se valora como un signo más, con una escala del 0 al 10."
+      ],
+      "perla": "Adulto: FC 60–100, FR 12–20, TA < 120/80, temperatura 36.5–37.5 °C (fiebre ≥ 38 °C), SpO₂ ≥ 95 % al nivel del mar. Pulso irregular = contar 1 minuto completo."
+    },
+    {
+      "id": "m14",
+      "titulo": "Historia clínica y exploración física",
+      "puntos": [
+        "La historia clínica es el documento base del expediente clínico, que en México regula la NOM-004-SSA3-2012. Incluye ficha de identificación, antecedentes heredofamiliares, personales no patológicos, personales patológicos y, en mujeres, gineco-obstétricos; padecimiento actual; interrogatorio por aparatos y sistemas; exploración física; resultados de estudios; diagnósticos, tratamiento y pronóstico.",
+        "El interrogatorio (anamnesis) es la parte más valiosa: muchas veces el diagnóstico se sospecha solo con escuchar. Se usan preguntas abiertas al inicio y luego dirigidas; del dolor se pregunta inicio, localización, tipo, intensidad, irradiación, qué lo mejora o empeora y síntomas acompañantes.",
+        "Un síntoma es lo que el paciente siente y cuenta (dolor, náusea, cansancio); un signo es lo que el médico encuentra al explorar o medir (fiebre, soplo, ictericia).",
+        "La exploración física usa cuatro técnicas: inspección (observar), palpación (tocar), percusión (golpear para oír si suena hueco o macizo) y auscultación (escuchar con el estetoscopio). En el abdomen se ausculta antes de palpar para no alterar los ruidos intestinales.",
+        "Las notas de evolución suelen seguir el formato SOAP: Subjetivo (lo que refiere el paciente), Objetivo (signos vitales y exploración), Análisis (interpretación y diagnósticos) y Plan. El expediente es confidencial y se conserva al menos 5 años."
+      ],
+      "perla": "Síntoma = lo que siente el paciente; signo = lo que encuentra el médico. Exploración: inspección, palpación, percusión y auscultación (en abdomen, auscultar antes de palpar). NOM-004 = expediente clínico."
+    },
+    {
+      "id": "m15",
+      "titulo": "Bioseguridad e higiene de manos",
+      "puntos": [
+        "Las precauciones estándar se aplican a todos los pacientes, sin importar su diagnóstico: higiene de manos, equipo de protección personal según el riesgo (guantes, bata, cubrebocas, lentes), manejo seguro de punzocortantes, limpieza del entorno e higiene respiratoria.",
+        "Los 5 momentos de la OMS: 1) antes de tocar al paciente, 2) antes de un procedimiento limpio o aséptico, 3) después del riesgo de contacto con líquidos corporales, 4) después de tocar al paciente y 5) después de tocar el entorno del paciente.",
+        "Con solución a base de alcohol se frotan las manos de 20 a 30 segundos; con agua y jabón, de 40 a 60 segundos. Se prefiere agua y jabón si las manos están visiblemente sucias o ante diarrea por Clostridioides difficile, porque el alcohol no elimina sus esporas. Los guantes no sustituyen la higiene de manos.",
+        "Los residuos peligrosos biológico-infecciosos (RPBI) se separan según la NOM-087-SEMARNAT-SSA1-2002: punzocortantes en contenedor rígido rojo; material no anatómico con sangre o fluidos (gasas, sondas) en bolsa roja; residuos patológicos (tejidos, órganos) en bolsa amarilla. La basura común no va en estos contenedores.",
+        "Las agujas nunca se vuelven a tapar. Si ocurre un piquete: lavar con agua y jabón sin tallar ni exprimir, avisar de inmediato y acudir al servicio de salud del hospital; si está indicada, la profilaxis contra el VIH se inicia lo antes posible, de preferencia en las primeras horas y nunca después de 72 horas."
+      ],
+      "perla": "5 momentos: antes del paciente, antes de lo aséptico, después de fluidos, después del paciente y después de su entorno. Alcohol 20–30 s; agua y jabón 40–60 s. Agujas: nunca volver a taparlas; contenedor rígido rojo."
+    },
+    {
+      "id": "m16",
+      "titulo": "Primeros auxilios y RCP básica",
+      "puntos": [
+        "Ante una persona que se desvanece: revisa que la escena sea segura, toca sus hombros y háblale fuerte. Si no responde, pide ayuda, llama al 911 (en altavoz) y pide que traigan un desfibrilador externo automático (DEA). Observa si respira normalmente, en no más de 10 segundos; jadear o «boquear» no es respirar normal.",
+        "Si no respira o solo jadea, inicia compresiones en el centro del pecho: de 100 a 120 por minuto, de 5 a 6 cm de profundidad en el adulto, dejando que el pecho regrese por completo y con las menores pausas posibles. Si sabes dar ventilaciones, alterna 30 compresiones y 2 ventilaciones; si no, solo compresiones.",
+        "En cuanto llegue el DEA, enciéndelo y sigue sus instrucciones de voz. Nadie debe tocar a la persona mientras analiza o da la descarga, y las compresiones se reanudan de inmediato. Cada minuto sin RCP ni desfibrilación reduce la supervivencia.",
+        "Atragantamiento en un adulto consciente que no puede hablar, toser ni respirar: las guías AHA 2025 recomiendan alternar 5 golpes en la espalda (entre los omóplatos) y 5 compresiones abdominales (maniobra de Heimlich) hasta que salga el objeto. Si pierde el conocimiento, se llama al 911 y se inicia la RCP. En lactantes se usan golpes en la espalda y compresiones en el pecho, nunca en el abdomen.",
+        "Ante una hemorragia grave, haz presión directa y firme sobre la herida; si sangra mucho de un brazo o una pierna y la presión no basta, se coloca un torniquete. Este módulo es una introducción: no sustituye un curso práctico certificado de soporte vital básico."
+      ],
+      "perla": "No responde y no respira normal → 911 + DEA + compresiones de 100–120/min y 5–6 cm. Atragantamiento del adulto: 5 golpes en la espalda + 5 compresiones abdominales (AHA 2025)."
+    },
+    {
+      "id": "m17",
+      "titulo": "Farmacología básica",
+      "puntos": [
+        "Cada medicamento tiene un nombre genérico (el de la sustancia activa, como paracetamol) y uno o varios nombres comerciales (las marcas). En la práctica y en las recetas se prefiere el genérico. En México, los antibióticos solo se venden con receta.",
+        "La farmacocinética estudia lo que el cuerpo le hace al fármaco: absorción, distribución, metabolismo (sobre todo en el hígado) y eliminación (sobre todo por el riñón). La farmacodinamia estudia lo que el fármaco le hace al cuerpo: su mecanismo y sus efectos.",
+        "Por vía intravenosa el 100 % del fármaco llega a la sangre (biodisponibilidad completa). Por vía oral una parte se pierde al absorberse o al pasar primero por el hígado (efecto de primer paso). La vida media es el tiempo en que la concentración baja a la mitad; tras unas 4 a 5 vidas medias el fármaco prácticamente se elimina.",
+        "Un agonista activa un receptor (como la morfina en los receptores opioides) y un antagonista lo bloquea (como la naloxona, que revierte la sobredosis de opioides). El índice terapéutico compara la dosis tóxica con la eficaz: si es estrecho, como en la digoxina, hay poco margen de error.",
+        "Para administrar con seguridad se verifican, como mínimo, los «correctos»: paciente, medicamento, dosis, vía y hora correctos, además de preguntar por alergias. Las reacciones adversas se notifican a farmacovigilancia (COFEPRIS, NOM-220-SSA1-2016)."
+      ],
+      "perla": "Farmacocinética = cuerpo → fármaco (absorción, distribución, metabolismo, eliminación). Farmacodinamia = fármaco → cuerpo. IV = 100 % de biodisponibilidad. 4–5 vidas medias para eliminarse."
+    },
+    {
+      "id": "m18",
+      "titulo": "Ética y profesionalismo médico",
+      "puntos": [
+        "Los cuatro principios de la bioética clínica son: autonomía (respetar las decisiones del paciente capaz e informado), beneficencia (buscar su bien), no maleficencia (no causar daño innecesario) y justicia (repartir de manera equitativa los recursos y tratar a todos sin discriminación).",
+        "El consentimiento informado es un proceso, no solo una firma: el paciente recibe información clara sobre su diagnóstico, el procedimiento, sus beneficios, riesgos y alternativas, y decide de manera libre. En México se documenta en el expediente, como indica la NOM-004-SSA3-2012.",
+        "La confidencialidad protege la información del paciente: no se comparte sin su permiso, salvo las excepciones previstas en la ley (por ejemplo, notificar ciertas enfermedades a las autoridades sanitarias o proteger a terceros en riesgo).",
+        "La Carta de los Derechos Generales de los Pacientes (CONAMED) incluye, entre otros, recibir atención médica adecuada, trato digno y respetuoso, información suficiente, clara y veraz, decidir libremente sobre su atención, otorgar o no su consentimiento, confidencialidad y una segunda opinión.",
+        "El profesionalismo incluye puntualidad, honestidad, reconocer los propios límites y pedir ayuda, y cuidar lo que se publica: nunca se suben a redes sociales fotos o datos que permitan identificar a un paciente."
+      ],
+      "perla": "Bioética: autonomía, beneficencia, no maleficencia y justicia. Consentimiento informado = proceso de información + decisión libre. Nunca publiques datos o fotos de pacientes."
+    },
+    {
+      "id": "m19",
+      "titulo": "El sistema de salud en México y cómo leer una guía de práctica clínica",
+      "puntos": [
+        "El artículo 4.º de la Constitución reconoce el derecho a la protección de la salud y la Ley General de Salud organiza el sistema. Las Normas Oficiales Mexicanas (NOM) fijan reglas obligatorias para la atención.",
+        "El sistema tiene tres grandes grupos: las instituciones de seguridad social para quienes tienen un empleo formal y sus familias (IMSS, ISSSTE, PEMEX, SEDENA y SEMAR); los servicios para la población sin seguridad social (Secretaría de Salud, servicios estatales e IMSS-Bienestar, que asumió esa atención tras la desaparición del INSABI en 2023); y el sector privado.",
+        "Niveles de atención: el primer nivel (centros de salud y unidades de medicina familiar) es la puerta de entrada y resuelve la mayoría de los problemas; el segundo nivel (hospitales generales) ofrece las especialidades básicas; y el tercer nivel (institutos nacionales y hospitales de alta especialidad) atiende los casos más complejos.",
+        "Niveles de prevención: primaria, antes de que aparezca la enfermedad (promoción de la salud y vacunas); secundaria, para detectarla y tratarla a tiempo (tamizajes, como la citología cervical); y terciaria, para limitar secuelas y rehabilitar.",
+        "Las guías de práctica clínica (GPC) del CENETEC resumen la mejor evidencia en recomendaciones. Al leer una, revisa su año y si sigue vigente, a qué pacientes aplica, la fuerza de cada recomendación y el nivel de evidencia que la respalda (los metaanálisis y ensayos clínicos bien hechos pesan más que la opinión de expertos), y usa sus algoritmos como resumen."
+      ],
+      "perla": "Primer nivel = puerta de entrada (resuelve la mayoría). Prevención primaria = antes de la enfermedad (vacunas); secundaria = detección temprana; terciaria = rehabilitación. GPC: revisa vigencia, población y fuerza de la recomendación."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Medicina básica de un vistazo",
+      "imagen": "assets/img/infografias/medicina-basica-infografia.svg",
+      "alt": "Infografía de Medicina básica: la perla de cada tema"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama: adulto que no responde (RCP básica)",
+      "imagen": "assets/img/infografias/medicina-basica-algoritmo.svg",
+      "alt": "Diagrama de flujo de la RCP básica en un adulto que no responde"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Qué es la medicina",
+      "frente": "Definición de salud de la OMS",
+      "reverso": "Estado de completo bienestar físico, mental y social, no solo la ausencia de enfermedad."
+    },
+    {
+      "tema": "Qué es la medicina",
+      "frente": "Dos etapas de la carrera después de los ciclos escolares",
+      "reverso": "Internado de pregrado (1 año) y servicio social (1 año)."
+    },
+    {
+      "tema": "Qué es la medicina",
+      "frente": "Examen para entrar a una residencia médica en México",
+      "reverso": "El ENARM (Examen Nacional de Aspirantes a Residencias Médicas)."
+    },
+    {
+      "tema": "Qué es la medicina",
+      "frente": "Dos técnicas de estudio con mejor evidencia",
+      "reverso": "Recuperación activa y repaso espaciado."
+    },
+    {
+      "tema": "Terminología médica",
+      "frente": "Significado del sufijo -itis",
+      "reverso": "Inflamación (ej. apendicitis, gastritis)."
+    },
+    {
+      "tema": "Terminología médica",
+      "frente": "Diferencia entre -ectomía, -tomía y -ostomía",
+      "reverso": "-ectomía: extirpar; -tomía: cortar o abrir; -ostomía: crear una abertura al exterior."
+    },
+    {
+      "tema": "Terminología médica",
+      "frente": "Qué significa bradicardia",
+      "reverso": "Frecuencia cardiaca lenta (en el adulto, menos de 60 latidos por minuto)."
+    },
+    {
+      "tema": "Terminología médica",
+      "frente": "Raíz que significa riñón",
+      "reverso": "Nefro (griego) o reno (latín)."
+    },
+    {
+      "tema": "Posición anatómica",
+      "frente": "Posición anatómica",
+      "reverso": "De pie, mirando al frente, brazos a los lados con las palmas hacia adelante y pies juntos."
+    },
+    {
+      "tema": "Posición anatómica",
+      "frente": "Plano que divide el cuerpo en anterior y posterior",
+      "reverso": "El plano coronal (o frontal)."
+    },
+    {
+      "tema": "Posición anatómica",
+      "frente": "Diferencia entre decúbito supino y prono",
+      "reverso": "Supino: boca arriba. Prono: boca abajo."
+    },
+    {
+      "tema": "Posición anatómica",
+      "frente": "Las 9 regiones del abdomen",
+      "reverso": "Hipocondrio derecho e izquierdo, epigastrio, flancos derecho e izquierdo, región umbilical, fosas iliacas derecha e izquierda e hipogastrio."
+    },
+    {
+      "tema": "Organización y homeostasis",
+      "frente": "Niveles de organización del cuerpo, del más simple al más complejo",
+      "reverso": "Químico, celular, tisular, órgano, aparato o sistema y organismo."
+    },
+    {
+      "tema": "Organización y homeostasis",
+      "frente": "Organelo que produce la mayor parte del ATP",
+      "reverso": "La mitocondria."
+    },
+    {
+      "tema": "Organización y homeostasis",
+      "frente": "Ejemplo de retroalimentación positiva",
+      "reverso": "Las contracciones del parto con la oxitocina (también la coagulación)."
+    },
+    {
+      "tema": "Organización y homeostasis",
+      "frente": "Porcentaje aproximado de agua en el peso del adulto",
+      "reverso": "Alrededor de 60 %: 2/3 intracelular y 1/3 extracelular."
+    },
+    {
+      "tema": "Piel y aparato locomotor",
+      "frente": "Tres capas de la piel",
+      "reverso": "Epidermis, dermis e hipodermis (tejido subcutáneo)."
+    },
+    {
+      "tema": "Piel y aparato locomotor",
+      "frente": "Diferencia entre tendón y ligamento",
+      "reverso": "El tendón une músculo con hueso; el ligamento une hueso con hueso."
+    },
+    {
+      "tema": "Piel y aparato locomotor",
+      "frente": "Número de huesos del esqueleto adulto",
+      "reverso": "206."
+    },
+    {
+      "tema": "Piel y aparato locomotor",
+      "frente": "Tipo de músculo de las paredes del intestino y los vasos",
+      "reverso": "Músculo liso (involuntario)."
+    },
+    {
+      "tema": "Sistema nervioso",
+      "frente": "Componentes del sistema nervioso central",
+      "reverso": "El encéfalo y la médula espinal."
+    },
+    {
+      "tema": "Sistema nervioso",
+      "frente": "Número de pares de nervios craneales y raquídeos",
+      "reverso": "12 craneales y 31 raquídeos."
+    },
+    {
+      "tema": "Sistema nervioso",
+      "frente": "Función principal del cerebelo",
+      "reverso": "Coordinar el movimiento y el equilibrio."
+    },
+    {
+      "tema": "Sistema nervioso",
+      "frente": "Efectos del sistema simpático",
+      "reverso": "Taquicardia, dilatación de pupilas y bronquios y aumento de la glucosa: respuesta de luchar o huir."
+    },
+    {
+      "tema": "Sistema cardiovascular",
+      "frente": "Válvula entre la aurícula y el ventrículo izquierdos",
+      "reverso": "La válvula mitral."
+    },
+    {
+      "tema": "Sistema cardiovascular",
+      "frente": "Vaso que lleva sangre con poco oxígeno del corazón a los pulmones",
+      "reverso": "La arteria pulmonar."
+    },
+    {
+      "tema": "Sistema cardiovascular",
+      "frente": "Marcapasos natural del corazón",
+      "reverso": "El nodo sinusal."
+    },
+    {
+      "tema": "Sistema cardiovascular",
+      "frente": "Fórmula del gasto cardiaco",
+      "reverso": "Frecuencia cardiaca × volumen latido (cerca de 5 L/min en reposo)."
+    },
+    {
+      "tema": "Aparato respiratorio",
+      "frente": "Sitio donde ocurre el intercambio de gases",
+      "reverso": "En los alvéolos, por difusión hacia los capilares."
+    },
+    {
+      "tema": "Aparato respiratorio",
+      "frente": "Principal músculo de la inspiración",
+      "reverso": "El diafragma."
+    },
+    {
+      "tema": "Aparato respiratorio",
+      "frente": "Número de lóbulos de cada pulmón",
+      "reverso": "Derecho 3, izquierdo 2."
+    },
+    {
+      "tema": "Aparato respiratorio",
+      "frente": "Principal estímulo químico para respirar",
+      "reverso": "El aumento del dióxido de carbono (y la caída del pH) en la sangre."
+    },
+    {
+      "tema": "Aparato digestivo",
+      "frente": "Partes del intestino delgado",
+      "reverso": "Duodeno, yeyuno e íleon."
+    },
+    {
+      "tema": "Aparato digestivo",
+      "frente": "Sustancia del estómago necesaria para absorber la vitamina B12",
+      "reverso": "El factor intrínseco."
+    },
+    {
+      "tema": "Aparato digestivo",
+      "frente": "Función principal del colon",
+      "reverso": "Absorber agua y electrolitos y formar las heces."
+    },
+    {
+      "tema": "Aparato digestivo",
+      "frente": "Enzimas que libera el páncreas al duodeno",
+      "reverso": "Amilasa (carbohidratos), lipasa (grasas) y tripsina (proteínas)."
+    },
+    {
+      "tema": "Aparato urinario",
+      "frente": "Unidad funcional del riñón",
+      "reverso": "La nefrona (cerca de un millón por riñón)."
+    },
+    {
+      "tema": "Aparato urinario",
+      "frente": "Hormona renal que estimula la producción de glóbulos rojos",
+      "reverso": "La eritropoyetina."
+    },
+    {
+      "tema": "Aparato urinario",
+      "frente": "Efecto de la hormona antidiurética (ADH)",
+      "reverso": "Hace que el riñón retenga agua y la orina se concentre."
+    },
+    {
+      "tema": "Aparato urinario",
+      "frente": "Definición de oliguria en el adulto",
+      "reverso": "Menos de 400 mL de orina al día (menos de 0.5 mL/kg/h)."
+    },
+    {
+      "tema": "Endocrino y reproductor",
+      "frente": "Hormona que baja la glucosa en sangre",
+      "reverso": "La insulina (células beta del páncreas)."
+    },
+    {
+      "tema": "Endocrino y reproductor",
+      "frente": "Glándula que produce la paratohormona y qué hace",
+      "reverso": "Las paratiroides; sube el calcio en la sangre."
+    },
+    {
+      "tema": "Endocrino y reproductor",
+      "frente": "Tres hormonas principales de las suprarrenales",
+      "reverso": "Cortisol, aldosterona y adrenalina."
+    },
+    {
+      "tema": "Endocrino y reproductor",
+      "frente": "Duración normal del ciclo menstrual",
+      "reverso": "De 21 a 35 días (promedio 28)."
+    },
+    {
+      "tema": "Sistema inmunitario",
+      "frente": "Cinco signos de la inflamación",
+      "reverso": "Rubor, calor, tumor (hinchazón), dolor y pérdida de la función."
+    },
+    {
+      "tema": "Sistema inmunitario",
+      "frente": "Célula que produce anticuerpos",
+      "reverso": "La célula plasmática (derivada del linfocito B)."
+    },
+    {
+      "tema": "Sistema inmunitario",
+      "frente": "Órganos linfoides primarios",
+      "reverso": "La médula ósea y el timo."
+    },
+    {
+      "tema": "Sistema inmunitario",
+      "frente": "Tipo de inmunidad que da una vacuna",
+      "reverso": "Inmunidad activa artificial."
+    },
+    {
+      "tema": "Signos vitales",
+      "frente": "Frecuencia cardiaca normal del adulto en reposo",
+      "reverso": "60 a 100 latidos por minuto."
+    },
+    {
+      "tema": "Signos vitales",
+      "frente": "Frecuencia respiratoria normal del adulto",
+      "reverso": "12 a 20 respiraciones por minuto."
+    },
+    {
+      "tema": "Signos vitales",
+      "frente": "Temperatura a partir de la cual se considera fiebre",
+      "reverso": "38 °C."
+    },
+    {
+      "tema": "Signos vitales",
+      "frente": "Condiciones para medir bien la presión arterial",
+      "reverso": "Sentado, 5 minutos de reposo, espalda apoyada, brazo a la altura del corazón y brazalete del tamaño correcto."
+    },
+    {
+      "tema": "Historia clínica",
+      "frente": "Norma oficial mexicana del expediente clínico",
+      "reverso": "NOM-004-SSA3-2012."
+    },
+    {
+      "tema": "Historia clínica",
+      "frente": "Diferencia entre signo y síntoma",
+      "reverso": "Síntoma: lo que el paciente siente y refiere. Signo: lo que el médico observa o mide."
+    },
+    {
+      "tema": "Historia clínica",
+      "frente": "Las cuatro técnicas de la exploración física",
+      "reverso": "Inspección, palpación, percusión y auscultación."
+    },
+    {
+      "tema": "Historia clínica",
+      "frente": "Significado de SOAP en una nota médica",
+      "reverso": "Subjetivo, Objetivo, Análisis y Plan."
+    },
+    {
+      "tema": "Bioseguridad",
+      "frente": "Los 5 momentos de la higiene de manos (OMS)",
+      "reverso": "Antes del contacto con el paciente, antes de una tarea aséptica, después del riesgo con fluidos, después del contacto con el paciente y después del contacto con su entorno."
+    },
+    {
+      "tema": "Bioseguridad",
+      "frente": "Tiempo de frotado con alcohol en gel y con agua y jabón",
+      "reverso": "Alcohol: 20–30 segundos. Agua y jabón: 40–60 segundos."
+    },
+    {
+      "tema": "Bioseguridad",
+      "frente": "Dónde se desechan las agujas usadas",
+      "reverso": "En el contenedor rígido rojo para punzocortantes (sin volver a taparlas)."
+    },
+    {
+      "tema": "Bioseguridad",
+      "frente": "Límite para iniciar la profilaxis contra el VIH tras un piquete",
+      "reverso": "Lo antes posible; no después de 72 horas."
+    },
+    {
+      "tema": "RCP básica",
+      "frente": "Frecuencia y profundidad de las compresiones en el adulto",
+      "reverso": "100 a 120 por minuto; 5 a 6 cm de profundidad, con retroceso completo del pecho."
+    },
+    {
+      "tema": "RCP básica",
+      "frente": "Relación compresiones–ventilaciones en la RCP básica del adulto",
+      "reverso": "30:2 (si no sabes ventilar, solo compresiones)."
+    },
+    {
+      "tema": "RCP básica",
+      "frente": "Tiempo máximo para comprobar si la persona respira",
+      "reverso": "10 segundos."
+    },
+    {
+      "tema": "RCP básica",
+      "frente": "Manejo del atragantamiento del adulto consciente según AHA 2025",
+      "reverso": "Alternar 5 golpes en la espalda y 5 compresiones abdominales hasta expulsar el objeto."
+    },
+    {
+      "tema": "Farmacología básica",
+      "frente": "Cuatro procesos de la farmacocinética",
+      "reverso": "Absorción, distribución, metabolismo y eliminación."
+    },
+    {
+      "tema": "Farmacología básica",
+      "frente": "Biodisponibilidad por vía intravenosa",
+      "reverso": "100 %."
+    },
+    {
+      "tema": "Farmacología básica",
+      "frente": "Definición de vida media",
+      "reverso": "Tiempo en que la concentración del fármaco en la sangre baja a la mitad."
+    },
+    {
+      "tema": "Farmacología básica",
+      "frente": "Los cinco correctos básicos de la administración",
+      "reverso": "Paciente, medicamento, dosis, vía y hora correctos."
+    },
+    {
+      "tema": "Ética médica",
+      "frente": "Los cuatro principios de la bioética clínica",
+      "reverso": "Autonomía, beneficencia, no maleficencia y justicia."
+    },
+    {
+      "tema": "Ética médica",
+      "frente": "Qué debe explicarse en el consentimiento informado",
+      "reverso": "Diagnóstico, procedimiento, beneficios, riesgos y alternativas, para que el paciente decida libremente."
+    },
+    {
+      "tema": "Ética médica",
+      "frente": "Institución mexicana que difunde la Carta de los Derechos Generales de los Pacientes",
+      "reverso": "La CONAMED (Comisión Nacional de Arbitraje Médico)."
+    },
+    {
+      "tema": "Ética médica",
+      "frente": "Principio que obliga a no causar daño innecesario",
+      "reverso": "No maleficencia."
+    },
+    {
+      "tema": "Sistema de salud y GPC",
+      "frente": "Artículo de la Constitución que reconoce el derecho a la protección de la salud",
+      "reverso": "El artículo 4.º."
+    },
+    {
+      "tema": "Sistema de salud y GPC",
+      "frente": "Institución que atiende a la población sin seguridad social tras la desaparición del INSABI",
+      "reverso": "IMSS-Bienestar (junto con la Secretaría de Salud y los servicios estatales)."
+    },
+    {
+      "tema": "Sistema de salud y GPC",
+      "frente": "Ejemplo de prevención secundaria",
+      "reverso": "Un tamizaje para detectar la enfermedad a tiempo, como la citología cervical o el tamiz neonatal."
+    },
+    {
+      "tema": "Sistema de salud y GPC",
+      "frente": "Organismo que publica las Guías de Práctica Clínica en México",
+      "reverso": "El CENETEC, de la Secretaría de Salud."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "Tu primer día en medicina: qué te espera y cómo estudiar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Descifra cualquier palabra médica en segundos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "Arriba, abajo, adentro y afuera: el idioma de la anatomía",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "De la célula al organismo y cómo el cuerpo se mantiene estable",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "La piel que te protege y el esqueleto que te mueve",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "Neuronas, cerebro y el piloto automático del cuerpo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "El viaje de una gota de sangre por el cuerpo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Cómo entra el oxígeno y sale el dióxido de carbono",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Del primer bocado a la absorción",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "El filtro del cuerpo: cómo se forma la orina",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "Hormonas: los mensajeros del cuerpo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Inmunidad innata, adaptativa y cómo funcionan las vacunas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Pulso, respiración, presión, temperatura y oxigenación",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p14",
+      "titulo": "Preguntar, observar, tocar y escuchar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "Cuidarte para cuidar: manos limpias y residuos en su lugar",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Tus manos pueden salvar una vida",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Qué le hace el cuerpo al fármaco y qué le hace el fármaco al cuerpo",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "Decidir bien: principios, consentimiento y confidencialidad",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "Instituciones, niveles de atención y guías clínicas",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Qué es la medicina",
+        "modulo": "m1",
+        "caso": "Una estudiante de primer semestre relee tres veces sus apuntes antes del examen, pero al día siguiente recuerda poco.",
+        "pregunta": "¿Qué cambio le ayudaría más a retener la información?",
+        "opciones": [
+          "Subrayar con más colores",
+          "Releer una cuarta vez la noche anterior",
+          "Estudiar ocho horas seguidas sin descanso",
+          "Contestar preguntas sin ver sus notas y repasar en días separados"
+        ],
+        "correcta": 3,
+        "explicacion": "La recuperación activa y el repaso espaciado son las técnicas con mejor evidencia."
+      },
+      {
+        "tema": "Qué es la medicina",
+        "modulo": "m1",
+        "caso": "Un aspirante terminó la carrera, el internado y el servicio social y quiere ser pediatra.",
+        "pregunta": "¿Qué examen debe presentar para obtener una plaza de residencia?",
+        "opciones": [
+          "El examen de admisión a la licenciatura",
+          "El ENARM",
+          "El examen de la cédula de bachillerato",
+          "Ninguno: la especialidad se elige al titularse"
+        ],
+        "correcta": 1,
+        "explicacion": "El ENARM selecciona a los aspirantes a residencias médicas en México."
+      },
+      {
+        "tema": "Qué es la medicina",
+        "modulo": "m1",
+        "caso": "En una clase se pregunta qué significa estar sano.",
+        "pregunta": "¿Qué respuesta coincide con la definición de la OMS?",
+        "opciones": [
+          "Bienestar físico, mental y social, no solo no estar enfermo",
+          "No tener ninguna enfermedad diagnosticada",
+          "Tener los análisis de laboratorio normales",
+          "Poder trabajar sin faltar"
+        ],
+        "correcta": 0,
+        "explicacion": "La OMS define la salud de manera integral: física, mental y social."
+      },
+      {
+        "tema": "Terminología médica",
+        "modulo": "m2",
+        "caso": "En la nota de un paciente se lee «colecistectomía laparoscópica hace 2 años».",
+        "pregunta": "¿Qué cirugía le hicieron?",
+        "opciones": [
+          "Le abrieron el colon",
+          "Le quitaron la vesícula biliar",
+          "Le hicieron una abertura en el estómago",
+          "Le revisaron el hígado con una cámara"
+        ],
+        "correcta": 1,
+        "explicacion": "Colecisto = vesícula biliar; -ectomía = extirpar."
+      },
+      {
+        "tema": "Terminología médica",
+        "modulo": "m2",
+        "caso": "Un estudiante lee en un expediente «hepatomegalia».",
+        "pregunta": "¿Qué hallazgo describe?",
+        "opciones": [
+          "Hígado de tamaño aumentado",
+          "Inflamación del hígado",
+          "Dolor en el hígado",
+          "Tumor del hígado"
+        ],
+        "correcta": 0,
+        "explicacion": "Hepato = hígado; -megalia = crecimiento o aumento de tamaño."
+      },
+      {
+        "tema": "Terminología médica",
+        "modulo": "m2",
+        "caso": "A un paciente con cáncer de colon le crean una abertura del intestino en la pared del abdomen para que salgan las heces a una bolsa.",
+        "pregunta": "¿Cómo se llama este procedimiento?",
+        "opciones": [
+          "Colostomía",
+          "Colectomía",
+          "Colonoscopia",
+          "Coloplastia"
+        ],
+        "correcta": 0,
+        "explicacion": "-ostomía significa crear una boca o abertura; colostomía es la abertura del colon a la piel."
+      },
+      {
+        "tema": "Posición anatómica",
+        "modulo": "m3",
+        "caso": "En una nota se describe una herida «en la cara anterior del antebrazo, en su tercio distal».",
+        "pregunta": "¿Dónde está la herida?",
+        "opciones": [
+          "Del lado del dorso, cerca del codo",
+          "Del lado de la palma, cerca del codo",
+          "Del lado de la palma, cerca de la muñeca",
+          "Del lado del dorso, cerca de la muñeca"
+        ],
+        "correcta": 2,
+        "explicacion": "En posición anatómica la palma mira hacia adelante (anterior) y distal significa más lejos del tronco: cerca de la muñeca."
+      },
+      {
+        "tema": "Posición anatómica",
+        "modulo": "m3",
+        "caso": "Un paciente con dificultad para respirar se siente mejor semisentado en la cama.",
+        "pregunta": "¿Cómo se llama esta posición?",
+        "opciones": [
+          "Trendelenburg",
+          "Decúbito prono",
+          "Decúbito lateral",
+          "Fowler"
+        ],
+        "correcta": 3,
+        "explicacion": "La posición de Fowler (semisentado a 45–60 grados) facilita la respiración."
+      },
+      {
+        "tema": "Posición anatómica",
+        "modulo": "m3",
+        "caso": "Un médico explica que va a revisar cortes de una tomografía que separan el cuerpo en una parte superior y otra inferior.",
+        "pregunta": "¿Qué plano corresponde a esos cortes?",
+        "opciones": [
+          "Sagital",
+          "Coronal",
+          "Sagital medio",
+          "Transversal o axial"
+        ],
+        "correcta": 3,
+        "explicacion": "El plano transversal (axial) divide el cuerpo en superior e inferior."
+      },
+      {
+        "tema": "Organización y homeostasis",
+        "modulo": "m4",
+        "caso": "Después de comer sube la glucosa en sangre; el páncreas libera insulina y la glucosa regresa a lo normal.",
+        "pregunta": "¿Qué mecanismo describe este ejemplo?",
+        "opciones": [
+          "Retroalimentación negativa",
+          "Retroalimentación positiva",
+          "Respuesta inmunitaria",
+          "Reflejo medular"
+        ],
+        "correcta": 0,
+        "explicacion": "La retroalimentación negativa corrige la variable en sentido contrario para mantenerla estable."
+      },
+      {
+        "tema": "Organización y homeostasis",
+        "modulo": "m4",
+        "caso": "En el laboratorio de histología se observa un tejido formado por células unidas que reviste el interior del intestino.",
+        "pregunta": "¿Qué tipo de tejido es?",
+        "opciones": [
+          "Conectivo",
+          "Epitelial",
+          "Muscular",
+          "Nervioso"
+        ],
+        "correcta": 1,
+        "explicacion": "El epitelio cubre superficies y reviste cavidades y conductos."
+      },
+      {
+        "tema": "Organización y homeostasis",
+        "modulo": "m4",
+        "caso": "Un adulto pesa 70 kg.",
+        "pregunta": "¿Cuántos litros de agua corporal total tiene aproximadamente?",
+        "opciones": [
+          "42 litros",
+          "14 litros",
+          "28 litros",
+          "60 litros"
+        ],
+        "correcta": 0,
+        "explicacion": "El agua corporal es cerca del 60 % del peso: 0.6 × 70 = 42 litros."
+      },
+      {
+        "tema": "Piel y aparato locomotor",
+        "modulo": "m5",
+        "caso": "Un futbolista se lesiona la rodilla al girar y la resonancia muestra rotura del ligamento cruzado anterior.",
+        "pregunta": "¿Qué estructuras une normalmente un ligamento?",
+        "opciones": [
+          "Un hueso con otro hueso",
+          "Un músculo con un hueso",
+          "Un músculo con otro músculo",
+          "La piel con el hueso"
+        ],
+        "correcta": 0,
+        "explicacion": "Los ligamentos estabilizan las articulaciones uniendo huesos entre sí."
+      },
+      {
+        "tema": "Piel y aparato locomotor",
+        "modulo": "m5",
+        "caso": "Una estudiante pregunta por qué se recomienda tomar algo de sol de forma moderada.",
+        "pregunta": "¿Qué función de la piel depende de la luz solar?",
+        "opciones": [
+          "La producción de insulina",
+          "La síntesis de vitamina D",
+          "La formación de glóbulos rojos",
+          "La absorción de hierro"
+        ],
+        "correcta": 1,
+        "explicacion": "La radiación ultravioleta B permite que la piel fabrique vitamina D."
+      },
+      {
+        "tema": "Piel y aparato locomotor",
+        "modulo": "m5",
+        "caso": "En un corte de tejido se ven fibras estriadas que se contraen sin control voluntario.",
+        "pregunta": "¿De qué tipo de músculo se trata?",
+        "opciones": [
+          "Esquelético",
+          "Liso",
+          "Cardiaco",
+          "Músculo de la lengua"
+        ],
+        "correcta": 2,
+        "explicacion": "El músculo cardiaco es el único estriado e involuntario."
+      },
+      {
+        "tema": "Sistema nervioso",
+        "modulo": "m6",
+        "caso": "Un paciente tiene un infarto cerebral en el hemisferio izquierdo.",
+        "pregunta": "¿De qué lado del cuerpo se esperaría la debilidad?",
+        "opciones": [
+          "Del lado derecho",
+          "Del lado izquierdo",
+          "De ambos lados por igual",
+          "Solo en la cara del lado izquierdo"
+        ],
+        "correcta": 0,
+        "explicacion": "Las vías motoras se cruzan: cada hemisferio controla el lado opuesto del cuerpo."
+      },
+      {
+        "tema": "Sistema nervioso",
+        "modulo": "m6",
+        "caso": "Un estudiante está a punto de presentar un examen oral: el corazón le late rápido, tiene las pupilas dilatadas y le sudan las manos.",
+        "pregunta": "¿Qué división del sistema nervioso explica estos cambios?",
+        "opciones": [
+          "El simpático",
+          "El parasimpático",
+          "El cerebelo",
+          "Los nervios craneales sensitivos"
+        ],
+        "correcta": 0,
+        "explicacion": "El simpático produce la respuesta de luchar o huir."
+      },
+      {
+        "tema": "Sistema nervioso",
+        "modulo": "m6",
+        "caso": "Tras beber alcohol en exceso, una persona camina tambaleándose y no puede tocar su nariz con precisión.",
+        "pregunta": "¿Qué estructura se afecta principalmente?",
+        "opciones": [
+          "El lóbulo occipital",
+          "El bulbo raquídeo",
+          "La médula espinal lumbar",
+          "El cerebelo"
+        ],
+        "correcta": 3,
+        "explicacion": "El cerebelo coordina el movimiento y el equilibrio; su alteración produce marcha inestable e imprecisión."
+      },
+      {
+        "tema": "Sistema cardiovascular",
+        "modulo": "m7",
+        "caso": "En una clase de anatomía se pregunta a dónde pasa la sangre al salir del ventrículo derecho.",
+        "pregunta": "¿Cuál es la respuesta correcta?",
+        "opciones": [
+          "A la arteria pulmonar, a través de la válvula pulmonar",
+          "A la aorta, a través de la válvula aórtica",
+          "A la aurícula izquierda, a través de la mitral",
+          "A las venas pulmonares"
+        ],
+        "correcta": 0,
+        "explicacion": "El ventrículo derecho bombea sangre poco oxigenada a los pulmones por la arteria pulmonar."
+      },
+      {
+        "tema": "Sistema cardiovascular",
+        "modulo": "m7",
+        "caso": "La frecuencia cardiaca de una persona es de 70 latidos por minuto y su volumen latido es de 70 mL.",
+        "pregunta": "¿Cuál es su gasto cardiaco aproximado?",
+        "opciones": [
+          "140 mL por minuto",
+          "1 litro por minuto",
+          "70 litros por minuto",
+          "4.9 litros por minuto"
+        ],
+        "correcta": 3,
+        "explicacion": "Gasto cardiaco = 70 × 70 mL = 4900 mL/min, unos 4.9 L/min."
+      },
+      {
+        "tema": "Sistema cardiovascular",
+        "modulo": "m7",
+        "caso": "Llega a urgencias una víctima con hemorragia masiva y no hay tiempo de conocer su grupo sanguíneo.",
+        "pregunta": "¿Qué eritrocitos se pueden transfundir de inmediato con menor riesgo?",
+        "opciones": [
+          "Grupo AB positivo",
+          "Grupo A positivo",
+          "Grupo O negativo",
+          "Grupo B negativo"
+        ],
+        "correcta": 2,
+        "explicacion": "Los eritrocitos O negativo no tienen antígenos A, B ni D y se usan en urgencias cuando no se conoce el grupo."
+      },
+      {
+        "tema": "Aparato respiratorio",
+        "modulo": "m8",
+        "caso": "Una persona contiene la respiración bajo el agua hasta que siente una necesidad urgente de respirar.",
+        "pregunta": "¿Qué cambio en la sangre provoca principalmente esa urgencia?",
+        "opciones": [
+          "El aumento del oxígeno",
+          "La disminución de la glucosa",
+          "El aumento de las plaquetas",
+          "El aumento del dióxido de carbono"
+        ],
+        "correcta": 3,
+        "explicacion": "El CO₂ acumulado (con caída del pH) es el principal estímulo del centro respiratorio."
+      },
+      {
+        "tema": "Aparato respiratorio",
+        "modulo": "m8",
+        "caso": "Un estudiante sigue el camino del aire desde la nariz.",
+        "pregunta": "¿Qué orden es correcto?",
+        "opciones": [
+          "Laringe, faringe, bronquios, tráquea, alvéolos, bronquiolos",
+          "Tráquea, faringe, laringe, bronquiolos, bronquios, alvéolos",
+          "Faringe, tráquea, laringe, alvéolos, bronquios, bronquiolos",
+          "Faringe, laringe, tráquea, bronquios, bronquiolos, alvéolos"
+        ],
+        "correcta": 3,
+        "explicacion": "El aire pasa por la vía aérea superior (faringe y laringe) y luego por la inferior hasta los alvéolos."
+      },
+      {
+        "tema": "Aparato respiratorio",
+        "modulo": "m8",
+        "caso": "En una clase se explica qué ocurre cuando el diafragma se contrae.",
+        "pregunta": "¿Cuál es el efecto?",
+        "opciones": [
+          "Baja, aumenta el espacio del tórax y entra aire",
+          "Sube y expulsa el aire",
+          "Cierra la laringe",
+          "Detiene el corazón"
+        ],
+        "correcta": 0,
+        "explicacion": "La contracción del diafragma agranda el tórax y produce la inspiración."
+      },
+      {
+        "tema": "Aparato digestivo",
+        "modulo": "m9",
+        "caso": "A un paciente le quitaron casi todo el estómago y años después tiene anemia por falta de vitamina B12.",
+        "pregunta": "¿Qué explica la deficiencia?",
+        "opciones": [
+          "La falta de bilis",
+          "La falta de insulina",
+          "La falta de amilasa",
+          "La falta de factor intrínseco"
+        ],
+        "correcta": 3,
+        "explicacion": "Sin el factor intrínseco del estómago, la B12 no se absorbe en el íleon."
+      },
+      {
+        "tema": "Aparato digestivo",
+        "modulo": "m9",
+        "caso": "Un estudiante pregunta qué órgano fabrica la mayoría de los factores de la coagulación.",
+        "pregunta": "¿Cuál es la respuesta?",
+        "opciones": [
+          "El páncreas",
+          "El hígado",
+          "El bazo",
+          "La vesícula biliar"
+        ],
+        "correcta": 1,
+        "explicacion": "El hígado sintetiza la albúmina y la mayoría de los factores de la coagulación."
+      },
+      {
+        "tema": "Aparato digestivo",
+        "modulo": "m9",
+        "caso": "En una clase se explica dónde se absorbe la mayor parte de los nutrientes.",
+        "pregunta": "¿En qué órgano ocurre?",
+        "opciones": [
+          "En el estómago",
+          "En el intestino delgado",
+          "En el colon",
+          "En el esófago"
+        ],
+        "correcta": 1,
+        "explicacion": "Las vellosidades del intestino delgado concentran la absorción de nutrientes."
+      },
+      {
+        "tema": "Aparato urinario",
+        "modulo": "m10",
+        "caso": "Una persona con enfermedad renal crónica avanzada tiene anemia persistente.",
+        "pregunta": "¿Qué función del riñón explica mejor la anemia?",
+        "opciones": [
+          "La menor producción de insulina",
+          "La pérdida de bilis",
+          "La menor producción de eritropoyetina",
+          "La falta de factor intrínseco"
+        ],
+        "correcta": 2,
+        "explicacion": "El riñón produce eritropoyetina; al fallar, baja la producción de glóbulos rojos."
+      },
+      {
+        "tema": "Aparato urinario",
+        "modulo": "m10",
+        "caso": "Un paciente de 80 kg hospitalizado orinó 960 mL en 24 horas.",
+        "pregunta": "¿Cómo se interpreta su volumen urinario?",
+        "opciones": [
+          "Oliguria",
+          "Anuria",
+          "Poliuria",
+          "Normal: 0.5 mL/kg/h"
+        ],
+        "correcta": 3,
+        "explicacion": "960 mL ÷ 24 h = 40 mL/h; 40 ÷ 80 kg = 0.5 mL/kg/h, el límite inferior normal."
+      },
+      {
+        "tema": "Aparato urinario",
+        "modulo": "m10",
+        "caso": "En un día caluroso, una persona suda mucho y bebe poca agua; su orina se vuelve escasa y oscura.",
+        "pregunta": "¿Qué hormona aumenta para ahorrar agua?",
+        "opciones": [
+          "El glucagón",
+          "La insulina",
+          "La hormona del crecimiento",
+          "La hormona antidiurética (ADH)"
+        ],
+        "correcta": 3,
+        "explicacion": "La ADH aumenta la reabsorción de agua en el riñón y concentra la orina."
+      },
+      {
+        "tema": "Endocrino y reproductor",
+        "modulo": "m11",
+        "caso": "Una persona lleva muchas horas en ayuno y su glucosa se mantiene en valores normales.",
+        "pregunta": "¿Qué hormona libera glucosa del hígado en esta situación?",
+        "opciones": [
+          "El glucagón",
+          "La insulina",
+          "La oxitocina",
+          "La prolactina"
+        ],
+        "correcta": 0,
+        "explicacion": "El glucagón estimula la liberación de glucosa hepática durante el ayuno."
+      },
+      {
+        "tema": "Endocrino y reproductor",
+        "modulo": "m11",
+        "caso": "Una mujer con ciclos regulares de 32 días quiere saber cuándo ovula.",
+        "pregunta": "¿En qué día del ciclo es más probable la ovulación?",
+        "opciones": [
+          "El día 14 siempre",
+          "El día 1",
+          "El día 28",
+          "Alrededor del día 18"
+        ],
+        "correcta": 3,
+        "explicacion": "La ovulación ocurre unos 14 días antes de la siguiente menstruación: 32 − 14 = día 18."
+      },
+      {
+        "tema": "Endocrino y reproductor",
+        "modulo": "m11",
+        "caso": "En clase se explica qué glándula «dirige» a la tiroides, las suprarrenales y los ovarios o testículos.",
+        "pregunta": "¿Cuál es?",
+        "opciones": [
+          "La hipófisis, bajo el control del hipotálamo",
+          "El páncreas",
+          "El timo",
+          "La glándula pineal"
+        ],
+        "correcta": 0,
+        "explicacion": "La hipófisis libera TSH, ACTH, FSH y LH, que regulan a esas glándulas."
+      },
+      {
+        "tema": "Sistema inmunitario",
+        "modulo": "m12",
+        "caso": "Un recién nacido no se enferma de sarampión en sus primeros meses aunque su hermano mayor lo tiene, porque la madre tuvo la enfermedad de niña.",
+        "pregunta": "¿Qué tipo de inmunidad lo protege?",
+        "opciones": [
+          "Activa natural, por haberse infectado",
+          "Activa artificial, por una vacuna",
+          "Pasiva natural, por anticuerpos que pasaron por la placenta",
+          "Innata, por la piel"
+        ],
+        "correcta": 2,
+        "explicacion": "La IgG materna cruza la placenta y protege al bebé de forma pasiva y temporal."
+      },
+      {
+        "tema": "Sistema inmunitario",
+        "modulo": "m12",
+        "caso": "Después de un piquete de espina, el dedo se pone rojo, caliente, hinchado y duele al moverlo.",
+        "pregunta": "¿Qué proceso describe?",
+        "opciones": [
+          "Reacción de memoria inmunitaria",
+          "Producción de anticuerpos IgE",
+          "Inflamación aguda",
+          "Una infección viral"
+        ],
+        "correcta": 2,
+        "explicacion": "Rubor, calor, tumor, dolor y pérdida de función son los signos de la inflamación."
+      },
+      {
+        "tema": "Sistema inmunitario",
+        "modulo": "m12",
+        "caso": "En una clase se pregunta qué característica distingue a la inmunidad adaptativa.",
+        "pregunta": "¿Cuál es la respuesta correcta?",
+        "opciones": [
+          "Es específica y genera memoria",
+          "Actúa en minutos y es igual ante todo",
+          "Depende solo de la piel y las mucosas",
+          "No utiliza linfocitos"
+        ],
+        "correcta": 0,
+        "explicacion": "La inmunidad adaptativa reconoce antígenos específicos y recuerda encuentros previos."
+      },
+      {
+        "tema": "Signos vitales",
+        "modulo": "m13",
+        "caso": "Un hombre de 30 años en reposo tiene pulso de 118 latidos por minuto, regular.",
+        "pregunta": "¿Cómo se describe esta frecuencia?",
+        "opciones": [
+          "Bradicardia",
+          "Normal",
+          "Taquicardia",
+          "Arritmia irregular"
+        ],
+        "correcta": 2,
+        "explicacion": "Más de 100 latidos por minuto en reposo en el adulto es taquicardia."
+      },
+      {
+        "tema": "Signos vitales",
+        "modulo": "m13",
+        "caso": "Una estudiante mide la presión arterial a un compañero que acaba de subir corriendo tres pisos y obtiene 148/92 mmHg.",
+        "pregunta": "¿Qué debe hacer?",
+        "opciones": [
+          "Repetir la medición después de 5 minutos de reposo, sentado y con el brazo apoyado",
+          "Diagnosticarle hipertensión",
+          "Medirla de pie en ese momento",
+          "Anotar la cifra y no repetirla"
+        ],
+        "correcta": 0,
+        "explicacion": "La presión debe medirse en reposo y en condiciones estándar; una sola cifra no diagnostica hipertensión."
+      },
+      {
+        "tema": "Signos vitales",
+        "modulo": "m13",
+        "caso": "Al tomar el pulso de una paciente, la estudiante nota que los latidos son irregulares.",
+        "pregunta": "¿Cuánto tiempo debe contar el pulso?",
+        "opciones": [
+          "15 segundos y multiplicar por 4",
+          "Un minuto completo",
+          "10 segundos y multiplicar por 6",
+          "No es necesario contarlo"
+        ],
+        "correcta": 1,
+        "explicacion": "Con un pulso irregular, contar en fracciones de minuto da errores; se cuenta el minuto completo."
+      },
+      {
+        "tema": "Historia clínica",
+        "modulo": "m14",
+        "caso": "Una paciente cuenta que tiene náusea y cansancio; al explorarla, el médico encuentra la piel y los ojos amarillos.",
+        "pregunta": "¿Cuál de estos datos es un signo?",
+        "opciones": [
+          "La coloración amarilla de piel y ojos",
+          "La náusea",
+          "El cansancio",
+          "La sensación de malestar"
+        ],
+        "correcta": 0,
+        "explicacion": "El signo se observa o mide; la náusea y el cansancio son síntomas referidos."
+      },
+      {
+        "tema": "Historia clínica",
+        "modulo": "m14",
+        "caso": "Un estudiante va a explorar el abdomen de un paciente.",
+        "pregunta": "¿Qué orden de técnicas es el recomendado en el abdomen?",
+        "opciones": [
+          "Palpación, percusión, inspección y auscultación",
+          "Percusión, palpación, auscultación e inspección",
+          "Inspección, auscultación, percusión y palpación",
+          "Auscultación, palpación, inspección y percusión"
+        ],
+        "correcta": 2,
+        "explicacion": "En el abdomen se ausculta antes de percutir y palpar para no modificar los ruidos intestinales."
+      },
+      {
+        "tema": "Historia clínica",
+        "modulo": "m14",
+        "caso": "En la nota de evolución, un interno escribe la presión arterial, la frecuencia cardiaca y lo que encontró al explorar.",
+        "pregunta": "¿En qué apartado del formato SOAP va esa información?",
+        "opciones": [
+          "Subjetivo",
+          "Análisis",
+          "Objetivo",
+          "Plan"
+        ],
+        "correcta": 2,
+        "explicacion": "Los signos vitales y la exploración son datos objetivos."
+      },
+      {
+        "tema": "Bioseguridad",
+        "modulo": "m15",
+        "caso": "Un interno termina de tomar la presión arterial a un paciente y va a revisar al de la cama de al lado.",
+        "pregunta": "¿Qué debe hacer entre un paciente y otro?",
+        "opciones": [
+          "Higiene de manos, aunque no haya visto suciedad",
+          "Nada, porque no tocó sangre",
+          "Solo cambiarse de guantes sin limpiar las manos",
+          "Lavarse las manos al terminar el turno"
+        ],
+        "correcta": 0,
+        "explicacion": "Después de tocar a un paciente y antes de tocar al siguiente son dos de los 5 momentos de la OMS."
+      },
+      {
+        "tema": "Bioseguridad",
+        "modulo": "m15",
+        "caso": "Una estudiante se pica con una aguja usada al recoger material.",
+        "pregunta": "¿Cuál es la primera acción correcta?",
+        "opciones": [
+          "Lavar con agua y jabón sin exprimir y avisar de inmediato para valorar profilaxis",
+          "Exprimir la herida con fuerza y ponerle alcohol",
+          "Esperar a ver si aparecen síntomas",
+          "Esperar al día siguiente para reportarlo"
+        ],
+        "correcta": 0,
+        "explicacion": "Se lava sin tallar ni exprimir y se reporta de inmediato: la profilaxis funciona mejor mientras antes se inicie."
+      },
+      {
+        "tema": "Bioseguridad",
+        "modulo": "m15",
+        "caso": "En un servicio hay un brote de diarrea por Clostridioides difficile.",
+        "pregunta": "¿Qué método de higiene de manos se prefiere al atender a estos pacientes?",
+        "opciones": [
+          "Solo alcohol en gel",
+          "Solo guantes, sin lavarse",
+          "Toallitas con perfume",
+          "Agua y jabón"
+        ],
+        "correcta": 3,
+        "explicacion": "El alcohol no elimina las esporas de C. difficile; se requiere lavado con agua y jabón."
+      },
+      {
+        "tema": "RCP básica",
+        "modulo": "m16",
+        "caso": "En un centro comercial, un hombre se desploma. La escena es segura, no responde al llamarlo y solo hace jadeos ocasionales.",
+        "pregunta": "¿Qué debe hacerse a continuación?",
+        "opciones": [
+          "Llamar al 911, pedir un DEA e iniciar compresiones torácicas",
+          "Esperar a ver si recupera la respiración normal",
+          "Darle agua para que reaccione",
+          "Colocarlo de lado y esperar a la ambulancia sin hacer nada más"
+        ],
+        "correcta": 0,
+        "explicacion": "Los jadeos no son respiración normal: es un paro cardiaco y se inicia la RCP de inmediato."
+      },
+      {
+        "tema": "RCP básica",
+        "modulo": "m16",
+        "caso": "Durante una cena, una mujer se lleva las manos al cuello, no puede hablar ni toser y sigue consciente.",
+        "pregunta": "¿Qué maniobra está indicada?",
+        "opciones": [
+          "Darle palmaditas suaves y agua",
+          "Iniciar compresiones torácicas aunque esté consciente",
+          "Esperar a que el objeto salga solo",
+          "Alternar 5 golpes en la espalda y 5 compresiones abdominales"
+        ],
+        "correcta": 3,
+        "explicacion": "En el adulto consciente con obstrucción grave, la AHA 2025 recomienda golpes en la espalda alternados con compresiones abdominales."
+      },
+      {
+        "tema": "RCP básica",
+        "modulo": "m16",
+        "caso": "Un estudiante da compresiones torácicas a una víctima adulta en paro.",
+        "pregunta": "¿Qué técnica es la correcta?",
+        "opciones": [
+          "60 por minuto y 2 cm de profundidad",
+          "150 por minuto sin dejar que el pecho regrese",
+          "De 100 a 120 por minuto, 5–6 cm de profundidad y dejando que el pecho regrese",
+          "Pausas de un minuto cada 10 compresiones"
+        ],
+        "correcta": 2,
+        "explicacion": "La RCP de alta calidad exige frecuencia y profundidad adecuadas, retroceso completo y mínimas interrupciones."
+      },
+      {
+        "tema": "Farmacología básica",
+        "modulo": "m17",
+        "caso": "Un fármaco tiene una vida media de 6 horas.",
+        "pregunta": "¿En cuánto tiempo se habrá eliminado casi por completo después de suspenderlo?",
+        "opciones": [
+          "En 6 horas",
+          "En unas 24 a 30 horas",
+          "En 3 horas",
+          "En una semana"
+        ],
+        "correcta": 1,
+        "explicacion": "Se requieren unas 4 a 5 vidas medias: 4–5 × 6 h = 24–30 horas."
+      },
+      {
+        "tema": "Farmacología básica",
+        "modulo": "m17",
+        "caso": "Un paciente llega con depresión respiratoria por sobredosis de morfina y se le administra naloxona, con mejoría rápida.",
+        "pregunta": "¿Cómo actúa la naloxona?",
+        "opciones": [
+          "Como agonista de los receptores opioides",
+          "Como antagonista de los receptores opioides",
+          "Aumentando la eliminación renal de la morfina",
+          "Como antibiótico"
+        ],
+        "correcta": 1,
+        "explicacion": "La naloxona bloquea los receptores opioides y revierte el efecto de la morfina."
+      },
+      {
+        "tema": "Farmacología básica",
+        "modulo": "m17",
+        "caso": "Una enfermera va a aplicar un antibiótico y revisa la pulsera del paciente, el nombre del frasco, la dosis, la vía y la hora indicada.",
+        "pregunta": "¿Qué otra verificación es indispensable antes de aplicarlo?",
+        "opciones": [
+          "Preguntar su equipo de futbol favorito",
+          "Calentar el medicamento",
+          "Preguntar si tiene alergias a medicamentos",
+          "Ninguna: ya completó todo"
+        ],
+        "correcta": 2,
+        "explicacion": "Preguntar por alergias forma parte de la administración segura, sobre todo con antibióticos."
+      },
+      {
+        "tema": "Ética médica",
+        "modulo": "m18",
+        "caso": "Un paciente adulto, consciente y bien informado decide no aceptar una cirugía que le recomendaron.",
+        "pregunta": "¿Qué principio bioético obliga a respetar su decisión?",
+        "opciones": [
+          "Beneficencia",
+          "Justicia",
+          "Autonomía",
+          "No maleficencia"
+        ],
+        "correcta": 2,
+        "explicacion": "La autonomía reconoce el derecho del paciente capaz a decidir sobre su atención."
+      },
+      {
+        "tema": "Ética médica",
+        "modulo": "m18",
+        "caso": "Un interno quiere subir a sus redes una foto interesante de la radiografía de un paciente en la que se ve su nombre.",
+        "pregunta": "¿Qué es lo correcto?",
+        "opciones": [
+          "Publicarla si tiene fines educativos",
+          "Publicarla con un filtro de color",
+          "No publicarla: viola la confidencialidad del paciente",
+          "Publicarla solo en una historia de 24 horas"
+        ],
+        "correcta": 2,
+        "explicacion": "Publicar datos que identifiquen a un paciente viola la confidencialidad y el profesionalismo."
+      },
+      {
+        "tema": "Ética médica",
+        "modulo": "m18",
+        "caso": "Antes de una cirugía, a un paciente solo se le entrega una hoja para firmar sin explicarle nada.",
+        "pregunta": "¿Por qué no es un consentimiento informado válido?",
+        "opciones": [
+          "Porque faltó la firma del director",
+          "Porque no recibió información sobre beneficios, riesgos y alternativas",
+          "Porque se firmó en papel",
+          "Porque la cirugía era electiva"
+        ],
+        "correcta": 1,
+        "explicacion": "El consentimiento informado requiere información comprensible y una decisión libre, no solo una firma."
+      },
+      {
+        "tema": "Sistema de salud y GPC",
+        "modulo": "m19",
+        "caso": "A una mujer de 35 años sin síntomas se le realiza una citología cervical de rutina.",
+        "pregunta": "¿A qué nivel de prevención corresponde?",
+        "opciones": [
+          "Primaria",
+          "Terciaria",
+          "Cuaternaria",
+          "Secundaria"
+        ],
+        "correcta": 3,
+        "explicacion": "Detectar una enfermedad en etapa temprana, antes de los síntomas, es prevención secundaria."
+      },
+      {
+        "tema": "Sistema de salud y GPC",
+        "modulo": "m19",
+        "caso": "Un trabajador con empleo formal en una empresa privada necesita atención médica.",
+        "pregunta": "¿A qué institución de seguridad social está afiliado normalmente?",
+        "opciones": [
+          "Al ISSSTE",
+          "A SEDENA",
+          "A ninguna: debe ir al sector privado",
+          "Al IMSS"
+        ],
+        "correcta": 3,
+        "explicacion": "Los trabajadores del sector privado con empleo formal cotizan en el IMSS; el ISSSTE es para trabajadores del Estado."
+      },
+      {
+        "tema": "Sistema de salud y GPC",
+        "modulo": "m19",
+        "caso": "Una estudiante encuentra dos recomendaciones en una guía: una basada en un metaanálisis de ensayos clínicos y otra en la opinión de expertos.",
+        "pregunta": "¿Cuál tiene un nivel de evidencia más alto?",
+        "opciones": [
+          "La basada en la opinión de expertos",
+          "Ambas tienen el mismo nivel",
+          "La basada en el metaanálisis de ensayos clínicos",
+          "Depende de cuál se escribió primero"
+        ],
+        "correcta": 2,
+        "explicacion": "Las revisiones sistemáticas y metaanálisis de ensayos clínicos están en lo más alto de la evidencia."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/medicina-basica_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/medicina-basica_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/medicina-basica_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/medicina-basica_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/medicina-basica_hoja.pdf"
+      }
+    ]
+  }
+}

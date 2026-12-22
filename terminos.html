@@ -74,6 +74,7 @@
       <li><strong>Consenso internacional de crisis hiperglucémicas en adultos 2024</strong> (ADA/EASD/JBDS/AACE/DTS), <strong>ADA Standards of Care</strong> y el <strong>Programa de Prevención de Diabetes (DPP)</strong>: Regulación del metabolismo.</li>
       <li><strong>NOM-034-SSA2-2013</strong> (prevención y control de los defectos al nacimiento), <strong>OMS y OPS</strong> (trastornos congénitos, microcefalia y anticoncepción de emergencia) y el <strong>ensayo MOMS</strong> de cirugía fetal del mielomeningocele: Embriología.</li>
       <li><strong>Reglamento de la Ley General de Salud en Materia de Investigación para la Salud</strong>, <strong>NOM-012-SSA3-2012</strong> (investigación en seres humanos), <strong>Declaración de Helsinki</strong> de la Asociación Médica Mundial (revisión 2024), <strong>Informe Belmont</strong>, sistema <strong>GRADE</strong> y guías de reporte <strong>CONSORT, STROBE, PRISMA y STARD</strong>: Fundamentos de la investigación.</li>
+      <li><strong>OMS</strong> (los 5 momentos de la higiene de manos y la definición de salud), <strong>Guías AHA 2025</strong> de reanimación cardiopulmonar y atención cardiovascular de emergencia, <strong>NOM-004-SSA3-2012</strong> (expediente clínico), <strong>NOM-087-SEMARNAT-SSA1-2002</strong> (residuos peligrosos biológico-infecciosos), <strong>NOM-030-SSA2-2009</strong> (hipertensión arterial), <strong>NOM-220-SSA1-2016</strong> (farmacovigilancia), <strong>Ley General de Salud</strong>, <strong>Carta de los Derechos Generales de los Pacientes</strong> (CONAMED) y el <strong>Catálogo Maestro de GPC del CENETEC</strong>: Medicina básica (experimental).</li>
       <li>Escalas clínicas validadas que se enseñan en los cursos: CURB-65, Wells, GRACE, SOFA, criterios de Light, índice de Breslow, entre otras.</li>
     </ul>
     <p class="muted">Citar estas instituciones y guías no significa que respalden o patrocinen a KronosMedicine. Las recomendaciones cambian con el tiempo: consulta siempre la versión vigente de cada guía.</p>
@@ -86,7 +87,7 @@
     fetch('content/version.json').then(function (r) { return r.json(); }).then(function (v) {
       var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
       document.getElementById('versionActual').textContent = 'Versión ' + v.actual;
-      var item = function (h) { return '<li><strong>' + esc(h.version) + '</strong><span>' + esc(h.fecha) + '</span><p>' + esc(h.cambios) + '</p></li>'; };
+      var item = function (h) { return '<li><strong>' + esc(h.version) + '</strong> <span>' + esc(h.fecha) + '</span><p>' + esc(h.cambios) + '</p></li>'; };
       // Solo la versión más reciente a la vista; las anteriores en un desplegable.
       document.getElementById('versionesLista').innerHTML = v.historial.slice(0, 1).map(item).join('');
       var ant = v.historial.slice(1);

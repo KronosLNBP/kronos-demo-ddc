@@ -267,10 +267,17 @@
       "id": "medicina-basica",
       "titulo": "Medicina básica (experimental)",
       "especialidad": "Introducción a la medicina",
-      "horas": "—",
-      "recursos": [],
-      "disponible": false,
-      "fecha": "lunes 21 de diciembre"
+      "horas": 7.3,
+      "recursos": [
+        "19 módulos",
+        "Podcast",
+        "Infografía",
+        "76 flash cards",
+        "Banco de 57 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
     },
     {
       "id": "medicina-deportiva",

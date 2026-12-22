@@ -8,7 +8,7 @@
   const N = 100;
   const MINUTOS = 100;
   const LETRAS = ['A', 'B', 'C', 'D', 'E'];
-  const EXCLUIR = ['historia-medicina']; // cursos que no son de examen clínico
+  const EXCLUIR = ['historia-medicina', 'medicina-basica']; // cursos que no son de examen clínico (humanidades e introducción)
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const barajar = (arr) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };

@@ -43,7 +43,7 @@
     }
   ],
   "egreso_preguntas": 215,
-  "ultima_corrida": "2026-12-18",
+  "ultima_corrida": "2026-12-21",
   "glosario_cursos": [
     "cardiologia",
     "endocrinologia",
@@ -57,18 +57,11 @@
     "metabolismo",
     "historia-medicina",
     "embriologia",
-    "investigacion"
+    "investigacion",
+    "medicina-basica"
   ],
   "ultima_mejora_nocturna": "2026-12-21",
   "cursos_sin_mapa": [
-    {
-      "id": "medicina-basica",
-      "titulo": "Medicina básica",
-      "aprobado": true,
-      "experimental": true,
-      "fecha": "lunes 21 de diciembre",
-      "nota": "Curso experimental de introducción para quien va a estudiar medicina o algo relacionado: qué es la medicina y cómo se estudia, terminología médica, niveles de organización del cuerpo, anatomía y fisiología básicas por aparatos y sistemas, signos vitales, historia clínica y exploración física, bioseguridad e higiene de manos, primeros auxilios y RCP básica, farmacología básica, ética, el sistema de salud en México y cómo leer una guía de práctica clínica. Obligatorio, pedido por Manuel (2026-12-14)."
-    },
     {
       "id": "medicina-deportiva",
       "titulo": "Medicina deportiva",
@@ -112,6 +105,12 @@
       "experimental": true,
       "a_pedido": true,
       "fecha": "2026-12-15"
+    },
+    {
+      "id": "medicina-basica",
+      "titulo": "Medicina básica (experimental)",
+      "experimental": true,
+      "fecha": "2026-12-21"
     }
   ],
   "glosario_complementos": [
@@ -120,5 +119,6 @@
       "fecha": "2026-12-21",
       "terminos": 30
     }
-  ]
+  ],
+  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario: los próximos días de curso (L/Mi/V) se dedican a mejorar un curso existente, empezando por los más pequeños (Alergología). Fisioterapia sigue con fecha fija el 2027-02-01."
 }
