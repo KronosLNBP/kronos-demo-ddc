@@ -2796,6 +2796,266 @@
    ],
    "correcta": 0,
    "explicacion": "La tríada sugiere encefalopatía de Wernicke por falta de tiamina. Dar glucosa sin tiamina puede agravarla, por eso la tiamina se aplica primero o al mismo tiempo."
+  },
+  {
+   "n": 216,
+   "area": "Geriatría",
+   "caso": "Mujer de 81 años que desde hace dos semanas toma difenhidramina todas las noches para dormir. Su hija la trae porque está confundida por momentos, no ha evacuado en cinco días y orina poco y con esfuerzo; se palpa globo vesical.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Agregar oxibutinina para la molestia urinaria",
+    "Agregar haloperidol por las noches",
+    "Suspender la difenhidramina"
+   ],
+   "correcta": 2,
+   "explicacion": "La difenhidramina es un anticolinérgico que en el adulto mayor causa confusión, estreñimiento y retención urinaria; se considera un medicamento potencialmente inapropiado (criterios de Beers); lo principal es retirarlo y, mientras tanto, vaciar la vejiga con sonda."
+  },
+  {
+   "n": 217,
+   "area": "Geriatría",
+   "caso": "Hombre de 77 años, contador jubilado. Su esposa nota que desde hace dos años olvida conversaciones recientes, repite preguntas y hace poco se perdió manejando por una ruta conocida. Ya no puede llevar sus cuentas. No ha tenido eventos vasculares, la exploración neurológica no muestra focalización y la TSH y la vitamina B12 son normales.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Enfermedad de Alzheimer",
+    "Delirium",
+    "Demencia vascular"
+   ],
+   "correcta": 0,
+   "explicacion": "El deterioro lento y progresivo que empieza por la memoria reciente y afecta las actividades instrumentales sugiere Alzheimer; el delirium es agudo y fluctuante, y la demencia vascular suele avanzar por escalones tras eventos vasculares."
+  },
+  {
+   "n": 218,
+   "area": "Psiquiatría",
+   "caso": "Hombre de 32 años con esquizofrenia al que hace cinco días le aumentaron la dosis de haloperidol. Llega con temperatura de 40 °C, rigidez generalizada \"en tubo de plomo\", somnolencia, sudoración y presión arterial variable. La CPK está muy elevada.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Síndrome serotoninérgico",
+    "Síndrome neuroléptico maligno",
+    "Golpe de calor"
+   ],
+   "correcta": 1,
+   "explicacion": "Fiebre, rigidez intensa, alteración de la conciencia, inestabilidad autonómica y CPK alta tras iniciar o subir un antipsicótico son típicos del síndrome neuroléptico maligno; el serotoninérgico se asocia a antidepresivos y da clonus e hiperreflexia."
+  },
+  {
+   "n": 219,
+   "area": "Psiquiatría",
+   "caso": "Mujer de 31 años que desde hace ocho meses se preocupa casi todos los días y sin poder controlarlo por su trabajo, el dinero y la salud de sus hijos. Tiene tensión muscular, se cansa con facilidad, duerme mal y está irritable. No consume sustancias y su TSH es normal.",
+   "pregunta": "Además de la psicoterapia, ¿cuál es el tratamiento farmacológico de primera línea?",
+   "opciones": [
+    "Alprazolam diario como único tratamiento a largo plazo",
+    "Haloperidol a dosis bajas",
+    "Un inhibidor selectivo de la recaptura de serotonina, como sertralina"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un trastorno de ansiedad generalizada; los ISRS (o los IRSN) son la primera línea junto con la terapia cognitivo-conductual. Las benzodiacepinas solo se usan por periodos cortos por el riesgo de dependencia."
+  },
+  {
+   "n": 220,
+   "area": "Neumología",
+   "caso": "Hombre de 44 años, sano, con fiebre, tos con flema y dolor en el costado derecho desde hace tres días. Está alerta y orientado, con frecuencia respiratoria de 22 por minuto y presión de 124/78 mmHg. La radiografía muestra consolidación en el lóbulo inferior derecho y la urea es normal.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Tratamiento ambulatorio con amoxicilina oral",
+    "Hospitalizar en terapia intensiva",
+    "Hospitalizar para ceftriaxona intravenosa"
+   ],
+   "correcta": 0,
+   "explicacion": "Es una neumonía adquirida en la comunidad con CURB-65 de 0 (sin confusión, urea normal, FR menor de 30, presión normal y menor de 65 años); se trata en casa con amoxicilina y vigilancia."
+  },
+  {
+   "n": 221,
+   "area": "Neumología",
+   "caso": "Hombre de 60 años con neumonía y derrame pleural derecho. En la toracocentesis, la relación de proteínas entre el líquido y el suero es de 0.7 y la de deshidrogenasa láctica es de 0.8.",
+   "pregunta": "¿Cómo se clasifica el derrame?",
+   "opciones": [
+    "Trasudado",
+    "Exudado",
+    "No se puede clasificar sin medir la glucosa"
+   ],
+   "correcta": 1,
+   "explicacion": "Según los criterios de Light basta uno para que sea exudado: proteínas líquido/suero mayor de 0.5 o DHL líquido/suero mayor de 0.6; aquí se cumplen ambos, como en un derrame paraneumónico."
+  },
+  {
+   "n": 222,
+   "area": "Dermatología",
+   "caso": "Niño de 7 años con comezón intensa que empeora en la noche desde hace tres semanas. Tiene pápulas pequeñas y trayectos lineales finos entre los dedos de las manos, en las muñecas y alrededor del ombligo. Sus dos hermanos tienen la misma comezón.",
+   "pregunta": "¿Cuál es el tratamiento más adecuado?",
+   "opciones": [
+    "Clotrimazol en crema solo en las lesiones del niño",
+    "Prednisona oral por cinco días",
+    "Permetrina al 5 % en todo el cuerpo, repetir en una semana y tratar a todos los convivientes a la vez"
+   ],
+   "correcta": 2,
+   "explicacion": "Es escabiasis. La permetrina se aplica de cuello a pies y se repite a los 7 días; hay que tratar al mismo tiempo a toda la familia y lavar con agua caliente ropa y sábanas para evitar reinfecciones."
+  },
+  {
+   "n": 223,
+   "area": "Dermatología",
+   "caso": "Hombre de 72 años, campesino que trabajó toda su vida al sol. Tiene en el ala de la nariz una lesión de 8 mm que creció despacio en dos años: es perlada, con bordes elevados, pequeños vasos en la superficie y una costra en el centro que a veces sangra.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Carcinoma basocelular",
+    "Queratosis seborreica",
+    "Melanoma nodular"
+   ],
+   "correcta": 0,
+   "explicacion": "La pápula perlada con telangiectasias y úlcera central, de crecimiento lento en piel expuesta al sol, es típica del carcinoma basocelular, el cáncer de piel más frecuente; casi nunca da metástasis pero destruye localmente."
+  },
+  {
+   "n": 224,
+   "area": "Salud mental",
+   "caso": "Hombre de 19 años que acude por insomnio tras terminar con su novia. Durante la consulta dice en voz baja que \"a veces sería mejor no despertar\".",
+   "pregunta": "¿Qué debe hacer primero el médico?",
+   "opciones": [
+    "Cambiar de tema para no darle ideas",
+    "Preguntarle de forma directa si ha pensado en quitarse la vida y si tiene un plan",
+    "Recetarle un hipnótico y citarlo en tres meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Preguntar abiertamente por ideas, plan y medios no aumenta el riesgo de suicidio y permite valorar su gravedad para decidir la atención urgente o la referencia a salud mental."
+  },
+  {
+   "n": 225,
+   "area": "Infectología",
+   "caso": "Mujer de 27 años de Veracruz con fiebre alta, dolor de cuerpo y detrás de los ojos desde hace cuatro días. Al bajar la fiebre empieza con dolor abdominal intenso y vómito que no cede. El hematocrito subió de 38 a 46 % y las plaquetas bajaron a 60 000/µL.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Manejo en casa con ácido acetilsalicílico y reposo",
+    "Transfundir plaquetas de inmediato",
+    "Hospitalizar y dar soluciones cristaloides intravenosas con vigilancia estrecha"
+   ],
+   "correcta": 2,
+   "explicacion": "Es dengue con signos de alarma (dolor abdominal, vómito persistente, hematocrito en ascenso con plaquetas en descenso): requiere hospitalización y cristaloides. La aspirina está contraindicada y las plaquetas no se transfunden solo por la cifra."
+  },
+  {
+   "n": 226,
+   "area": "Otorrinolaringología",
+   "caso": "Niña de 18 meses con fiebre de 39.2 °C, irritabilidad y se jala la oreja derecha desde hace un día. La membrana timpánica derecha está roja y abombada. No es alérgica a medicamentos ni recibió antibióticos el último mes.",
+   "pregunta": "¿Cuál es el tratamiento de elección?",
+   "opciones": [
+    "Amoxicilina oral a dosis altas",
+    "Gotas óticas de ciprofloxacino",
+    "Ceftriaxona intramuscular de entrada"
+   ],
+   "correcta": 0,
+   "explicacion": "Es otitis media aguda con fiebre alta en menor de 2 años, por lo que se indica antibiótico; la primera elección es amoxicilina a dosis altas (80 a 90 mg/kg/día) por vía oral."
+  },
+  {
+   "n": 227,
+   "area": "Urgencias",
+   "caso": "Hombre de 40 años que estuvo fumigando una huerta sin equipo de protección. Llega con pupilas puntiformes, mucha saliva, sudoración, secreciones bronquiales abundantes, frecuencia cardiaca de 48 por minuto y fasciculaciones.",
+   "pregunta": "¿Cuál es el tratamiento más importante, además de proteger la vía aérea?",
+   "opciones": [
+    "Naloxona intravenosa",
+    "Retirar la ropa, lavar la piel y dar atropina intravenosa",
+    "Flumazenil intravenoso"
+   ],
+   "correcta": 1,
+   "explicacion": "El cuadro colinérgico indica intoxicación por organofosforados; se descontamina al paciente (con protección del personal) y se da atropina hasta secar las secreciones bronquiales, con pralidoxima si está disponible."
+  },
+  {
+   "n": 228,
+   "area": "Medicina familiar",
+   "caso": "Mujer de 40 años, asintomática, que acude a revisión. Tiene IMC de 29 y su padre tiene diabetes tipo 2. Nunca se ha hecho estudios.",
+   "pregunta": "¿Qué estudio es el más adecuado para buscar diabetes?",
+   "opciones": [
+    "Glucosa plasmática en ayunas",
+    "Insulina sérica en ayunas",
+    "Examen general de orina para buscar glucosa"
+   ],
+   "correcta": 0,
+   "explicacion": "Por sobrepeso y antecedente familiar está indicado el tamizaje; se hace con glucosa plasmática en ayunas (también sirven la HbA1c o la curva con 75 g). La glucosuria aparece tarde y la insulina no diagnostica."
+  },
+  {
+   "n": 229,
+   "area": "Cirugía",
+   "caso": "Hombre de 46 años que bebe alcohol con frecuencia. Desde hace 10 horas tiene dolor intenso en el epigastrio que se irradia a la espalda como cinturón, con vómito. La lipasa está cinco veces arriba de lo normal.",
+   "pregunta": "¿Cuál es el pilar del tratamiento inicial?",
+   "opciones": [
+    "Antibiótico profiláctico con un carbapenémico",
+    "Cirugía de urgencia para retirar el tejido pancreático",
+    "Soluciones cristaloides intravenosas, como Ringer lactato, y analgesia"
+   ],
+   "correcta": 2,
+   "explicacion": "En la pancreatitis aguda lo básico es la reposición de líquidos guiada por metas, el control del dolor y reiniciar la vía oral pronto; los antibióticos solo se usan si hay infección comprobada o muy sospechada."
+  },
+  {
+   "n": 230,
+   "area": "Neurología",
+   "caso": "Mujer de 48 años que, mientras cargaba una cubeta, sintió de golpe \"el peor dolor de cabeza de su vida\". Vomitó, tiene rigidez de nuca y está somnolienta, sin fiebre.",
+   "pregunta": "¿Cuál es el primer estudio que debe hacerse?",
+   "opciones": [
+    "Tomografía de cráneo simple",
+    "Punción lumbar antes de cualquier imagen",
+    "Resonancia magnética programada en una semana"
+   ],
+   "correcta": 0,
+   "explicacion": "La cefalea súbita e intensa con rigidez de nuca hace sospechar hemorragia subaracnoidea; la tomografía simple es el primer estudio y, si sale normal pero la sospecha persiste, se hace punción lumbar."
+  },
+  {
+   "n": 231,
+   "area": "Ética médica",
+   "caso": "Hombre de 45 años, testigo de Jehová, consciente y orientado, con sangrado digestivo y hemoglobina de 7 g/dL. Se le explican con claridad los riesgos y rechaza cualquier transfusión de sangre; lo firma.",
+   "pregunta": "¿Cuál es la conducta correcta?",
+   "opciones": [
+    "Transfundir sin avisarle porque su vida está en riesgo",
+    "Respetar su decisión, ofrecer alternativas sin sangre y dejarlo documentado",
+    "Pedirle a su hijo que autorice la transfusión"
+   ],
+   "correcta": 1,
+   "explicacion": "Un adulto capaz e informado puede rechazar un tratamiento (principio de autonomía); el médico debe respetarlo, buscar alternativas como el control del sangrado o el hierro intravenoso y registrar todo en el expediente."
+  },
+  {
+   "n": 232,
+   "area": "Sistemas de salud",
+   "caso": "Mujer de 38 años que trabaja como empleada de base en una secretaría del gobierno federal. Necesita una cirugía programada y pregunta a qué institución de seguridad social le corresponde atenderse.",
+   "pregunta": "¿Cuál es la institución que le corresponde?",
+   "opciones": [
+    "ISSSTE",
+    "IMSS en su régimen ordinario",
+    "IMSS-Bienestar"
+   ],
+   "correcta": 0,
+   "explicacion": "El ISSSTE da seguridad social a los trabajadores del gobierno federal; el IMSS cubre a los trabajadores del sector privado y el IMSS-Bienestar atiende a la población sin seguridad social."
+  },
+  {
+   "n": 233,
+   "area": "Salud global",
+   "caso": "Un país fija como meta que, para 2030, su razón de mortalidad materna sea menor de 70 por cada 100 000 nacidos vivos, igual que la meta mundial.",
+   "pregunta": "¿A qué compromiso internacional pertenece esa meta?",
+   "opciones": [
+    "Los Objetivos de Desarrollo del Milenio",
+    "La Declaración de Alma-Ata",
+    "Los Objetivos de Desarrollo Sostenible"
+   ],
+   "correcta": 2,
+   "explicacion": "La meta 3.1 del Objetivo 3 (salud y bienestar) de la Agenda 2030 busca bajar la mortalidad materna mundial a menos de 70 por 100 000; los Objetivos del Milenio terminaron en 2015 y Alma-Ata (1978) trató la atención primaria."
+  },
+  {
+   "n": 234,
+   "area": "Educación para la salud",
+   "caso": "Mujer de 45 años a la que se le ofrece una mastografía de tamizaje. La rechaza porque \"nadie en mi familia ha tenido cáncer y me siento muy bien\". Tiene el estudio gratis y cerca de su casa.",
+   "pregunta": "Según el modelo de creencias en salud, ¿qué explica mejor su decisión?",
+   "opciones": [
+    "Percibe muchas barreras para hacerse el estudio",
+    "Percibe que su riesgo de enfermar es bajo",
+    "Duda de su capacidad para hacerse el estudio"
+   ],
+   "correcta": 1,
+   "explicacion": "Cree que no puede enfermar (baja susceptibilidad percibida), aunque la mayoría de los cánceres de mama aparece en mujeres sin antecedentes familiares; las barreras no aplican porque el estudio es gratuito y cercano."
+  },
+  {
+   "n": 235,
+   "area": "Salud sexual",
+   "caso": "Hombre de 24 años con salida abundante de pus por la uretra y ardor al orinar desde hace dos días. Hace cuatro días tuvo relaciones sexuales sin condón con una pareja ocasional. La tinción de Gram muestra diplococos gramnegativos dentro de los neutrófilos.",
+   "pregunta": "¿Cuál es el tratamiento más adecuado?",
+   "opciones": [
+    "Ceftriaxona intramuscular en dosis única, más tratamiento para clamidia si no se ha descartado",
+    "Penicilina benzatínica intramuscular",
+    "Fluconazol oral en dosis única"
+   ],
+   "correcta": 0,
+   "explicacion": "Es uretritis gonocócica; se trata con ceftriaxona en una sola dosis y se cubre clamidia (doxiciclina) si no se descartó. También se estudia y trata a sus parejas sexuales y se ofrecen pruebas de VIH y sífilis."
   }
  ]
 }
