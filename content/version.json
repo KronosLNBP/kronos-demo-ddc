@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.13",
+  "actual": "7.14",
   "historial": [
+    {
+      "version": "7.14",
+      "fecha": "23 de diciembre de 2026",
+      "cambios": "Mejora nocturna: 30 términos nuevos de Endocrinología en el glosario (prolactinoma, acromegalia, SIADH, metformina, iSGLT2, arGLP-1, BAAF, sistema Bethesda, PTH, T-score, metanefrinas, entre otros)."
+    },
     {
       "version": "7.13",
       "fecha": "22 de diciembre de 2026",

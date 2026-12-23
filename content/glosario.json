@@ -4274,6 +4274,295 @@
         "niveles hidroaéreos"
       ],
       "definicion": "Línea horizontal que se ve en una radiografía donde se juntan líquido (abajo) y aire (arriba). En el pulmón sugiere un absceso dentro de una cavidad; en el abdomen, una oclusión intestinal."
+    },
+    {
+      "id": "hemianopsia-bitemporal",
+      "termino": "Hemianopsia bitemporal",
+      "categoria": "Exploración",
+      "formas": [
+        "hemianopsia bitemporal"
+      ],
+      "definicion": "Pérdida de la mitad externa del campo visual de ambos ojos: la persona no ve lo que está a los lados. Se debe a que algo presiona el quiasma óptico, donde se cruzan los nervios de los ojos; la causa típica es un tumor grande de la hipófisis."
+    },
+    {
+      "id": "prolactinoma",
+      "termino": "Prolactinoma",
+      "categoria": "Patología",
+      "formas": [
+        "prolactinoma",
+        "prolactinomas"
+      ],
+      "definicion": "Tumor benigno de la hipófisis que produce prolactina en exceso. Es el adenoma hipofisario funcional más frecuente; en la mujer causa falta de menstruación y salida de leche, y en el hombre baja del deseo sexual. Se trata primero con medicamentos como la cabergolina."
+    },
+    {
+      "id": "acromegalia",
+      "termino": "Acromegalia",
+      "categoria": "Clínica",
+      "formas": [
+        "acromegalia"
+      ],
+      "definicion": "Enfermedad por exceso de hormona de crecimiento en el adulto, casi siempre por un tumor de la hipófisis. Crecen poco a poco las manos, los pies, la mandíbula y la lengua, y aumenta el riesgo de diabetes e hipertensión. Si el exceso empieza en la niñez, antes de que cierren los huesos, se llama gigantismo."
+    },
+    {
+      "id": "galactorrea",
+      "termino": "Galactorrea",
+      "categoria": "Clínica",
+      "formas": [
+        "galactorrea"
+      ],
+      "definicion": "Salida de leche por el pezón sin que haya embarazo ni lactancia. La causa más común es la prolactina alta, por un prolactinoma, por algunos medicamentos o por hipotiroidismo."
+    },
+    {
+      "id": "sindrome-de-sheehan",
+      "termino": "Síndrome de Sheehan",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Sheehan",
+        "Sheehan"
+      ],
+      "definicion": "Daño de la hipófisis por falta de sangre después de una hemorragia grave durante el parto. La glándula deja de producir sus hormonas: la mujer no puede amamantar, no le regresan las menstruaciones y puede tener cansancio o presión baja."
+    },
+    {
+      "id": "igf-1",
+      "termino": "IGF-1",
+      "categoria": "Laboratorio",
+      "formas": [
+        "IGF-1"
+      ],
+      "definicion": "Factor de crecimiento parecido a la insulina tipo 1. Lo produce el hígado cuando recibe la orden de la hormona de crecimiento y su nivel en sangre es estable a lo largo del día, por eso es el estudio de entrada para buscar acromegalia."
+    },
+    {
+      "id": "desmopresina",
+      "termino": "Desmopresina",
+      "categoria": "Farmacología",
+      "formas": [
+        "desmopresina"
+      ],
+      "definicion": "Versión sintética de la hormona antidiurética (ADH), que hace que el riñón ahorre agua. Se usa para tratar la diabetes insípida central y para distinguirla de la nefrogénica; también tiene usos en la enuresis y en algunos trastornos leves de la coagulación."
+    },
+    {
+      "id": "poliuria",
+      "termino": "Poliuria",
+      "categoria": "Clínica",
+      "formas": [
+        "poliuria"
+      ],
+      "definicion": "Producir y orinar mucha más orina de lo normal, en el adulto más de 3 litros al día. Es típica de la diabetes descontrolada y de la diabetes insípida."
+    },
+    {
+      "id": "polidipsia",
+      "termino": "Polidipsia",
+      "categoria": "Clínica",
+      "formas": [
+        "polidipsia"
+      ],
+      "definicion": "Sed exagerada que lleva a tomar grandes cantidades de líquido. Suele acompañar a la poliuria; cuando es el problema de origen (se toma agua de más sin que el cuerpo lo necesite) se llama polidipsia primaria."
+    },
+    {
+      "id": "siadh",
+      "termino": "SIADH",
+      "categoria": "Clínica",
+      "formas": [
+        "SIADH",
+        "síndrome de secreción inadecuada de hormona antidiurética"
+      ],
+      "definicion": "Síndrome de secreción inadecuada de hormona antidiurética: el cuerpo libera ADH aunque no la necesita y retiene agua de más, lo que diluye el sodio de la sangre (hiponatremia) sin que haya hinchazón. Se asocia a cáncer de pulmón de células pequeñas, enfermedades del cerebro o del pulmón y algunos medicamentos."
+    },
+    {
+      "id": "prediabetes",
+      "termino": "Prediabetes",
+      "categoria": "Clínica",
+      "formas": [
+        "prediabetes"
+      ],
+      "definicion": "Glucosa más alta de lo normal pero que todavía no llega a cifras de diabetes (por ejemplo, en ayuno de 100 a 125 mg/dL o HbA1c de 5.7 a 6.4 %). Indica alto riesgo de diabetes; bajar de peso y hacer ejercicio pueden evitar o retrasar que avance."
+    },
+    {
+      "id": "metformina",
+      "termino": "Metformina",
+      "categoria": "Farmacología",
+      "formas": [
+        "metformina"
+      ],
+      "definicion": "Medicamento de primera elección para la diabetes tipo 2. Baja la glucosa sobre todo porque reduce la que fabrica el hígado; sola no causa hipoglucemia ni aumento de peso. Sus molestias más comunes son digestivas y se evita cuando la función del riñón está muy baja."
+    },
+    {
+      "id": "isglt2",
+      "termino": "Inhibidores de SGLT2 (iSGLT2)",
+      "categoria": "Farmacología",
+      "formas": [
+        "iSGLT2",
+        "inhibidores de SGLT2",
+        "inhibidor de SGLT2"
+      ],
+      "definicion": "Grupo de medicamentos para la diabetes (como empagliflozina y dapagliflozina) que hacen que el riñón elimine glucosa por la orina. Además de bajar el azúcar, protegen el corazón y el riñón; pueden favorecer infecciones genitales por hongos."
+    },
+    {
+      "id": "arglp-1",
+      "termino": "Agonistas del receptor de GLP-1 (arGLP-1)",
+      "categoria": "Farmacología",
+      "formas": [
+        "arGLP-1",
+        "agonistas del receptor de GLP-1"
+      ],
+      "definicion": "Medicamentos que imitan a una hormona del intestino (GLP-1): aumentan la insulina solo cuando la glucosa sube, frenan el glucagón, vacían el estómago más despacio y quitan el apetito. Ejemplos: semaglutida y liraglutida. Ayudan a bajar de peso y reducen el riesgo cardiovascular."
+    },
+    {
+      "id": "estado-hiperosmolar",
+      "termino": "Estado hiperosmolar hiperglucémico",
+      "categoria": "Clínica",
+      "formas": [
+        "estado hiperosmolar hiperglucémico",
+        "estado hiperosmolar"
+      ],
+      "definicion": "Complicación aguda y grave de la diabetes, más común en adultos mayores con diabetes tipo 2. La glucosa sube muchísimo (a menudo más de 600 mg/dL), la sangre se concentra y hay deshidratación intensa y alteración del estado de alerta, casi sin cetonas."
+    },
+    {
+      "id": "xantoma",
+      "termino": "Xantoma",
+      "categoria": "Exploración",
+      "formas": [
+        "xantoma",
+        "xantomas"
+      ],
+      "definicion": "Bulto o placa amarillenta formada por depósitos de colesterol bajo la piel o en los tendones. Los xantomas en tendones, como el de Aquiles, hacen pensar en hipercolesterolemia familiar."
+    },
+    {
+      "id": "levotiroxina",
+      "termino": "Levotiroxina",
+      "categoria": "Farmacología",
+      "formas": [
+        "levotiroxina"
+      ],
+      "definicion": "Hormona tiroidea sintética (T4) que se usa para tratar el hipotiroidismo. Se toma en ayunas, de 30 a 60 minutos antes del desayuno, y la dosis se ajusta según la TSH medida varias semanas después de cada cambio."
+    },
+    {
+      "id": "enfermedad-de-graves",
+      "termino": "Enfermedad de Graves",
+      "categoria": "Clínica",
+      "formas": [
+        "enfermedad de Graves",
+        "enfermedad de Graves-Basedow"
+      ],
+      "definicion": "Causa más común de hipertiroidismo. Es autoinmune: el cuerpo fabrica anticuerpos que estimulan a la tiroides como si fueran TSH. Produce bocio difuso y, de forma característica, ojos saltones (oftalmopatía) y a veces engrosamiento de la piel de las piernas."
+    },
+    {
+      "id": "tormenta-tiroidea",
+      "termino": "Tormenta tiroidea",
+      "categoria": "Clínica",
+      "formas": [
+        "tormenta tiroidea"
+      ],
+      "definicion": "Forma extrema de hipertiroidismo que pone en riesgo la vida: fiebre alta, corazón muy acelerado o arritmias, agitación o confusión, vómito y diarrea. Suele desencadenarla una infección, una cirugía o un parto y se atiende como urgencia."
+    },
+    {
+      "id": "metimazol",
+      "termino": "Metimazol",
+      "categoria": "Farmacología",
+      "formas": [
+        "metimazol"
+      ],
+      "definicion": "Medicamento antitiroideo de elección para el hipertiroidismo: frena la fabricación de hormona tiroidea. En el primer trimestre del embarazo se prefiere el propiltiouracilo. Un efecto raro pero grave es la baja de glóbulos blancos, por eso la fiebre o el dolor de garganta obligan a revisar la biometría."
+    },
+    {
+      "id": "baaf",
+      "termino": "BAAF",
+      "categoria": "Procedimientos",
+      "formas": [
+        "BAAF",
+        "biopsia por aspiración con aguja fina"
+      ],
+      "definicion": "Biopsia por aspiración con aguja fina: con una aguja muy delgada, casi siempre guiada por ultrasonido, se obtienen células de un nódulo para verlas al microscopio. Es el estudio clave para saber si un nódulo de tiroides es benigno o sospechoso."
+    },
+    {
+      "id": "sistema-bethesda",
+      "termino": "Sistema Bethesda",
+      "categoria": "Estudios",
+      "formas": [
+        "sistema Bethesda",
+        "Bethesda"
+      ],
+      "definicion": "Forma estandarizada de informar el resultado de una citología. En tiroides clasifica la BAAF en 6 categorías, de la I (muestra no diagnóstica) y II (benigna) a la VI (maligna); cada categoría indica el riesgo de cáncer y qué hacer después."
+    },
+    {
+      "id": "pth",
+      "termino": "PTH (paratohormona)",
+      "categoria": "Fisiología",
+      "formas": [
+        "PTH",
+        "paratohormona",
+        "hormona paratiroidea"
+      ],
+      "definicion": "Hormona de las glándulas paratiroides que sube el calcio de la sangre: lo saca del hueso, hace que el riñón lo ahorre y activa la vitamina D. Se libera cuando el calcio baja; si sobra sin control, hay hiperparatiroidismo."
+    },
+    {
+      "id": "acth",
+      "termino": "ACTH (corticotropina)",
+      "categoria": "Fisiología",
+      "formas": [
+        "ACTH",
+        "corticotropina"
+      ],
+      "definicion": "Hormona de la hipófisis que ordena a las glándulas suprarrenales fabricar cortisol. Medirla ayuda a saber si un problema de cortisol nace en la suprarrenal o en la hipófisis, por ejemplo en el síndrome de Cushing o en la insuficiencia suprarrenal."
+    },
+    {
+      "id": "signo-de-chvostek",
+      "termino": "Signo de Chvostek",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Chvostek",
+        "Chvostek"
+      ],
+      "definicion": "Al dar un golpecito suave sobre el nervio facial, delante de la oreja, se contraen los músculos de la cara de ese lado. Es una señal de que el calcio en sangre está bajo (hipocalcemia), aunque algunas personas sanas también lo tienen."
+    },
+    {
+      "id": "signo-de-trousseau",
+      "termino": "Signo de Trousseau (hipocalcemia)",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Trousseau",
+        "Trousseau"
+      ],
+      "definicion": "Al inflar el manguito de presión en el brazo por encima de la presión sistólica durante unos minutos, la mano se contrae en un espasmo (muñeca y nudillos doblados, dedos estirados). Es más específico de hipocalcemia que el signo de Chvostek. No confundir con el signo de Trousseau del cáncer, que se refiere a trombosis venosas que aparecen y desaparecen."
+    },
+    {
+      "id": "densitometria",
+      "termino": "Densitometría ósea",
+      "categoria": "Estudios",
+      "formas": [
+        "densitometría ósea",
+        "densitometría"
+      ],
+      "definicion": "Estudio con rayos X de muy baja dosis (DXA) que mide qué tan denso es el hueso, sobre todo en la columna lumbar y la cadera. Sirve para diagnosticar osteoporosis y calcular el riesgo de fracturas; su resultado se expresa con el T-score."
+    },
+    {
+      "id": "t-score",
+      "termino": "T-score",
+      "categoria": "Estudios",
+      "formas": [
+        "T-score"
+      ],
+      "definicion": "Número que compara la densidad del hueso de una persona con la de un adulto joven sano del mismo sexo. Un T-score de −2.5 o menos indica osteoporosis, y entre −1 y −2.5, baja masa ósea (osteopenia)."
+    },
+    {
+      "id": "metanefrinas",
+      "termino": "Metanefrinas",
+      "categoria": "Laboratorio",
+      "formas": [
+        "metanefrinas",
+        "metanefrinas fraccionadas"
+      ],
+      "definicion": "Sustancias que resultan de la degradación de la adrenalina y la noradrenalina. Medirlas en sangre o en orina de 24 horas es el mejor estudio inicial cuando se sospecha un feocromocitoma."
+    },
+    {
+      "id": "hiperaldosteronismo",
+      "termino": "Hiperaldosteronismo primario",
+      "categoria": "Clínica",
+      "formas": [
+        "hiperaldosteronismo primario",
+        "hiperaldosteronismo"
+      ],
+      "definicion": "Las glándulas suprarrenales fabrican aldosterona de más por su cuenta, por un adenoma o por crecimiento de ambas glándulas. Causa hipertensión difícil de controlar y a veces potasio bajo; se busca con el cociente aldosterona/renina."
     }
   ]
 }
