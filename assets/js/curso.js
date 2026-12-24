@@ -299,7 +299,13 @@ function renderResumen() {
       <h3>${esc(b.titulo)}</h3>
       <ul class="points">${b.puntos.map((p) => `<li>${G(esc(p))}</li>`).join('')}</ul>
       ${b.perla ? `<p class="perla"><strong>Perla ENARM:</strong> ${G(esc(b.perla))}</p>` : ''}
-    </article>`).join('')}`;
+    </article>`).join('')}
+    ${(DATA.referencias || []).length ? `
+    <article class="block referencias" id="resumenes-referencias">
+      <h3>Referencias</h3>
+      <p class="muted">Guías y fuentes en las que se basa este curso (contenido redactado con palabras propias).</p>
+      <ul class="points">${DATA.referencias.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>
+    </article>` : ''}`;
 }
 
 /* ---------- Infografías ---------- */

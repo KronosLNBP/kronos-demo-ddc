@@ -43,7 +43,7 @@
     }
   ],
   "egreso_preguntas": 235,
-  "ultima_corrida": "2026-12-22",
+  "ultima_corrida": "2026-12-23",
   "glosario_cursos": [
     "cardiologia",
     "endocrinologia",
@@ -128,7 +128,26 @@
       "curso": "endocrinologia",
       "fecha": "2026-12-23",
       "terminos": 30
+    },
+    {
+      "curso": "alergologia",
+      "fecha": "2026-12-23",
+      "terminos": 30
     }
   ],
-  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario: los próximos días de curso (L/Mi/V) se dedican a mejorar un curso existente, empezando por los más pequeños (Alergología). Fisioterapia sigue con fecha fija el 2027-02-01."
+  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario: los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Alergología se mejoró el 2026-12-23 (ver cursos_mejorados); el siguiente es DDC (8 módulos) y después Historia de la medicina (14). Fisioterapia sigue con fecha fija el 2027-02-01.",
+  "cursos_mejorados": [
+    {
+      "id": "alergologia",
+      "fecha": "2026-12-23",
+      "antes": "4 módulos, 28 flash cards, 20 preguntas",
+      "despues": "15 módulos, 83 flash cards, 53 preguntas",
+      "frentes": [
+        "11 módulos nuevos",
+        "referencias",
+        "30 términos de glosario"
+      ],
+      "pendiente": "Videos de clase de los 15 módulos (solo existe el video 3D de anafilaxia, que falta en assets/videos/3d/)."
+    }
+  ]
 }

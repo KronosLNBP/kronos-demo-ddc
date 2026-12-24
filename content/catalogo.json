@@ -3,14 +3,14 @@
     {
       "id": "alergologia",
       "titulo": "Alergología",
-      "descripcion": "Hipersensibilidad, rinitis alérgica, urticaria, angioedema y anafilaxia con enfoque ENARM",
+      "descripcion": "Hipersensibilidad, rinitis y conjuntivitis alérgicas, dermatitis, alergia a alimentos, fármacos y picaduras, asma alérgica, urticaria, angioedema, anafilaxia e inmunodeficiencias con enfoque ENARM",
       "especialidad": "Alergología e Inmunología",
       "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-alergologia.jpg",
-      "modulos": 4,
-      "horas": 1.9,
-      "preguntas": 20,
-      "flashcards": 28
+      "modulos": 15,
+      "horas": 5.9,
+      "preguntas": 53,
+      "flashcards": 83
     },
     {
       "id": "cardiologia",

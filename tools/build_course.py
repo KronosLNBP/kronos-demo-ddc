@@ -77,6 +77,8 @@ def construir(cid):
                    "aprobatorio": 70, "codigoDemo": "KRONOS-DEMO", "preguntas": preguntas},
         "descargas": C.get("descargas", {}),
     }
+    if C.get("referencias"):
+        data["referencias"] = C["referencias"]
     out = os.path.join(RAIZ, 'content', f'{cid}.json')
     json.dump(data, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     print(f"{cid}: {len(modulos)} módulos · {total} min · {len(flash)} flash cards · {len(preguntas)} preguntas")

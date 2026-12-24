@@ -4563,6 +4563,293 @@
         "hiperaldosteronismo"
       ],
       "definicion": "Las glándulas suprarrenales fabrican aldosterona de más por su cuenta, por un adenoma o por crecimiento de ambas glándulas. Causa hipertensión difícil de controlar y a veces potasio bajo; se busca con el cociente aldosterona/renina."
+    },
+    {
+      "id": "dermatitis-atopica",
+      "termino": "Dermatitis atópica",
+      "categoria": "Clínica",
+      "formas": [
+        "dermatitis atópica"
+      ],
+      "definicion": "Enfermedad crónica de la piel que causa resequedad, enrojecimiento y mucha comezón, con brotes que van y vienen. Suele empezar en bebés y es más común en familias con asma o alergias."
+    },
+    {
+      "id": "filagrina",
+      "termino": "Filagrina",
+      "categoria": "Fisiología",
+      "formas": [
+        "filagrina"
+      ],
+      "definicion": "Proteína que ayuda a que la capa externa de la piel funcione como una barrera. Cuando falla por cambios en sus genes, la piel pierde agua y deja entrar alérgenos con más facilidad."
+    },
+    {
+      "id": "emoliente",
+      "termino": "Emoliente",
+      "categoria": "Farmacología",
+      "formas": [
+        "emoliente",
+        "emolientes"
+      ],
+      "definicion": "Crema o pomada que hidrata la piel y repara su barrera. Usarla todos los días es la base del cuidado de la dermatitis atópica."
+    },
+    {
+      "id": "inhibidor-calcineurina",
+      "termino": "Inhibidor de calcineurina tópico",
+      "categoria": "Farmacología",
+      "formas": [
+        "inhibidores de calcineurina",
+        "inhibidor de calcineurina",
+        "tacrolimus",
+        "pimecrolimus"
+      ],
+      "definicion": "Medicamento en pomada o crema que calma la inflamación de la piel sin ser un esteroide. Es útil en zonas delicadas como la cara, los párpados y los pliegues."
+    },
+    {
+      "id": "dupilumab",
+      "termino": "Dupilumab",
+      "categoria": "Farmacología",
+      "formas": [
+        "dupilumab"
+      ],
+      "definicion": "Medicamento biológico inyectable que bloquea señales de la inflamación de tipo alérgico (IL-4 e IL-13). Se usa en dermatitis atópica, asma y esofagitis eosinofílica difíciles de controlar."
+    },
+    {
+      "id": "omalizumab",
+      "termino": "Omalizumab",
+      "categoria": "Farmacología",
+      "formas": [
+        "omalizumab"
+      ],
+      "definicion": "Medicamento biológico inyectable que atrapa la IgE, el anticuerpo de la alergia. Se usa en asma alérgica grave y en urticaria crónica que no mejora con antihistamínicos."
+    },
+    {
+      "id": "eccema-herpetico",
+      "termino": "Eccema herpético",
+      "categoria": "Clínica",
+      "formas": [
+        "eccema herpético",
+        "erupción variceliforme de Kaposi"
+      ],
+      "definicion": "Infección extensa por el virus del herpes sobre una piel con dermatitis atópica. Da fiebre y ampollitas con hundimiento central que se rompen; es una urgencia que se trata con antivirales."
+    },
+    {
+      "id": "xerosis",
+      "termino": "Xerosis",
+      "categoria": "Clínica",
+      "formas": [
+        "xerosis"
+      ],
+      "definicion": "Nombre médico de la piel seca y áspera. Es muy común en la dermatitis atópica y en personas mayores."
+    },
+    {
+      "id": "queratoconjuntivitis-vernal",
+      "termino": "Queratoconjuntivitis vernal",
+      "categoria": "Clínica",
+      "formas": [
+        "queratoconjuntivitis vernal"
+      ],
+      "definicion": "Forma intensa de alergia en los ojos que afecta sobre todo a niños varones en climas cálidos. Forma bultos grandes bajo el párpado superior y puede dañar la córnea, por eso la trata el oftalmólogo."
+    },
+    {
+      "id": "prueba-parche",
+      "termino": "Prueba del parche",
+      "categoria": "Estudios",
+      "formas": [
+        "prueba del parche",
+        "pruebas del parche",
+        "prueba epicutánea"
+      ],
+      "definicion": "Estudio en el que se pegan en la espalda pequeñas cantidades de sustancias y se revisa la piel a los 2 y 3 o 4 días. Sirve para descubrir qué causa una dermatitis alérgica por contacto."
+    },
+    {
+      "id": "proctocolitis-alergica",
+      "termino": "Proctocolitis alérgica",
+      "categoria": "Clínica",
+      "formas": [
+        "proctocolitis alérgica"
+      ],
+      "definicion": "Inflamación del final del intestino en bebés, casi siempre por la proteína de la leche de vaca. El bebé se ve sano pero tiene hilos de sangre y moco en el pañal; mejora al retirar la leche de vaca."
+    },
+    {
+      "id": "fpies",
+      "termino": "Síndrome de enterocolitis inducido por proteínas (FPIES)",
+      "categoria": "Clínica",
+      "formas": [
+        "FPIES",
+        "síndrome de enterocolitis inducido por proteínas"
+      ],
+      "definicion": "Alergia alimentaria que no depende de la IgE. Unas horas después de comer el alimento, el bebé vomita muchas veces y se pone pálido y decaído, sin ronchas."
+    },
+    {
+      "id": "provocacion-oral",
+      "termino": "Prueba de provocación oral",
+      "categoria": "Estudios",
+      "formas": [
+        "provocación oral",
+        "prueba de provocación",
+        "pruebas de provocación"
+      ],
+      "definicion": "Prueba en la que el paciente come o toma poco a poco el alimento o medicamento sospechoso bajo vigilancia médica. Es la forma más segura de confirmar o descartar una alergia, pero se hace donde haya equipo de urgencias."
+    },
+    {
+      "id": "sindrome-alergia-oral",
+      "termino": "Síndrome de alergia oral",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de alergia oral"
+      ],
+      "definicion": "Comezón o hinchazón leve en labios, boca y garganta al comer ciertas frutas o verduras crudas, en personas alérgicas al polen. Suele desaparecer si el alimento se cocina."
+    },
+    {
+      "id": "reactividad-cruzada",
+      "termino": "Reactividad cruzada",
+      "categoria": "Conceptos",
+      "formas": [
+        "reactividad cruzada"
+      ],
+      "definicion": "Cuando el sistema inmune que reacciona a una sustancia también reacciona a otra parecida. Por ejemplo, entre la leche de vaca y la de cabra, o entre ciertos antibióticos."
+    },
+    {
+      "id": "dress",
+      "termino": "DRESS",
+      "categoria": "Clínica",
+      "formas": [
+        "DRESS"
+      ],
+      "definicion": "Reacción grave a un medicamento que aparece semanas después de empezarlo. Da fiebre, ronchas extensas, hinchazón de la cara, ganglios crecidos, aumento de eosinófilos y daño a órganos como el hígado."
+    },
+    {
+      "id": "necrolisis-epidermica-toxica",
+      "termino": "Necrólisis epidérmica tóxica",
+      "categoria": "Clínica",
+      "formas": [
+        "necrólisis epidérmica tóxica"
+      ],
+      "definicion": "Reacción muy grave a un medicamento en la que la piel se despega en grandes áreas (más del 30 %) y se lastiman las mucosas. Es la forma extrema del síndrome de Stevens-Johnson y se atiende como un gran quemado."
+    },
+    {
+      "id": "erea",
+      "termino": "Enfermedad respiratoria exacerbada por AINE",
+      "categoria": "Clínica",
+      "formas": [
+        "enfermedad respiratoria exacerbada por AINE",
+        "tríada de Samter"
+      ],
+      "definicion": "Combinación de asma, pólipos en la nariz y crisis respiratorias al tomar aspirina u otros antiinflamatorios. No es una alergia clásica: se debe a cómo esos fármacos alteran sustancias inflamatorias."
+    },
+    {
+      "id": "reaccion-bifasica",
+      "termino": "Reacción bifásica",
+      "categoria": "Clínica",
+      "formas": [
+        "reacción bifásica"
+      ],
+      "definicion": "Regreso de los síntomas de una anafilaxia horas después de que el paciente ya había mejorado, sin volver a exponerse. Por eso se le vigila varias horas antes de darlo de alta."
+    },
+    {
+      "id": "esofagitis-eosinofilica",
+      "termino": "Esofagitis eosinofílica",
+      "categoria": "Clínica",
+      "formas": [
+        "esofagitis eosinofílica"
+      ],
+      "definicion": "Inflamación crónica del esófago por acumulación de eosinófilos, casi siempre desencadenada por alimentos. Hace que la comida se atore; se confirma con biopsias tomadas en una endoscopia."
+    },
+    {
+      "id": "bradicinina",
+      "termino": "Bradicinina",
+      "categoria": "Fisiología",
+      "formas": [
+        "bradicinina"
+      ],
+      "definicion": "Sustancia del cuerpo que dilata los vasos y deja salir líquido a los tejidos. Su exceso causa el angioedema hereditario y el angioedema por algunos medicamentos para la presión (IECA)."
+    },
+    {
+      "id": "c1-inhibidor",
+      "termino": "C1-inhibidor",
+      "categoria": "Laboratorio",
+      "formas": [
+        "C1-inhibidor",
+        "inhibidor de C1"
+      ],
+      "definicion": "Proteína de la sangre que frena la producción de bradicinina y regula el sistema del complemento. Su falta o mal funcionamiento causa el angioedema hereditario; también existe como medicamento."
+    },
+    {
+      "id": "icatibant",
+      "termino": "Icatibant",
+      "categoria": "Farmacología",
+      "formas": [
+        "icatibant"
+      ],
+      "definicion": "Medicamento inyectable bajo la piel que bloquea el receptor de la bradicinina. Detiene las crisis de angioedema hereditario."
+    },
+    {
+      "id": "deficiencia-iga",
+      "termino": "Deficiencia selectiva de IgA",
+      "categoria": "Clínica",
+      "formas": [
+        "deficiencia selectiva de IgA"
+      ],
+      "definicion": "La inmunodeficiencia de nacimiento más común: falta el anticuerpo IgA, que protege las mucosas. Muchas personas no tienen síntomas; otras tienen infecciones de senos paranasales y pulmones o enfermedad celíaca."
+    },
+    {
+      "id": "agammaglobulinemia",
+      "termino": "Agammaglobulinemia ligada al X",
+      "categoria": "Clínica",
+      "formas": [
+        "agammaglobulinemia ligada al X",
+        "agammaglobulinemia de Bruton",
+        "agammaglobulinemia"
+      ],
+      "definicion": "Enfermedad hereditaria de varones que no producen linfocitos B ni anticuerpos. Desde los 6 meses tienen infecciones bacterianas repetidas y necesitan inmunoglobulina de por vida."
+    },
+    {
+      "id": "inmunodeficiencia-combinada-grave",
+      "termino": "Inmunodeficiencia combinada grave",
+      "categoria": "Clínica",
+      "formas": [
+        "inmunodeficiencia combinada grave"
+      ],
+      "definicion": "Grupo de enfermedades de nacimiento en las que fallan los linfocitos T y B. Los bebés tienen infecciones graves desde los primeros meses; es una urgencia que se cura con trasplante de médula ósea."
+    },
+    {
+      "id": "sistema-complemento",
+      "termino": "Sistema del complemento",
+      "categoria": "Fisiología",
+      "formas": [
+        "sistema del complemento",
+        "complemento terminal"
+      ],
+      "definicion": "Conjunto de proteínas de la sangre que ayudan a los anticuerpos a destruir microbios e inflaman los tejidos. Cuando faltan algunas de ellas aumentan ciertas infecciones o enfermedades autoinmunes."
+    },
+    {
+      "id": "fitofotodermatitis",
+      "termino": "Fitofotodermatitis",
+      "categoria": "Clínica",
+      "formas": [
+        "fitofotodermatitis"
+      ],
+      "definicion": "Quemadura o mancha en la piel que aparece cuando el jugo de algunas plantas, como el limón, queda en la piel y luego le da el sol. No es alergia y suele dejar manchas oscuras con formas de gotas."
+    },
+    {
+      "id": "autoinyector",
+      "termino": "Autoinyector de adrenalina",
+      "categoria": "Procedimientos",
+      "formas": [
+        "autoinyector de adrenalina",
+        "autoinyector",
+        "autoinyectable"
+      ],
+      "definicion": "Pluma con una dosis lista de adrenalina que el propio paciente o un familiar aplica en el muslo ante una anafilaxia. Deben llevarla siempre quienes ya tuvieron una reacción grave."
+    },
+    {
+      "id": "dermografismo",
+      "termino": "Dermografismo",
+      "categoria": "Exploración",
+      "formas": [
+        "dermografismo"
+      ],
+      "definicion": "Aparición de ronchas en forma de línea al rascar o frotar la piel. Es la forma más común de urticaria inducida por un estímulo físico."
     }
   ]
 }
