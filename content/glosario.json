@@ -4850,6 +4850,295 @@
         "dermografismo"
       ],
       "definicion": "Aparición de ronchas en forma de línea al rascar o frotar la piel. Es la forma más común de urticaria inducida por un estímulo físico."
+    },
+    {
+      "id": "queratosis-actinica",
+      "termino": "Queratosis actínica",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "queratosis actínica",
+        "queratosis actínicas"
+      ],
+      "definicion": "Mancha áspera y escamosa que aparece en piel muy expuesta al sol, como cara, orejas, calva y dorso de las manos. Se considera una lesión precancerosa porque una parte puede transformarse en carcinoma espinocelular."
+    },
+    {
+      "id": "carcinoma-basocelular",
+      "termino": "Carcinoma basocelular",
+      "categoria": "Clínica",
+      "formas": [
+        "carcinoma basocelular",
+        "basocelular"
+      ],
+      "definicion": "El cáncer de piel más frecuente. Suele verse como una pápula brillante, color perla, con vasitos finos en la superficie; crece despacio y casi nunca da metástasis, pero puede destruir los tejidos de alrededor."
+    },
+    {
+      "id": "carcinoma-espinocelular",
+      "termino": "Carcinoma espinocelular",
+      "categoria": "Clínica",
+      "formas": [
+        "carcinoma espinocelular",
+        "espinocelular"
+      ],
+      "definicion": "Cáncer de piel que nace de los queratinocitos, a menudo sobre una queratosis actínica o una cicatriz antigua. Se ve como una lesión costrosa o ulcerada que crece y, a diferencia del basocelular, sí puede dar metástasis."
+    },
+    {
+      "id": "cirugia-mohs",
+      "termino": "Cirugía de Mohs",
+      "categoria": "Procedimientos",
+      "formas": [
+        "cirugía de Mohs",
+        "cirugía micrográfica de Mohs",
+        "Mohs"
+      ],
+      "definicion": "Técnica para quitar cánceres de piel por capas finas, revisando cada capa al microscopio en el momento hasta que los bordes quedan libres de tumor. Conserva la mayor cantidad de piel sana y se usa sobre todo en la cara."
+    },
+    {
+      "id": "melanoma",
+      "termino": "Melanoma",
+      "categoria": "Clínica",
+      "formas": [
+        "melanoma"
+      ],
+      "definicion": "Cáncer que se origina en los melanocitos, las células que dan color a la piel. Es menos frecuente que otros cánceres de piel, pero el más peligroso porque se extiende con facilidad; su pronóstico depende sobre todo de qué tan profundo llega (índice de Breslow)."
+    },
+    {
+      "id": "penfigo",
+      "termino": "Pénfigo",
+      "categoria": "Clínica",
+      "formas": [
+        "pénfigo",
+        "pénfigos",
+        "pénfigo vulgar"
+      ],
+      "definicion": "Enfermedad autoinmune en la que el cuerpo ataca las uniones entre las células de la epidermis. Produce ampollas frágiles que se rompen fácilmente y dejan erosiones dolorosas, muchas veces también en la boca."
+    },
+    {
+      "id": "penfigoide",
+      "termino": "Penfigoide ampolloso",
+      "categoria": "Clínica",
+      "formas": [
+        "penfigoide",
+        "penfigoide ampolloso"
+      ],
+      "definicion": "Enfermedad autoinmune, más común en adultos mayores, en la que los anticuerpos atacan la unión entre la epidermis y la dermis. Forma ampollas grandes y tensas que no se rompen con facilidad y suelen dar mucha comezón."
+    },
+    {
+      "id": "rosacea",
+      "termino": "Rosácea",
+      "categoria": "Clínica",
+      "formas": [
+        "rosácea"
+      ],
+      "definicion": "Enfermedad crónica de la piel de la cara con enrojecimiento persistente, vasitos visibles y, a veces, granitos parecidos al acné. Empeora con calor, sol, alcohol o picante y puede afectar los ojos."
+    },
+    {
+      "id": "impetigo",
+      "termino": "Impétigo",
+      "categoria": "Clínica",
+      "formas": [
+        "impétigo"
+      ],
+      "definicion": "Infección superficial de la piel por estafilococo o estreptococo, muy común en niños y muy contagiosa. Lo típico son costras color miel alrededor de la nariz y la boca."
+    },
+    {
+      "id": "forunculo",
+      "termino": "Forúnculo",
+      "categoria": "Clínica",
+      "formas": [
+        "forúnculo",
+        "forúnculos"
+      ],
+      "definicion": "Infección profunda de un folículo del pelo, casi siempre por Staphylococcus aureus. Forma un nódulo rojo, caliente y doloroso que acumula pus en el centro."
+    },
+    {
+      "id": "antrax-cutaneo",
+      "termino": "Ántrax (dermatología)",
+      "categoria": "Clínica",
+      "formas": [
+        "ántrax"
+      ],
+      "definicion": "En la dermatología mexicana, grupo de varios forúnculos vecinos unidos en una sola placa inflamada con varios puntos de pus, frecuente en la nuca y en personas con diabetes. No debe confundirse con el carbunco, la infección por Bacillus anthracis."
+    },
+    {
+      "id": "erisipela",
+      "termino": "Erisipela",
+      "categoria": "Clínica",
+      "formas": [
+        "erisipela"
+      ],
+      "definicion": "Infección de las capas superficiales de la piel, casi siempre por estreptococo. Forma una placa roja, caliente, brillante y con bordes bien marcados y elevados, acompañada de fiebre; es común en piernas y cara."
+    },
+    {
+      "id": "celulitis",
+      "termino": "Celulitis (infecciosa)",
+      "categoria": "Clínica",
+      "formas": [
+        "celulitis"
+      ],
+      "definicion": "Infección bacteriana de la dermis profunda y del tejido graso bajo la piel. La zona se pone roja, caliente, hinchada y dolorosa con bordes difusos; en medicina no tiene relación con los hoyuelos de grasa a los que se llama igual en lenguaje común."
+    },
+    {
+      "id": "lepra",
+      "termino": "Lepra",
+      "categoria": "Clínica",
+      "formas": [
+        "lepra"
+      ],
+      "definicion": "Infección crónica causada por Mycobacterium leprae que afecta piel y nervios periféricos. Produce manchas con pérdida de sensibilidad y, sin tratamiento, daño de nervios y deformidades; se cura con el esquema de varios antibióticos combinados que recomienda la OMS."
+    },
+    {
+      "id": "leprorreaccion",
+      "termino": "Leprorreacción",
+      "categoria": "Clínica",
+      "formas": [
+        "leprorreacción",
+        "leprorreacciones"
+      ],
+      "definicion": "Episodio inflamatorio agudo que puede aparecer en una persona con lepra, antes, durante o después del tratamiento, por una respuesta brusca del sistema inmunitario. Puede dañar nervios con rapidez, por lo que se trata como urgencia."
+    },
+    {
+      "id": "escabiosis",
+      "termino": "Escabiosis",
+      "categoria": "Clínica",
+      "formas": [
+        "escabiosis",
+        "escabiasis",
+        "sarna"
+      ],
+      "definicion": "Infestación de la piel por el ácaro Sarcoptes scabiei, que excava túneles en la capa superficial. Da comezón intensa que empeora en la noche y se contagia por contacto cercano, por eso se trata a toda la familia al mismo tiempo."
+    },
+    {
+      "id": "permetrina",
+      "termino": "Permetrina",
+      "categoria": "Farmacología",
+      "formas": [
+        "permetrina"
+      ],
+      "definicion": "Medicamento en crema o loción que mata ácaros y piojos. Es el tratamiento de primera elección para la escabiosis: se aplica en todo el cuerpo y se repite después de unos días."
+    },
+    {
+      "id": "dermatofito",
+      "termino": "Dermatofito",
+      "categoria": "Microbiología",
+      "formas": [
+        "dermatofito",
+        "dermatofitos",
+        "dermatofitosis"
+      ],
+      "definicion": "Grupo de hongos que se alimentan de queratina y por eso infectan solo piel, pelo y uñas. Causan las tiñas, como el pie de atleta o la tiña de la cabeza."
+    },
+    {
+      "id": "onicomicosis",
+      "termino": "Onicomicosis",
+      "categoria": "Clínica",
+      "formas": [
+        "onicomicosis"
+      ],
+      "definicion": "Infección de las uñas por hongos, más frecuente en los pies. La uña se engruesa, cambia a color amarillento o blanquecino y se vuelve quebradiza; su tratamiento suele durar meses."
+    },
+    {
+      "id": "malassezia",
+      "termino": "Malassezia",
+      "categoria": "Microbiología",
+      "formas": [
+        "Malassezia"
+      ],
+      "definicion": "Levadura que vive normalmente en la piel grasa. Cuando crece de más se relaciona con la pitiriasis versicolor y la dermatitis seborreica."
+    },
+    {
+      "id": "lampara-wood",
+      "termino": "Lámpara de Wood",
+      "categoria": "Exploración",
+      "formas": [
+        "lámpara de Wood",
+        "luz de Wood"
+      ],
+      "definicion": "Lámpara de luz ultravioleta que se usa en un cuarto oscuro para revisar la piel. Algunas infecciones y alteraciones del color brillan de forma característica, lo que ayuda al diagnóstico, por ejemplo en la pitiriasis versicolor o el vitiligo."
+    },
+    {
+      "id": "crioterapia",
+      "termino": "Crioterapia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "crioterapia"
+      ],
+      "definicion": "Tratamiento que congela y destruye una lesión de la piel, por lo general con nitrógeno líquido. Se usa en verrugas, queratosis actínicas y otras lesiones superficiales."
+    },
+    {
+      "id": "nevo-displasico",
+      "termino": "Nevo displásico",
+      "categoria": "Lesiones de la piel",
+      "formas": [
+        "nevo displásico",
+        "nevos displásicos"
+      ],
+      "definicion": "Lunar con características atípicas: más grande de lo normal, con bordes irregulares o varios tonos de color. No es cáncer, pero tener muchos aumenta el riesgo de melanoma y amerita revisiones periódicas."
+    },
+    {
+      "id": "psoriasis",
+      "termino": "Psoriasis",
+      "categoria": "Clínica",
+      "formas": [
+        "psoriasis"
+      ],
+      "definicion": "Enfermedad inflamatoria crónica de origen inmunitario en la que la piel se renueva demasiado rápido. Forma placas rojas cubiertas de escamas plateadas, sobre todo en codos, rodillas y cuero cabelludo; no es contagiosa."
+    },
+    {
+      "id": "signo-auspitz",
+      "termino": "Signo de Auspitz",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Auspitz",
+        "Auspitz"
+      ],
+      "definicion": "Aparición de pequeños puntos de sangrado al raspar las escamas de una placa de psoriasis. Ayuda a reconocer esta enfermedad en la exploración."
+    },
+    {
+      "id": "estrias-wickham",
+      "termino": "Estrías de Wickham",
+      "categoria": "Exploración",
+      "formas": [
+        "estrías de Wickham",
+        "Wickham"
+      ],
+      "definicion": "Líneas finas blanquecinas en forma de red que se ven sobre las pápulas del liquen plano o en el interior de las mejillas. Son una pista típica para su diagnóstico."
+    },
+    {
+      "id": "larva-migrans",
+      "termino": "Larva migrans cutánea",
+      "categoria": "Clínica",
+      "formas": [
+        "larva migrans",
+        "larva migrans cutánea"
+      ],
+      "definicion": "Infección de la piel por larvas de parásitos de perros y gatos que penetran al caminar descalzo en arena o tierra. Deja un trayecto rojo, serpenteante y con comezón que avanza día con día."
+    },
+    {
+      "id": "gnatostomiasis",
+      "termino": "Gnatostomiasis",
+      "categoria": "Clínica",
+      "formas": [
+        "gnatostomiasis"
+      ],
+      "definicion": "Infección por la larva del parásito Gnathostoma que se adquiere al comer pescado crudo o mal cocido, como en el ceviche. Produce hinchazones de la piel que aparecen y se desplazan de un lugar a otro."
+    },
+    {
+      "id": "vitiligo",
+      "termino": "Vitiligo",
+      "categoria": "Clínica",
+      "formas": [
+        "vitiligo"
+      ],
+      "definicion": "Enfermedad autoinmune en la que se destruyen los melanocitos y aparecen manchas blancas de bordes bien definidos. No es contagiosa y puede asociarse a otras enfermedades autoinmunes, como las de la tiroides."
+    },
+    {
+      "id": "sarcoma-kaposi",
+      "termino": "Sarcoma de Kaposi",
+      "categoria": "Clínica",
+      "formas": [
+        "sarcoma de Kaposi"
+      ],
+      "definicion": "Tumor de los vasos sanguíneos relacionado con el herpesvirus humano tipo 8. Forma manchas o nódulos violáceos en piel y mucosas y es típico de personas con VIH avanzado."
     }
   ]
 }

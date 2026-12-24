@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.15",
+  "actual": "7.16",
   "historial": [
+    {
+      "version": "7.16",
+      "fecha": "24 de diciembre de 2026",
+      "cambios": "Mejora nocturna: 30 términos nuevos de Dermatología en el glosario (queratosis actínica, carcinoma basocelular y espinocelular, cirugía de Mohs, melanoma, pénfigo, psoriasis, escabiosis, lepra, onicomicosis, lámpara de Wood, entre otros) y enlace «Catálogo» del curso más fácil de tocar en celular."
+    },
     {
       "version": "7.15",
       "fecha": "23 de diciembre de 2026",
