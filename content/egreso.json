@@ -3056,6 +3056,266 @@
    ],
    "correcta": 0,
    "explicacion": "Es uretritis gonocócica; se trata con ceftriaxona en una sola dosis y se cubre clamidia (doxiciclina) si no se descartó. También se estudia y trata a sus parejas sexuales y se ofrecen pruebas de VIH y sífilis."
+  },
+  {
+   "n": 236,
+   "area": "Infectología",
+   "caso": "Niño de 9 años de un ejido de Sonora con fiebre de 39.5 °C, cefalea intensa y dolor muscular de cuatro días. Hoy le apareció un exantema de manchas rojas que empezó en muñecas y tobillos y ahora incluye palmas y plantas. Su perro tiene garrapatas.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Esperar el resultado de la serología antes de dar antibiótico",
+    "Iniciar doxiciclina de inmediato, sin esperar la confirmación del laboratorio",
+    "Dar amoxicilina oral por 10 días"
+   ],
+   "correcta": 1,
+   "explicacion": "El cuadro sugiere fiebre manchada por Rickettsia rickettsii. La doxiciclina es el tratamiento de elección a cualquier edad y debe iniciarse ante la sospecha, porque el retraso aumenta mucho la mortalidad."
+  },
+  {
+   "n": 237,
+   "area": "Gastroenterología",
+   "caso": "Mujer de 28 años con diarrea crónica, distensión abdominal y pérdida de peso. Tiene anemia por deficiencia de hierro que no mejora con hierro oral y lesiones vesiculares con comezón en codos y rodillas. Come pan y tortillas de harina a diario.",
+   "pregunta": "¿Cuál es el estudio inicial más adecuado?",
+   "opciones": [
+    "Anticuerpos antitransglutaminasa tisular IgA junto con IgA sérica total, sin retirar antes el gluten",
+    "Coprocultivo con búsqueda de parásitos",
+    "Retirar el gluten un mes y valorar si mejora antes de cualquier estudio"
+   ],
+   "correcta": 0,
+   "explicacion": "Sospecha de enfermedad celiaca (con dermatitis herpetiforme). La prueba inicial es la antitransglutaminasa IgA con IgA total; el gluten no se retira antes porque puede dar resultados falsos negativos, y la biopsia duodenal confirma."
+  },
+  {
+   "n": 238,
+   "area": "Otorrinolaringología",
+   "caso": "Hombre de 45 años que al despertar notó que no oye bien del oído izquierdo y tiene zumbido. No hay dolor, secreción ni antecedente de gripa. La otoscopia es normal, el Weber lateraliza al oído derecho y el Rinne es positivo en ambos lados.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Lavado de oído y gotas óticas con antibiótico",
+    "Vigilar un mes, porque suele resolverse sola",
+    "Audiometría y esteroide oral a dosis altas lo antes posible"
+   ],
+   "correcta": 2,
+   "explicacion": "Es una hipoacusia neurosensorial súbita (Weber hacia el oído sano, Rinne positivo). Es una urgencia otológica: se confirma con audiometría y se dan esteroides pronto; además se estudia con resonancia para descartar un schwannoma vestibular."
+  },
+  {
+   "n": 239,
+   "area": "Ginecología",
+   "caso": "Mujer de 23 años con ciclos menstruales cada 45 a 60 días desde la menarca, acné y vello en mentón y abdomen. Su IMC es de 31. El ultrasonido muestra más de 20 folículos pequeños en cada ovario. Prolactina, TSH y 17-hidroxiprogesterona son normales. No desea embarazarse por ahora.",
+   "pregunta": "¿Cuál es el tratamiento inicial más adecuado?",
+   "opciones": [
+    "Cambios en el estilo de vida con pérdida de peso y anticonceptivos orales combinados",
+    "Letrozol para inducir la ovulación",
+    "Espironolactona sola, sin método anticonceptivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Cumple criterios de Rotterdam para síndrome de ovario poliquístico. Si no busca embarazo, se indica bajar de peso y anticonceptivos combinados para regular ciclos y reducir el hiperandrogenismo; la espironolactona no se usa sin anticoncepción por riesgo para el feto."
+  },
+  {
+   "n": 240,
+   "area": "Urgencias",
+   "caso": "Una familia de cuatro personas llega en enero porque todos tienen dolor de cabeza, náusea y mareo desde la mañana. Usan un calentador de gas dentro del baño, que no tiene ventilación. La madre está somnolienta; su oxímetro de pulso marca 99 %.",
+   "pregunta": "¿Cuál es la conducta inicial más adecuada?",
+   "opciones": [
+    "Dar analgésico y alta, porque la saturación normal descarta hipoxia",
+    "Oxígeno al 100 % con mascarilla con reservorio y medir carboxihemoglobina",
+    "Dar naloxona intravenosa a la madre"
+   ],
+   "correcta": 1,
+   "explicacion": "Sospecha de intoxicación por monóxido de carbono. El oxímetro de pulso no distingue la carboxihemoglobina y puede marcar normal; se da oxígeno al 100 % de inmediato y se mide carboxihemoglobina por cooximetría."
+  },
+  {
+   "n": 241,
+   "area": "Cardiología",
+   "caso": "Hombre de 62 años con insuficiencia cardiaca y fracción de eyección del 30 %. Toma enalapril, carvedilol y espironolactona a dosis adecuadas. Sigue con disnea de medianos esfuerzos. Su tasa de filtración glomerular es de 55 mL/min y el potasio de 4.6 mEq/L.",
+   "pregunta": "¿Qué fármaco conviene agregar para reducir hospitalizaciones y mortalidad?",
+   "opciones": [
+    "Diltiazem",
+    "Digoxina",
+    "Un inhibidor de SGLT2, como dapagliflozina o empagliflozina"
+   ],
+   "correcta": 2,
+   "explicacion": "En la insuficiencia cardiaca con fracción de eyección reducida, el tratamiento base son cuatro grupos: IECA/ARA II o sacubitrilo-valsartán, betabloqueador, antagonista de mineralocorticoides e iSGLT2. El diltiazem está contraindicado y la digoxina no reduce la mortalidad."
+  },
+  {
+   "n": 242,
+   "area": "Hematología",
+   "caso": "Niño de 2 años con la rodilla derecha hinchada y dolorosa después de una caída leve. Desde que empezó a gatear le salen moretones grandes. Un tío materno sangraba mucho tras extracciones dentales. Plaquetas normales, tiempo de protrombina normal y TTPa prolongado.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Hemofilia A por deficiencia del factor VIII",
+    "Deficiencia de vitamina K",
+    "Púrpura trombocitopénica inmunitaria"
+   ],
+   "correcta": 0,
+   "explicacion": "Hemartrosis en un varón, herencia por línea materna (ligada al X) y TTPa prolongado con TP y plaquetas normales orientan a hemofilia; la A (factor VIII) es la más frecuente. La deficiencia de vitamina K alarga el TP y la PTI baja las plaquetas."
+  },
+  {
+   "n": 243,
+   "area": "Farmacología",
+   "caso": "Mujer de 38 años que toma sertralina por depresión. Hace dos días le recetaron tramadol por dolor lumbar. Llega agitada, sudorosa, con temperatura de 38.6 °C, taquicardia, diarrea, pupilas dilatadas, reflejos aumentados y clonus en los tobillos.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Síndrome neuroléptico maligno",
+    "Síndrome serotoninérgico por la combinación de sertralina y tramadol",
+    "Hipertermia maligna"
+   ],
+   "correcta": 1,
+   "explicacion": "El tramadol también aumenta la serotonina; junto con un ISRS puede causar síndrome serotoninérgico (agitación, hipertermia, clonus e hiperreflexia, de inicio rápido). Se suspenden ambos fármacos y se dan medidas de soporte y benzodiacepinas; la ciproheptadina en casos moderados."
+  },
+  {
+   "n": 244,
+   "area": "Nutrición",
+   "caso": "Madre de una niña de 6 meses, sana y con buen crecimiento, alimentada solo con leche materna. Pregunta con qué alimentos empezar y si debe darle leche de vaca porque \"ya está grande\".",
+   "pregunta": "¿Cuál es la recomendación más adecuada?",
+   "opciones": [
+    "Darle jugos de fruta como primer alimento y cambiar a leche de vaca entera",
+    "Esperar al año para iniciar otros alimentos",
+    "Iniciar alimentos ricos en hierro, como carne molida o leguminosas machacadas, y seguir con la leche materna"
+   ],
+   "correcta": 2,
+   "explicacion": "A los 6 meses se inicia la alimentación complementaria con alimentos ricos en hierro y zinc, sin sal ni azúcar, y se continúa la lactancia hasta los 2 años o más. La leche de vaca como bebida no se da antes de los 12 meses y los jugos no se recomiendan."
+  },
+  {
+   "n": 245,
+   "area": "Cirugía",
+   "caso": "Mujer de 74 años con fibrilación auricular que dejó su anticoagulante hace dos meses. Tiene dolor abdominal difuso e intenso desde hace cuatro horas. Al explorarla, el abdomen está blando y apenas duele a la palpación, a pesar de que ella se queja mucho. El lactato está elevado.",
+   "pregunta": "¿Cuál es el estudio más adecuado?",
+   "opciones": [
+    "Angiotomografía de abdomen",
+    "Radiografía simple de abdomen y observación",
+    "Colonoscopia"
+   ],
+   "correcta": 0,
+   "explicacion": "Dolor desproporcionado a la exploración en una paciente con fibrilación auricular sin anticoagular sugiere isquemia mesentérica aguda por embolia. La angiotomografía es el estudio de elección y no debe retrasarse, porque la mortalidad crece con cada hora."
+  },
+  {
+   "n": 246,
+   "area": "Nefrología",
+   "caso": "Niño de 8 años que tuvo dolor de garganta con fiebre hace dos semanas. Hoy presenta orina color té, hinchazón de párpados y presión arterial de 130/85 mm Hg. El examen de orina muestra eritrocitos dismórficos y cilindros eritrocitarios; el complemento C3 está bajo.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Síndrome nefrótico de cambios mínimos",
+    "Glomerulonefritis postestreptocócica",
+    "Nefropatía por IgA"
+   ],
+   "correcta": 1,
+   "explicacion": "Síndrome nefrítico de una a tres semanas después de una faringitis, con C3 bajo, es típico de la glomerulonefritis postestreptocócica. Se maneja con restricción de sal y líquidos y diurético si hay edema o hipertensión; el C3 suele normalizarse en 6 a 8 semanas. La nefropatía por IgA aparece a los pocos días de la infección y con C3 normal."
+  },
+  {
+   "n": 247,
+   "area": "Bioestadística",
+   "caso": "Un ensayo clínico concluye que un nuevo antihipertensivo baja la presión más que el placebo (p = 0.03). Años después, varios estudios grandes y bien hechos demuestran que en realidad no hay diferencia entre ambos.",
+   "pregunta": "¿Qué tipo de error cometió el primer estudio?",
+   "opciones": [
+    "Error tipo II (beta)",
+    "Sesgo de memoria",
+    "Error tipo I (alfa)"
+   ],
+   "correcta": 2,
+   "explicacion": "El error tipo I es rechazar la hipótesis nula cuando es verdadera: concluir que hay efecto cuando no lo hay. Su probabilidad es alfa (habitualmente 0.05). El tipo II es no encontrar una diferencia que sí existe."
+  },
+  {
+   "n": 248,
+   "area": "Neurología",
+   "caso": "Hombre de 30 años que hace dos semanas tuvo diarrea. Desde hace cuatro días siente hormigueo en pies y manos y debilidad que empezó en las piernas y ahora le impide subir escaleras. No tiene reflejos osteotendinosos. El líquido cefalorraquídeo tiene proteínas elevadas con células normales.",
+   "pregunta": "¿Cuál es el tratamiento más adecuado?",
+   "opciones": [
+    "Inmunoglobulina intravenosa o plasmaféresis, con vigilancia de la función respiratoria",
+    "Metilprednisolona intravenosa en dosis altas",
+    "Piridostigmina oral"
+   ],
+   "correcta": 0,
+   "explicacion": "Debilidad ascendente simétrica con arreflexia y disociación albuminocitológica tras una infección es síndrome de Guillain-Barré. Se trata con inmunoglobulina o plasmaféresis y se vigila la capacidad vital por riesgo de falla respiratoria; los esteroides no ayudan y la piridostigmina es para miastenia."
+  },
+  {
+   "n": 249,
+   "area": "Epidemiología",
+   "caso": "En un municipio de 50,000 habitantes, durante la temporada de lluvias hubo 200 casos de dengue grave y 8 defunciones por esa causa.",
+   "pregunta": "¿Cuál fue la letalidad del dengue grave?",
+   "opciones": [
+    "0.016 %",
+    "4 %",
+    "0.4 %"
+   ],
+   "correcta": 1,
+   "explicacion": "La letalidad relaciona las defunciones con los enfermos: 8 / 200 × 100 = 4 %. La mortalidad las relaciona con toda la población: 8 / 50,000 = 0.016 %."
+  },
+  {
+   "n": 250,
+   "area": "Calidad",
+   "caso": "El comité de calidad de un hospital quiere entender por qué aumentaron las caídas de pacientes. En una reunión acomodan las posibles causas en grupos (personal, procedimientos, equipo, ambiente y paciente) que convergen en el problema.",
+   "pregunta": "¿Qué herramienta están usando?",
+   "opciones": [
+    "Diagrama de Pareto",
+    "Diagrama de Ishikawa (causa-efecto)",
+    "Gráfica de Gantt"
+   ],
+   "correcta": 1,
+   "explicacion": "El diagrama de Ishikawa o de espina de pescado ordena las causas posibles de un problema por categorías. El de Pareto prioriza las causas más frecuentes y la gráfica de Gantt sirve para calendarizar actividades."
+  },
+  {
+   "n": 251,
+   "area": "Oncología",
+   "caso": "Mujer de 52 años con cáncer de mama que recibió quimioterapia hace 10 días. Llega con temperatura de 38.6 °C y escalofríos, sin otro síntoma. La biometría muestra 400 neutrófilos/mm³.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Tomar hemocultivos e iniciar en la primera hora un antibiótico intravenoso de amplio espectro con cobertura antipseudomonas",
+    "Esperar el resultado de los hemocultivos para elegir el antibiótico",
+    "Dar paracetamol y citarla en 48 horas"
+   ],
+   "correcta": 0,
+   "explicacion": "Es neutropenia febril, una urgencia oncológica. Se toman cultivos y se inicia antibiótico de amplio espectro (por ejemplo, cefepima o piperacilina con tazobactam) en la primera hora, sin esperar resultados."
+  },
+  {
+   "n": 252,
+   "area": "Urología",
+   "caso": "Mujer de 30 años, no embarazada, con fiebre de 39 °C, escalofríos, dolor lumbar derecho, náusea y ardor al orinar de dos días. La puñopercusión lumbar derecha es muy dolorosa. Tolera la vía oral.",
+   "pregunta": "¿Qué debe hacerse antes de iniciar el antibiótico?",
+   "opciones": [
+    "Cistoscopia",
+    "Tomar urocultivo con antibiograma",
+    "Urografía excretora"
+   ],
+   "correcta": 1,
+   "explicacion": "El cuadro es pielonefritis aguda. A diferencia de la cistitis simple, siempre se toma urocultivo con antibiograma antes del antibiótico para ajustar el tratamiento; la imagen se reserva para casos graves, sin mejoría a las 48–72 h o con sospecha de obstrucción."
+  },
+  {
+   "n": 253,
+   "area": "Adicciones",
+   "caso": "Hombre de 45 años que fuma 25 cigarros al día desde los 18. Ya intentó dejarlo dos veces solo con fuerza de voluntad y recayó por ansiedad e irritabilidad. Ahora quiere dejarlo el próximo mes. No tiene enfermedades psiquiátricas ni cardiacas.",
+   "pregunta": "Además de la consejería, ¿qué tratamiento farmacológico es de primera línea?",
+   "opciones": [
+    "Vareniclina",
+    "Clonazepam",
+    "Naltrexona"
+   ],
+   "correcta": 0,
+   "explicacion": "La vareniclina y la terapia de reemplazo de nicotina (sobre todo combinada) son tratamientos de primera línea para dejar de fumar y funcionan mejor junto con consejería. Las benzodiacepinas no sirven para esto y la naltrexona se usa en alcohol y opioides."
+  },
+  {
+   "n": 254,
+   "area": "Medicina legal",
+   "caso": "Hombre de 35 años que llega sin signos vitales a urgencias después de caer de un andamio en una obra. No responde a las maniobras de reanimación. La familia pide al médico de guardia el certificado de defunción para llevarse el cuerpo.",
+   "pregunta": "¿Qué procede?",
+   "opciones": [
+    "Expedir el certificado con la causa \"paro cardiorrespiratorio\"",
+    "Entregar el cuerpo a la familia y expedir el certificado al día siguiente",
+    "Dar aviso al Ministerio Público; el certificado lo expide el médico legista"
+   ],
+   "correcta": 2,
+   "explicacion": "Las muertes violentas o accidentales son casos médico-legales: se avisa al Ministerio Público y el médico legista expide el certificado tras la necropsia. Además, \"paro cardiorrespiratorio\" no es una causa de muerte válida en un certificado."
+  },
+  {
+   "n": 255,
+   "area": "Salud ocupacional",
+   "caso": "Hombre de 32 años que trabaja desde hace tres años en una panadería. Tiene tos, silbido en el pecho y falta de aire que empeoran durante la jornada y mejoran los fines de semana y en vacaciones. La espirometría muestra obstrucción reversible con broncodilatador.",
+   "pregunta": "¿Qué estudio ayuda más a confirmar la relación con el trabajo?",
+   "opciones": [
+    "Radiografía de tórax",
+    "Registro seriado del flujo espiratorio máximo dentro y fuera del trabajo",
+    "Prueba del parche"
+   ],
+   "correcta": 1,
+   "explicacion": "Sospecha de asma ocupacional por harina. El registro seriado del flujo espiratorio máximo (varias veces al día, en días laborales y de descanso) muestra el patrón ligado al trabajo; la radiografía suele ser normal y la prueba del parche es para dermatitis por contacto."
   }
  ]
 }
