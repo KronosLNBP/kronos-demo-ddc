@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.17",
+  "actual": "7.18",
   "historial": [
+    {
+      "version": "7.18",
+      "fecha": "25 de diciembre de 2026",
+      "cambios": "Mejora nocturna: 30 términos nuevos de Embriología en el glosario (epiblasto, mórula, zona pelúcida, neurulación, línea primitiva, decidua, foramen oval, conducto arterioso, arcos faríngeos, onfalocele, gastrosquisis, hernia diafragmática congénita, divertículo de Meckel, entre otros)."
+    },
     {
       "version": "7.17",
       "fecha": "24 de diciembre de 2026",

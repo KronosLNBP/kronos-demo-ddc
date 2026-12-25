@@ -60,7 +60,7 @@
     "investigacion",
     "medicina-basica"
   ],
-  "ultima_mejora_nocturna": "2026-12-24",
+  "ultima_mejora_nocturna": "2026-12-25",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -137,6 +137,11 @@
     {
       "curso": "dermatologia",
       "fecha": "2026-12-24",
+      "terminos": 30
+    },
+    {
+      "curso": "embriologia",
+      "fecha": "2026-12-25",
       "terminos": 30
     }
   ],

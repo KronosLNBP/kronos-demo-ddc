@@ -5139,6 +5139,284 @@
         "sarcoma de Kaposi"
       ],
       "definicion": "Tumor de los vasos sanguíneos relacionado con el herpesvirus humano tipo 8. Forma manchas o nódulos violáceos en piel y mucosas y es típico de personas con VIH avanzado."
+    },
+    {
+      "id": "epiblasto",
+      "termino": "Epiblasto",
+      "categoria": "Embriología",
+      "formas": [
+        "epiblasto"
+      ],
+      "definicion": "Capa superior del disco embrionario de la segunda semana. De sus células salen, durante la gastrulación, las tres capas germinativas del embrión."
+    },
+    {
+      "id": "hipoblasto",
+      "termino": "Hipoblasto",
+      "categoria": "Embriología",
+      "formas": [
+        "hipoblasto"
+      ],
+      "definicion": "Capa inferior del disco embrionario de la segunda semana. Forma el techo de la vesícula umbilical y después es reemplazada por el endodermo."
+    },
+    {
+      "id": "embrioblasto",
+      "termino": "Embrioblasto",
+      "categoria": "Embriología",
+      "formas": [
+        "embrioblasto"
+      ],
+      "definicion": "Grupo de células dentro del blastocisto, también llamado masa celular interna. Es la parte que dará origen al embrión; la capa externa (trofoblasto) formará la placenta."
+    },
+    {
+      "id": "morula",
+      "termino": "Mórula",
+      "categoria": "Embriología",
+      "formas": [
+        "mórula"
+      ],
+      "definicion": "Bolita compacta de unas 12 a 32 células que se forma al tercer o cuarto día después de la fecundación. Su nombre viene de su parecido con una mora; luego se convierte en blastocisto."
+    },
+    {
+      "id": "zona-pelucida",
+      "termino": "Zona pelúcida",
+      "categoria": "Embriología",
+      "formas": [
+        "zona pelúcida"
+      ],
+      "definicion": "Capa protectora transparente que rodea al ovocito y luego al embrión temprano. El espermatozoide debe atravesarla para fecundar, y el embrión la abandona antes de implantarse."
+    },
+    {
+      "id": "reaccion-acrosomica",
+      "termino": "Reacción acrosómica",
+      "categoria": "Embriología",
+      "formas": [
+        "reacción acrosómica",
+        "acrosoma"
+      ],
+      "definicion": "El acrosoma es una bolsa de enzimas en la cabeza del espermatozoide. En la reacción acrosómica libera esas enzimas para abrirse paso a través de la zona pelúcida del ovocito."
+    },
+    {
+      "id": "polispermia",
+      "termino": "Polispermia",
+      "categoria": "Embriología",
+      "formas": [
+        "polispermia"
+      ],
+      "definicion": "Entrada de más de un espermatozoide al ovocito, lo que haría inviable al embrión. Se evita porque, tras la primera entrada, el ovocito endurece su zona pelúcida (reacción cortical)."
+    },
+    {
+      "id": "no-disyuncion",
+      "termino": "No disyunción",
+      "categoria": "Embriología",
+      "formas": [
+        "no disyunción"
+      ],
+      "definicion": "Error en la división celular en el que dos cromosomas no se separan. Deja células con un cromosoma de más (trisomía) o de menos (monosomía); su riesgo aumenta con la edad materna."
+    },
+    {
+      "id": "decidua",
+      "termino": "Decidua",
+      "categoria": "Embriología",
+      "formas": [
+        "decidua"
+      ],
+      "definicion": "Nombre que recibe el endometrio durante el embarazo. Se divide en basal (bajo el embrión, forma la parte materna de la placenta), capsular (lo cubre) y parietal (el resto del útero)."
+    },
+    {
+      "id": "vellosidades-corionicas",
+      "termino": "Vellosidades coriónicas",
+      "categoria": "Embriología",
+      "formas": [
+        "vellosidades coriónicas",
+        "vellosidades coriales"
+      ],
+      "definicion": "Pequeñas prolongaciones del tejido fetal de la placenta, bañadas por sangre materna. A través de ellas pasan oxígeno, nutrientes y desechos sin que se mezclen las dos sangres."
+    },
+    {
+      "id": "linea-primitiva",
+      "termino": "Línea primitiva",
+      "categoria": "Embriología",
+      "formas": [
+        "línea primitiva"
+      ],
+      "definicion": "Surco que aparece en la tercera semana en la parte trasera del epiblasto y marca el inicio de la gastrulación. Define los ejes del cuerpo; si quedan restos puede formarse un teratoma sacrococcígeo."
+    },
+    {
+      "id": "neurulacion",
+      "termino": "Neurulación",
+      "categoria": "Embriología",
+      "formas": [
+        "neurulación"
+      ],
+      "definicion": "Proceso en el que la placa neural se pliega y se cierra para formar el tubo neural, origen del encéfalo y la médula espinal. Ocurre entre la tercera y la cuarta semana."
+    },
+    {
+      "id": "neuroporo",
+      "termino": "Neuroporo",
+      "categoria": "Embriología",
+      "formas": [
+        "neuroporo",
+        "neuroporos"
+      ],
+      "definicion": "Cada uno de los dos extremos del tubo neural que se cierran al final: el craneal hacia el día 25 y el caudal hacia el día 28. Si no cierran aparecen defectos como anencefalia o mielomeningocele."
+    },
+    {
+      "id": "esclerotoma",
+      "termino": "Esclerotoma",
+      "categoria": "Embriología",
+      "formas": [
+        "esclerotoma"
+      ],
+      "definicion": "Parte de cada somita que forma las vértebras y las costillas. Sus células rodean al tubo neural y a la notocorda."
+    },
+    {
+      "id": "miotoma",
+      "termino": "Miotoma",
+      "categoria": "Embriología",
+      "formas": [
+        "miotoma"
+      ],
+      "definicion": "Parte de cada somita que forma los músculos estriados del tronco y de las extremidades."
+    },
+    {
+      "id": "nucleo-pulposo",
+      "termino": "Núcleo pulposo",
+      "categoria": "Anatomía",
+      "formas": [
+        "núcleo pulposo"
+      ],
+      "definicion": "Centro gelatinoso de cada disco entre las vértebras, que amortigua los movimientos de la columna. Es lo que queda de la notocorda en el adulto."
+    },
+    {
+      "id": "cordoma",
+      "termino": "Cordoma",
+      "categoria": "Clínica",
+      "formas": [
+        "cordoma"
+      ],
+      "definicion": "Tumor maligno poco frecuente y de crecimiento lento que nace de restos de la notocorda. Suele aparecer en el sacro o en la base del cráneo."
+    },
+    {
+      "id": "teratoma-sacrococcigeo",
+      "termino": "Teratoma sacrococcígeo",
+      "categoria": "Clínica",
+      "formas": [
+        "teratoma sacrococcígeo"
+      ],
+      "definicion": "Tumor del recién nacido que crece en la región del cóccix a partir de restos de la línea primitiva. Puede contener tejidos de las tres capas germinativas, como pelo o dientes, y se trata con cirugía."
+    },
+    {
+      "id": "situs-inversus",
+      "termino": "Situs inversus",
+      "categoria": "Embriología",
+      "formas": [
+        "situs inversus"
+      ],
+      "definicion": "Condición en la que los órganos del tórax y el abdomen están colocados en espejo, como el corazón a la derecha. Se debe a una falla en las señales que fijan los lados del cuerpo en la tercera semana."
+    },
+    {
+      "id": "vasculogenesis",
+      "termino": "Vasculogénesis",
+      "categoria": "Embriología",
+      "formas": [
+        "vasculogénesis"
+      ],
+      "definicion": "Formación de vasos sanguíneos nuevos a partir de células precursoras llamadas angioblastos. Se distingue de la angiogénesis, en la que los vasos brotan de otros que ya existen."
+    },
+    {
+      "id": "conducto-arterioso",
+      "termino": "Conducto arterioso",
+      "categoria": "Anatomía",
+      "formas": [
+        "conducto arterioso"
+      ],
+      "definicion": "Vaso del feto que une la arteria pulmonar con la aorta para que la sangre no pase por los pulmones, que aún no respiran. Se cierra en los primeros días de vida; si sigue abierto se llama persistencia del conducto arterioso."
+    },
+    {
+      "id": "foramen-oval",
+      "termino": "Foramen oval",
+      "categoria": "Anatomía",
+      "formas": [
+        "foramen oval"
+      ],
+      "definicion": "Orificio entre las dos aurículas del corazón fetal que deja pasar sangre de la derecha a la izquierda. Al nacer se cierra porque sube la presión en la aurícula izquierda."
+    },
+    {
+      "id": "conducto-venoso",
+      "termino": "Conducto venoso",
+      "categoria": "Anatomía",
+      "formas": [
+        "conducto venoso"
+      ],
+      "definicion": "Vaso del feto que lleva la sangre oxigenada de la vena umbilical directamente a la vena cava inferior, sin pasar por el hígado. Después del nacimiento se cierra y queda como un ligamento."
+    },
+    {
+      "id": "arcos-faringeos",
+      "termino": "Arcos faríngeos",
+      "categoria": "Embriología",
+      "formas": [
+        "arcos faríngeos",
+        "arco faríngeo"
+      ],
+      "definicion": "Abultamientos a los lados del cuello del embrión que forman huesos, músculos y nervios de la cara y el cuello. Cada arco tiene su propio nervio; por ejemplo, el primero se relaciona con el trigémino."
+    },
+    {
+      "id": "conducto-tirogloso",
+      "termino": "Conducto tirogloso",
+      "categoria": "Embriología",
+      "formas": [
+        "conducto tirogloso",
+        "tirogloso"
+      ],
+      "definicion": "Camino que recorre la tiroides al bajar desde la base de la lengua hasta el cuello. Si no desaparece puede formar un quiste en la línea media del cuello que sube al tragar o sacar la lengua."
+    },
+    {
+      "id": "hernia-diafragmatica-congenita",
+      "termino": "Hernia diafragmática congénita",
+      "categoria": "Clínica",
+      "formas": [
+        "hernia diafragmática congénita",
+        "hernia de Bochdalek",
+        "hernia diafragmática de Bochdalek"
+      ],
+      "definicion": "Defecto del diafragma presente al nacer, casi siempre en la parte posterior izquierda, por el que los intestinos suben al tórax. Impide que el pulmón crezca bien y causa dificultad respiratoria grave en el recién nacido."
+    },
+    {
+      "id": "onfalocele",
+      "termino": "Onfalocele",
+      "categoria": "Clínica",
+      "formas": [
+        "onfalocele"
+      ],
+      "definicion": "Defecto de la pared abdominal en el que los intestinos salen por el ombligo cubiertos por una membrana. Se debe a que el intestino no regresó al abdomen y se asocia con frecuencia a otras malformaciones."
+    },
+    {
+      "id": "gastrosquisis",
+      "termino": "Gastrosquisis",
+      "categoria": "Clínica",
+      "formas": [
+        "gastrosquisis"
+      ],
+      "definicion": "Defecto de la pared abdominal, casi siempre a la derecha del ombligo, por el que salen los intestinos sin ninguna membrana que los cubra. A diferencia del onfalocele, rara vez se acompaña de otras malformaciones."
+    },
+    {
+      "id": "malrotacion-intestinal",
+      "termino": "Malrotación intestinal",
+      "categoria": "Clínica",
+      "formas": [
+        "malrotación intestinal",
+        "malrotación"
+      ],
+      "definicion": "Giro incompleto o anormal del intestino durante su desarrollo. Puede torcerse (vólvulo) y cortar su riego; el vómito verde (biliar) en un recién nacido obliga a descartarla de urgencia."
+    },
+    {
+      "id": "diverticulo-meckel",
+      "termino": "Divertículo de Meckel",
+      "categoria": "Clínica",
+      "formas": [
+        "divertículo de Meckel"
+      ],
+      "definicion": "Pequeña bolsa en la pared del intestino delgado que queda como resto del conducto que unía el intestino con la vesícula umbilical. La mayoría no da síntomas, pero puede sangrar, inflamarse u obstruir el intestino."
     }
   ]
 }
