@@ -132,7 +132,7 @@ export function pintarRacha(el, r) {
     </div>
     <div class="grid grid-cols-4 sm:grid-cols-7 gap-2 mt-5">${NIVELES.map((x) => {
       const ok = (r.medallas || []).includes(x.dias);
-      return `<div class="rounded-xl p-2 text-center border ${ok ? 'border-amber-400 bg-amber-400/10' : 'border-slate-700 opacity-50'}" title="${x.texto}">
+      return `<div class="rounded-xl p-2 text-center border ${ok ? 'border-amber-400 bg-amber-400/10' : 'border-slate-700 opacity-80'}" title="${x.texto}">
         <div class="text-2xl ${ok ? '' : 'grayscale'}">${ok ? x.icono : '🔒'}</div><div class="text-[11px] text-slate-300 leading-tight mt-1">${x.nombre}</div><div class="text-[10px] text-slate-400">${x.dias} día${x.dias === 1 ? '' : 's'}</div></div>`;
     }).join('')}</div>`;
 }

@@ -5656,6 +5656,289 @@
         "displasia residual"
       ],
       "definicion": "Acetábulo que sigue siendo poco profundo aunque la cadera ya esté en su lugar. Por eso se vigila con radiografías hasta que el niño termina de crecer."
+    },
+    {
+      "id": "grelina",
+      "termino": "Grelina",
+      "categoria": "Fisiología",
+      "formas": [
+        "grelina"
+      ],
+      "definicion": "Hormona que produce el estómago cuando está vacío y que despierta el hambre. Sube antes de comer y baja después; es la única hormona del intestino que abre el apetito."
+    },
+    {
+      "id": "nucleo-arcuato",
+      "termino": "Núcleo arcuato",
+      "categoria": "Anatomía",
+      "formas": [
+        "núcleo arcuato"
+      ],
+      "definicion": "Grupo de neuronas en la base del hipotálamo que «lee» las señales de hambre y saciedad que llegan de la sangre, como la leptina y la grelina. Unas de sus neuronas abren el apetito y otras lo frenan."
+    },
+    {
+      "id": "hiperfagia",
+      "termino": "Hiperfagia",
+      "categoria": "Clínica",
+      "formas": [
+        "hiperfagia"
+      ],
+      "definicion": "Hambre excesiva que lleva a comer mucho más de lo necesario. Puede deberse a lesiones del hipotálamo o a alteraciones genéticas de las señales de saciedad."
+    },
+    {
+      "id": "somatostatina",
+      "termino": "Somatostatina",
+      "categoria": "Fisiología",
+      "formas": [
+        "somatostatina"
+      ],
+      "definicion": "Hormona que funciona como «freno» general: disminuye la liberación de insulina, glucagón, hormona de crecimiento y otras sustancias. La producen el hipotálamo, el páncreas (células delta) y el intestino."
+    },
+    {
+      "id": "organificacion",
+      "termino": "Organificación del yodo",
+      "categoria": "Fisiología",
+      "formas": [
+        "organificación"
+      ],
+      "definicion": "Paso en el que la tiroides une el yodo a la tiroglobulina para empezar a fabricar sus hormonas. Lo hace la enzima peroxidasa tiroidea (TPO), que es el blanco de los fármacos antitiroideos."
+    },
+    {
+      "id": "pendrina",
+      "termino": "Pendrina",
+      "categoria": "Fisiología",
+      "formas": [
+        "pendrina"
+      ],
+      "definicion": "Proteína de la célula tiroidea que saca el yoduro hacia el interior del folículo, donde se forman las hormonas. También trabaja en el oído interno, por eso su falla afecta la audición."
+    },
+    {
+      "id": "sindrome-pendred",
+      "termino": "Síndrome de Pendred",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Pendred"
+      ],
+      "definicion": "Enfermedad hereditaria causada por una falla de la pendrina. Combina sordera desde el nacimiento y bocio porque la tiroides no aprovecha bien el yodo."
+    },
+    {
+      "id": "efecto-wolff-chaikoff",
+      "termino": "Efecto Wolff-Chaikoff",
+      "categoria": "Fisiología",
+      "formas": [
+        "efecto Wolff-Chaikoff",
+        "Wolff-Chaikoff"
+      ],
+      "definicion": "Frenado temporal de la producción de hormonas tiroideas cuando llega de golpe mucho yodo. Es un mecanismo de protección que dura unos días; después la tiroides se adapta."
+    },
+    {
+      "id": "propiltiouracilo",
+      "termino": "Propiltiouracilo",
+      "categoria": "Farmacología",
+      "formas": [
+        "propiltiouracilo"
+      ],
+      "definicion": "Medicamento antitiroideo que bloquea la fabricación de hormonas tiroideas y además reduce el paso de T4 a T3. Se prefiere en el primer trimestre del embarazo y en la tormenta tiroidea; puede dañar el hígado."
+    },
+    {
+      "id": "tiroiditis-hashimoto",
+      "termino": "Tiroiditis de Hashimoto",
+      "categoria": "Clínica",
+      "formas": [
+        "tiroiditis de Hashimoto",
+        "Hashimoto"
+      ],
+      "definicion": "Inflamación crónica de la tiroides en la que el propio sistema inmunitario la ataca (anticuerpos anti-TPO). Es la causa más común de hipotiroidismo en lugares donde hay suficiente yodo."
+    },
+    {
+      "id": "lactotropo",
+      "termino": "Lactotropo",
+      "categoria": "Fisiología",
+      "formas": [
+        "lactotropos",
+        "lactotropo"
+      ],
+      "definicion": "Célula de la adenohipófisis que produce prolactina. A diferencia de otras células de la hipófisis, está frenada de forma constante por la dopamina del hipotálamo."
+    },
+    {
+      "id": "adenohipofisis",
+      "termino": "Adenohipófisis",
+      "categoria": "Anatomía",
+      "formas": [
+        "adenohipófisis"
+      ],
+      "definicion": "Parte anterior de la hipófisis. Fabrica varias hormonas (como TSH, ACTH, prolactina y hormona de crecimiento) siguiendo las órdenes que le manda el hipotálamo por la sangre."
+    },
+    {
+      "id": "neurohipofisis",
+      "termino": "Neurohipófisis",
+      "categoria": "Anatomía",
+      "formas": [
+        "neurohipófisis"
+      ],
+      "definicion": "Parte posterior de la hipófisis. No fabrica hormonas: guarda y libera la ADH (vasopresina) y la oxitocina que producen neuronas del hipotálamo."
+    },
+    {
+      "id": "oxitocina",
+      "termino": "Oxitocina",
+      "categoria": "Fisiología",
+      "formas": [
+        "oxitocina"
+      ],
+      "definicion": "Hormona que se forma en el hipotálamo y se libera desde la neurohipófisis. Contrae el útero durante el parto y ayuda a que salga la leche al amamantar."
+    },
+    {
+      "id": "retroalimentacion-negativa",
+      "termino": "Retroalimentación negativa",
+      "categoria": "Fisiología",
+      "formas": [
+        "retroalimentación negativa"
+      ],
+      "definicion": "Forma de control en la que el producto final de un proceso frena a quien lo inició. Por ejemplo, cuando hay suficientes hormonas tiroideas, el hipotálamo y la hipófisis bajan la TRH y la TSH."
+    },
+    {
+      "id": "insulinoma",
+      "termino": "Insulinoma",
+      "categoria": "Clínica",
+      "formas": [
+        "insulinoma",
+        "insulinomas"
+      ],
+      "definicion": "Tumor del páncreas, casi siempre benigno, que libera insulina sin control. Provoca bajones de azúcar (hipoglucemias) con insulina y péptido C altos."
+    },
+    {
+      "id": "sulfonilureas",
+      "termino": "Sulfonilureas",
+      "categoria": "Farmacología",
+      "formas": [
+        "sulfonilureas",
+        "sulfonilurea"
+      ],
+      "definicion": "Grupo de medicamentos para la diabetes tipo 2 que obligan al páncreas a liberar insulina al cerrar los canales de potasio de las células beta. Su principal riesgo es la hipoglucemia."
+    },
+    {
+      "id": "exocitosis",
+      "termino": "Exocitosis",
+      "categoria": "Fisiología",
+      "formas": [
+        "exocitosis"
+      ],
+      "definicion": "Forma en que una célula expulsa sustancias que guarda en pequeñas bolsas (gránulos), al fusionarlas con su membrana. Así sale la insulina de las células beta cuando entra calcio."
+    },
+    {
+      "id": "clamp-euglucemico",
+      "termino": "Clamp euglucémico hiperinsulinémico",
+      "categoria": "Estudios",
+      "formas": [
+        "clamp euglucémico hiperinsulinémico",
+        "clamp euglucémico"
+      ],
+      "definicion": "Prueba de investigación en la que se pasa insulina por la vena y se ajusta glucosa para mantener el azúcar estable. La cantidad de glucosa necesaria indica qué tan sensible es el cuerpo a la insulina; es el estándar de oro, pero no se usa en la consulta."
+    },
+    {
+      "id": "anti-gad",
+      "termino": "Anticuerpos anti-GAD",
+      "categoria": "Laboratorio",
+      "formas": [
+        "anticuerpos anti-GAD",
+        "anti-GAD65",
+        "anti-GAD"
+      ],
+      "definicion": "Anticuerpos contra una enzima de las células beta del páncreas. Su presencia indica que la diabetes es autoinmune (tipo 1 o LADA) y no tipo 2."
+    },
+    {
+      "id": "mody",
+      "termino": "MODY",
+      "categoria": "Clínica",
+      "formas": [
+        "MODY"
+      ],
+      "definicion": "Diabetes causada por la falla de un solo gen, que se hereda de padres a hijos y aparece en jóvenes sin obesidad. Hay varios tipos; en el MODY 2 la glucosa queda ligeramente alta toda la vida y casi nunca requiere tratamiento."
+    },
+    {
+      "id": "glargina",
+      "termino": "Insulina glargina",
+      "categoria": "Farmacología",
+      "formas": [
+        "glargina"
+      ],
+      "definicion": "Insulina de acción prolongada (basal) que se libera poco a poco durante unas 24 horas sin un pico marcado. Se aplica una vez al día y causa menos hipoglucemias nocturnas que la NPH."
+    },
+    {
+      "id": "tiazolidinedionas",
+      "termino": "Tiazolidinedionas",
+      "categoria": "Farmacología",
+      "formas": [
+        "tiazolidinedionas",
+        "tiazolidinediona",
+        "pioglitazona"
+      ],
+      "definicion": "Medicamentos para la diabetes tipo 2, como la pioglitazona, que hacen al cuerpo más sensible a la insulina al activar el receptor PPAR gamma del tejido graso. Pueden causar aumento de peso y retención de líquidos."
+    },
+    {
+      "id": "fibratos",
+      "termino": "Fibratos",
+      "categoria": "Farmacología",
+      "formas": [
+        "fibratos",
+        "fibrato"
+      ],
+      "definicion": "Medicamentos que bajan sobre todo los triglicéridos al activar el receptor PPAR alfa del hígado. Se usan cuando los triglicéridos están muy altos para prevenir pancreatitis."
+    },
+    {
+      "id": "hmg-coa-reductasa",
+      "termino": "HMG-CoA reductasa",
+      "categoria": "Fisiología",
+      "formas": [
+        "HMG-CoA reductasa"
+      ],
+      "definicion": "Enzima principal con la que el hígado fabrica colesterol. Las estatinas la bloquean y así bajan el colesterol LDL."
+    },
+    {
+      "id": "malonil-coa",
+      "termino": "Malonil-CoA",
+      "categoria": "Fisiología",
+      "formas": [
+        "malonil-CoA"
+      ],
+      "definicion": "Molécula que se forma cuando el cuerpo está fabricando grasa. Además de servir de materia prima, impide que los ácidos grasos entren a la mitocondria a quemarse, para no fabricar y gastar grasa al mismo tiempo."
+    },
+    {
+      "id": "termogenina",
+      "termino": "Termogenina (UCP1)",
+      "categoria": "Fisiología",
+      "formas": [
+        "termogenina",
+        "UCP1"
+      ],
+      "definicion": "Proteína de las mitocondrias de la grasa parda que deja «escapar» la energía de los alimentos en forma de calor en lugar de guardarla. Ayuda a los recién nacidos a mantener su temperatura."
+    },
+    {
+      "id": "fenomeno-alba",
+      "termino": "Fenómeno del alba",
+      "categoria": "Clínica",
+      "formas": [
+        "fenómeno del alba"
+      ],
+      "definicion": "Subida del azúcar en la sangre en las primeras horas de la mañana en personas con diabetes. Se debe a las hormonas que se liberan de madrugada, como la hormona de crecimiento y el cortisol."
+    },
+    {
+      "id": "efecto-somogyi",
+      "termino": "Efecto Somogyi",
+      "categoria": "Clínica",
+      "formas": [
+        "efecto Somogyi"
+      ],
+      "definicion": "Idea clásica de que una hipoglucemia nocturna provoca azúcar alta al despertar por la respuesta de las hormonas contrarreguladoras. Hoy se considera poco frecuente; medir la glucosa de madrugada ayuda a distinguirlo del fenómeno del alba."
+    },
+    {
+      "id": "lipasa-sensible-hormona",
+      "termino": "Lipasa sensible a hormona",
+      "categoria": "Fisiología",
+      "formas": [
+        "lipasa sensible a hormona",
+        "lipasa sensible a hormonas"
+      ],
+      "definicion": "Enzima del tejido graso que rompe los triglicéridos guardados para liberar ácidos grasos que sirvan de energía. La activan el ayuno, el glucagón y la adrenalina, y la frena la insulina."
     }
   ]
 }

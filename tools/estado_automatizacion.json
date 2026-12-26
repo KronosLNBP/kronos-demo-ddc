@@ -60,7 +60,7 @@
     "investigacion",
     "medicina-basica"
   ],
-  "ultima_mejora_nocturna": "2026-12-25",
+  "ultima_mejora_nocturna": "2026-12-26",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -148,6 +148,11 @@
       "curso": "ddc",
       "fecha": "2026-12-25",
       "terminos": 25
+    },
+    {
+      "curso": "metabolismo",
+      "fecha": "2026-12-26",
+      "terminos": 30
     }
   ],
   "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario: los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Alergología se mejoró el 2026-12-23 y DDC el 2026-12-25 (ver cursos_mejorados); el siguiente es Historia de la medicina (14 módulos) y después Neumología (17). Fisioterapia sigue con fecha fija el 2027-02-01.",

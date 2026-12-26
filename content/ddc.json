@@ -385,7 +385,7 @@
         },
         {
           "tipo": "lectura",
-          "titulo": "Resumen: graf y mediciones",
+          "titulo": "Resumen: Graf y mediciones",
           "minutos": 6,
           "destino": "graf"
         },
@@ -397,7 +397,7 @@
         },
         {
           "tipo": "flashcards",
-          "titulo": "Flash cards: graf y mediciones",
+          "titulo": "Flash cards: Graf y mediciones",
           "minutos": 3,
           "destino": "Graf y mediciones"
         }
@@ -793,7 +793,7 @@
       "puntos": [
         "Graf mide en un corte coronal el ángulo alfa (inclinación del techo óseo del acetábulo; normal 60° o más) y el ángulo beta (techo cartilaginoso).",
         "Tipo I: cadera madura (alfa ≥ 60°). Tipo IIa: alfa de 50 a 59° antes de los 3 meses, inmadurez fisiológica que se vigila. Tipo IIb: el mismo alfa después de los 3 meses, ya es displasia.",
-        "Tipo IIc (alfa 43–49°) y tipo D (cadera descentrada) son críticos; tipos III y IV son caderas luxadas. Desde IIc se trata, casi siempre con arnés de Pavlik si el niño tiene menos de 6 meses.",
+        "Tipo IIc (alfa 43–49°) y tipo D (cadera descentrada) son críticos; tipos III y IV son caderas luxadas. Desde IIb se trata, casi siempre con arnés de Pavlik si el niño tiene menos de 6 meses.",
         "Con factores de riesgo y exploración normal, el ultrasonido se hace entre las 4 y 6 semanas de vida: antes hay muchos hallazgos de inmadurez que se corrigen solos. Si la exploración es anormal, se refiere sin esperar.",
         "En radiografía, la clasificación IHDI ubica la metáfisis respecto a Hilgenreiner y Perkins (grado I normal a grado IV, por arriba de Hilgenreiner). En niños mayores y adultos se usan el ángulo centro-borde de Wiberg (anormal < 20°) y el ángulo de Tönnis (anormal > 10°)."
       ],

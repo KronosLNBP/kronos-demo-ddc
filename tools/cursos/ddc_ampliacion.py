@@ -50,7 +50,7 @@ NUEVOS = [
         "puntos": [
             "Graf mide en un corte coronal el ángulo alfa (inclinación del techo óseo del acetábulo; normal 60° o más) y el ángulo beta (techo cartilaginoso).",
             "Tipo I: cadera madura (alfa ≥ 60°). Tipo IIa: alfa de 50 a 59° antes de los 3 meses, inmadurez fisiológica que se vigila. Tipo IIb: el mismo alfa después de los 3 meses, ya es displasia.",
-            "Tipo IIc (alfa 43–49°) y tipo D (cadera descentrada) son críticos; tipos III y IV son caderas luxadas. Desde IIc se trata, casi siempre con arnés de Pavlik si el niño tiene menos de 6 meses.",
+            "Tipo IIc (alfa 43–49°) y tipo D (cadera descentrada) son críticos; tipos III y IV son caderas luxadas. Desde IIb se trata, casi siempre con arnés de Pavlik si el niño tiene menos de 6 meses.",
             "Con factores de riesgo y exploración normal, el ultrasonido se hace entre las 4 y 6 semanas de vida: antes hay muchos hallazgos de inmadurez que se corrigen solos. Si la exploración es anormal, se refiere sin esperar.",
             "En radiografía, la clasificación IHDI ubica la metáfisis respecto a Hilgenreiner y Perkins (grado I normal a grado IV, por arriba de Hilgenreiner). En niños mayores y adultos se usan el ángulo centro-borde de Wiberg (anormal < 20°) y el ángulo de Tönnis (anormal > 10°).",
         ],
@@ -192,6 +192,14 @@ REFERENCIAS = [
 ]
 
 
+NOMBRES_PROPIOS = ('Graf',)
+
+
+def minus(t):
+    """Primera letra en minúscula, salvo que empiece con un nombre propio (p. ej. Graf)."""
+    return t if t.split()[0] in NOMBRES_PROPIOS else t[0].lower() + t[1:]
+
+
 def main():
     d = json.load(open(RUTA, encoding='utf-8'))
     ids = {m['id'] for m in d['modulos']}
@@ -203,9 +211,9 @@ def main():
         corto = n['corto']
         acts = [
             {"tipo": "video", "titulo": f"Clase: {n['titulo'][0].lower() + n['titulo'][1:]}", "minutos": n['video'], "destino": ""},
-            {"tipo": "lectura", "titulo": f"Resumen: {corto[0].lower() + corto[1:]}", "minutos": n['lectura'], "destino": n['resumen_id']},
+            {"tipo": "lectura", "titulo": f"Resumen: {minus(corto)}", "minutos": n['lectura'], "destino": n['resumen_id']},
             {"tipo": "podcast", "titulo": f"Episodio {n['podcast_id'][1:]}: {n['podcast'][0].lower() + n['podcast'][1:]}", "minutos": n['pod'], "destino": n['podcast_id']},
-            {"tipo": "flashcards", "titulo": f"Flash cards: {corto[0].lower() + corto[1:]}", "minutos": 3, "destino": corto},
+            {"tipo": "flashcards", "titulo": f"Flash cards: {minus(corto)}", "minutos": 3, "destino": corto},
         ]
         mod = {"id": n['id'], "titulo": n['titulo'], "minutos": sum(a['minutos'] for a in acts), "video": "",
                "objetivos": n['objetivos'], "temas": n['temas'], "actividades": acts}
