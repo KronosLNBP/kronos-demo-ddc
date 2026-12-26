@@ -5417,6 +5417,245 @@
         "divertículo de Meckel"
       ],
       "definicion": "Pequeña bolsa en la pared del intestino delgado que queda como resto del conducto que unía el intestino con la vesícula umbilical. La mayoría no da síntomas, pero puede sangrar, inflamarse u obstruir el intestino."
+    },
+    {
+      "id": "cartilago-trirradiado",
+      "termino": "Cartílago trirradiado",
+      "categoria": "Anatomía",
+      "formas": [
+        "cartílago trirradiado",
+        "cartílagos trirradiados"
+      ],
+      "definicion": "Cartílago en forma de Y que une los tres huesos del acetábulo (ilion, isquion y pubis) en los niños. Permite que la cavidad de la cadera crezca y se cierra en la adolescencia."
+    },
+    {
+      "id": "limbo-acetabular",
+      "termino": "Limbo acetabular (labrum)",
+      "categoria": "Anatomía",
+      "formas": [
+        "limbo acetabular",
+        "labrum",
+        "limbo invertido"
+      ],
+      "definicion": "Anillo de fibrocartílago que rodea el borde del acetábulo y lo hace más profundo, como un empaque que ayuda a sostener la cabeza del fémur. En la luxación puede doblarse hacia adentro y estorbar la reducción."
+    },
+    {
+      "id": "ligamento-redondo",
+      "termino": "Ligamento redondo",
+      "categoria": "Anatomía",
+      "formas": [
+        "ligamento redondo"
+      ],
+      "definicion": "Ligamento corto que une la cabeza del fémur con el fondo del acetábulo. En la cadera luxada se alarga y engrosa, y puede impedir que la cabeza regrese a su lugar."
+    },
+    {
+      "id": "pulvinar",
+      "termino": "Pulvinar",
+      "categoria": "Anatomía",
+      "formas": [
+        "pulvinar"
+      ],
+      "definicion": "Tejido de grasa y fibras que ocupa el fondo del acetábulo. Cuando la cadera está luxada crece y ocupa el espacio de la cabeza femoral."
+    },
+    {
+      "id": "nucleo-osificacion",
+      "termino": "Núcleo de osificación",
+      "categoria": "Anatomía",
+      "formas": [
+        "núcleo de osificación",
+        "núcleos de osificación"
+      ],
+      "definicion": "Primer punto de hueso que aparece dentro de un cartílago en crecimiento. El de la cabeza del fémur aparece entre los 4 y 6 meses; antes de eso la cabeza no se ve en la radiografía."
+    },
+    {
+      "id": "arteria-circunfleja-femoral-medial",
+      "termino": "Arteria circunfleja femoral medial",
+      "categoria": "Anatomía",
+      "formas": [
+        "arteria circunfleja femoral medial",
+        "circunfleja femoral medial"
+      ],
+      "definicion": "Arteria que lleva la mayor parte de la sangre a la cabeza del fémur. Si se comprime o se lesiona, la cabeza puede quedarse sin irrigación y necrosarse."
+    },
+    {
+      "id": "metodo-graf",
+      "termino": "Método de Graf",
+      "categoria": "Estudios",
+      "formas": [
+        "método de Graf",
+        "Graf"
+      ],
+      "definicion": "Forma estandarizada de hacer e interpretar el ultrasonido de cadera del bebé. Mide el ángulo alfa (techo de hueso) y el beta (techo de cartílago) para clasificar la cadera de madura (tipo I) a luxada (tipos III y IV)."
+    },
+    {
+      "id": "angulo-centro-borde",
+      "termino": "Ángulo centro-borde",
+      "categoria": "Estudios",
+      "formas": [
+        "ángulo centro-borde",
+        "ángulos centro-borde"
+      ],
+      "definicion": "Medición en la radiografía de pelvis que indica cuánto cubre el techo del acetábulo a la cabeza del fémur (ángulo de Wiberg). Menos de 20° significa que la cubre poco: displasia."
+    },
+    {
+      "id": "angulo-tonnis",
+      "termino": "Ángulo de Tönnis",
+      "categoria": "Estudios",
+      "formas": [
+        "ángulo de Tönnis"
+      ],
+      "definicion": "Medición radiográfica de la inclinación del techo del acetábulo en niños mayores y adultos. Si pasa de 10°, el techo está demasiado inclinado y la cadera es displásica."
+    },
+    {
+      "id": "yeso-pelvipodalico",
+      "termino": "Yeso pelvipodálico",
+      "categoria": "Procedimientos",
+      "formas": [
+        "yeso pelvipodálico"
+      ],
+      "definicion": "Yeso que va de la cintura a las piernas y mantiene las caderas flexionadas y abiertas. Se usa después de reducir una cadera luxada para que no se vuelva a salir."
+    },
+    {
+      "id": "tenotomia",
+      "termino": "Tenotomía",
+      "categoria": "Procedimientos",
+      "formas": [
+        "tenotomía",
+        "tenotomías"
+      ],
+      "definicion": "Corte de un tendón para alargar un músculo contraído. En la DDC se cortan los aductores (y a veces el psoas) para reducir la cadera sin forzarla."
+    },
+    {
+      "id": "artrografia",
+      "termino": "Artrografía",
+      "categoria": "Estudios",
+      "formas": [
+        "artrografía"
+      ],
+      "definicion": "Estudio en el que se inyecta medio de contraste dentro de una articulación para ver en la radiografía sus partes de cartílago y tejidos blandos. Ayuda a comprobar si la cadera quedó bien reducida."
+    },
+    {
+      "id": "osteotomia-periacetabular",
+      "termino": "Osteotomía periacetabular",
+      "categoria": "Procedimientos",
+      "formas": [
+        "osteotomía periacetabular"
+      ],
+      "definicion": "Cirugía de Ganz que corta el hueso alrededor del acetábulo y lo gira para que cubra mejor la cabeza del fémur. Se usa en adolescentes y adultos jóvenes con displasia y sin artrosis avanzada."
+    },
+    {
+      "id": "artroplastia-cadera",
+      "termino": "Artroplastia total de cadera",
+      "categoria": "Procedimientos",
+      "formas": [
+        "artroplastia total de cadera",
+        "artroplastia"
+      ],
+      "definicion": "Cirugía que reemplaza la cabeza del fémur y el acetábulo dañados por piezas artificiales (prótesis). Se indica cuando la artrosis es avanzada y causa dolor e incapacidad."
+    },
+    {
+      "id": "artrosis",
+      "termino": "Artrosis",
+      "categoria": "Clínica",
+      "formas": [
+        "artrosis",
+        "coxartrosis"
+      ],
+      "definicion": "Desgaste progresivo del cartílago de una articulación que causa dolor, rigidez y pérdida de movimiento. En la cadera, la displasia no corregida es una causa importante de artrosis en adultos jóvenes."
+    },
+    {
+      "id": "enfermedad-perthes",
+      "termino": "Enfermedad de Legg-Calvé-Perthes",
+      "categoria": "Clínica",
+      "formas": [
+        "enfermedad de Legg-Calvé-Perthes",
+        "Legg-Calvé-Perthes",
+        "Perthes"
+      ],
+      "definicion": "Muerte del hueso de la cabeza del fémur por falta de sangre, sin causa conocida, en niños de 4 a 8 años. Produce cojera poco dolorosa y dolor que a veces se siente en la rodilla."
+    },
+    {
+      "id": "epifisiolistesis",
+      "termino": "Epifisiolistesis femoral proximal",
+      "categoria": "Clínica",
+      "formas": [
+        "epifisiolistesis femoral proximal",
+        "epifisiolistesis"
+      ],
+      "definicion": "Deslizamiento de la cabeza del fémur sobre su cartílago de crecimiento, típico de adolescentes con obesidad. Causa dolor de cadera, muslo o rodilla y se fija con un tornillo."
+    },
+    {
+      "id": "sinovitis-transitoria",
+      "termino": "Sinovitis transitoria",
+      "categoria": "Clínica",
+      "formas": [
+        "sinovitis transitoria"
+      ],
+      "definicion": "Inflamación pasajera de la membrana que recubre la cadera, frecuente en niños de 3 a 8 años después de una infección viral. Causa cojera leve sin fiebre alta y se quita sola en pocos días."
+    },
+    {
+      "id": "artritis-septica",
+      "termino": "Artritis séptica",
+      "categoria": "Clínica",
+      "formas": [
+        "artritis séptica"
+      ],
+      "definicion": "Infección dentro de una articulación, casi siempre por bacterias. Causa fiebre, dolor intenso y que el niño no quiera apoyar; es una urgencia porque destruye el cartílago en poco tiempo."
+    },
+    {
+      "id": "artrogriposis",
+      "termino": "Artrogriposis",
+      "categoria": "Clínica",
+      "formas": [
+        "artrogriposis"
+      ],
+      "definicion": "Condición congénita en la que varias articulaciones nacen rígidas y con poco movimiento. Contraindica el arnés de Pavlik porque la cadera no se acomoda con él."
+    },
+    {
+      "id": "pie-equino-varo",
+      "termino": "Pie equino varo",
+      "categoria": "Clínica",
+      "formas": [
+        "pie equino varo"
+      ],
+      "definicion": "Deformidad congénita en la que el pie apunta hacia abajo y hacia adentro. Se asocia a la DDC, por lo que en estos bebés se revisan con cuidado las caderas."
+    },
+    {
+      "id": "torticolis-congenita",
+      "termino": "Tortícolis congénita",
+      "categoria": "Clínica",
+      "formas": [
+        "tortícolis congénita"
+      ],
+      "definicion": "Inclinación de la cabeza del bebé hacia un lado por acortamiento de un músculo del cuello (esternocleidomastoideo). Se asocia a DDC porque ambas se relacionan con poco espacio dentro del útero."
+    },
+    {
+      "id": "signo-drehmann",
+      "termino": "Signo de Drehmann",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Drehmann"
+      ],
+      "definicion": "Al doblar la cadera del paciente, el muslo gira solo hacia afuera. Sugiere epifisiolistesis femoral proximal en un adolescente."
+    },
+    {
+      "id": "zona-segura-ramsey",
+      "termino": "Zona segura de Ramsey",
+      "categoria": "Procedimientos",
+      "formas": [
+        "zona segura de Ramsey",
+        "zona segura"
+      ],
+      "definicion": "Rango de apertura de la cadera en el que se mantiene reducida sin comprimir su irrigación. Inmovilizar dentro de este rango disminuye el riesgo de necrosis avascular."
+    },
+    {
+      "id": "displasia-residual",
+      "termino": "Displasia residual",
+      "categoria": "Clínica",
+      "formas": [
+        "displasia residual"
+      ],
+      "definicion": "Acetábulo que sigue siendo poco profundo aunque la cadera ya esté en su lugar. Por eso se vigila con radiografías hasta que el niño termina de crecer."
     }
   ]
 }

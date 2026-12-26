@@ -90,9 +90,9 @@ clave=f'''<div class="pad">{header("Clave de respuestas y explicaciones", "Solo 
 {clave_rows}
 <h3 style="font-size:12pt;margin:16px 0 4px">Resultado por tema</h3><p style="font-size:9pt;margin:0">Si en un tema aciertas menos del 70%, repasa el módulo indicado de la ruta de estudio.</p>
 <table class="tabla"><tr><th>Tema</th><th>Preguntas</th><th>Qué repasar</th></tr>{tabla}</table></div>'''
-open(f'{OUT}/examen.html','w',encoding='utf-8').write(f'<html><head><meta charset="utf-8">{BASE}{ex_css}<style>@page{{margin:0}}</style></head><body>{exam}</body></html>')
+open(f'{OUT}/examen.html','w',encoding='utf-8').write(f'<html><head><meta charset="utf-8">{BASE}{ex_css}<style>@page{{margin:.3in 0 .5in}}</style></head><body>{exam}</body></html>')
 open(f'{OUT}/hoja.html','w',encoding='utf-8').write(f'<html><head><meta charset="utf-8">{BASE}{ex_css}</head><body>{hoja}</body></html>')
-open(f'{OUT}/clave.html','w',encoding='utf-8').write(f'<html><head><meta charset="utf-8">{BASE}{ex_css}</head><body>{clave}</body></html>')
+open(f'{OUT}/clave.html','w',encoding='utf-8').write(f'<html><head><meta charset="utf-8">{BASE}{ex_css}<style>@page{{margin:.3in 0 .5in}}</style></head><body>{clave}</body></html>')
 
 async def main():
     async with async_playwright() as p:

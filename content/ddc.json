@@ -4,7 +4,7 @@
   "titulo": "Displasia del desarrollo de la cadera",
   "subtitulo": "Del tamizaje del recién nacido al tratamiento quirúrgico, con enfoque ENARM",
   "especialidad": "Traumatología y Ortopedia",
-  "duracionMin": 240,
+  "duracionMin": 384,
   "nivel": "Pregrado, internado y preparación ENARM",
   "palabrasClave": [
     "Niñas",
@@ -26,18 +26,18 @@
     },
     {
       "id": "clases",
-      "titulo": "Ruta de estudio (4 h)",
+      "titulo": "Ruta de estudio (6.4 h)",
       "icono": "🗺️",
       "video": "assets/videos/clases-grabadas.mp4",
       "poster": "assets/img/posters/clases-grabadas.jpg",
-      "intro": "Ocho módulos que combinan video, lectura, infografía, podcast, flash cards y examen. Sigue el orden, marca cada actividad al terminarla y en 4 horas dominas el tema."
+      "intro": "14 módulos que combinan video, lectura, infografía, podcast, flash cards y examen. Sigue el orden y marca cada actividad al terminarla: de la exploración del recién nacido a la cadera del adulto joven."
     },
     {
       "id": "podcast",
       "titulo": "Podcast",
       "icono": "🎧",
       "video": "",
-      "intro": "Escucha el tema mientras te arreglas, vas en el transporte o estás en el gym. Siete episodios cortos que siguen la ruta de estudio."
+      "intro": "Escucha el tema mientras te arreglas, vas en el transporte o estás en el gym. 13 episodios cortos que siguen la ruta de estudio."
     },
     {
       "id": "resumenes",
@@ -69,7 +69,7 @@
       "icono": "⏱️",
       "video": "assets/videos/examenes.mp4",
       "poster": "assets/img/posters/examenes.jpg",
-      "intro": "Mide lo que aprendiste. El examen muestra es gratis; el cronometrado tiene 20 preguntas en 20 minutos y al final te da tu resultado completo por tema."
+      "intro": "Mide lo que aprendiste. El examen muestra es gratis; el cronometrado saca 20 preguntas distintas en cada intento de un banco de 44 y al final te da tu resultado completo por tema."
     }
   ],
   "modulos": [
@@ -118,6 +118,49 @@
       ],
       "capsula": "assets/videos/capsula-m1.mp4",
       "capsulaPoster": "assets/img/posters/capsula-m1.jpg"
+    },
+    {
+      "id": "m9",
+      "titulo": "Anatomía y desarrollo normal de la cadera infantil",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las estructuras de la cadera del recién nacido",
+        "Relacionar la osificación y la irrigación de la cabeza femoral con el diagnóstico y las complicaciones"
+      ],
+      "temas": [
+        "Acetábulo: ilion, isquion, pubis y cartílago trirradiado",
+        "Limbo (labrum), ligamento redondo, ligamento transverso y pulvinar",
+        "Núcleo de osificación de la cabeza femoral: cuándo aparece y por qué importa",
+        "Irrigación por la arteria circunfleja femoral medial",
+        "La cabeza centrada moldea al acetábulo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: anatomía y desarrollo normal de la cadera infantil",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: anatomía",
+          "minutos": 5,
+          "destino": "anatomia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: cómo crece una cadera sana",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: anatomía",
+          "minutos": 3,
+          "destino": "Anatomía"
+        }
+      ]
     },
     {
       "id": "m2",
@@ -318,6 +361,49 @@
       "capsulaPoster": "assets/img/posters/capsula-m5.jpg"
     },
     {
+      "id": "m10",
+      "titulo": "Ultrasonido de Graf y mediciones radiográficas",
+      "minutos": 26,
+      "video": "",
+      "objetivos": [
+        "Interpretar la clasificación ecográfica de Graf",
+        "Usar las mediciones radiográficas según la edad del paciente"
+      ],
+      "temas": [
+        "Ángulo alfa (techo óseo) y ángulo beta (techo cartilaginoso)",
+        "Tipos de Graf: I, IIa, IIb, IIc, D, III y IV",
+        "Ultrasonido dinámico y porcentaje de cobertura",
+        "Momento ideal del ultrasonido en niños con factores de riesgo",
+        "Clasificación radiográfica IHDI, ángulo centro-borde y ángulo de Tönnis"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: ultrasonido de Graf y mediciones radiográficas",
+          "minutos": 10,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: graf y mediciones",
+          "minutos": 6,
+          "destino": "graf"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: el ángulo alfa sin miedo",
+          "minutos": 7,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: graf y mediciones",
+          "minutos": 3,
+          "destino": "Graf y mediciones"
+        }
+      ]
+    },
+    {
       "id": "m6",
       "titulo": "Tratamiento conservador",
       "minutos": 35,
@@ -414,6 +500,178 @@
       "capsulaPoster": "assets/img/posters/capsula-m7.jpg"
     },
     {
+      "id": "m11",
+      "titulo": "Necrosis avascular, reluxación y displasia residual",
+      "minutos": 26,
+      "video": "",
+      "objetivos": [
+        "Prevenir y reconocer la necrosis avascular de la cabeza femoral",
+        "Indicar el seguimiento y las osteotomías en la displasia residual"
+      ],
+      "temas": [
+        "Necrosis avascular: causa iatrogénica y zona segura de Ramsey",
+        "Signos radiográficos y clasificación de Kalamchi y MacEwen",
+        "Reluxación después de la reducción",
+        "Displasia residual: seguimiento hasta la madurez esquelética",
+        "Osteotomías de Salter, Pemberton, Dega y periacetabular; acortamiento femoral"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: necrosis avascular, reluxación y displasia residual",
+          "minutos": 10,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: complicaciones",
+          "minutos": 6,
+          "destino": "complicaciones"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: cuando la cadera no sale como se esperaba",
+          "minutos": 7,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: complicaciones",
+          "minutos": 3,
+          "destino": "Complicaciones"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Displasia de cadera en el adolescente y el adulto joven",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer la displasia no diagnosticada en la infancia",
+        "Elegir entre cirugía que preserva la cadera y artroplastia"
+      ],
+      "temas": [
+        "Displasia como causa de artrosis de cadera en el adulto joven",
+        "Dolor inguinal, signo de la «C» y lesión del limbo",
+        "Radiografía en bipedestación, falso perfil de Lequesne y artrorresonancia",
+        "Osteotomía periacetabular de Ganz",
+        "Artroplastia total de cadera y clasificación de Crowe"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: displasia de cadera en el adolescente y el adulto joven",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: adolescente y adulto",
+          "minutos": 5,
+          "destino": "adulto"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: la displasia que llega tarde",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: adolescente y adulto",
+          "minutos": 3,
+          "destino": "Adolescente y adulto"
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "titulo": "Diagnóstico diferencial de la cadera pediátrica",
+      "minutos": 26,
+      "video": "",
+      "objetivos": [
+        "Distinguir la DDC de otras causas de cojera y dolor de cadera por edad",
+        "Reconocer la urgencia de la artritis séptica"
+      ],
+      "temas": [
+        "Sinovitis transitoria",
+        "Artritis séptica y criterios de Kocher",
+        "Enfermedad de Legg-Calvé-Perthes",
+        "Epifisiolistesis femoral proximal",
+        "Cadera neuromuscular y coxa vara congénita"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: diagnóstico diferencial de la cadera pediátrica",
+          "minutos": 10,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: diagnóstico diferencial",
+          "minutos": 6,
+          "destino": "diferencial"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: el niño que cojea: no todo es displasia",
+          "minutos": 7,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: diagnóstico diferencial",
+          "minutos": 3,
+          "destino": "Diagnóstico diferencial"
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "titulo": "Prevención, crianza y acompañamiento a la familia",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Orientar sobre envoltura y portabebés que cuidan la cadera",
+        "Enseñar a la familia el cuidado del arnés y del yeso y sus señales de alarma"
+      ],
+      "temas": [
+        "Envoltura saludable: piernas libres, flexionadas y abiertas",
+        "Portabebés en posición «M»",
+        "Cuidados del arnés de Pavlik en casa",
+        "Cuidados del yeso pelvipodálico",
+        "Señales de alarma y seguimiento a largo plazo"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: prevención, crianza y acompañamiento a la familia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: prevención y familia",
+          "minutos": 5,
+          "destino": "prevencion"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 13: lo que los papás necesitan saber",
+          "minutos": 6,
+          "destino": "p13"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: prevención y familia",
+          "minutos": 3,
+          "destino": "Prevención y familia"
+        }
+      ]
+    },
+    {
       "id": "m8",
       "titulo": "Referencia, pronóstico y casos ENARM",
       "minutos": 30,
@@ -472,6 +730,18 @@
       "perla": "El nombre actual es \"displasia del desarrollo\" porque la alteración puede aparecer o empeorar después del nacimiento."
     },
     {
+      "id": "anatomia",
+      "titulo": "Anatomía y desarrollo normal de la cadera infantil",
+      "puntos": [
+        "La cadera es una articulación esférica (enartrosis). En el bebé, el acetábulo está formado por ilion, isquion y pubis unidos por el cartílago trirradiado, en forma de Y, que se cierra en la adolescencia.",
+        "El limbo acetabular (labrum) es un anillo de fibrocartílago que hace más profunda la cavidad. Abajo, el ligamento transverso cierra la escotadura; en el fondo están el ligamento redondo y el pulvinar (tejido fibroadiposo).",
+        "Al nacer, la cabeza femoral es de cartílago y no se ve en la radiografía. Su núcleo de osificación aparece entre los 4 y 6 meses (más tarde y más pequeño en la cadera displásica).",
+        "La cabeza femoral recibe sangre sobre todo de la arteria circunfleja femoral medial. Las posiciones forzadas (abducción extrema o rotación interna) la comprimen y pueden causar necrosis avascular.",
+        "El acetábulo crece y se hace profundo solo si la cabeza femoral está centrada. Esa capacidad de remodelación es máxima en los primeros meses de vida y disminuye mucho después de los 4 años."
+      ],
+      "perla": "Ultrasonido antes de los 4 meses porque la cabeza todavía es cartílago; radiografía cuando ya hay núcleo de osificación."
+    },
+    {
       "id": "epidemiologia",
       "titulo": "Epidemiología y factores de riesgo",
       "puntos": [
@@ -518,6 +788,18 @@
       "perla": "Ultrasonido antes de los 4 meses; radiografía después."
     },
     {
+      "id": "graf",
+      "titulo": "Ultrasonido de Graf y mediciones radiográficas",
+      "puntos": [
+        "Graf mide en un corte coronal el ángulo alfa (inclinación del techo óseo del acetábulo; normal 60° o más) y el ángulo beta (techo cartilaginoso).",
+        "Tipo I: cadera madura (alfa ≥ 60°). Tipo IIa: alfa de 50 a 59° antes de los 3 meses, inmadurez fisiológica que se vigila. Tipo IIb: el mismo alfa después de los 3 meses, ya es displasia.",
+        "Tipo IIc (alfa 43–49°) y tipo D (cadera descentrada) son críticos; tipos III y IV son caderas luxadas. Desde IIc se trata, casi siempre con arnés de Pavlik si el niño tiene menos de 6 meses.",
+        "Con factores de riesgo y exploración normal, el ultrasonido se hace entre las 4 y 6 semanas de vida: antes hay muchos hallazgos de inmadurez que se corrigen solos. Si la exploración es anormal, se refiere sin esperar.",
+        "En radiografía, la clasificación IHDI ubica la metáfisis respecto a Hilgenreiner y Perkins (grado I normal a grado IV, por arriba de Hilgenreiner). En niños mayores y adultos se usan el ángulo centro-borde de Wiberg (anormal < 20°) y el ángulo de Tönnis (anormal > 10°)."
+      ],
+      "perla": "Alfa ≥ 60° es cadera madura. IIa (< 3 meses) se vigila; IIb, IIc, D, III y IV se tratan."
+    },
+    {
       "id": "tratamiento",
       "titulo": "Tratamiento",
       "puntos": [
@@ -530,6 +812,54 @@
         "Mayores de 18 meses o falla de la reducción cerrada: reducción abierta; en niños mayores se agregan osteotomías pélvicas o femorales."
       ],
       "perla": "Edad decide el tratamiento: < 6 meses Pavlik · 6–18 meses reducción cerrada · > 18 meses reducción abierta."
+    },
+    {
+      "id": "complicaciones",
+      "titulo": "Necrosis avascular, reluxación y displasia residual",
+      "puntos": [
+        "La necrosis avascular de la cabeza femoral es casi siempre iatrogénica: aparece por inmovilizar en abducción forzada o reducir a la fuerza. No ocurre en caderas sin tratar.",
+        "Para evitarla se inmoviliza dentro de la zona segura de Ramsey (entre la abducción que mantiene reducida la cadera y la que la comprime), en la llamada «posición humana»: flexión cercana a 100° y abducción moderada, sin pasar de unos 60°.",
+        "Se sospecha cuando el núcleo de osificación no aparece o no crece en el año siguiente a la reducción, o cuando el cuello se ensancha o la cabeza se fragmenta. Kalamchi y MacEwen la clasifican de I (leve) a IV (afecta toda la epífisis).",
+        "Displasia residual: el acetábulo no termina de remodelarse aunque la cadera esté reducida. Por eso se vigila con radiografías hasta la madurez esquelética, no solo hasta que el niño camina.",
+        "Si persiste se corrige con osteotomías: Salter o Pemberton/Dega en niños pequeños (con cartílago trirradiado abierto), osteotomía periacetabular de Ganz cuando ya cerró; en luxaciones altas de niños mayores se agrega acortamiento femoral para no reducir a tensión."
+      ],
+      "perla": "La necrosis avascular la causa el tratamiento, no la enfermedad: nunca abducción forzada."
+    },
+    {
+      "id": "adulto",
+      "titulo": "Displasia de cadera en el adolescente y el adulto joven",
+      "puntos": [
+        "La displasia que no se detectó o no se corrigió en la infancia es una de las causas más frecuentes de artrosis de cadera antes de los 50 años, sobre todo en mujeres.",
+        "Clínica: dolor inguinal o lateral que empeora con la actividad, cansancio de la cadera, chasquidos y cojera. El paciente suele señalar la cadera rodeándola con la mano en forma de «C». El limbo se sobrecarga y se rompe.",
+        "Estudios: radiografía AP de pelvis de pie (ángulo centro-borde < 20°, ángulo de Tönnis > 10°), falso perfil de Lequesne para la cobertura anterior y artrorresonancia para el limbo y el cartílago.",
+        "Si el cartílago está bien y no hay artrosis avanzada, se ofrece la osteotomía periacetabular de Ganz, que reorienta el acetábulo y preserva la cadera. La artroscopia sola no corrige la displasia y puede empeorar la inestabilidad.",
+        "Con artrosis avanzada se indica artroplastia total de cadera. La clasificación de Crowe (I a IV) mide cuánto subió la cabeza femoral y ayuda a planear la cirugía, que es más compleja en las luxaciones altas."
+      ],
+      "perla": "Mujer joven con dolor inguinal y ángulo centro-borde < 20°: displasia; si no hay artrosis, osteotomía periacetabular."
+    },
+    {
+      "id": "diferencial",
+      "titulo": "Diagnóstico diferencial de la cadera pediátrica",
+      "puntos": [
+        "Sinovitis transitoria: niño de 3 a 8 años, a menudo después de una infección viral, con cojera y dolor leve, sin fiebre alta ni mal estado general. Se trata con reposo relativo y antiinflamatorio; cede en días.",
+        "Artritis séptica: urgencia. Fiebre, rechazo a apoyar y cadera en flexión, abducción y rotación externa. Criterios de Kocher: fiebre > 38.5 °C, no apoya, VSG > 40 mm/h y leucocitos > 12,000; con 3 o 4 la probabilidad es alta. Se punciona, se drena y se dan antibióticos (S. aureus es el germen más común; Kingella kingae en menores de 4 años).",
+        "Legg-Calvé-Perthes: necrosis idiopática de la cabeza femoral, más en varones de 4 a 8 años; cojera poco dolorosa, dolor que se refiere a la rodilla y limitación de la abducción y la rotación interna.",
+        "Epifisiolistesis femoral proximal: adolescente, con frecuencia con obesidad, dolor de rodilla o muslo y signo de Drehmann (al flexionar la cadera, el muslo rota hacia afuera). Radiografía AP y lateral; se fija in situ con tornillo, sin manipular.",
+        "Otras: luxación progresiva en parálisis cerebral (vigilancia radiográfica de la migración de la cabeza), luxación teratológica en mielomeningocele o artrogriposis y coxa vara congénita (marcha de Trendelenburg sin luxación)."
+      ],
+      "perla": "Niño que cojea y se queja de la rodilla: explora siempre la cadera."
+    },
+    {
+      "id": "prevencion",
+      "titulo": "Prevención, crianza y acompañamiento a la familia",
+      "puntos": [
+        "Envoltura saludable para la cadera: se puede envolver el tronco, pero las piernas deben quedar libres para flexionarse y abrirse. Envolver con las piernas juntas y estiradas aumenta el riesgo de DDC.",
+        "Los portabebés y rebozos deben sostener al bebé con las rodillas más altas que la cadera y los muslos abiertos (posición «M»), no con las piernas colgando juntas.",
+        "Arnés de Pavlik en casa: se usa como lo indicó el ortopedista (al inicio, casi todo el día), sin quitarlo ni ajustar las correas por cuenta propia. Se cambia el pañal con el arnés puesto, se revisa la piel en pliegues y rodillas, y se acude a las revisiones cada 1 a 2 semanas.",
+        "Señales de alarma con el arnés: que el bebé deje de patear o no extienda la rodilla (posible lesión del nervio femoral), heridas o enrojecimiento que no cede. Con el yeso: olor fétido, fiebre, dedos fríos, pálidos o hinchados.",
+        "El seguimiento continúa aunque el tratamiento haya terminado: revisiones y radiografías hasta la madurez esquelética. En primer nivel, la cadera se explora en cada consulta del niño sano y toda sospecha se refiere."
+      ],
+      "perla": "Piernas libres en «M»: así se envuelve y se carga a un bebé sin dañar su cadera."
     },
     {
       "id": "referencia",
@@ -682,6 +1012,156 @@
       "tema": "Tratamiento",
       "frente": "Tratamiento en mayores de 18 meses",
       "reverso": "Reducción abierta (± osteotomías en niños mayores)."
+    },
+    {
+      "tema": "Anatomía",
+      "frente": "¿Qué huesos forman el acetábulo?",
+      "reverso": "Ilion, isquion y pubis, unidos por el cartílago trirradiado (en Y)."
+    },
+    {
+      "tema": "Anatomía",
+      "frente": "¿Qué es el limbo acetabular (labrum)?",
+      "reverso": "Anillo de fibrocartílago en el borde del acetábulo que hace más profunda la cavidad."
+    },
+    {
+      "tema": "Anatomía",
+      "frente": "¿Cuándo aparece el núcleo de osificación de la cabeza femoral?",
+      "reverso": "Entre los 4 y 6 meses; en la DDC aparece más tarde y es más pequeño."
+    },
+    {
+      "tema": "Anatomía",
+      "frente": "Arteria principal de la cabeza femoral en el niño",
+      "reverso": "La circunfleja femoral medial."
+    },
+    {
+      "tema": "Anatomía",
+      "frente": "¿Por qué urge centrar la cabeza femoral en el lactante?",
+      "reverso": "Porque el acetábulo solo se hace profundo si la cabeza está centrada, y esa capacidad disminuye con la edad."
+    },
+    {
+      "tema": "Graf y mediciones",
+      "frente": "¿Qué mide el ángulo alfa de Graf?",
+      "reverso": "La inclinación del techo óseo del acetábulo; normal ≥ 60°."
+    },
+    {
+      "tema": "Graf y mediciones",
+      "frente": "Graf tipo IIa",
+      "reverso": "Alfa de 50 a 59° antes de los 3 meses: inmadurez fisiológica; se vigila con ultrasonido."
+    },
+    {
+      "tema": "Graf y mediciones",
+      "frente": "Graf tipo IIb",
+      "reverso": "Alfa de 50 a 59° después de los 3 meses: displasia que requiere tratamiento."
+    },
+    {
+      "tema": "Graf y mediciones",
+      "frente": "Momento ideal del ultrasonido en un bebé con factores de riesgo y exploración normal",
+      "reverso": "Entre las 4 y 6 semanas de vida."
+    },
+    {
+      "tema": "Graf y mediciones",
+      "frente": "Ángulo centro-borde de Wiberg anormal",
+      "reverso": "Menor de 20°: indica poca cobertura de la cabeza femoral (displasia)."
+    },
+    {
+      "tema": "Complicaciones",
+      "frente": "Causa principal de necrosis avascular en la DDC",
+      "reverso": "Iatrogénica: inmovilización en abducción forzada o reducción a la fuerza."
+    },
+    {
+      "tema": "Complicaciones",
+      "frente": "¿Qué es la zona segura de Ramsey?",
+      "reverso": "El rango de abducción entre la posición que mantiene reducida la cadera y la que la comprime; se inmoviliza dentro de él."
+    },
+    {
+      "tema": "Complicaciones",
+      "frente": "Signo radiográfico temprano de necrosis avascular tras la reducción",
+      "reverso": "El núcleo de osificación no aparece o no crece en el año siguiente."
+    },
+    {
+      "tema": "Complicaciones",
+      "frente": "¿Hasta cuándo se vigila a un niño tratado por DDC?",
+      "reverso": "Con radiografías hasta la madurez esquelética, por el riesgo de displasia residual."
+    },
+    {
+      "tema": "Complicaciones",
+      "frente": "Osteotomía pélvica cuando el cartílago trirradiado ya cerró",
+      "reverso": "Osteotomía periacetabular de Ganz."
+    },
+    {
+      "tema": "Adolescente y adulto",
+      "frente": "Causa frecuente de artrosis de cadera antes de los 50 años",
+      "reverso": "Displasia del desarrollo de la cadera no diagnosticada o no corregida."
+    },
+    {
+      "tema": "Adolescente y adulto",
+      "frente": "¿Qué es el signo de la «C»?",
+      "reverso": "El paciente rodea la cadera con el pulgar y los dedos al señalar el dolor; sugiere origen intraarticular."
+    },
+    {
+      "tema": "Adolescente y adulto",
+      "frente": "Tratamiento de la displasia sintomática del adulto joven sin artrosis avanzada",
+      "reverso": "Osteotomía periacetabular de Ganz."
+    },
+    {
+      "tema": "Adolescente y adulto",
+      "frente": "Tratamiento con artrosis avanzada por displasia",
+      "reverso": "Artroplastia total de cadera."
+    },
+    {
+      "tema": "Adolescente y adulto",
+      "frente": "¿Qué valora la clasificación de Crowe?",
+      "reverso": "Cuánto ascendió la cabeza femoral en la displasia del adulto (grados I a IV)."
+    },
+    {
+      "tema": "Diagnóstico diferencial",
+      "frente": "Criterios de Kocher para artritis séptica de cadera",
+      "reverso": "Fiebre > 38.5 °C, no apoya, VSG > 40 mm/h y leucocitos > 12,000."
+    },
+    {
+      "tema": "Diagnóstico diferencial",
+      "frente": "Edad típica de la sinovitis transitoria",
+      "reverso": "3 a 8 años, a menudo después de una infección viral."
+    },
+    {
+      "tema": "Diagnóstico diferencial",
+      "frente": "Enfermedad de Legg-Calvé-Perthes",
+      "reverso": "Necrosis idiopática de la cabeza femoral en niños de 4 a 8 años, más en varones."
+    },
+    {
+      "tema": "Diagnóstico diferencial",
+      "frente": "Signo de Drehmann",
+      "reverso": "Al flexionar la cadera, el muslo rota hacia afuera; sugiere epifisiolistesis femoral proximal."
+    },
+    {
+      "tema": "Diagnóstico diferencial",
+      "frente": "Tratamiento de la epifisiolistesis femoral proximal",
+      "reverso": "Fijación in situ con tornillo, sin intentar reducirla."
+    },
+    {
+      "tema": "Prevención y familia",
+      "frente": "¿Cómo debe ser la envoltura saludable para la cadera?",
+      "reverso": "Tronco envuelto si se desea, pero piernas libres para flexionarse y abrirse."
+    },
+    {
+      "tema": "Prevención y familia",
+      "frente": "Posición correcta en portabebés y rebozos",
+      "reverso": "Posición «M»: rodillas más altas que la cadera y muslos abiertos."
+    },
+    {
+      "tema": "Prevención y familia",
+      "frente": "Bebé con arnés de Pavlik que deja de extender la rodilla",
+      "reverso": "Sospechar lesión del nervio femoral y avisar al ortopedista de inmediato."
+    },
+    {
+      "tema": "Prevención y familia",
+      "frente": "¿Pueden los padres ajustar las correas del Pavlik?",
+      "reverso": "No; solo el ortopedista las ajusta. En casa se cambia el pañal con el arnés puesto."
+    },
+    {
+      "tema": "Prevención y familia",
+      "frente": "Señales de alarma con yeso pelvipodálico",
+      "reverso": "Olor fétido, fiebre, o dedos fríos, pálidos o hinchados."
     }
   ],
   "examen": {
@@ -975,8 +1455,345 @@
         ],
         "correcta": 2,
         "explicacion": "Con diagnóstico tardío, después de los 18 meses, el tratamiento es la reducción abierta, a menudo con osteotomías."
+      },
+      {
+        "tema": "Anatomía",
+        "modulo": "m9",
+        "caso": "Un residente pregunta por qué a un lactante de 6 semanas se le pide ultrasonido y no radiografía de cadera.",
+        "pregunta": "¿Cuál es la razón principal?",
+        "opciones": [
+          "El ultrasonido es más barato en todos los hospitales",
+          "La radiografía está prohibida en menores de 1 año",
+          "El ultrasonido mide mejor el índice acetabular a cualquier edad",
+          "La cabeza femoral todavía es cartilaginosa y no se ve en la radiografía"
+        ],
+        "correcta": 3,
+        "explicacion": "Antes de que aparezca el núcleo de osificación (4–6 meses) la cabeza femoral no es visible en la radiografía; el ultrasonido sí la muestra."
+      },
+      {
+        "tema": "Anatomía",
+        "modulo": "m9",
+        "caso": "Lactante tratado con inmovilización en abducción extrema y rotación interna; meses después hay fragmentación de la cabeza femoral.",
+        "pregunta": "¿Qué estructura vascular se comprimió con más probabilidad?",
+        "opciones": [
+          "Arteria del ligamento redondo",
+          "Arteria circunfleja femoral medial",
+          "Arteria femoral profunda en el muslo",
+          "Arteria obturatriz en la pelvis"
+        ],
+        "correcta": 1,
+        "explicacion": "La circunfleja femoral medial es la principal fuente de sangre de la cabeza femoral; las posiciones forzadas la comprimen y causan necrosis avascular."
+      },
+      {
+        "tema": "Anatomía",
+        "modulo": "m9",
+        "caso": "Se explica a unos padres por qué su hija con DDC debe tratarse en los primeros meses y no esperar a que camine.",
+        "pregunta": "¿Qué argumento es correcto?",
+        "opciones": [
+          "La cadera se corrige sola al caminar",
+          "El tratamiento temprano evita todas las cirugías en cualquier caso",
+          "El acetábulo se remodela mejor cuanto más pequeña es la niña, siempre que la cabeza esté centrada",
+          "El cartílago trirradiado se cierra a los 6 meses"
+        ],
+        "correcta": 2,
+        "explicacion": "La capacidad del acetábulo para hacerse profundo es máxima en los primeros meses y disminuye con la edad; el cartílago trirradiado se cierra en la adolescencia."
+      },
+      {
+        "tema": "Anatomía",
+        "modulo": "m9",
+        "caso": "En una pieza anatómica se identifica tejido fibroadiposo en el fondo del acetábulo.",
+        "pregunta": "¿Cómo se llama y por qué importa en la DDC?",
+        "opciones": [
+          "Limbo; da irrigación a la cabeza",
+          "Ligamento transverso; produce el signo de Galeazzi",
+          "Cápsula articular; se osifica a los 4 meses",
+          "Pulvinar; puede ocupar el fondo e impedir la reducción"
+        ],
+        "correcta": 3,
+        "explicacion": "El pulvinar es grasa fibrosa en el fondo del acetábulo; en la luxación crece y es uno de los obstáculos a la reducción."
+      },
+      {
+        "tema": "Graf y mediciones",
+        "modulo": "m10",
+        "caso": "Lactante de 5 semanas, primogénita, nacida en presentación pélvica, con exploración normal. El ultrasonido reporta alfa de 55° y cadera centrada.",
+        "pregunta": "¿Qué tipo de Graf es y qué se hace?",
+        "opciones": [
+          "IIb; arnés de Pavlik inmediato",
+          "III; reducción cerrada",
+          "IIa; vigilancia con ultrasonido de control",
+          "I; alta sin seguimiento"
+        ],
+        "correcta": 2,
+        "explicacion": "Alfa de 50–59° antes de los 3 meses es IIa (inmadurez fisiológica): se repite el ultrasonido; la mayoría madura sola."
+      },
+      {
+        "tema": "Graf y mediciones",
+        "modulo": "m10",
+        "caso": "Lactante de 4 meses con ultrasonido de cadera izquierda: alfa de 54°, cadera centrada.",
+        "pregunta": "¿Cómo se interpreta?",
+        "opciones": [
+          "Graf IIa: inmadurez normal para la edad",
+          "Graf I: cadera madura",
+          "Graf IIb: displasia que debe tratarse",
+          "Graf IV: luxación con limbo invertido"
+        ],
+        "correcta": 2,
+        "explicacion": "El mismo ángulo alfa (50–59°) después de los 3 meses ya no es inmadurez fisiológica sino displasia (IIb)."
+      },
+      {
+        "tema": "Graf y mediciones",
+        "modulo": "m10",
+        "caso": "Recién nacido de 2 días con antecedente de hermano con DDC y exploración de caderas normal.",
+        "pregunta": "¿Cuándo es más útil pedir el ultrasonido?",
+        "opciones": [
+          "Hoy mismo, antes del alta",
+          "A los 12 meses, cuando camine",
+          "No se pide; basta la radiografía al nacer",
+          "Entre las 4 y 6 semanas de vida"
+        ],
+        "correcta": 3,
+        "explicacion": "Con factores de riesgo y exploración normal, el ultrasonido se programa a las 4–6 semanas para evitar falsos positivos por inmadurez fisiológica."
+      },
+      {
+        "tema": "Graf y mediciones",
+        "modulo": "m10",
+        "caso": "Mujer de 24 años con dolor inguinal al correr. En la radiografía AP de pelvis el ángulo centro-borde lateral mide 15°.",
+        "pregunta": "¿Qué sugiere este hallazgo?",
+        "opciones": [
+          "Cadera normal",
+          "Displasia acetabular residual",
+          "Pinzamiento por exceso de cobertura",
+          "Epifisiolistesis"
+        ],
+        "correcta": 1,
+        "explicacion": "Un ángulo centro-borde menor de 20° indica cobertura insuficiente de la cabeza femoral: displasia acetabular."
+      },
+      {
+        "tema": "Complicaciones",
+        "modulo": "m11",
+        "caso": "Lactante de 10 meses con reducción cerrada y yeso pelvipodálico. Un año después, el núcleo de osificación de la cadera tratada no ha crecido y el cuello femoral es más ancho.",
+        "pregunta": "¿Qué complicación se sospecha?",
+        "opciones": [
+          "Artritis séptica",
+          "Epifisiolistesis",
+          "Reacción normal al yeso",
+          "Necrosis avascular de la cabeza femoral"
+        ],
+        "correcta": 3,
+        "explicacion": "La falta de crecimiento del núcleo y el ensanchamiento del cuello un año después de la reducción sugieren necrosis avascular."
+      },
+      {
+        "tema": "Complicaciones",
+        "modulo": "m11",
+        "caso": "Durante una reducción cerrada se observa que la cadera solo se mantiene reducida con abducción de 85°.",
+        "pregunta": "¿Cuál es la conducta más adecuada?",
+        "opciones": [
+          "Enyesar en 85° de abducción",
+          "Tenotomía de aductores para ampliar la zona segura y evitar la abducción extrema",
+          "Enyesar en extensión y aducción",
+          "Suspender el tratamiento hasta que camine"
+        ],
+        "correcta": 1,
+        "explicacion": "La abducción extrema causa necrosis avascular; la tenotomía de aductores amplía la zona segura de Ramsey para inmovilizar en abducción moderada."
+      },
+      {
+        "tema": "Complicaciones",
+        "modulo": "m11",
+        "caso": "Niña de 4 años tratada con Pavlik al nacer. Camina normal y la radiografía muestra cabeza reducida con índice acetabular aumentado para su edad.",
+        "pregunta": "¿Cuál es el plan más adecuado?",
+        "opciones": [
+          "Alta definitiva porque ya camina normal",
+          "Reducción abierta urgente",
+          "Arnés de Pavlik de nuevo",
+          "Seguimiento radiográfico y valorar osteotomía si la displasia persiste"
+        ],
+        "correcta": 3,
+        "explicacion": "Es displasia residual con cadera reducida: se vigila hasta la madurez esquelética y, si no se corrige, se indica osteotomía pélvica."
+      },
+      {
+        "tema": "Complicaciones",
+        "modulo": "m11",
+        "caso": "Niño de 4 años con luxación alta de cadera no tratada; se planea reducción abierta.",
+        "pregunta": "¿Qué procedimiento se agrega para disminuir el riesgo de necrosis avascular y reluxación?",
+        "opciones": [
+          "Artroplastia total de cadera",
+          "Arnés de Pavlik después de la cirugía",
+          "Artroscopia aislada",
+          "Acortamiento femoral"
+        ],
+        "correcta": 3,
+        "explicacion": "En luxaciones altas de niños mayores, acortar el fémur evita reducir la cabeza a tensión, lo que protege su irrigación."
+      },
+      {
+        "tema": "Adolescente y adulto",
+        "modulo": "m12",
+        "caso": "Mujer de 28 años con dolor inguinal derecho de 1 año que empeora al correr. Ángulo centro-borde de 14° y ángulo de Tönnis de 18°; espacio articular conservado.",
+        "pregunta": "¿Cuál es el tratamiento más adecuado?",
+        "opciones": [
+          "Artroplastia total de cadera",
+          "Artroscopia aislada para reparar el limbo",
+          "Osteotomía periacetabular",
+          "Reposo indefinido sin seguimiento"
+        ],
+        "correcta": 2,
+        "explicacion": "Displasia sintomática sin artrosis en adulta joven: la osteotomía periacetabular corrige la cobertura y preserva la cadera."
+      },
+      {
+        "tema": "Adolescente y adulto",
+        "modulo": "m12",
+        "caso": "Mujer de 56 años con displasia conocida, dolor incapacitante y pérdida casi total del espacio articular.",
+        "pregunta": "¿Qué tratamiento se indica?",
+        "opciones": [
+          "Osteotomía periacetabular",
+          "Artroplastia total de cadera",
+          "Arnés de abducción",
+          "Osteotomía de Salter"
+        ],
+        "correcta": 1,
+        "explicacion": "Con artrosis avanzada, reorientar el acetábulo ya no sirve; se indica artroplastia total de cadera."
+      },
+      {
+        "tema": "Adolescente y adulto",
+        "modulo": "m12",
+        "caso": "Mujer de 22 años con dolor de cadera. Señala la zona rodeándola con el pulgar y los dedos.",
+        "pregunta": "¿Qué sugiere este gesto?",
+        "opciones": [
+          "Radiculopatía lumbar",
+          "Dolor de origen intraarticular de la cadera",
+          "Bursitis del pie",
+          "Dolor referido de la rodilla"
+        ],
+        "correcta": 1,
+        "explicacion": "El signo de la «C» orienta a patología intraarticular de la cadera, como displasia o lesión del limbo."
+      },
+      {
+        "tema": "Adolescente y adulto",
+        "modulo": "m12",
+        "caso": "Se revisa la radiografía de un adulto con displasia antes de una artroplastia.",
+        "pregunta": "¿Qué clasificación se usa para describir cuánto ascendió la cabeza femoral?",
+        "opciones": [
+          "Graf",
+          "Kalamchi y MacEwen",
+          "Crowe",
+          "Kocher"
+        ],
+        "correcta": 2,
+        "explicacion": "Crowe clasifica la displasia del adulto según el ascenso de la cabeza femoral; Graf es ecográfica en lactantes."
+      },
+      {
+        "tema": "Diagnóstico diferencial",
+        "modulo": "m13",
+        "caso": "Niño de 3 años con fiebre de 39.2 °C, rechazo a apoyar la pierna derecha, VSG 55 mm/h y leucocitos de 16,000. La cadera está en flexión y rotación externa.",
+        "pregunta": "¿Cuál es la conducta inmediata?",
+        "opciones": [
+          "Punción y drenaje articular urgente con antibiótico",
+          "Reposo y antiinflamatorio en casa",
+          "Arnés de Pavlik",
+          "Radiografía de control en 1 mes"
+        ],
+        "correcta": 0,
+        "explicacion": "Cumple los 4 criterios de Kocher: alta probabilidad de artritis séptica, que es una urgencia quirúrgica."
+      },
+      {
+        "tema": "Diagnóstico diferencial",
+        "modulo": "m13",
+        "caso": "Niño de 5 años con cojera leve desde hace 3 días, una semana después de un resfriado. Afebril, apoya la pierna y los laboratorios son normales.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Sinovitis transitoria de cadera",
+          "Artritis séptica",
+          "Epifisiolistesis",
+          "DDC no diagnosticada"
+        ],
+        "correcta": 0,
+        "explicacion": "Cojera posviral, sin fiebre y con laboratorios normales en preescolar: sinovitis transitoria."
+      },
+      {
+        "tema": "Diagnóstico diferencial",
+        "modulo": "m13",
+        "caso": "Varón de 13 años con obesidad, dolor de rodilla izquierda de 3 semanas y cojera. Al flexionar la cadera izquierda, el muslo rota hacia afuera.",
+        "pregunta": "¿Qué diagnóstico se sospecha?",
+        "opciones": [
+          "Epifisiolistesis femoral proximal",
+          "Enfermedad de Osgood-Schlatter",
+          "Sinovitis transitoria",
+          "DDC típica"
+        ],
+        "correcta": 0,
+        "explicacion": "Adolescente con obesidad, dolor referido a rodilla y signo de Drehmann: epifisiolistesis femoral proximal."
+      },
+      {
+        "tema": "Diagnóstico diferencial",
+        "modulo": "m13",
+        "caso": "Niño de 6 años con cojera poco dolorosa de 2 meses y dolor en la rodilla. Limitación de la abducción y de la rotación interna de la cadera; afebril.",
+        "pregunta": "¿Cuál es el diagnóstico más probable?",
+        "opciones": [
+          "Enfermedad de Legg-Calvé-Perthes",
+          "Artritis séptica",
+          "Epifisiolistesis",
+          "Sinovitis transitoria"
+        ],
+        "correcta": 0,
+        "explicacion": "Escolar varón con cojera crónica poco dolorosa y limitación de la movilidad de la cadera: Perthes (necrosis idiopática de la cabeza femoral)."
+      },
+      {
+        "tema": "Prevención y familia",
+        "modulo": "m14",
+        "caso": "Una madre pregunta cómo envolver a su recién nacido para que duerma tranquilo sin dañar sus caderas.",
+        "pregunta": "¿Qué recomendación es correcta?",
+        "opciones": [
+          "Envolver con las piernas juntas y estiradas «como taquito»",
+          "No cargarlo nunca en portabebés",
+          "Envolver el tronco dejando las piernas libres para flexionarse y abrirse",
+          "Mantenerlo siempre boca abajo con las piernas extendidas"
+        ],
+        "correcta": 2,
+        "explicacion": "La envoltura con piernas juntas y extendidas aumenta el riesgo de DDC; las piernas deben moverse libremente en flexión y abducción."
+      },
+      {
+        "tema": "Prevención y familia",
+        "modulo": "m14",
+        "caso": "Lactante de 2 meses con arnés de Pavlik desde hace 10 días. La madre nota que ya no patea con la pierna derecha y no estira la rodilla.",
+        "pregunta": "¿Qué complicación se sospecha?",
+        "opciones": [
+          "Necrosis avascular inmediata",
+          "Artritis séptica",
+          "Fractura de clavícula",
+          "Lesión del nervio femoral"
+        ],
+        "correcta": 3,
+        "explicacion": "La flexión excesiva en el Pavlik puede comprimir el nervio femoral: el bebé deja de extender la rodilla. Se avisa al ortopedista para reajustar."
+      },
+      {
+        "tema": "Prevención y familia",
+        "modulo": "m14",
+        "caso": "Padres de una bebé con Pavlik preguntan si pueden quitárselo para bañarla y cambiarle el pañal.",
+        "pregunta": "¿Qué se les indica?",
+        "opciones": [
+          "Quitarlo cada vez que llore",
+          "Aflojar las correas en casa si se ve incómoda",
+          "Usarlo solo de noche desde el primer día",
+          "Seguir exactamente la indicación del ortopedista; el pañal se cambia con el arnés puesto"
+        ],
+        "correcta": 3,
+        "explicacion": "El arnés funciona por uso continuo y bien ajustado; los padres no deben quitarlo ni ajustarlo sin indicación."
+      },
+      {
+        "tema": "Prevención y familia",
+        "modulo": "m14",
+        "caso": "Niño de 9 meses con yeso pelvipodálico desde hace 3 semanas; llega con fiebre y mal olor que sale del yeso.",
+        "pregunta": "¿Qué se debe hacer?",
+        "opciones": [
+          "Perfumar el yeso y continuar",
+          "Esperar a la cita programada del próximo mes",
+          "Dar antipirético en casa y no revisar",
+          "Valoración urgente y abrir o retirar el yeso para revisar la piel"
+        ],
+        "correcta": 3,
+        "explicacion": "Fiebre y olor fétido sugieren úlcera infectada bajo el yeso: requiere revisión urgente de la piel."
       }
-    ]
+    ],
+    "cantidad": 20
   },
   "podcast": [
     {
@@ -1020,6 +1837,42 @@
       "titulo": "Del quirófano a la consulta",
       "minutos": 8,
       "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Cómo crece una cadera sana",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "El ángulo alfa sin miedo",
+      "minutos": 7,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Cuando la cadera no sale como se esperaba",
+      "minutos": 7,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "La displasia que llega tarde",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "El niño que cojea: no todo es displasia",
+      "minutos": 7,
+      "audio": ""
+    },
+    {
+      "id": "p13",
+      "titulo": "Lo que los papás necesitan saber",
+      "minutos": 6,
+      "audio": ""
     }
   ],
   "descargas": {
@@ -1057,5 +1910,12 @@
         "archivo": "assets/descargas/DDC_hoja-de-respuestas.pdf"
       }
     ]
-  }
+  },
+  "referencias": [
+    "GPC mexicana del catálogo CENETEC-IMSS: diagnóstico y tratamiento oportuno de la displasia del desarrollo de la cadera (consultar la versión vigente).",
+    "American Academy of Pediatrics (AAP): Evaluation and Referral for Developmental Dysplasia of the Hip in Infants, Pediatrics, 2016.",
+    "American Academy of Orthopaedic Surgeons (AAOS): guía de práctica clínica para la detección y el manejo de la DDC en menores de 6 meses (consultar la versión vigente).",
+    "Método de ultrasonido de cadera infantil de Graf (clasificación ecográfica por ángulos alfa y beta).",
+    "International Hip Dysplasia Institute (IHDI): clasificación radiográfica y recomendaciones de envoltura y portabebés saludables para la cadera."
+  ]
 }
