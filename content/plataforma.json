@@ -280,6 +280,15 @@
       "premium": true
     },
     {
+      "id": "medicina-maritima",
+      "titulo": "Medicina marítima (experimental)",
+      "especialidad": "Medicina marítima",
+      "fecha": "1 de enero de 2027",
+      "horas": "—",
+      "recursos": [],
+      "disponible": false
+    },
+    {
       "id": "medicina-deportiva",
       "titulo": "Medicina deportiva (experimental)",
       "especialidad": "Medicina del deporte",
@@ -299,7 +308,7 @@
     },
     {
       "id": "historia-medicina",
-      "titulo": "Historia de la medicina (experimental)",
+      "titulo": "Historia de la medicina (especial)",
       "especialidad": "Humanidades médicas",
       "horas": 5.5,
       "recursos": [

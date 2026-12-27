@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.21",
+  "actual": "8.0",
   "historial": [
+    {
+      "version": "8.0",
+      "fecha": "27 de diciembre de 2026",
+      "cambios": "Modo sin conexión: la plataforma guarda lo que ya abriste y puedes descargar un curso para estudiarlo sin internet; tu avance se sincroniza al volver la conexión. Reconocimiento imprimible al terminar un curso, con tu nombre o tu apodo (nuevo campo en Mi perfil). Entrada con correo y contraseña con verificación por correo. La pantalla de carga ahora también muestra curiosidades de KronosMedicine y datos curiosos de medicina. Historia de la medicina pasa a ser un curso \"especial\". Medicina marítima (experimental) llega el 1 de enero."
+    },
     {
       "version": "7.21",
       "fecha": "27 de diciembre de 2026",

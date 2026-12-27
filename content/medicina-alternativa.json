@@ -1,0 +1,1634 @@
+{
+  "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
+  "id": "medicina-alternativa",
+  "titulo": "Medicina alternativa y homeopatía: lo que dice la evidencia",
+  "subtitulo": "Curso secreto: qué son la medicina alternativa, complementaria e integrativa, la homeopatía, la herbolaria, la acupuntura y la medicina tradicional mexicana, cómo se evalúan y cómo hablar de ellas con los pacientes",
+  "especialidad": "Medicina alternativa y complementaria",
+  "duracionMin": 290,
+  "nivel": "Curso secreto · introducción",
+  "palabrasClave": [
+    "Complementaria e integrativa",
+    "Efecto placebo",
+    "Homeopatía",
+    "Herbolaria e interacciones",
+    "Acupuntura",
+    "Medicina tradicional mexicana",
+    "Pseudociencia"
+  ],
+  "secciones": [
+    {
+      "id": "inicio",
+      "titulo": "Inicio del curso",
+      "icono": "⏳",
+      "video": "",
+      "intro": ""
+    },
+    {
+      "id": "clases",
+      "titulo": "Ruta de estudio",
+      "icono": "🗺️",
+      "video": "assets/videos/clases-grabadas.mp4",
+      "intro": "Sigue los módulos en orden: video, lectura, podcast y flash cards. Marca cada actividad al terminarla.",
+      "poster": "assets/img/posters/clases-grabadas.jpg"
+    },
+    {
+      "id": "podcast",
+      "titulo": "Podcast",
+      "icono": "🎧",
+      "video": "",
+      "intro": "Escucha cada tema mientras te arreglas, vas en el transporte o estás en el gym."
+    },
+    {
+      "id": "resumenes",
+      "titulo": "Resúmenes",
+      "icono": "📄",
+      "video": "assets/videos/resumenes.mp4",
+      "intro": "Resúmenes cortos para comprender, reforzar y recordar. Cada tema cierra con su perla ENARM.",
+      "poster": "assets/img/posters/resumenes.jpg"
+    },
+    {
+      "id": "diagramas",
+      "titulo": "Infografía y diagrama de flujo",
+      "icono": "🧭",
+      "video": "assets/videos/diagramas.mp4",
+      "intro": "Lo esencial del curso en una imagen y el algoritmo clave. Léelos después del resumen.",
+      "poster": "assets/img/posters/diagramas.jpg"
+    },
+    {
+      "id": "flashcards",
+      "titulo": "Flash cards",
+      "icono": "🃏",
+      "video": "assets/videos/flashcards.mp4",
+      "intro": "Repaso rápido por tema. Después de leer el resumen, repasa las tarjetas poco a poco durante la semana.",
+      "poster": "assets/img/posters/flashcards.jpg"
+    },
+    {
+      "id": "examenes",
+      "titulo": "Exámenes",
+      "icono": "⏱️",
+      "video": "assets/videos/examenes.mp4",
+      "intro": "Cada intento saca preguntas distintas del banco del curso. Al final tienes tu resultado completo por tema.",
+      "poster": "assets/img/posters/examenes.jpg"
+    }
+  ],
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Medicina alternativa, complementaria e integrativa: qué es cada una",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Distinguir medicina alternativa, complementaria, integrativa y tradicional",
+        "Reconocer por qué los pacientes las usan"
+      ],
+      "temas": [
+        "Alternativa: en lugar de",
+        "Complementaria: junto con",
+        "Integrativa: coordinada y con evidencia",
+        "Medicina tradicional",
+        "Por qué las usan los pacientes"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Medicina alternativa, complementaria e integrativa: qué es cada una",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Definiciones",
+          "minutos": 5,
+          "destino": "m1"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Infografía: Medicina alternativa de un vistazo",
+          "minutos": 3,
+          "destino": "infografia"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 1: En lugar de, junto con o de forma coordinada",
+          "minutos": 6,
+          "destino": "p1"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Definiciones",
+          "minutos": 3,
+          "destino": "Definiciones"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Cómo saber si una terapia funciona",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Explicar por qué una persona puede mejorar sin que la terapia funcione",
+        "Reconocer los niveles de evidencia"
+      ],
+      "temas": [
+        "Efecto placebo",
+        "Historia natural de la enfermedad",
+        "Regresión a la media",
+        "Testimonios frente a ensayos clínicos",
+        "Revisiones sistemáticas"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Cómo saber si una terapia funciona",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Evaluar la evidencia",
+          "minutos": 5,
+          "destino": "m2"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 2: Placebo, testimonios y ensayos clínicos",
+          "minutos": 6,
+          "destino": "p2"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Evaluar la evidencia",
+          "minutos": 3,
+          "destino": "Evaluar la evidencia"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Homeopatía: origen y principios",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir el origen y los principios de la homeopatía",
+        "Explicar qué significan sus diluciones"
+      ],
+      "temas": [
+        "Samuel Hahnemann",
+        "Lo similar cura lo similar",
+        "Diluciones y dinamización",
+        "Escalas D y C",
+        "La 'memoria del agua'"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Homeopatía: origen y principios",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Homeopatía: principios",
+          "minutos": 5,
+          "destino": "m3"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 3: Hahnemann, lo similar y las diluciones",
+          "minutos": 6,
+          "destino": "p3"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Homeopatía: principios",
+          "minutos": 3,
+          "destino": "Homeopatía: principios"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Homeopatía: qué dice la evidencia y cuál es su situación en México",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Resumir la evidencia sobre la eficacia de la homeopatía",
+        "Describir su situación legal y académica en México y sus riesgos"
+      ],
+      "temas": [
+        "Revisión del NHMRC de Australia (2015)",
+        "Efecto igual al placebo",
+        "Riesgos indirectos",
+        "Homeopatía y vacunas",
+        "Situación en México"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Homeopatía: qué dice la evidencia y cuál es su situación en México",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Homeopatía: evidencia",
+          "minutos": 5,
+          "destino": "m4"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 4: Grandes revisiones, riesgos y la homeopatía en México",
+          "minutos": 6,
+          "destino": "p4"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Homeopatía: evidencia",
+          "minutos": 3,
+          "destino": "Homeopatía: evidencia"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Herbolaria y fitoterapia",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer el valor y los riesgos de las plantas medicinales",
+        "Identificar interacciones importantes con fármacos"
+      ],
+      "temas": [
+        "Fármacos que vienen de plantas",
+        "Calidad y dosis variables",
+        "Interacciones: hierba de San Juan",
+        "Toxicidad",
+        "Herbolaria en México"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Herbolaria y fitoterapia",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Herbolaria",
+          "minutos": 5,
+          "destino": "m5"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 5: De las plantas a los fármacos, y sus riesgos",
+          "minutos": 6,
+          "destino": "p5"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Herbolaria",
+          "minutos": 3,
+          "destino": "Herbolaria"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "titulo": "Acupuntura",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir la acupuntura y su base tradicional",
+        "Resumir su evidencia y su seguridad"
+      ],
+      "temas": [
+        "Origen y teoría tradicional",
+        "Evidencia en dolor crónico y náusea",
+        "Acupuntura simulada",
+        "Seguridad",
+        "Uso responsable"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Acupuntura",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Acupuntura",
+          "minutos": 5,
+          "destino": "m6"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 6: Agujas, puntos y estudios con agujas falsas",
+          "minutos": 6,
+          "destino": "p6"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Acupuntura",
+          "minutos": 3,
+          "destino": "Acupuntura"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "titulo": "Manipulación de la columna, masaje y otras terapias manuales",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las terapias manuales más usadas",
+        "Reconocer su evidencia y sus riesgos"
+      ],
+      "temas": [
+        "Quiropráctica y osteopatía",
+        "Evidencia en dolor de espalda",
+        "Manipulación del cuello",
+        "Masaje",
+        "Señales de alarma"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Manipulación de la columna, masaje y otras terapias manuales",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Terapias manuales",
+          "minutos": 5,
+          "destino": "m7"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 7: Quiropráctica, osteopatía y masaje",
+          "minutos": 6,
+          "destino": "p7"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Terapias manuales",
+          "minutos": 3,
+          "destino": "Terapias manuales"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "titulo": "Suplementos, vitaminas y productos 'milagro'",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Distinguir los suplementos útiles de los innecesarios",
+        "Reconocer los productos milagro y sus riesgos"
+      ],
+      "temas": [
+        "Cuándo sí se necesita un suplemento",
+        "Megadosis y toxicidad",
+        "Productos 'detox'",
+        "Publicidad engañosa",
+        "Productos adulterados"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Suplementos, vitaminas y productos 'milagro'",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Suplementos",
+          "minutos": 5,
+          "destino": "m8"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 8: Megadosis, desintoxicaciones y etiquetas engañosas",
+          "minutos": 6,
+          "destino": "p8"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Suplementos",
+          "minutos": 3,
+          "destino": "Suplementos"
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "titulo": "Terapias mente-cuerpo: meditación, yoga y tai chi",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Describir las terapias mente-cuerpo más estudiadas",
+        "Identificar en qué situaciones tienen evidencia"
+      ],
+      "temas": [
+        "Meditación y atención plena",
+        "Yoga",
+        "Tai chi y caídas",
+        "Técnicas de respiración y relajación",
+        "Límites"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Terapias mente-cuerpo: meditación, yoga y tai chi",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Mente-cuerpo",
+          "minutos": 5,
+          "destino": "m9"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 9: Respirar, moverse y prestar atención",
+          "minutos": 6,
+          "destino": "p9"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Mente-cuerpo",
+          "minutos": 3,
+          "destino": "Mente-cuerpo"
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "titulo": "Medicina tradicional mexicana",
+      "minutos": 22,
+      "video": "",
+      "objetivos": [
+        "Reconocer prácticas de la medicina tradicional mexicana",
+        "Aplicar un enfoque intercultural respetuoso y seguro"
+      ],
+      "temas": [
+        "Herencia prehispánica y mestiza",
+        "Curanderos, hueseros y parteras",
+        "Empacho, mal de ojo y susto",
+        "Temazcal",
+        "Enfoque intercultural"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Medicina tradicional mexicana",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Medicina tradicional mexicana",
+          "minutos": 5,
+          "destino": "m10"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 10: Temazcal, parteras y síndromes de filiación cultural",
+          "minutos": 6,
+          "destino": "p10"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Medicina tradicional mexicana",
+          "minutos": 3,
+          "destino": "Medicina tradicional mexicana"
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "titulo": "Cómo hablar con un paciente que usa terapias alternativas",
+      "minutos": 25,
+      "video": "",
+      "objetivos": [
+        "Aplicar una entrevista respetuosa sobre terapias alternativas",
+        "Orientar la decisión compartida con base en la evidencia"
+      ],
+      "temas": [
+        "Preguntar siempre",
+        "Escuchar sin juzgar",
+        "Revisar interacciones y riesgos",
+        "Explicar la evidencia",
+        "Decisión compartida"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Cómo hablar con un paciente que usa terapias alternativas",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Hablar con el paciente",
+          "minutos": 5,
+          "destino": "m11"
+        },
+        {
+          "tipo": "infografia",
+          "titulo": "Diagrama: un paciente usa una terapia alternativa",
+          "minutos": 3,
+          "destino": "algoritmo"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 11: Preguntar, escuchar y decidir juntos",
+          "minutos": 6,
+          "destino": "p11"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Hablar con el paciente",
+          "minutos": 3,
+          "destino": "Hablar con el paciente"
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "titulo": "Pseudociencia, fraude y ética",
+      "minutos": 42,
+      "video": "",
+      "objetivos": [
+        "Reconocer las señales de alerta de la pseudociencia",
+        "Aplicar los principios éticos al hablar de terapias sin evidencia"
+      ],
+      "temas": [
+        "Señales de alerta",
+        "Terapias alternativas en el cáncer",
+        "Consentimiento informado",
+        "Publicidad y redes sociales",
+        "El deber de informar"
+      ],
+      "actividades": [
+        {
+          "tipo": "video",
+          "titulo": "Clase: Pseudociencia, fraude y ética",
+          "minutos": 8,
+          "destino": ""
+        },
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Pseudociencia y ética",
+          "minutos": 5,
+          "destino": "m12"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 12: Señales de alerta y el deber del médico",
+          "minutos": 6,
+          "destino": "p12"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Pseudociencia y ética",
+          "minutos": 3,
+          "destino": "Pseudociencia y ética"
+        },
+        {
+          "tipo": "examen",
+          "titulo": "Examen cronometrado: 20 preguntas",
+          "minutos": 20,
+          "destino": ""
+        }
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "m1",
+      "titulo": "Medicina alternativa, complementaria e integrativa: qué es cada una",
+      "puntos": [
+        "Se llama alternativa a una práctica que se usa en lugar de la medicina convencional, y complementaria a la que se usa junto con ella. La misma terapia puede ser una u otra según cómo se use.",
+        "La medicina integrativa combina de forma coordinada el tratamiento convencional con prácticas complementarias que tienen evidencia de seguridad y beneficio, centrada en la persona.",
+        "La OMS llama medicina tradicional a los conocimientos y prácticas propios de cada cultura para cuidar la salud, como la herbolaria o la medicina tradicional mexicana, y pide estudiarlos e integrarlos con seguridad.",
+        "Muchas personas las usan porque buscan sentirse escuchadas, tener más control, por tradición familiar, por miedo a efectos adversos o porque el tratamiento convencional no les resolvió todo.",
+        "Como médico, lo importante no es burlarse sino preguntar, conocer la evidencia y proteger al paciente de daños, interacciones y de abandonar tratamientos eficaces."
+      ],
+      "perla": "Alternativa = en lugar de; complementaria = junto con; integrativa = coordinada y con evidencia. Preguntar sin juzgar es el primer paso para proteger al paciente."
+    },
+    {
+      "id": "m2",
+      "titulo": "Cómo saber si una terapia funciona",
+      "puntos": [
+        "Una persona puede sentirse mejor después de una terapia sin que la terapia sea la causa: muchas molestias mejoran solas (historia natural), los síntomas suben y bajan y la gente busca ayuda en el peor momento (regresión a la media), y está el efecto placebo.",
+        "El efecto placebo es la mejoría por las expectativas, la atención y el ritual del tratamiento. Es real para síntomas subjetivos como el dolor o la náusea, pero no encoge tumores ni cura infecciones.",
+        "Los testimonios ('a mí me funcionó') no prueban eficacia: no tienen grupo de comparación y se cuentan sobre todo los éxitos.",
+        "Para saber si algo funciona se compara contra un placebo o contra el mejor tratamiento en un ensayo clínico aleatorizado y, de preferencia, cegado. Las revisiones sistemáticas y metaanálisis reúnen todos los estudios de calidad.",
+        "Que algo sea natural, antiguo o popular no prueba que sirva ni que sea seguro; la misma regla de evidencia se aplica a la medicina convencional y a la alternativa."
+      ],
+      "perla": "Mejorar después de algo ≠ mejorar por algo (historia natural, regresión a la media, placebo). La prueba está en el ensayo clínico aleatorizado y las revisiones sistemáticas, no en los testimonios."
+    },
+    {
+      "id": "m3",
+      "titulo": "Homeopatía: origen y principios",
+      "puntos": [
+        "La homeopatía la creó el médico alemán Samuel Hahnemann a finales del siglo XVIII, en una época en que la medicina usaba sangrías y purgas que dañaban a los pacientes.",
+        "Su primer principio es que 'lo similar cura lo similar': una sustancia que causa síntomas en una persona sana curaría síntomas parecidos en un enfermo.",
+        "El segundo es que diluir y agitar la sustancia (dinamizar) la haría más potente. Se diluye en escalas decimales (D o X, 1 en 10) o centesimales (C, 1 en 100), una y otra vez.",
+        "A partir de una dilución de 12C, lo más probable es que en el frasco no quede ni una molécula de la sustancia original: es una consecuencia del número de Avogadro. Muchos productos se venden a 30C o más.",
+        "Para explicar cómo funcionaría sin moléculas se propuso una 'memoria del agua', que no se ha demostrado y contradice lo que se sabe de química y física."
+      ],
+      "perla": "Homeopatía = Hahnemann (finales del siglo XVIII): 'lo similar cura lo similar' + diluciones extremas. Desde 12C ya no queda probablemente ninguna molécula (número de Avogadro)."
+    },
+    {
+      "id": "m4",
+      "titulo": "Homeopatía: qué dice la evidencia y cuál es su situación en México",
+      "puntos": [
+        "En 2015, el Consejo Nacional de Salud e Investigación Médica de Australia (NHMRC) revisó la evidencia y concluyó que no hay ningún problema de salud para el que exista evidencia confiable de que la homeopatía sea eficaz. Otras revisiones llegan a conclusiones parecidas: su efecto no se distingue del placebo.",
+        "Los productos muy diluidos casi no tienen riesgo directo, pero sí indirecto: retrasar un diagnóstico o abandonar un tratamiento eficaz, por ejemplo en infecciones, asma, diabetes o cáncer.",
+        "Los llamados 'nosodes' u 'homeovacunas' no sustituyen a las vacunas: no generan protección inmunitaria comprobada.",
+        "En México la homeopatía es legal: la Ley General de Salud regula los medicamentos homeopáticos, que requieren registro sanitario, y existe una Farmacopea Homeopática de los Estados Unidos Mexicanos. El Instituto Politécnico Nacional ofrece la carrera de Médico Cirujano y Homeópata en su Escuela Nacional de Medicina y Homeopatía.",
+        "Que algo esté regulado o se enseñe no prueba que funcione. Ante un paciente que la usa, se pregunta con respeto, se revisa que no abandone lo que sí funciona y se le explica la evidencia con claridad."
+      ],
+      "perla": "NHMRC 2015: no hay evidencia confiable de eficacia de la homeopatía para ningún problema de salud. Su riesgo es indirecto: retrasar o abandonar tratamientos eficaces. Los 'nosodes' no sustituyen a las vacunas."
+    },
+    {
+      "id": "m5",
+      "titulo": "Herbolaria y fitoterapia",
+      "puntos": [
+        "Muchos fármacos vienen de plantas: la digoxina de la dedalera, la morfina de la amapola, el ácido acetilsalicílico se inspiró en la salicina del sauce y la artemisinina, contra la malaria, del ajenjo dulce.",
+        "A diferencia de un fármaco, un producto de hierbas puede variar mucho en cantidad de sustancia activa, estar mal identificado o contaminado (con metales pesados o con fármacos no declarados).",
+        "Las plantas tienen interacciones: la hierba de San Juan (hipérico) acelera el metabolismo de muchos fármacos y puede bajar el efecto de anticonceptivos, anticoagulantes, antirretrovirales y medicamentos para el trasplante; el ginkgo y el ajo en dosis altas pueden aumentar el sangrado.",
+        "Natural no significa inocuo: algunas plantas dañan el hígado o los riñones, y otras son peligrosas en el embarazo y la lactancia.",
+        "México tiene una gran tradición herbolaria, documentada desde el Códice de la Cruz-Badiano (1552). Algunas plantas se estudian con seriedad; siempre se pregunta qué toma el paciente y se anota en el expediente."
+      ],
+      "perla": "Plantas → fármacos (digoxina, morfina, artemisinina). Natural ≠ inocuo. Hierba de San Juan: baja el efecto de anticonceptivos, anticoagulantes y antirretrovirales. Siempre preguntar y anotar qué toma el paciente."
+    },
+    {
+      "id": "m6",
+      "titulo": "Acupuntura",
+      "puntos": [
+        "La acupuntura viene de la medicina tradicional china: se insertan agujas finas en puntos específicos que, según la teoría tradicional, regulan el flujo de energía (qi) por los meridianos, conceptos que no tienen equivalente anatómico demostrado.",
+        "Hay evidencia de un beneficio pequeño o moderado en algunos tipos de dolor crónico (por ejemplo, de espalda baja o de rodilla) y en la náusea, pero en muchos estudios la acupuntura simulada (agujas que no penetran o en puntos falsos) logra efectos parecidos.",
+        "Esto sugiere que buena parte del beneficio viene del contexto, la expectativa y la atención, más que de la localización exacta de los puntos.",
+        "Bien hecha, con agujas estériles de un solo uso, es bastante segura; los riesgos raros incluyen infecciones, sangrado en pacientes anticoagulados y, muy rara vez, neumotórax si se punciona el tórax.",
+        "Puede ser una opción complementaria para el dolor crónico si el paciente lo desea, sin sustituir el diagnóstico ni los tratamientos con eficacia demostrada."
+      ],
+      "perla": "Acupuntura: beneficio pequeño a moderado en algunos dolores crónicos y náusea, a menudo parecido al de la acupuntura simulada. Segura con agujas estériles; riesgo raro de neumotórax."
+    },
+    {
+      "id": "m7",
+      "titulo": "Manipulación de la columna, masaje y otras terapias manuales",
+      "puntos": [
+        "La quiropráctica y la osteopatía usan manipulaciones de la columna y las articulaciones. Algunas corrientes atribuyen a la columna enfermedades de todo el cuerpo, idea que no tiene respaldo.",
+        "En el dolor de espalda baja, la manipulación tiene un beneficio pequeño, parecido al de otras opciones como el ejercicio o los analgésicos.",
+        "La manipulación brusca del cuello se ha relacionado, aunque rara vez, con disección de las arterias vertebrales o carótidas y evento vascular cerebral; por eso se evita sin una valoración adecuada.",
+        "El masaje puede aliviar el dolor y la ansiedad de forma temporal y suele ser seguro; se evita sobre trombosis, fracturas, infecciones o heridas.",
+        "Antes de cualquier terapia manual se descartan señales de alarma del dolor de espalda: fiebre, pérdida de peso, antecedente de cáncer, déficit neurológico, alteraciones al orinar o defecar y traumatismo importante."
+      ],
+      "perla": "Manipulación vertebral: beneficio pequeño en dolor lumbar, similar a otras opciones. Cuello: riesgo raro de disección arterial y EVC. Descartar señales de alarma antes de cualquier terapia manual."
+    },
+    {
+      "id": "m8",
+      "titulo": "Suplementos, vitaminas y productos 'milagro'",
+      "puntos": [
+        "Algunos suplementos tienen indicación clara: ácido fólico antes y al inicio del embarazo, hierro en anemia por falta de hierro, vitamina B12 en algunas dietas o tras cirugías, y vitamina D cuando hay deficiencia.",
+        "Tomar vitaminas sin necesidad no da beneficio extra, y algunas en megadosis dañan: la vitamina A y la D en exceso son tóxicas, y la vitamina A en dosis altas es peligrosa en el embarazo.",
+        "Las 'desintoxicaciones' o 'detox' no tienen sustento: el hígado y los riñones ya eliminan los desechos. Algunos productos detox causan diarrea, deshidratación o alteraciones de sales.",
+        "En México, la Cofepris vigila la publicidad engañosa: un suplemento no puede anunciarse como cura de enfermedades. Frases como 'cura todo', 'resultados en días' o 'sin efectos adversos' son señales de alerta.",
+        "Algunos productos para bajar de peso, para la potencia sexual o para el músculo se han encontrado adulterados con fármacos no declarados, que pueden causar daños graves."
+      ],
+      "perla": "Suplementos con indicación: ácido fólico en el embarazo, hierro, B12, vitamina D con deficiencia. Megadosis de A y D dañan. 'Detox' no tiene sustento. 'Cura todo' = señal de alerta."
+    },
+    {
+      "id": "m9",
+      "titulo": "Terapias mente-cuerpo: meditación, yoga y tai chi",
+      "puntos": [
+        "Las terapias mente-cuerpo combinan atención, respiración y movimiento. Son de las prácticas complementarias con mejor evidencia, sobre todo para el estrés, la ansiedad y la calidad de vida.",
+        "Los programas de atención plena (mindfulness) han mostrado beneficio en estrés, ansiedad y en prevenir recaídas de depresión en algunas personas.",
+        "El yoga puede ayudar en el dolor lumbar crónico y en la flexibilidad; conviene adaptarlo a la edad y las lesiones de cada persona.",
+        "El tai chi mejora el equilibrio y reduce las caídas en adultos mayores, lo que lo hace útil en la prevención.",
+        "Son complementos, no sustitutos: la depresión grave, la ansiedad intensa o el riesgo de suicidio requieren atención profesional."
+      ],
+      "perla": "Mente-cuerpo = de lo complementario con mejor evidencia: atención plena (estrés, ansiedad), yoga (dolor lumbar crónico), tai chi (equilibrio y caídas en adultos mayores). Complementan, no sustituyen."
+    },
+    {
+      "id": "m10",
+      "titulo": "Medicina tradicional mexicana",
+      "puntos": [
+        "La medicina tradicional mexicana mezcla saberes prehispánicos, europeos y africanos. Incluye herbolaria, temazcal (baño de vapor), sobadas y la atención de curanderos, hueseros y parteras tradicionales.",
+        "Existen síndromes de filiación cultural, como el empacho, el mal de ojo y el susto (pérdida del alma tras un sobresalto). Son formas de explicar el malestar que tienen sentido dentro de la cultura y deben escucharse con respeto.",
+        "El médico pregunta qué piensa el paciente que tiene y qué ha hecho, sin burlarse, y busca causas que requieran tratamiento: un 'empacho' en un niño puede ser una gastroenteritis con deshidratación que necesita atención.",
+        "Algunas prácticas tienen riesgos: el temazcal en personas con enfermedad del corazón, embarazo de riesgo o en niños pequeños, o ciertos remedios para el empacho que contienen plomo o mercurio.",
+        "El enfoque intercultural busca el diálogo: en México la Secretaría de Salud promueve la interculturalidad en los servicios, por ejemplo integrando a parteras tradicionales y respetando prácticas seguras."
+      ],
+      "perla": "Empacho, mal de ojo y susto = síndromes de filiación cultural: escuchar con respeto y buscar causas tratables. Cuidado con remedios con plomo o mercurio y con el temazcal en cardiópatas y embarazos de riesgo."
+    },
+    {
+      "id": "m11",
+      "titulo": "Cómo hablar con un paciente que usa terapias alternativas",
+      "puntos": [
+        "Pregunta siempre, en la historia clínica, si usa remedios, suplementos o terapias: muchas personas no lo cuentan si no se les pregunta.",
+        "Escucha por qué lo usa y qué espera; a veces la razón (miedo, falta de tiempo en la consulta, efectos adversos) se puede atender.",
+        "Revisa interacciones con sus medicamentos, contraindicaciones (embarazo, cirugía próxima, anticoagulantes) y anótalo en el expediente.",
+        "Explica la evidencia con lenguaje claro y sin burla: qué está demostrado, qué no y qué riesgos hay.",
+        "Decide junto con el paciente: si la práctica es segura y no reemplaza un tratamiento eficaz, puede continuarla como complemento; si es peligrosa o sustituye algo indispensable, lo explicas con firmeza y dejas la puerta abierta."
+      ],
+      "perla": "Preguntar → escuchar → revisar interacciones → explicar la evidencia → decidir juntos. Línea roja: que la práctica sea peligrosa o sustituya un tratamiento indispensable."
+    },
+    {
+      "id": "m12",
+      "titulo": "Pseudociencia, fraude y ética",
+      "puntos": [
+        "Señales de alerta: promete curar muchas enfermedades distintas, se apoya en testimonios y no en estudios, dice que 'los médicos lo ocultan', exige pagar mucho por adelantado o pide dejar el tratamiento convencional.",
+        "En el cáncer, los estudios han encontrado mayor mortalidad en personas que usan solo terapias alternativas en lugar del tratamiento convencional, sobre todo en cánceres que sí se pueden curar.",
+        "El consentimiento informado obliga a explicar beneficios, riesgos y alternativas reales. Ofrecer como eficaz algo que no lo es engaña al paciente.",
+        "Las redes sociales difunden rápido curas falsas. El médico puede ayudar con información clara y con fuentes confiables, sin humillar a quien creyó en ellas.",
+        "Los principios de la bioética se aplican igual: beneficencia, no maleficencia, autonomía y justicia. Respetar la decisión del paciente incluye asegurarse de que decidió bien informado."
+      ],
+      "perla": "Alerta: 'cura todo', testimonios, 'te lo ocultan', pagar mucho y dejar el tratamiento. Usar solo terapias alternativas en cánceres curables se asocia a mayor mortalidad. Autonomía = decidir bien informado."
+    }
+  ],
+  "infografias": [
+    {
+      "id": "infografia",
+      "titulo": "Medicina alternativa de un vistazo",
+      "imagen": "assets/img/infografias/medicina-alternativa-infografia.svg",
+      "alt": "Infografía de Medicina alternativa y homeopatía con la perla de cada tema"
+    },
+    {
+      "id": "algoritmo",
+      "titulo": "Diagrama: un paciente usa una terapia alternativa",
+      "imagen": "assets/img/infografias/medicina-alternativa-algoritmo.svg",
+      "alt": "Diagrama para orientar a un paciente que usa una terapia alternativa"
+    }
+  ],
+  "flashcards": [
+    {
+      "tema": "Definiciones",
+      "frente": "Diferencia entre medicina alternativa y complementaria",
+      "reverso": "Alternativa se usa en lugar de la convencional; complementaria, junto con ella."
+    },
+    {
+      "tema": "Definiciones",
+      "frente": "Qué es la medicina integrativa",
+      "reverso": "La combinación coordinada del tratamiento convencional con prácticas complementarias que tienen evidencia."
+    },
+    {
+      "tema": "Definiciones",
+      "frente": "Cómo llama la OMS a las prácticas propias de cada cultura",
+      "reverso": "Medicina tradicional."
+    },
+    {
+      "tema": "Definiciones",
+      "frente": "Actitud correcta del médico ante estas terapias",
+      "reverso": "Preguntar sin juzgar, conocer la evidencia y proteger de daños."
+    },
+    {
+      "tema": "Evaluar la evidencia",
+      "frente": "Qué es el efecto placebo",
+      "reverso": "Mejoría por las expectativas, la atención y el ritual del tratamiento, no por la sustancia."
+    },
+    {
+      "tema": "Evaluar la evidencia",
+      "frente": "Qué es la regresión a la media",
+      "reverso": "Los síntomas que están en su peor momento tienden a volver a lo habitual por sí solos."
+    },
+    {
+      "tema": "Evaluar la evidencia",
+      "frente": "Por qué un testimonio no prueba que algo funcione",
+      "reverso": "No tiene grupo de comparación y se cuentan sobre todo los éxitos."
+    },
+    {
+      "tema": "Evaluar la evidencia",
+      "frente": "Mejor tipo de estudio para probar un tratamiento",
+      "reverso": "El ensayo clínico aleatorizado y, por encima, la revisión sistemática con metaanálisis."
+    },
+    {
+      "tema": "Homeopatía: principios",
+      "frente": "Creador de la homeopatía",
+      "reverso": "Samuel Hahnemann, médico alemán (finales del siglo XVIII)."
+    },
+    {
+      "tema": "Homeopatía: principios",
+      "frente": "Principio central de la homeopatía",
+      "reverso": "'Lo similar cura lo similar'."
+    },
+    {
+      "tema": "Homeopatía: principios",
+      "frente": "Qué significa una dilución 1C",
+      "reverso": "Una parte de sustancia en 100 partes de disolvente."
+    },
+    {
+      "tema": "Homeopatía: principios",
+      "frente": "A partir de qué dilución ya no queda probablemente ninguna molécula",
+      "reverso": "Aproximadamente desde 12C (por el número de Avogadro)."
+    },
+    {
+      "tema": "Homeopatía: evidencia",
+      "frente": "Conclusión del NHMRC de Australia (2015) sobre la homeopatía",
+      "reverso": "No hay evidencia confiable de que sea eficaz para ningún problema de salud."
+    },
+    {
+      "tema": "Homeopatía: evidencia",
+      "frente": "Principal riesgo de la homeopatía",
+      "reverso": "El indirecto: retrasar o abandonar un tratamiento eficaz."
+    },
+    {
+      "tema": "Homeopatía: evidencia",
+      "frente": "¿Los 'nosodes' u 'homeovacunas' sustituyen a las vacunas?",
+      "reverso": "No: no generan protección inmunitaria comprobada."
+    },
+    {
+      "tema": "Homeopatía: evidencia",
+      "frente": "Institución pública mexicana con la carrera de Médico Cirujano y Homeópata",
+      "reverso": "El Instituto Politécnico Nacional (Escuela Nacional de Medicina y Homeopatía)."
+    },
+    {
+      "tema": "Herbolaria",
+      "frente": "Fármaco cardiaco que viene de la dedalera",
+      "reverso": "La digoxina."
+    },
+    {
+      "tema": "Herbolaria",
+      "frente": "Planta que baja el efecto de los anticonceptivos orales",
+      "reverso": "La hierba de San Juan (hipérico)."
+    },
+    {
+      "tema": "Herbolaria",
+      "frente": "Riesgo del ginkgo junto con anticoagulantes",
+      "reverso": "Más sangrado."
+    },
+    {
+      "tema": "Herbolaria",
+      "frente": "Documento mexicano de 1552 sobre plantas medicinales",
+      "reverso": "El Códice de la Cruz-Badiano."
+    },
+    {
+      "tema": "Acupuntura",
+      "frente": "Para qué problemas hay algo de evidencia de la acupuntura",
+      "reverso": "Algunos tipos de dolor crónico y la náusea."
+    },
+    {
+      "tema": "Acupuntura",
+      "frente": "Qué es la acupuntura simulada",
+      "reverso": "Un control con agujas que no penetran o en puntos falsos."
+    },
+    {
+      "tema": "Acupuntura",
+      "frente": "Complicación rara pero grave de la acupuntura en el tórax",
+      "reverso": "Neumotórax."
+    },
+    {
+      "tema": "Acupuntura",
+      "frente": "Requisito de seguridad básico",
+      "reverso": "Agujas estériles de un solo uso."
+    },
+    {
+      "tema": "Terapias manuales",
+      "frente": "Evidencia de la manipulación en el dolor lumbar",
+      "reverso": "Beneficio pequeño, parecido al de otras opciones como el ejercicio."
+    },
+    {
+      "tema": "Terapias manuales",
+      "frente": "Riesgo raro de la manipulación brusca del cuello",
+      "reverso": "Disección de arterias del cuello y evento vascular cerebral."
+    },
+    {
+      "tema": "Terapias manuales",
+      "frente": "Señales de alarma del dolor de espalda",
+      "reverso": "Fiebre, pérdida de peso, cáncer previo, déficit neurológico, alteraciones de esfínteres y trauma importante."
+    },
+    {
+      "tema": "Terapias manuales",
+      "frente": "Cuándo se evita el masaje",
+      "reverso": "Sobre trombosis, fracturas, infecciones o heridas."
+    },
+    {
+      "tema": "Suplementos",
+      "frente": "Suplemento indicado antes y al inicio del embarazo",
+      "reverso": "El ácido fólico."
+    },
+    {
+      "tema": "Suplementos",
+      "frente": "Vitaminas que son tóxicas en exceso",
+      "reverso": "La vitamina A y la vitamina D."
+    },
+    {
+      "tema": "Suplementos",
+      "frente": "Qué órganos se encargan de 'desintoxicar' el cuerpo",
+      "reverso": "El hígado y los riñones."
+    },
+    {
+      "tema": "Suplementos",
+      "frente": "Organismo mexicano que vigila la publicidad engañosa de productos para la salud",
+      "reverso": "La Cofepris."
+    },
+    {
+      "tema": "Mente-cuerpo",
+      "frente": "Práctica que reduce las caídas en adultos mayores",
+      "reverso": "El tai chi."
+    },
+    {
+      "tema": "Mente-cuerpo",
+      "frente": "Para qué hay evidencia de la atención plena",
+      "reverso": "Estrés, ansiedad y prevención de recaídas de depresión en algunas personas."
+    },
+    {
+      "tema": "Mente-cuerpo",
+      "frente": "Uso con evidencia del yoga",
+      "reverso": "El dolor lumbar crónico."
+    },
+    {
+      "tema": "Mente-cuerpo",
+      "frente": "¿Sustituyen al tratamiento de una depresión grave?",
+      "reverso": "No: son complementos."
+    },
+    {
+      "tema": "Medicina tradicional mexicana",
+      "frente": "Ejemplos de síndromes de filiación cultural en México",
+      "reverso": "Empacho, mal de ojo y susto."
+    },
+    {
+      "tema": "Medicina tradicional mexicana",
+      "frente": "Qué es el temazcal",
+      "reverso": "Un baño de vapor de origen prehispánico."
+    },
+    {
+      "tema": "Medicina tradicional mexicana",
+      "frente": "Riesgo de algunos remedios tradicionales para el empacho",
+      "reverso": "Pueden contener plomo o mercurio."
+    },
+    {
+      "tema": "Medicina tradicional mexicana",
+      "frente": "Actitud correcta ante un síndrome de filiación cultural",
+      "reverso": "Escuchar con respeto y buscar causas que requieran tratamiento."
+    },
+    {
+      "tema": "Hablar con el paciente",
+      "frente": "Primer paso ante las terapias alternativas en la consulta",
+      "reverso": "Preguntar siempre si usa remedios, suplementos o terapias."
+    },
+    {
+      "tema": "Hablar con el paciente",
+      "frente": "Qué se revisa siempre",
+      "reverso": "Interacciones, contraindicaciones y anotarlo en el expediente."
+    },
+    {
+      "tema": "Hablar con el paciente",
+      "frente": "Cuándo se puede continuar una práctica complementaria",
+      "reverso": "Si es segura y no sustituye un tratamiento eficaz."
+    },
+    {
+      "tema": "Hablar con el paciente",
+      "frente": "Línea roja",
+      "reverso": "Que la práctica sea peligrosa o reemplace un tratamiento indispensable."
+    },
+    {
+      "tema": "Pseudociencia y ética",
+      "frente": "Señales de alerta de la pseudociencia",
+      "reverso": "Cura todo, testimonios, 'te lo ocultan', pagos altos y pedir dejar el tratamiento."
+    },
+    {
+      "tema": "Pseudociencia y ética",
+      "frente": "Qué han encontrado los estudios sobre usar solo terapias alternativas en el cáncer",
+      "reverso": "Mayor mortalidad, sobre todo en cánceres curables."
+    },
+    {
+      "tema": "Pseudociencia y ética",
+      "frente": "Qué exige el consentimiento informado",
+      "reverso": "Explicar beneficios, riesgos y alternativas reales."
+    },
+    {
+      "tema": "Pseudociencia y ética",
+      "frente": "Principios de la bioética",
+      "reverso": "Beneficencia, no maleficencia, autonomía y justicia."
+    }
+  ],
+  "podcast": [
+    {
+      "id": "p1",
+      "titulo": "En lugar de, junto con o de forma coordinada",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p2",
+      "titulo": "Placebo, testimonios y ensayos clínicos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p3",
+      "titulo": "Hahnemann, lo similar y las diluciones",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p4",
+      "titulo": "Grandes revisiones, riesgos y la homeopatía en México",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p5",
+      "titulo": "De las plantas a los fármacos, y sus riesgos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p6",
+      "titulo": "Agujas, puntos y estudios con agujas falsas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p7",
+      "titulo": "Quiropráctica, osteopatía y masaje",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p8",
+      "titulo": "Megadosis, desintoxicaciones y etiquetas engañosas",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p9",
+      "titulo": "Respirar, moverse y prestar atención",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p10",
+      "titulo": "Temazcal, parteras y síndromes de filiación cultural",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p11",
+      "titulo": "Preguntar, escuchar y decidir juntos",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p12",
+      "titulo": "Señales de alerta y el deber del médico",
+      "minutos": 6,
+      "audio": ""
+    }
+  ],
+  "examen": {
+    "minutos": 20,
+    "cantidad": 20,
+    "muestraCantidad": 5,
+    "aprobatorio": 70,
+    "codigoDemo": "KRONOS-DEMO",
+    "preguntas": [
+      {
+        "tema": "Definiciones",
+        "modulo": "m1",
+        "caso": "Una paciente con cáncer de mama recibe quimioterapia y además hace yoga para el estrés.",
+        "pregunta": "¿Cómo se clasifica el yoga en su caso?",
+        "opciones": [
+          "Alternativo",
+          "Complementario",
+          "Convencional",
+          "Experimental"
+        ],
+        "correcta": 1,
+        "explicacion": "Se usa junto con el tratamiento convencional, así que es complementario."
+      },
+      {
+        "tema": "Definiciones",
+        "modulo": "m1",
+        "caso": "Un paciente deja su insulina y solo toma un té 'para curar la diabetes'.",
+        "pregunta": "¿Cómo se clasifica el té en su caso?",
+        "opciones": [
+          "Alternativo, porque sustituye al tratamiento eficaz",
+          "Complementario",
+          "Integrativo",
+          "Tradicional y por tanto seguro"
+        ],
+        "correcta": 0,
+        "explicacion": "Usado en lugar del tratamiento convencional es alternativo, y en este caso peligroso."
+      },
+      {
+        "tema": "Definiciones",
+        "modulo": "m1",
+        "caso": "Un médico descubre que su paciente usa remedios de hierbas y se ríe de él.",
+        "pregunta": "¿Qué es lo más probable que pase?",
+        "opciones": [
+          "Que deje los remedios de inmediato",
+          "Que el paciente deje de contarle lo que toma",
+          "Que mejore su adherencia",
+          "Nada"
+        ],
+        "correcta": 1,
+        "explicacion": "Juzgar rompe la confianza y el paciente oculta lo que usa, lo que impide detectar riesgos."
+      },
+      {
+        "tema": "Evaluar la evidencia",
+        "modulo": "m2",
+        "caso": "Una persona con gripa toma un remedio y a los 7 días está bien; dice que el remedio la curó.",
+        "pregunta": "¿Qué explica mejor su mejoría?",
+        "opciones": [
+          "La historia natural: la gripa se quita sola en esos días",
+          "El remedio es eficaz",
+          "El remedio actuó como antibiótico",
+          "Fue una vacuna"
+        ],
+        "correcta": 0,
+        "explicacion": "Las infecciones virales leves suelen resolverse solas en una a dos semanas."
+      },
+      {
+        "tema": "Evaluar la evidencia",
+        "modulo": "m2",
+        "caso": "Un anuncio muestra 20 testimonios de personas curadas con un producto.",
+        "pregunta": "¿Qué falta para saber si funciona?",
+        "opciones": [
+          "Más testimonios",
+          "Que lo venda un famoso",
+          "Un estudio controlado que lo compare con placebo",
+          "Que sea natural"
+        ],
+        "correcta": 2,
+        "explicacion": "Sin grupo de comparación no se puede separar el efecto del producto del placebo y la historia natural."
+      },
+      {
+        "tema": "Evaluar la evidencia",
+        "modulo": "m2",
+        "caso": "En un estudio, el grupo con agujas falsas mejora casi igual que el que recibe la terapia real.",
+        "pregunta": "¿Qué sugiere?",
+        "opciones": [
+          "Que la terapia es superior",
+          "Que buena parte de la mejoría es efecto placebo o de contexto",
+          "Que el estudio no sirve",
+          "Que hay que usar más agujas"
+        ],
+        "correcta": 1,
+        "explicacion": "Si el control simulado logra un efecto parecido, el beneficio específico de la terapia es pequeño o nulo."
+      },
+      {
+        "tema": "Homeopatía: principios",
+        "modulo": "m3",
+        "caso": "Un frasco homeopático dice 30C.",
+        "pregunta": "¿Qué es lo más probable sobre su contenido?",
+        "opciones": [
+          "Que no quede ninguna molécula de la sustancia original",
+          "Que tenga una dosis muy alta",
+          "Que sea un antibiótico",
+          "Que tenga el 30 % de la sustancia"
+        ],
+        "correcta": 0,
+        "explicacion": "Una dilución 30C es tan extrema que, por el número de Avogadro, no quedan moléculas de la sustancia."
+      },
+      {
+        "tema": "Homeopatía: principios",
+        "modulo": "m3",
+        "caso": "Un estudiante pregunta por qué la homeopatía tuvo éxito cuando apareció.",
+        "pregunta": "¿Qué explicación histórica es razonable?",
+        "opciones": [
+          "La medicina de la época (sangrías y purgas) dañaba y la homeopatía, al ser casi agua, no",
+          "Porque curaba infecciones",
+          "Porque era más cara",
+          "Porque usaba antibióticos"
+        ],
+        "correcta": 0,
+        "explicacion": "Frente a tratamientos dañinos, no hacer daño ya era una ventaja aparente."
+      },
+      {
+        "tema": "Homeopatía: principios",
+        "modulo": "m3",
+        "caso": "Se dice que el agua 'recuerda' la sustancia que tuvo disuelta.",
+        "pregunta": "¿Qué dice la evidencia?",
+        "opciones": [
+          "No se ha demostrado y contradice la química y la física",
+          "Está comprobada desde hace siglos",
+          "Solo funciona en agua de mar",
+          "Es la base de las vacunas"
+        ],
+        "correcta": 0,
+        "explicacion": "La llamada memoria del agua no tiene respaldo experimental confiable."
+      },
+      {
+        "tema": "Homeopatía: evidencia",
+        "modulo": "m4",
+        "caso": "Una madre quiere usar 'homeovacunas' en lugar del esquema de vacunación de su bebé.",
+        "pregunta": "¿Qué le explicas?",
+        "opciones": [
+          "Que son igual de eficaces",
+          "Que son mejores por ser naturales",
+          "Que no protegen contra las enfermedades y no sustituyen a las vacunas",
+          "Que se pueden usar en lugar de la mitad de las vacunas"
+        ],
+        "correcta": 2,
+        "explicacion": "No hay evidencia de que generen inmunidad; dejar de vacunar expone al bebé a enfermedades graves."
+      },
+      {
+        "tema": "Homeopatía: evidencia",
+        "modulo": "m4",
+        "caso": "Un paciente con asma deja su inhalador de mantenimiento y solo usa glóbulos homeopáticos.",
+        "pregunta": "¿Cuál es el riesgo principal?",
+        "opciones": [
+          "Una intoxicación por los glóbulos",
+          "Una alergia al azúcar",
+          "Ninguno",
+          "Una crisis asmática grave por abandonar el tratamiento eficaz"
+        ],
+        "correcta": 3,
+        "explicacion": "El daño viene de abandonar el tratamiento que sí controla la enfermedad."
+      },
+      {
+        "tema": "Homeopatía: evidencia",
+        "modulo": "m4",
+        "caso": "Un compañero dice que si la homeopatía está regulada en México es porque está comprobada.",
+        "pregunta": "¿Qué es correcto?",
+        "opciones": [
+          "La regulación y la enseñanza no prueban eficacia; la prueba son los estudios",
+          "Todo lo regulado está comprobado",
+          "Solo lo extranjero necesita estudios",
+          "Lo regulado no puede tener riesgos"
+        ],
+        "correcta": 0,
+        "explicacion": "Regular garantiza ciertos controles de fabricación, no que el producto funcione."
+      },
+      {
+        "tema": "Herbolaria",
+        "modulo": "m5",
+        "caso": "Una mujer que toma anticonceptivos orales empieza a tomar hierba de San Juan para el ánimo.",
+        "pregunta": "¿Qué riesgo hay?",
+        "opciones": [
+          "Que el anticonceptivo sea más fuerte",
+          "Ninguno: es natural",
+          "Que el anticonceptivo pierda eficacia",
+          "Que le suba el azúcar"
+        ],
+        "correcta": 2,
+        "explicacion": "El hipérico acelera el metabolismo de los anticonceptivos y puede causar embarazos no deseados."
+      },
+      {
+        "tema": "Herbolaria",
+        "modulo": "m5",
+        "caso": "Un paciente con warfarina toma ginkgo y ajo en cápsulas.",
+        "pregunta": "¿Qué vigilas?",
+        "opciones": [
+          "Hipoglucemia",
+          "Hipertensión por el ajo",
+          "Nada",
+          "Mayor riesgo de sangrado"
+        ],
+        "correcta": 3,
+        "explicacion": "Ginkgo y ajo en dosis altas pueden sumar efecto antiplaquetario y aumentar el sangrado."
+      },
+      {
+        "tema": "Herbolaria",
+        "modulo": "m5",
+        "caso": "Un estudiante dice que los remedios de plantas no tienen efectos adversos porque son naturales.",
+        "pregunta": "¿Qué le respondes?",
+        "opciones": [
+          "Natural no es inocuo: pueden dañar órganos e interactuar con fármacos",
+          "Tiene razón",
+          "Solo los importados son peligrosos",
+          "Solo dañan si se toman con alcohol"
+        ],
+        "correcta": 0,
+        "explicacion": "Muchas plantas contienen sustancias activas con efectos adversos e interacciones."
+      },
+      {
+        "tema": "Acupuntura",
+        "modulo": "m6",
+        "caso": "Un ensayo encuentra que la acupuntura real y la simulada reducen igual el dolor de espalda.",
+        "pregunta": "¿Qué interpretación es más correcta?",
+        "opciones": [
+          "Los puntos exactos son esenciales",
+          "La acupuntura simulada es peligrosa",
+          "El dolor de espalda no existe",
+          "El beneficio se debe sobre todo al contexto y la expectativa"
+        ],
+        "correcta": 3,
+        "explicacion": "Si la simulada iguala a la real, el efecto específico de los puntos es pequeño o nulo."
+      },
+      {
+        "tema": "Acupuntura",
+        "modulo": "m6",
+        "caso": "Después de una sesión de acupuntura en el tórax, una paciente tiene dolor y falta de aire.",
+        "pregunta": "¿Qué complicación debes descartar?",
+        "opciones": [
+          "Escorbuto",
+          "Hipoglucemia",
+          "Mareo cinético",
+          "Neumotórax"
+        ],
+        "correcta": 3,
+        "explicacion": "La punción del tórax puede, rara vez, causar neumotórax."
+      },
+      {
+        "tema": "Acupuntura",
+        "modulo": "m6",
+        "caso": "Un paciente con dolor crónico de rodilla quiere probar la acupuntura además de su tratamiento.",
+        "pregunta": "¿Qué respuesta es responsable?",
+        "opciones": [
+          "Debe dejar todo y solo usar acupuntura",
+          "Está prohibida",
+          "Puede ser una opción complementaria con agujas estériles, sin dejar su tratamiento",
+          "Solo sirve para dejar de fumar"
+        ],
+        "correcta": 2,
+        "explicacion": "Como complemento y con seguridad, es razonable si el paciente lo desea."
+      },
+      {
+        "tema": "Terapias manuales",
+        "modulo": "m7",
+        "caso": "Un paciente con dolor lumbar tiene además fiebre, pérdida de peso y antecedente de cáncer de próstata.",
+        "pregunta": "¿Qué se hace antes de una terapia manual?",
+        "opciones": [
+          "Manipularle la columna",
+          "Estudiarlo para descartar una causa grave",
+          "Darle masaje intenso",
+          "Indicarle reposo y nada más"
+        ],
+        "correcta": 1,
+        "explicacion": "Son señales de alarma que obligan a buscar metástasis, infección u otra causa grave."
+      },
+      {
+        "tema": "Terapias manuales",
+        "modulo": "m7",
+        "caso": "Tras una manipulación brusca del cuello, una mujer joven tiene dolor cervical intenso y pierde fuerza en un brazo.",
+        "pregunta": "¿Qué sospechas?",
+        "opciones": [
+          "Disección arterial con evento vascular cerebral",
+          "Contractura muscular simple",
+          "Mareo cinético",
+          "Escorbuto"
+        ],
+        "correcta": 0,
+        "explicacion": "Es una complicación rara pero grave; requiere atención urgente."
+      },
+      {
+        "tema": "Terapias manuales",
+        "modulo": "m7",
+        "caso": "Un quiropráctico afirma que puede curar el asma ajustando la columna.",
+        "pregunta": "¿Qué dice la evidencia?",
+        "opciones": [
+          "Es un tratamiento de primera línea",
+          "Funciona mejor que el inhalador",
+          "Solo en niños",
+          "No hay respaldo para tratar enfermedades internas con manipulaciones"
+        ],
+        "correcta": 3,
+        "explicacion": "La idea de que la columna causa enfermedades de órganos internos no está respaldada."
+      },
+      {
+        "tema": "Suplementos",
+        "modulo": "m8",
+        "caso": "Una joven que planea embarazarse pregunta qué suplemento le conviene.",
+        "pregunta": "¿Cuál tiene indicación clara?",
+        "opciones": [
+          "Ácido fólico",
+          "Vitamina A en dosis altas",
+          "Un detox de jugos",
+          "Ninguno"
+        ],
+        "correcta": 0,
+        "explicacion": "El ácido fólico antes y al inicio del embarazo reduce defectos del tubo neural."
+      },
+      {
+        "tema": "Suplementos",
+        "modulo": "m8",
+        "caso": "Un hombre toma por su cuenta dosis muy altas de vitamina D durante meses y tiene náusea, sed y confusión.",
+        "pregunta": "¿Qué sospechas?",
+        "opciones": [
+          "Intoxicación por vitamina D con calcio alto",
+          "Deficiencia de vitamina D",
+          "Escorbuto",
+          "Efecto placebo"
+        ],
+        "correcta": 0,
+        "explicacion": "El exceso de vitamina D eleva el calcio y causa esos síntomas."
+      },
+      {
+        "tema": "Suplementos",
+        "modulo": "m8",
+        "caso": "Un producto promete 'eliminar toxinas y curar la diabetes en 30 días'.",
+        "pregunta": "¿Cómo lo evalúas?",
+        "opciones": [
+          "Como un tratamiento confiable",
+          "Como algo seguro por ser natural",
+          "Como una vacuna",
+          "Como publicidad engañosa: ningún suplemento cura la diabetes"
+        ],
+        "correcta": 3,
+        "explicacion": "Prometer curas rápidas de enfermedades crónicas es una señal clara de fraude."
+      },
+      {
+        "tema": "Mente-cuerpo",
+        "modulo": "m9",
+        "caso": "Una mujer de 80 años se ha caído dos veces este año y quiere hacer una actividad para prevenir caídas.",
+        "pregunta": "¿Qué práctica tiene evidencia?",
+        "opciones": [
+          "Tai chi",
+          "Homeopatía",
+          "Detox",
+          "Imanes"
+        ],
+        "correcta": 0,
+        "explicacion": "El tai chi mejora el equilibrio y reduce caídas en adultos mayores."
+      },
+      {
+        "tema": "Mente-cuerpo",
+        "modulo": "m9",
+        "caso": "Un estudiante con estrés por exámenes busca una técnica complementaria.",
+        "pregunta": "¿Cuál tiene buena evidencia?",
+        "opciones": [
+          "Megadosis de vitamina A",
+          "Un programa de atención plena (mindfulness)",
+          "Ayuno de una semana",
+          "Agua dinamizada"
+        ],
+        "correcta": 1,
+        "explicacion": "La atención plena reduce el estrés y la ansiedad."
+      },
+      {
+        "tema": "Mente-cuerpo",
+        "modulo": "m9",
+        "caso": "Un paciente con depresión grave e ideas de muerte quiere tratarse solo con yoga.",
+        "pregunta": "¿Qué le recomiendas?",
+        "opciones": [
+          "Atención profesional inmediata; el yoga puede complementar después",
+          "Solo yoga",
+          "Solo meditación",
+          "Esperar a ver si mejora"
+        ],
+        "correcta": 0,
+        "explicacion": "El riesgo de suicidio requiere atención profesional; las terapias mente-cuerpo son complemento."
+      },
+      {
+        "tema": "Medicina tradicional mexicana",
+        "modulo": "m10",
+        "caso": "Una madre lleva a su hija de 2 años porque cree que tiene 'empacho'; tiene diarrea, ojos hundidos y llora sin lágrimas.",
+        "pregunta": "¿Qué haces?",
+        "opciones": [
+          "Decirle que el empacho no existe y despedirla",
+          "Recomendar una sobada solamente",
+          "Respetar su explicación y tratar la deshidratación",
+          "Darle un remedio con greta"
+        ],
+        "correcta": 2,
+        "explicacion": "Se escucha la explicación cultural y se atiende la deshidratación, que es una urgencia."
+      },
+      {
+        "tema": "Medicina tradicional mexicana",
+        "modulo": "m10",
+        "caso": "Un paciente con insuficiencia cardiaca quiere ir a un temazcal.",
+        "pregunta": "¿Qué le recomiendas?",
+        "opciones": [
+          "Que entre el mayor tiempo posible",
+          "Que deje sus medicamentos ese día",
+          "Evitarlo: el calor intenso puede descompensarlo",
+          "Nada: es inofensivo"
+        ],
+        "correcta": 2,
+        "explicacion": "El calor y la vasodilatación del temazcal pueden ser peligrosos en cardiópatas."
+      },
+      {
+        "tema": "Medicina tradicional mexicana",
+        "modulo": "m10",
+        "caso": "Una partera tradicional colabora con el centro de salud de su comunidad.",
+        "pregunta": "¿Qué enfoque representa?",
+        "opciones": [
+          "Medicina alternativa que sustituye al hospital",
+          "Una práctica prohibida",
+          "Medicina basada en testimonios",
+          "Interculturalidad en los servicios de salud"
+        ],
+        "correcta": 3,
+        "explicacion": "El enfoque intercultural integra saberes tradicionales seguros con los servicios de salud."
+      },
+      {
+        "tema": "Hablar con el paciente",
+        "modulo": "m11",
+        "caso": "Un paciente que se operará en una semana toma ginkgo diariamente.",
+        "pregunta": "¿Qué le indicas?",
+        "opciones": [
+          "Avisar al cirujano y suspenderlo antes de la cirugía por riesgo de sangrado",
+          "Seguir igual",
+          "Duplicar la dosis",
+          "Nada, porque es natural"
+        ],
+        "correcta": 0,
+        "explicacion": "Algunas plantas aumentan el sangrado; se revisan antes de una cirugía."
+      },
+      {
+        "tema": "Hablar con el paciente",
+        "modulo": "m11",
+        "caso": "Una paciente con hipertensión controlada quiere hacer meditación además de sus medicamentos.",
+        "pregunta": "¿Qué respondes?",
+        "opciones": [
+          "Que la meditación sustituye a los fármacos",
+          "Que puede hacerlo como complemento sin dejar sus medicamentos",
+          "Que está prohibida",
+          "Que primero deje los medicamentos"
+        ],
+        "correcta": 1,
+        "explicacion": "Es segura y complementaria; no reemplaza el tratamiento."
+      },
+      {
+        "tema": "Hablar con el paciente",
+        "modulo": "m11",
+        "caso": "Un paciente con cáncer tratable quiere dejar la quimioterapia por un tratamiento 'natural'.",
+        "pregunta": "¿Qué haces?",
+        "opciones": [
+          "Aceptarlo sin comentar",
+          "Explicar con firmeza y respeto el riesgo de abandonar el tratamiento eficaz y dejar la puerta abierta",
+          "Burlarse del tratamiento natural",
+          "Darlo de baja de la consulta"
+        ],
+        "correcta": 1,
+        "explicacion": "Se respeta su autonomía, pero se informa con claridad del riesgo y se mantiene el vínculo."
+      },
+      {
+        "tema": "Pseudociencia y ética",
+        "modulo": "m12",
+        "caso": "Una página promete curar el cáncer, la diabetes y el autismo con el mismo producto y dice que los médicos lo ocultan.",
+        "pregunta": "¿Qué indica?",
+        "opciones": [
+          "Un tratamiento revolucionario",
+          "Un ensayo clínico",
+          "Varias señales de alerta de pseudociencia",
+          "Una guía de práctica clínica"
+        ],
+        "correcta": 2,
+        "explicacion": "Curar muchas enfermedades distintas y la teoría de la conspiración son señales típicas de fraude."
+      },
+      {
+        "tema": "Pseudociencia y ética",
+        "modulo": "m12",
+        "caso": "Un médico vende a sus pacientes un tratamiento sin evidencia y les dice que funciona.",
+        "pregunta": "¿Qué principio viola principalmente?",
+        "opciones": [
+          "Solo la justicia",
+          "Ninguno si el paciente paga",
+          "La confidencialidad",
+          "El consentimiento informado y la no maleficencia"
+        ],
+        "correcta": 3,
+        "explicacion": "Engañar sobre la eficacia impide una decisión informada y expone a daño."
+      },
+      {
+        "tema": "Pseudociencia y ética",
+        "modulo": "m12",
+        "caso": "Una paciente bien informada decide usar acupuntura además de su tratamiento convencional.",
+        "pregunta": "¿Qué principio se respeta?",
+        "opciones": [
+          "La autonomía",
+          "La maleficencia",
+          "La justicia distributiva",
+          "Ninguno"
+        ],
+        "correcta": 0,
+        "explicacion": "Decidir bien informada sobre una práctica segura y complementaria es ejercer la autonomía."
+      }
+    ]
+  },
+  "descargas": {
+    "flashcards": [
+      {
+        "titulo": "Flash cards para imprimir (PDF)",
+        "archivo": "assets/descargas/medicina-alternativa_flash-cards.pdf"
+      }
+    ],
+    "diagramas": [
+      {
+        "titulo": "Infografía (PDF)",
+        "archivo": "assets/descargas/medicina-alternativa_infografia.pdf"
+      },
+      {
+        "titulo": "Diagrama de flujo (PDF)",
+        "archivo": "assets/descargas/medicina-alternativa_diagrama.pdf"
+      }
+    ],
+    "examenes": [
+      {
+        "titulo": "Examen para imprimir (PDF)",
+        "archivo": "assets/descargas/medicina-alternativa_examen.pdf"
+      },
+      {
+        "titulo": "Hoja de respuestas (PDF)",
+        "archivo": "assets/descargas/medicina-alternativa_hoja.pdf"
+      }
+    ]
+  },
+  "referencias": [
+    "Organización Mundial de la Salud. Estrategia de la OMS sobre medicina tradicional 2014-2023.",
+    "National Center for Complementary and Integrative Health (NCCIH), Institutos Nacionales de Salud de EE. UU. Complementary, Alternative, or Integrative Health: What's In a Name?",
+    "National Health and Medical Research Council (Australia). NHMRC Information Paper: Evidence on the effectiveness of homeopathy for treating health conditions, 2015.",
+    "Revisiones sistemáticas de la Colaboración Cochrane sobre acupuntura, manipulación vertebral y tai chi.",
+    "Ley General de Salud de los Estados Unidos Mexicanos y Farmacopea Homeopática de los Estados Unidos Mexicanos."
+  ]
+}

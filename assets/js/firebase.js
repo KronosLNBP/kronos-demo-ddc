@@ -21,6 +21,11 @@ export const db = getFirestore(app);
 // Páginas privadas: si no hay sesión, manda a login.html y regresa aquí después.
 export function requireUser(callback) {
   onAuthStateChanged(auth, (user) => {
+    // Cuentas con correo y contraseña que aún no verifican su correo: de vuelta a login.
+    if (user && !user.emailVerified && user.providerData.length && user.providerData.every((p) => p.providerId === 'password')) {
+      signOut(auth).finally(() => { location.href = 'login.html?verificar=1'; });
+      return;
+    }
     if (user) {
       document.getElementById('app-body')?.classList.remove('hidden');
       callback(user);

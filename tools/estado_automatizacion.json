@@ -111,7 +111,8 @@
       "titulo": "Medicina básica (experimental)",
       "experimental": true,
       "fecha": "2026-12-21"
-    }
+    },
+    "medicina-maritima"
   ],
   "glosario_complementos": [
     {
@@ -186,6 +187,17 @@
         "PDF de flash cards y examen regenerados con los nombres DDC_ originales"
       ],
       "pendiente": "Videos de clase y cápsulas animadas de los 6 módulos nuevos (m9–m14) y audios de los 13 episodios del podcast."
+    }
+  ],
+  "curso_secreto": {
+    "id": "medicina-alternativa",
+    "nota": "SECRETO: no agregar NUNCA a catalogo.json, plataforma.json, proximamente.json, enarm.json, simulador ni glosario. Se desbloquea desde Mi perfil (palabra \"estudio\") o al terminar Medicina marítima."
+  },
+  "publicar_programado": [
+    {
+      "id": "medicina-maritima",
+      "fecha": "2027-01-01",
+      "nota": "Curso ya construido; ese día pasarlo a catálogo y a disponible."
     }
   ]
 }

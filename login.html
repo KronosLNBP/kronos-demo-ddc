@@ -50,14 +50,23 @@
                 </button>
                 <p id="auth-msg" class="mt-4 text-center text-sm font-medium hidden"></p>
 
-                <form id="form-correo" class="mt-5" novalidate>
-                    <label for="input-correo" class="block text-xs font-semibold text-slate-400 mb-2">O entra con tu correo: te enviamos un enlace para verificar que eres tú</label>
-                    <div class="flex gap-2">
-                        <input id="input-correo" type="email" autocomplete="email" inputmode="email" placeholder="tucorreo@ejemplo.com" required
-                               class="flex-1 min-w-0 bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-teal-400" style="-webkit-user-select:text;user-select:text">
-                        <button id="btn-correo" type="submit" class="shrink-0 bg-teal-500 hover:bg-teal-400 text-slate-900 font-bold px-4 py-3 rounded-xl text-sm transition">Enviar enlace</button>
+                <form id="form-correo" class="mt-5 space-y-3" novalidate>
+                    <p id="correo-titulo" class="text-xs font-semibold text-slate-400">O entra con tu correo y contraseña</p>
+                    <div id="campo-nombre" class="hidden">
+                        <label for="input-nombre" class="sr-only">Nombre</label>
+                        <input id="input-nombre" type="text" autocomplete="name" placeholder="Tu nombre"
+                               class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-teal-400" style="-webkit-user-select:text;user-select:text">
                     </div>
-                    <p id="correo-msg" class="mt-3 text-sm font-medium hidden"></p>
+                    <label for="input-correo" class="sr-only">Correo</label>
+                    <input id="input-correo" type="email" autocomplete="email" inputmode="email" placeholder="tucorreo@ejemplo.com" required
+                           class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-teal-400" style="-webkit-user-select:text;user-select:text">
+                    <label for="input-clave" class="sr-only">Contraseña</label>
+                    <input id="input-clave" type="password" autocomplete="current-password" placeholder="Contraseña (mínimo 6 caracteres)" required minlength="6"
+                           class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-teal-400" style="-webkit-user-select:text;user-select:text">
+                    <button id="btn-correo" type="submit" class="w-full min-h-[44px] bg-teal-500 hover:bg-teal-400 text-slate-900 font-bold px-4 py-3 rounded-xl text-sm transition">Entrar</button>
+                    <p class="text-right"><button id="btn-olvide" type="button" class="min-h-[44px] text-xs text-teal-300 hover:underline">¿Olvidaste tu contraseña?</button></p>
+                    <p id="correo-msg" class="text-sm font-medium hidden"></p>
+                    <button id="btn-reenviar" type="button" class="hidden w-full min-h-[44px] border border-teal-400 text-teal-300 font-bold px-4 py-2 rounded-xl text-sm">Reenviar correo de verificación</button>
                 </form>
                 <div class="flex items-center my-6 text-slate-400 text-xs"><span class="flex-1 h-px bg-slate-800"></span><span class="px-3">o</span><span class="flex-1 h-px bg-slate-800"></span></div>
                 <a href="curso.html?id=ddc&invitado=1" class="w-full block text-center border border-slate-700 hover:border-teal-400 text-slate-300 hover:text-white py-3 rounded-xl text-sm font-semibold transition">Ver el curso demo sin cuenta</a>
@@ -84,6 +93,11 @@
           const p2 = new URLSearchParams(params); p2.delete('modo');
           cambio.href = 'login.html' + (p2.toString() ? '?' + p2.toString() : '');
           document.title = 'Crea tu cuenta | KronosMedicine';
+          document.getElementById('correo-titulo').textContent = 'O crea tu cuenta con correo y contraseña: te enviaremos un correo para verificar que eres tú';
+          document.getElementById('campo-nombre').classList.remove('hidden');
+          document.getElementById('input-clave').setAttribute('autocomplete', 'new-password');
+          document.getElementById('btn-correo').textContent = 'Crear cuenta';
+          document.getElementById('btn-olvide').parentNode.classList.add('hidden');
       } else {
           const p2 = new URLSearchParams(params); p2.set('modo', 'registro');
           document.getElementById('login-cambio').href = 'login.html?' + p2.toString();
@@ -92,24 +106,26 @@
     </script>
     <script type="module">
         import { auth, db } from "./assets/js/firebase.js";
-        import { signInWithPopup, GoogleAuthProvider, onAuthStateChanged, sendSignInLinkToEmail, isSignInWithEmailLink, signInWithEmailLink } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
+        import { signInWithPopup, GoogleAuthProvider, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, sendPasswordResetEmail, updateProfile, signOut } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
         import { doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
 
         // Solo se permite regresar a páginas de este mismo sitio
         const nextRaw = new URLSearchParams(location.search).get('next') || 'catalogo.html';
         const destino = /^[a-z0-9_-]+\.html([?#].*)?$/i.test(nextRaw) ? nextRaw : 'catalogo.html';
 
-        // Mientras se completa el acceso por enlace no se redirige (se crea primero el perfil).
-        let completandoEnlace = false;
-        onAuthStateChanged(auth, (user) => { if (user && !completandoEnlace) location.href = destino; });
+        // Cuentas con correo y contraseña: solo entran cuando verificaron su correo.
+        const esRegistro = new URLSearchParams(location.search).get('modo') === 'registro';
+        const verificado = (u) => u.emailVerified || u.providerData.some((p) => p.providerId !== 'password');
+        let ocupado = false;
+        onAuthStateChanged(auth, (user) => { if (user && !ocupado && verificado(user)) location.href = destino; });
 
         // Crea el perfil del alumno la primera vez que entra (Google o correo).
-        async function asegurarPerfil(user) {
+        async function asegurarPerfil(user, nombre) {
             const ref = doc(db, 'users', user.uid);
             const snap = await getDoc(ref);
             if (!snap.exists()) {
                 await setDoc(ref, {
-                    nombre: user.displayName || '',
+                    nombre: nombre || user.displayName || '',
                     email: user.email,
                     isPremium: false,
                     cursosInscritos: [],
@@ -118,69 +134,89 @@
             }
         }
 
-        // ---------- Acceso con enlace por correo (sin contraseña) ----------
-        const CLAVE_CORREO = 'kronos-correo-acceso';
         const formCorreo = document.getElementById('form-correo');
+        const inputNombre = document.getElementById('input-nombre');
         const inputCorreo = document.getElementById('input-correo');
+        const inputClave = document.getElementById('input-clave');
         const btnCorreo = document.getElementById('btn-correo');
+        const btnReenviar = document.getElementById('btn-reenviar');
         const correoMsg = document.getElementById('correo-msg');
-        const aviso = (texto, ok) => { correoMsg.className = 'mt-3 text-sm font-medium ' + (ok ? 'text-green-400' : 'text-red-400'); correoMsg.textContent = texto; };
-        const leerCorreo = () => { try { return localStorage.getItem(CLAVE_CORREO) || ''; } catch (e) { return ''; } };
-        const guardarCorreo = (c) => { try { c ? localStorage.setItem(CLAVE_CORREO, c) : localStorage.removeItem(CLAVE_CORREO); } catch (e) { /* sin almacenamiento */ } };
+        const textoBoton = btnCorreo.textContent;
+        const aviso = (texto, ok) => { correoMsg.className = 'text-sm font-medium ' + (ok ? 'text-green-400' : 'text-red-400'); correoMsg.textContent = texto; };
+        const vuelta = () => ({ url: location.origin + location.pathname.replace(/[^/]*$/, '') + 'login.html?verificado=1&next=' + encodeURIComponent(destino) });
         const errorCorreo = (e) => ({
-            'auth/operation-not-allowed': 'El acceso con enlace por correo todavía no está activado. Mientras tanto, entra con Google.',
+            'auth/operation-not-allowed': 'La entrada con correo todavía no está activada. Mientras tanto, entra con Google.',
             'auth/invalid-email': 'Ese correo no es válido. Revísalo.',
-            'auth/quota-exceeded': 'Se alcanzó el límite de correos de hoy. Intenta más tarde o entra con Google.',
+            'auth/email-already-in-use': 'Ese correo ya tiene una cuenta (quizá con Google). Entra con Google o usa "¿Olvidaste tu contraseña?".',
+            'auth/weak-password': 'La contraseña debe tener al menos 6 caracteres.',
+            'auth/invalid-credential': 'Correo o contraseña incorrectos.',
+            'auth/wrong-password': 'Correo o contraseña incorrectos.',
+            'auth/user-not-found': 'No hay una cuenta con ese correo. Toca "Regístrate gratis".',
             'auth/too-many-requests': 'Demasiados intentos. Espera unos minutos.',
-            'auth/invalid-action-code': 'El enlace ya se usó o caducó. Pide uno nuevo.',
-            'auth/expired-action-code': 'El enlace caducó. Pide uno nuevo.',
+            'auth/network-request-failed': 'Sin conexión. Revisa tu internet.',
             'auth/unauthorized-continue-uri': 'Este dominio aún no está autorizado en Firebase.',
         }[e && e.code] || 'No se pudo completar. Intenta de nuevo o entra con Google.');
 
-        async function completarEnlace(correo) {
-            completandoEnlace = true;
-            btnCorreo.disabled = true; btnCorreo.textContent = 'Entrando...';
-            try {
-                const { user } = await signInWithEmailLink(auth, correo, location.href);
-                guardarCorreo('');
-                aviso('Correo verificado. Entrando...', true);
-                await asegurarPerfil(user);
-                location.href = destino;
-            } catch (e) {
-                console.error('Error con el enlace:', e);
-                completandoEnlace = false;
-                aviso(e && e.code === 'auth/invalid-email' ? 'Ese correo no coincide con el del enlace. Escribe el correo al que llegó.' : errorCorreo(e), false);
-                btnCorreo.disabled = false; btnCorreo.textContent = 'Confirmar';
-            }
-        }
+        if (new URLSearchParams(location.search).get('verificar') === '1') aviso('Primero verifica tu correo: abre el enlace que te enviamos y después entra con tu correo y contraseña.', false);
+        if (new URLSearchParams(location.search).get('verificado') === '1') aviso('¡Correo verificado! Ya puedes entrar con tu correo y contraseña.', true);
 
-        const llegoConEnlace = isSignInWithEmailLink(auth, location.href);
-        if (llegoConEnlace) {
-            // El alumno abrió el enlace del correo: completar el acceso.
-            const guardado = leerCorreo();
-            btnCorreo.textContent = 'Confirmar';
-            if (guardado) { inputCorreo.value = guardado; completarEnlace(guardado); }
-            else aviso('Abriste el enlace en otro dispositivo o navegador: escribe tu correo para confirmar que eres tú.', true);
+        // Si la cuenta aún no verifica su correo: se cierra la sesión y se ofrece reenviar el correo.
+        let pendiente = null; // { correo, clave }
+        async function pedirVerificacion(user, correo, clave, recienCreada) {
+            await sendEmailVerification(user, vuelta());
+            pendiente = { correo, clave };
+            await signOut(auth);
+            aviso(recienCreada
+                ? 'Listo: te enviamos un correo a ' + correo + '. Ábrelo y toca el enlace para verificar que eres tú; después entra aquí con tu correo y contraseña. Revisa también la carpeta de spam.'
+                : 'Tu correo aún no está verificado. Te enviamos de nuevo el enlace a ' + correo + ' (revisa también spam).', true);
+            btnReenviar.classList.remove('hidden');
         }
 
         formCorreo.addEventListener('submit', async (e) => {
             e.preventDefault();
             const correo = inputCorreo.value.trim().toLowerCase();
+            const clave = inputClave.value;
             if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) { aviso('Escribe un correo válido.', false); return; }
-            if (llegoConEnlace) { completarEnlace(correo); return; }
-            btnCorreo.disabled = true; btnCorreo.textContent = 'Enviando...';
+            if (clave.length < 6) { aviso('La contraseña debe tener al menos 6 caracteres.', false); return; }
+            ocupado = true; btnCorreo.disabled = true; btnCorreo.textContent = esRegistro ? 'Creando cuenta...' : 'Entrando...';
             try {
-                const vuelta = location.origin + location.pathname + '?next=' + encodeURIComponent(destino);
-                await sendSignInLinkToEmail(auth, correo, { url: vuelta, handleCodeInApp: true });
-                guardarCorreo(correo);
-                aviso('Listo: revisa tu correo (y la carpeta de spam) y toca el enlace para entrar. El enlace caduca en unas horas.', true);
-                btnCorreo.textContent = 'Reenviar';
+                if (esRegistro) {
+                    const nombre = inputNombre.value.trim();
+                    const { user } = await createUserWithEmailAndPassword(auth, correo, clave);
+                    if (nombre) await updateProfile(user, { displayName: nombre }).catch(() => {});
+                    await asegurarPerfil(user, nombre).catch(console.warn);
+                    await pedirVerificacion(user, correo, clave, true);
+                } else {
+                    const { user } = await signInWithEmailAndPassword(auth, correo, clave);
+                    if (!verificado(user)) { await pedirVerificacion(user, correo, clave, false); }
+                    else { aviso('Entrando...', true); await asegurarPerfil(user).catch(console.warn); location.href = destino; return; }
+                }
             } catch (err) {
-                console.error('Error al enviar el enlace:', err);
+                console.error('Error con correo y contraseña:', err);
                 aviso(errorCorreo(err), false);
-                btnCorreo.textContent = 'Enviar enlace';
             }
-            btnCorreo.disabled = false;
+            ocupado = false; btnCorreo.disabled = false; btnCorreo.textContent = textoBoton;
+        });
+
+        btnReenviar.addEventListener('click', async () => {
+            if (!pendiente) return;
+            btnReenviar.disabled = true;
+            try {
+                ocupado = true;
+                const { user } = await signInWithEmailAndPassword(auth, pendiente.correo, pendiente.clave);
+                if (verificado(user)) { location.href = destino; return; }
+                await pedirVerificacion(user, pendiente.correo, pendiente.clave, false);
+            } catch (err) { aviso(errorCorreo(err), false); }
+            ocupado = false; btnReenviar.disabled = false;
+        });
+
+        document.getElementById('btn-olvide').addEventListener('click', async () => {
+            const correo = inputCorreo.value.trim().toLowerCase();
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) { aviso('Escribe arriba tu correo y vuelve a tocar "¿Olvidaste tu contraseña?".', false); inputCorreo.focus(); return; }
+            try {
+                await sendPasswordResetEmail(auth, correo, vuelta());
+                aviso('Si ese correo tiene cuenta, te llegará un enlace para crear una contraseña nueva (revisa también spam).', true);
+            } catch (err) { aviso(errorCorreo(err), false); }
         });
 
         const btn = document.getElementById('btn-google');
@@ -191,6 +227,7 @@
             btn.innerHTML = `<div class="w-5 h-5 border-2 border-slate-900 border-t-transparent rounded-full animate-spin mr-3"></div> Conectando...`;
             btn.disabled = true;
             try {
+                ocupado = true;
                 const { user } = await signInWithPopup(auth, new GoogleAuthProvider());
                 msg.className = 'mt-4 text-center text-sm font-medium text-green-400';
                 msg.textContent = 'Verificando cuenta...';
@@ -204,6 +241,7 @@
                     : 'Error al iniciar sesión. Intenta de nuevo.';
                 btn.innerHTML = btnHTML;
                 btn.disabled = false;
+                ocupado = false;
             }
         });
     </script>

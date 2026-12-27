@@ -306,3 +306,12 @@
 - Fisioterapia (experimental) en Próximamente ("febrero de 2027"); se construye el 1 feb 2027 (estado_automatizacion.json, fecha_fija).
 - Videos de "Cómo estudiar" (kronos-diagramas, kronos-examenes, kronos-examenes-2) salen de inicio y se ven en cada curso junto a su paso (campos "paso" y "soloCurso" en plataforma.json).
 - Pendiente: los videos definitivos de Drive pesan más de 10 MB y el conector no permite bajarlos; se pidieron a Manuel por el chat.
+
+## 2026-12-27 · Versión 8.0 (pedido de Manuel)
+- Historia de la medicina → "(especial)" (morado al pasar el puntero) y aclaración en términos.
+- Pantalla de carga: consejos + curiosidades reales de KronosMedicine + datos curiosos de medicina, al azar.
+- login.html: correo y contraseña con verificación por correo, reenviar y "¿Olvidaste tu contraseña?"; firebase.js bloquea cuentas sin verificar. Falta activar el proveedor Correo/contraseña en Firebase.
+- Modo sin conexión: sw.js + assets/js/offline.js; botón "Descargar curso" en cada curso; acceso Premium recordado 30 días.
+- certificado.html: reconocimiento imprimible al 100 % con nombre real o apodo; campo Apodo y panel "Tus cursos y reconocimientos" en Mi perfil.
+- Medicina marítima (experimental, 14 módulos, 56 flash cards, 42 preguntas): construido; se publica el 1 de enero (tarea programada).
+- Curso secreto Medicina alternativa y homeopatía (12 módulos, 48 flash cards, 36 preguntas): fuera de catálogo; se desbloquea con la palabra "estudio" en Mi perfil o al terminar Medicina marítima.

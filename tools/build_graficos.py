@@ -137,6 +137,24 @@ FLUJOS = {
         ("Si sabes ventilar: 30 compresiones y 2 ventilaciones; si no, solo compresiones sin parar", 'box', None),
         ("Llega el DEA: enciéndelo, sigue sus instrucciones y reanuda las compresiones de inmediato", 'end', None),
     ]),
+    'medicina-maritima': ("Persona rescatada del agua", [
+        ("Persona en el agua: rescate seguro (lanzar algo que flote; sacarla horizontal si es posible)", 'box', None),
+        ("¿Responde y respira normal?", 'dec', "Sí: quitar ropa mojada, abrigar, oxígeno si hay, y observar varias horas"),
+        ("No respira: 5 ventilaciones de rescate", 'act', None),
+        ("RCP 30:2 con oxígeno; si vomita, girar de lado y limpiar la boca", 'act', None),
+        ("Desfibrilador en cuanto llegue (secar el pecho)", 'box', None),
+        ("¿Temperatura central menor de 35 °C?", 'dec', "No: seguir la RCP estándar y pedir consulta a tierra"),
+        ("Manejo suave y recalentamiento; reanimación prolongada: nadie está muerto hasta que está caliente y muerto", 'act', None),
+        ("Consulta radiomédica y decidir evacuación (MEDEVAC) con el capitán", 'end', None),
+    ]),
+    'medicina-alternativa': ("Un paciente usa una terapia alternativa", [
+        ("Pregunta siempre: ¿usa remedios, suplementos o terapias?", 'box', None),
+        ("Escucha sin juzgar: ¿por qué la usa y qué espera?", 'act', None),
+        ("¿Sustituye un tratamiento eficaz o indispensable?", 'dec', "Sí: explica con firmeza y respeto el riesgo y deja la puerta abierta"),
+        ("¿Tiene interacciones o contraindicaciones (anticoagulantes, embarazo, cirugía)?", 'dec', "Sí: ajusta o suspende y anótalo en el expediente"),
+        ("Explica la evidencia con lenguaje claro", 'act', None),
+        ("Decisión compartida: puede seguir como complemento seguro", 'end', None),
+    ]),
 }
 
 

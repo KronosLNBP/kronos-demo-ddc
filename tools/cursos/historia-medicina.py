@@ -1,14 +1,14 @@
-# Historia de la medicina — curso EXPERIMENTAL a pedido de Manuel (2026-12-15), sin mapa del Dr. Díaz Campuzano.
+# Historia de la medicina — curso ESPECIAL (antes experimental; cambio pedido por Manuel el 2026-12-27) a pedido de Manuel (2026-12-15), sin mapa del Dr. Díaz Campuzano.
 # Redactado con palabras propias a partir de fuentes de historia de la medicina de consulta general
 # (fechas y datos verificados contra obras de referencia y sitios de instituciones como la OMS y el IMSS).
 INF = ("Infografía: Historia de la medicina de un vistazo", "infografia")
 ALG = ("Diagrama: línea del tiempo de la medicina", "algoritmo")
 
 CURSO = {
-    "titulo": "Historia de la medicina",
-    "subtitulo": "Curso experimental de introducción: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
+    "titulo": "Historia de la medicina (especial)",
+    "subtitulo": "Curso especial de conocimiento histórico: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
     "especialidad": "Humanidades médicas",
-    "nivel": "Introducción · curso experimental",
+    "nivel": "Introducción · curso especial (conocimiento histórico)",
     "palabrasClave": ["Hipócrates y los humores", "Galeno", "Vesalio 1543", "Harvey 1628", "Jenner y la vacuna", "Teoría microbiana", "Penicilina 1928"],
     "infografias": [
         {"id": "infografia", "titulo": "Historia de la medicina de un vistazo", "imagen": "assets/img/infografias/historia-medicina-infografia.svg", "alt": "Infografía de Historia de la medicina: de la Antigüedad a la medicina moderna"},

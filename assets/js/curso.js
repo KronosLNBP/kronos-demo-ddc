@@ -67,6 +67,7 @@ function init(data) {
   setupExamen();
   setupDrawer();
   setupEscuchar();
+  setupOffline();
   actualizarAvance();
 
   window.addEventListener('hashchange', mostrarSeccion);
@@ -87,6 +88,35 @@ function setupDrawer() {
 }
 function abrirDrawer() { document.body.classList.add('menu-open'); $('scrim').hidden = false; $('burger').setAttribute('aria-expanded', 'true'); }
 function cerrarDrawer() { document.body.classList.remove('menu-open'); $('scrim').hidden = true; $('burger').setAttribute('aria-expanded', 'false'); }
+
+// Modo sin conexión: descargar el curso y sincronizar el avance al volver la red (assets/js/offline.js).
+function setupOffline() {
+  const O = window.KronosOffline;
+  const box = $('offlineBox');
+  if (!O || !box || !O.soportado) return;
+  O.precargar(DATA);
+  const mb = (b) => `${(b / 1048576).toFixed(1).replace('.', ',')} MB`;
+  const pintar = () => {
+    const info = O.info(CURSO);
+    box.innerHTML = info
+      ? `<span aria-hidden="true">✅</span><div><strong>Curso descargado</strong><span class="muted">Puedes estudiarlo sin conexión (${mb(info.bytes)}). Los videos necesitan internet.</span></div>
+         <button class="btn sm ghost" type="button" id="offActualizar">Actualizar</button><button class="btn sm ghost" type="button" id="offQuitar">Quitar descarga</button>`
+      : `<span aria-hidden="true">📥</span><div><strong>Estudia sin conexión</strong><span class="muted">Descarga el curso (texto, flash cards, exámenes, infografías y PDF). Tu avance se guarda aquí y se sincroniza al volver la red.</span></div>
+         <button class="btn sm" type="button" id="offBajar">Descargar curso</button>`;
+    box.hidden = false;
+    const bajar = async (btn) => {
+      btn.disabled = true;
+      try { await O.descargar(CURSO, DATA, (p) => { btn.textContent = `Descargando… ${p}%`; }); pintar(); }
+      catch (e) { btn.disabled = false; btn.textContent = 'Reintentar'; box.querySelector('.muted').textContent = e.message || 'No se pudo descargar.'; }
+    };
+    if ($('offBajar')) $('offBajar').onclick = (e) => bajar(e.currentTarget);
+    if ($('offActualizar')) $('offActualizar').onclick = (e) => bajar(e.currentTarget);
+    if ($('offQuitar')) $('offQuitar').onclick = async () => { await O.quitar(CURSO); pintar(); };
+  };
+  pintar();
+  // Al volver la conexión, sube a la cuenta lo que se avanzó sin red.
+  window.addEventListener('kronos-online', () => guardar());
+}
 
 // La Dra. Torres lee en voz alta la explicación de la sección (voz del dispositivo, en español).
 function setupEscuchar() {
@@ -276,6 +306,14 @@ function actualizarAvance() {
   const pct = Math.round((listos / total) * 100);
   $('avanceTxt').textContent = `${pct}%`;
   $('avanceBar').style.width = `${pct}%`;
+  // Curso terminado: reconocimiento imprimible (y, en Medicina marítima, el secreto).
+  if ($('reconocimientoBox')) {
+    $('reconocimientoBox').hidden = pct < 100;
+    $('reconocimientoLink').href = `certificado.html?curso=${encodeURIComponent(CURSO)}`;
+  }
+  if (pct >= 100 && CURSO === 'medicina-maritima') {
+    import('./secreto.js').then((S) => S.alTerminarMaritima()).catch(() => {});
+  }
 }
 
 /* ---------- Podcast ---------- */

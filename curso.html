@@ -6,7 +6,7 @@
   <title>Curso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
   <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
-  <script src="assets/js/consejos.js?v=20261215d"></script>
+  <script src="assets/js/consejos.js?v=20261227a"></script>
 </head>
 <body class="course hidden" id="app-body">
   <header class="topbar">
@@ -93,6 +93,12 @@
         <ul class="meta" id="meta"></ul>
         <ul class="keywords" id="palabras"></ul>
       </div>
+      <div class="reconocimiento" id="reconocimientoBox" hidden>
+        <span class="rec-ico" aria-hidden="true">🎓</span>
+        <div><strong>¡Terminaste el curso!</strong><span class="muted">Imprime tu reconocimiento con tu nombre o con tu apodo.</span></div>
+        <a class="btn" id="reconocimientoLink" href="certificado.html">Obtener mi reconocimiento</a>
+      </div>
+      <div class="offline-box" id="offlineBox" hidden></div>
       <h2 class="h2">Cómo estudiar con KronosMedicine</h2>
       <ol class="pasos-estudio">
         <li><a href="#resumenes"><span class="paso-ico">📄🎧</span><strong>1. Comprende</strong><span>Lee el resumen o escucha el podcast del tema.</span></a></li>
@@ -195,7 +201,8 @@
   </main>
 
   <script src="assets/js/glosario.js?v=20261215f"></script>
-  <script src="assets/js/curso.js?v=20261223a"></script>
+  <script src="assets/js/offline.js?v=20261227a"></script>
+  <script src="assets/js/curso.js?v=20261227a"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {
@@ -213,10 +220,24 @@
       if ((p.get('invitado') === '1' || yaInvitado) && (p.get('id') || 'ddc') === 'ddc') invitado();
       // Si Firebase no carga (sin conexión a sus servidores), el curso demo sigue disponible como invitado.
       if ((p.get('id') || 'ddc') === 'ddc') setTimeout(function () { if (document.getElementById('app-body').classList.contains('hidden') && !window.KronosCuenta) invitado(); }, 8000);
-      // Cursos Premium: si en 12 s no se confirma la sesión (Firebase no respondió), avisar en lugar de dejar la página en blanco.
-      else setTimeout(function () {
+      // Sin conexión y con el curso descargado: se abre aunque Firebase no responda (el avance queda en este dispositivo).
+      var idCurso = (p.get('id') || 'ddc').replace(/[^a-z0-9-]/gi, '');
+      setTimeout(function () {
         var body = document.getElementById('app-body');
-        if (!body.classList.contains('hidden') || window.KronosCuenta) return;
+        if (!body.classList.contains('hidden') || window.KronosCuenta || navigator.onLine) return;
+        if (!(window.KronosOffline && window.KronosOffline.descargado(idCurso))) return;
+        var acceso = null;
+        try { for (var k = 0; k < localStorage.length; k++) { var key = localStorage.key(k); if (/^kronos-acceso-/.test(key)) { acceso = JSON.parse(localStorage.getItem(key)); break; } } } catch (e) { /* sin almacenamiento */ }
+        var permitido = idCurso === 'ddc' || (acceso && acceso.premium && Date.now() - acceso.visto < 30 * 864e5 && (!acceso.hasta || acceso.hasta > Date.now()));
+        if (!permitido) return;
+        window.KRONOS_SIN_CONEXION = true;
+        body.classList.remove('hidden');
+        document.getElementById('userName').textContent = (acceso && acceso.nombre ? acceso.nombre + ' · ' : '') + 'sin conexión';
+      }, 3000);
+      // Cursos Premium: si en 12 s no se confirma la sesión (Firebase no respondió), avisar en lugar de dejar la página en blanco.
+      if (idCurso !== 'ddc') setTimeout(function () {
+        var body = document.getElementById('app-body');
+        if (!body.classList.contains('hidden') || window.KronosCuenta || window.KRONOS_SIN_CONEXION) return;
         var aviso = document.createElement('div');
         aviso.id = 'sinSesion';
         aviso.setAttribute('role', 'alert');
@@ -243,15 +264,31 @@
       let progreso = [];
       let nombre = user.displayName || user.email;
       let premium = false;
+      const CLAVE_ACCESO = 'kronos-acceso-' + user.uid;
       try {
         const snap = await getDoc(doc(db, 'users', user.uid));
         if (snap.exists()) {
           const d = snap.data(); nombre = d.nombre || nombre; progreso = (d.progreso && d.progreso[curso]) || [];
           premium = d.isPremium === true && (!d.fechaExpiracion || d.fechaExpiracion.toDate() > new Date());
+          // Se recuerda el acceso para poder abrir los cursos descargados sin conexión.
+          try { localStorage.setItem(CLAVE_ACCESO, JSON.stringify({ premium, hasta: d.fechaExpiracion ? d.fechaExpiracion.toDate().getTime() : null, nombre, visto: Date.now() })); } catch (e) { /* sin almacenamiento */ }
         }
-      } catch (e) { console.warn('Sin acceso al perfil:', e); }
+      } catch (e) {
+        console.warn('Sin acceso al perfil:', e);
+        // Sin conexión: se usa el último acceso confirmado (máximo 30 días y sin pasar la fecha de vencimiento).
+        try {
+          const a = JSON.parse(localStorage.getItem(CLAVE_ACCESO) || 'null');
+          if (a && Date.now() - a.visto < 30 * 864e5 && (!a.hasta || a.hasta > Date.now())) { premium = !!a.premium; nombre = a.nombre || nombre; }
+        } catch (e2) { /* sin almacenamiento */ }
+      }
       // El curso demo es gratis; los demás cursos del catálogo son Premium.
-      if (curso !== 'ddc' && !premium) { location.href = 'planes.html'; return; }
+      // El curso secreto se abre solo si ya se descubrió (no requiere Premium).
+      if (curso === 'medicina-alternativa') {
+        let datos = {};
+        try { const s2 = await getDoc(doc(db, 'users', user.uid)); datos = s2.exists() ? s2.data() : {}; } catch (e) { /* sin red */ }
+        const S = await import('./assets/js/secreto.js');
+        if (!S.desbloqueado(datos)) { location.href = 'app.html'; return; }
+      } else if (curso !== 'ddc' && !premium) { location.href = 'planes.html'; return; }
       document.getElementById('userName').textContent = nombre;
       let t = null;
       window.KronosCuenta = {

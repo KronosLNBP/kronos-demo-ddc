@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reconocimiento | KronosMedicine</title>
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261227a">
+  <style>
+    /* Esta página no carga proteccion.js: el reconocimiento es del alumno y debe poder imprimirse. */
+    .cert-wrap { max-width: 1000px; margin: 0 auto; padding: 20px 16px 60px; }
+    .cert-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .cert-top a.brand { display: flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; }
+    .cert-top img { width: 30px; height: 30px; }
+    .cert-ctrl { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 18px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+    .cert-ctrl fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+    .cert-ctrl legend { font-weight: 700; margin-bottom: 6px; width: 100%; }
+    .cert-ctrl label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+    .cert-ctrl .btn { margin-left: auto; }
+    .cert-msg { background: var(--surface); border-radius: 14px; padding: 24px; text-align: center; }
+    .cert-msg .bar { height: 10px; background: var(--surface-2); border-radius: 99px; overflow: hidden; max-width: 360px; margin: 14px auto; }
+    .cert-msg .bar i { display: block; height: 100%; background: var(--accent); }
+    /* Hoja del reconocimiento */
+    .hoja { position: relative; aspect-ratio: 297 / 210; width: 100%; background: #fffdf6; color: #1b2340; border-radius: 6px; box-shadow: 0 20px 60px rgba(0,0,0,.45); overflow: hidden; font-family: Georgia, "Times New Roman", serif; }
+    .hoja .marco { position: absolute; inset: 3.2%; border: 3px double #b88a1b; border-radius: 4px; }
+    .hoja .marco2 { position: absolute; inset: 4.6%; border: 1px solid rgba(184,138,27,.5); }
+    .hoja .cont { position: absolute; inset: 7% 9%; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; }
+    .hoja .logo { display: flex; align-items: center; gap: .6em; font: 700 clamp(12px, 2.1vw, 22px) Inter, "Segoe UI", Arial, sans-serif; letter-spacing: .02em; }
+    .hoja .logo img { width: 2.2em; height: 2.2em; }
+    .hoja .logo span { color: #0f8f86; }
+    .hoja h1 { font-size: clamp(22px, 5.2vw, 56px); margin: 0; letter-spacing: .08em; color: #8a6510; font-weight: 400; text-transform: uppercase; }
+    .hoja .otorga { font-size: clamp(11px, 1.8vw, 19px); margin: 0; font-style: italic; }
+    .hoja .nombre { font-size: clamp(20px, 4.6vw, 48px); margin: 0; padding: 0 1em .1em; border-bottom: 2px solid #b88a1b; font-weight: 700; color: #1b2340; }
+    .hoja .motivo { font-size: clamp(11px, 1.8vw, 19px); margin: 0; max-width: 85%; line-height: 1.45; }
+    .hoja .motivo b { font-style: normal; }
+    .hoja .pie { width: 100%; display: flex; justify-content: space-between; align-items: flex-end; font: clamp(8px, 1.15vw, 12px)/1.4 Inter, "Segoe UI", Arial, sans-serif; color: #4a5372; }
+    .hoja .pie .firma { text-align: center; }
+    .hoja .pie .firma i { display: block; width: 14em; border-top: 1px solid #4a5372; margin: 0 auto 4px; }
+    .hoja .sello { position: absolute; right: 9%; top: 9%; width: 13%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #f6e05e 0 55%, #d4a72c 56% 62%, #f6e05e 63% 100%); display: grid; place-items: center; font: 800 clamp(9px, 1.5vw, 16px) Inter, Arial, sans-serif; color: #6b4e0b; text-align: center; box-shadow: 0 4px 14px rgba(0,0,0,.18); transform: rotate(-12deg); }
+    @media print {
+      @page { size: A4 landscape; margin: 0; }
+      body { background: #fff !important; }
+      .no-imprimir, header, footer, [data-terminos], .kt-tema { display: none !important; }
+      .cert-wrap { max-width: none; padding: 0; margin: 0; }
+      .hoja { width: 297mm; height: 210mm; aspect-ratio: auto; border-radius: 0; box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body class="hidden" id="app-body">
+  <div class="cert-wrap">
+    <header class="cert-top no-imprimir">
+      <a class="brand" href="./"><img src="assets/img/logo.png" alt=""><b>Kronos<span style="color:var(--accent)">Medicine</span></b></a>
+      <a class="btn sm ghost" id="volver" href="app.html">← Volver</a>
+    </header>
+
+    <div id="estado" class="cert-msg no-imprimir"><p>Cargando tu reconocimiento…</p></div>
+
+    <div id="listo" hidden>
+      <div class="cert-ctrl no-imprimir">
+        <fieldset>
+          <legend>¿Qué nombre quieres en tu reconocimiento?</legend>
+          <label><input type="radio" name="nombre" value="real" checked> <span>Mi nombre real: <b id="optReal"></b></span></label>
+          <label id="lblApodo"><input type="radio" name="nombre" value="apodo"> <span>Mi apodo: <b id="optApodo"></b></span></label>
+        </fieldset>
+        <button class="btn" id="imprimir" type="button">🖨️ Imprimir o guardar en PDF</button>
+        <p class="muted" id="sinApodo" hidden style="margin:0;width:100%">¿Quieres usar un apodo? Escríbelo en <a href="app.html">Mi perfil</a>.</p>
+      </div>
+
+      <div class="hoja" id="hoja">
+        <div class="marco"></div><div class="marco2"></div>
+        <div class="sello" aria-hidden="true">KRONOS<br>✓</div>
+        <div class="cont">
+          <div class="logo"><img src="assets/img/logo.png" alt="">Kronos<span>Medicine</span></div>
+          <h1>Reconocimiento</h1>
+          <p class="otorga">KronosMedicine otorga el presente reconocimiento a</p>
+          <p class="nombre" id="certNombre"></p>
+          <p class="motivo">por haber concluido el curso <b id="certCurso"></b>, con <span id="certDetalle"></span>, en la plataforma de estudio KronosMedicine.</p>
+          <div class="pie">
+            <span>Fecha: <b id="certFecha"></b><br>Folio: <span id="certFolio"></span></span>
+            <span class="firma"><i></i>KronosMedicine</span>
+            <span style="text-align:right">Reconocimiento de participación.<br>No tiene valor curricular oficial.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { db, requireUser } from "./assets/js/firebase.js";
+    import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
+    const $ = (id) => document.getElementById(id);
+    const CURSO = (new URLSearchParams(location.search).get('curso') || '').replace(/[^a-z0-9-]/gi, '');
+    const estado = (html) => { $('estado').innerHTML = html; $('estado').hidden = false; $('listo').hidden = true; };
+
+    requireUser(async (user) => {
+      if (!CURSO) { estado('<p>No se indicó el curso.</p>'); return; }
+      $('volver').href = `curso.html?id=${encodeURIComponent(CURSO)}`;
+      let curso, perfil = {};
+      try { curso = await fetch(`content/${CURSO}.json`).then((r) => { if (!r.ok) throw 0; return r.json(); }); }
+      catch (e) { estado('<p>No se encontró el curso.</p>'); return; }
+      try { const s = await getDoc(doc(db, 'users', user.uid)); perfil = s.exists() ? s.data() : {}; } catch (e) { /* sin conexión: se usa lo local */ }
+      // Avance: el de la cuenta más el de este navegador.
+      const hechos = new Set((perfil.progreso && perfil.progreso[CURSO]) || []);
+      try { JSON.parse(localStorage.getItem(`kronos-${CURSO}-hecho`) || '[]').forEach((x) => hechos.add(x)); } catch (e) { /* sin almacenamiento */ }
+      let total = 0, listos = 0;
+      curso.modulos.forEach((m) => m.actividades.forEach((a, i) => { total += a.minutos; if (hechos.has(`${m.id}-${i}`)) listos += a.minutos; }));
+      const pct = Math.round((listos / total) * 100);
+      const titulo = curso.titulo.replace(/\s*\((experimental|especial)\)/i, '');
+      if (pct < 100) {
+        estado(`<h2 style="margin-top:0">Aún no terminas ${titulo}</h2><p class="muted">Llevas ${pct}% de la ruta de estudio. Al completar todas las actividades podrás imprimir tu reconocimiento.</p><div class="bar"><i style="width:${pct}%"></i></div><a class="btn" href="curso.html?id=${encodeURIComponent(CURSO)}#clases">Continuar el curso</a>`);
+        return;
+      }
+      const real = (perfil.nombre || user.displayName || user.email.split('@')[0]).trim();
+      const apodo = (perfil.apodo || '').trim();
+      $('optReal').textContent = real;
+      if (apodo) $('optApodo').textContent = apodo; else { $('lblApodo').hidden = true; $('sinApodo').hidden = false; }
+      const horas = Math.round(curso.duracionMin / 60 * 10) / 10;
+      $('certCurso').textContent = titulo;
+      $('certDetalle').textContent = `${curso.modulos.length} módulos y ${String(horas).replace('.', ',')} horas de estudio`;
+      $('certFecha').textContent = new Date().toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' });
+      // Folio corto y estable para este alumno y este curso.
+      let h = 0; for (const c of user.uid + CURSO) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+      $('certFolio').textContent = `KM-${CURSO.slice(0, 3).toUpperCase()}-${h.toString(36).toUpperCase().padStart(7, '0')}`;
+      const pintar = () => { $('certNombre').textContent = document.querySelector('input[name="nombre"]:checked').value === 'apodo' && apodo ? apodo : real; };
+      document.querySelectorAll('input[name="nombre"]').forEach((r) => r.addEventListener('change', pintar));
+      pintar();
+      $('imprimir').addEventListener('click', () => window.print());
+      $('estado').hidden = true; $('listo').hidden = false;
+    });
+  </script>
+</body>
+</html>
