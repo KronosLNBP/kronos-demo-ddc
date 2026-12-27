@@ -39,10 +39,12 @@ def construir(cid):
     for i, m in enumerate(M, 1):
         mid = f"m{i}"
         corto = m.get("corto", m["titulo"])
-        acts = [
+        acts = [] if C.get("sinVideos") else [
             {"tipo": "video", "titulo": f"Clase: {m['titulo']}", "minutos": m.get("video", 8), "destino": ""},
-            {"tipo": "lectura", "titulo": f"Resumen: {corto}", "minutos": m.get("lectura", 5), "destino": mid},
         ]
+        # Cursos especiales y la mayoría de los experimentales no llevan videos ("sinVideos": True en CURSO):
+        # solo se hacen videos con fuentes verificadas (los mapas del Dr. Díaz Campuzano).
+        acts.append({"tipo": "lectura", "titulo": f"Resumen: {corto}", "minutos": m.get("lectura", 5), "destino": mid})
         if m.get("infografia"):
             acts.append({"tipo": "infografia", "titulo": m["infografia"][0], "minutos": 3, "destino": m["infografia"][1]})
         acts += [

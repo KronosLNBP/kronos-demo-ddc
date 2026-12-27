@@ -8,10 +8,11 @@ INF = ("Infografía: Medicina alternativa de un vistazo", "infografia")
 ALG = ("Diagrama: un paciente usa una terapia alternativa", "algoritmo")
 
 CURSO = {
-    "titulo": "Medicina alternativa y homeopatía: lo que dice la evidencia",
-    "subtitulo": "Curso secreto: qué son la medicina alternativa, complementaria e integrativa, la homeopatía, la herbolaria, la acupuntura y la medicina tradicional mexicana, cómo se evalúan y cómo hablar de ellas con los pacientes",
+    "titulo": "Medicina alternativa y homeopatía: lo que dice la evidencia (especial)",
+    "sinVideos": True,
+    "subtitulo": "Curso secreto y especial, sin videos: qué son la medicina alternativa, complementaria e integrativa, la homeopatía, la herbolaria, la acupuntura y la medicina tradicional mexicana, cómo se evalúan y cómo hablar de ellas con los pacientes",
     "especialidad": "Medicina alternativa y complementaria",
-    "nivel": "Curso secreto · introducción",
+    "nivel": "Curso secreto · curso especial",
     "palabrasClave": ["Complementaria e integrativa", "Efecto placebo", "Homeopatía", "Herbolaria e interacciones", "Acupuntura", "Medicina tradicional mexicana", "Pseudociencia"],
     "infografias": [
         {"id": "infografia", "titulo": "Medicina alternativa de un vistazo", "imagen": "assets/img/infografias/medicina-alternativa-infografia.svg", "alt": "Infografía de Medicina alternativa y homeopatía con la perla de cada tema"},

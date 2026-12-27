@@ -4,7 +4,7 @@
   "titulo": "Historia de la medicina (especial)",
   "subtitulo": "Curso especial de conocimiento histórico: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
   "especialidad": "Humanidades médicas",
-  "duracionMin": 331,
+  "duracionMin": 219,
   "nivel": "Introducción · curso especial (conocimiento histórico)",
   "palabrasClave": [
     "Hipócrates y los humores",
@@ -75,7 +75,7 @@
     {
       "id": "m1",
       "titulo": "La medicina en la prehistoria y las primeras civilizaciones",
-      "minutos": 25,
+      "minutos": 17,
       "video": "",
       "objetivos": [
         "Describir las prácticas curativas más antiguas",
@@ -88,12 +88,6 @@
         "Papiros médicos de Egipto"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: La medicina en la prehistoria y las primeras civilizaciones",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Primeras civilizaciones",
@@ -123,7 +117,7 @@
     {
       "id": "m2",
       "titulo": "La medicina en la India y en China",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Identificar los textos y conceptos básicos de la medicina india y china",
@@ -136,12 +130,6 @@
         "Acupuntura y herbolaria"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: La medicina en la India y en China",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: India y China",
@@ -165,7 +153,7 @@
     {
       "id": "m3",
       "titulo": "Grecia: Hipócrates y el nacimiento de la medicina racional",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar el cambio de la medicina mágica a la racional",
@@ -178,12 +166,6 @@
         "Juramento hipocrático"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Grecia: Hipócrates y el nacimiento de la medicina racional",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Hipócrates",
@@ -207,7 +189,7 @@
     {
       "id": "m4",
       "titulo": "Roma: Galeno y la medicina del Imperio",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir los aportes y errores de Galeno",
@@ -220,12 +202,6 @@
         "Acueductos e higiene pública"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Roma: Galeno y la medicina del Imperio",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Galeno",
@@ -249,7 +225,7 @@
     {
       "id": "m5",
       "titulo": "Edad Media: medicina islámica, monasterios y universidades",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Reconocer el papel de la medicina islámica en conservar y ampliar el saber",
@@ -263,12 +239,6 @@
         "Peste negra y cuarentena"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Edad Media: medicina islámica, monasterios y universidades",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Edad Media",
@@ -292,7 +262,7 @@
     {
       "id": "m6",
       "titulo": "La medicina en el México prehispánico y virreinal",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir la medicina mexica y sus aportes",
@@ -306,12 +276,6 @@
         "Expedición Balmis"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: La medicina en el México prehispánico y virreinal",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: México antiguo",
@@ -335,7 +299,7 @@
     {
       "id": "m7",
       "titulo": "Renacimiento y siglo XVII: anatomía, circulación y microscopio",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar cómo Vesalio y Harvey cambiaron la medicina",
@@ -349,12 +313,6 @@
         "Leeuwenhoek y Malpighi"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Renacimiento y siglo XVII: anatomía, circulación y microscopio",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Renacimiento",
@@ -378,7 +336,7 @@
     {
       "id": "m8",
       "titulo": "Siglo XVIII: la primera vacuna y la clínica científica",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar el origen de la vacunación",
@@ -391,12 +349,6 @@
         "James Lind y el escorbuto"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Siglo XVIII: la primera vacuna y la clínica científica",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Siglo XVIII",
@@ -420,7 +372,7 @@
     {
       "id": "m9",
       "titulo": "Siglo XIX: microbios, higiene y antisepsia",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar la teoría microbiana de la enfermedad",
@@ -434,12 +386,6 @@
         "Lister y la antisepsia"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Siglo XIX: microbios, higiene y antisepsia",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Teoría microbiana",
@@ -463,7 +409,7 @@
     {
       "id": "m10",
       "titulo": "Siglo XIX: estetoscopio, anestesia y rayos X",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Reconocer los inventos que transformaron el diagnóstico",
@@ -476,12 +422,6 @@
         "Röntgen y los rayos X"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Siglo XIX: estetoscopio, anestesia y rayos X",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Anestesia y rayos X",
@@ -505,7 +445,7 @@
     {
       "id": "m11",
       "titulo": "Siglo XX: antibióticos, insulina, ADN y vacunas",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Identificar los grandes descubrimientos médicos del siglo XX",
@@ -519,12 +459,6 @@
         "Erradicación de la viruela"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Siglo XX: antibióticos, insulina, ADN y vacunas",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Siglo XX",
@@ -548,7 +482,7 @@
     {
       "id": "m12",
       "titulo": "La medicina en el México moderno",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir la formación del sistema de salud mexicano",
@@ -561,12 +495,6 @@
         "Luis Miramontes y la noretisterona"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: La medicina en el México moderno",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: México moderno",
@@ -590,7 +518,7 @@
     {
       "id": "m13",
       "titulo": "Bioética: los derechos del paciente en la historia",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar por qué surgieron los códigos de ética en investigación",
@@ -604,12 +532,6 @@
         "Consentimiento informado"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Bioética: los derechos del paciente en la historia",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Bioética",
@@ -633,7 +555,7 @@
     {
       "id": "m14",
       "titulo": "La medicina de hoy y del futuro",
-      "minutos": 42,
+      "minutos": 34,
       "video": "",
       "objetivos": [
         "Explicar qué es la medicina basada en evidencia",
@@ -647,12 +569,6 @@
         "Inteligencia artificial en medicina"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: La medicina de hoy y del futuro",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Medicina actual",
@@ -1856,5 +1772,6 @@
         "archivo": "assets/descargas/historia-medicina_hoja.pdf"
       }
     ]
-  }
+  },
+  "sinVideos": true
 }

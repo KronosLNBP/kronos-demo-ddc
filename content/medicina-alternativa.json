@@ -1,11 +1,11 @@
 {
   "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
   "id": "medicina-alternativa",
-  "titulo": "Medicina alternativa y homeopatía: lo que dice la evidencia",
-  "subtitulo": "Curso secreto: qué son la medicina alternativa, complementaria e integrativa, la homeopatía, la herbolaria, la acupuntura y la medicina tradicional mexicana, cómo se evalúan y cómo hablar de ellas con los pacientes",
+  "titulo": "Medicina alternativa y homeopatía: lo que dice la evidencia (especial)",
+  "subtitulo": "Curso secreto y especial, sin videos: qué son la medicina alternativa, complementaria e integrativa, la homeopatía, la herbolaria, la acupuntura y la medicina tradicional mexicana, cómo se evalúan y cómo hablar de ellas con los pacientes",
   "especialidad": "Medicina alternativa y complementaria",
-  "duracionMin": 290,
-  "nivel": "Curso secreto · introducción",
+  "duracionMin": 194,
+  "nivel": "Curso secreto · curso especial",
   "palabrasClave": [
     "Complementaria e integrativa",
     "Efecto placebo",
@@ -75,7 +75,7 @@
     {
       "id": "m1",
       "titulo": "Medicina alternativa, complementaria e integrativa: qué es cada una",
-      "minutos": 25,
+      "minutos": 17,
       "video": "",
       "objetivos": [
         "Distinguir medicina alternativa, complementaria, integrativa y tradicional",
@@ -89,12 +89,6 @@
         "Por qué las usan los pacientes"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Medicina alternativa, complementaria e integrativa: qué es cada una",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Definiciones",
@@ -124,7 +118,7 @@
     {
       "id": "m2",
       "titulo": "Cómo saber si una terapia funciona",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar por qué una persona puede mejorar sin que la terapia funcione",
@@ -138,12 +132,6 @@
         "Revisiones sistemáticas"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Cómo saber si una terapia funciona",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Evaluar la evidencia",
@@ -167,7 +155,7 @@
     {
       "id": "m3",
       "titulo": "Homeopatía: origen y principios",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir el origen y los principios de la homeopatía",
@@ -181,12 +169,6 @@
         "La 'memoria del agua'"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Homeopatía: origen y principios",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Homeopatía: principios",
@@ -210,7 +192,7 @@
     {
       "id": "m4",
       "titulo": "Homeopatía: qué dice la evidencia y cuál es su situación en México",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Resumir la evidencia sobre la eficacia de la homeopatía",
@@ -224,12 +206,6 @@
         "Situación en México"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Homeopatía: qué dice la evidencia y cuál es su situación en México",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Homeopatía: evidencia",
@@ -253,7 +229,7 @@
     {
       "id": "m5",
       "titulo": "Herbolaria y fitoterapia",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Reconocer el valor y los riesgos de las plantas medicinales",
@@ -267,12 +243,6 @@
         "Herbolaria en México"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Herbolaria y fitoterapia",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Herbolaria",
@@ -296,7 +266,7 @@
     {
       "id": "m6",
       "titulo": "Acupuntura",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir la acupuntura y su base tradicional",
@@ -310,12 +280,6 @@
         "Uso responsable"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Acupuntura",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Acupuntura",
@@ -339,7 +303,7 @@
     {
       "id": "m7",
       "titulo": "Manipulación de la columna, masaje y otras terapias manuales",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir las terapias manuales más usadas",
@@ -353,12 +317,6 @@
         "Señales de alarma"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Manipulación de la columna, masaje y otras terapias manuales",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Terapias manuales",
@@ -382,7 +340,7 @@
     {
       "id": "m8",
       "titulo": "Suplementos, vitaminas y productos 'milagro'",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Distinguir los suplementos útiles de los innecesarios",
@@ -396,12 +354,6 @@
         "Productos adulterados"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Suplementos, vitaminas y productos 'milagro'",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Suplementos",
@@ -425,7 +377,7 @@
     {
       "id": "m9",
       "titulo": "Terapias mente-cuerpo: meditación, yoga y tai chi",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Describir las terapias mente-cuerpo más estudiadas",
@@ -439,12 +391,6 @@
         "Límites"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Terapias mente-cuerpo: meditación, yoga y tai chi",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Mente-cuerpo",
@@ -468,7 +414,7 @@
     {
       "id": "m10",
       "titulo": "Medicina tradicional mexicana",
-      "minutos": 22,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Reconocer prácticas de la medicina tradicional mexicana",
@@ -482,12 +428,6 @@
         "Enfoque intercultural"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Medicina tradicional mexicana",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Medicina tradicional mexicana",
@@ -511,7 +451,7 @@
     {
       "id": "m11",
       "titulo": "Cómo hablar con un paciente que usa terapias alternativas",
-      "minutos": 25,
+      "minutos": 17,
       "video": "",
       "objetivos": [
         "Aplicar una entrevista respetuosa sobre terapias alternativas",
@@ -525,12 +465,6 @@
         "Decisión compartida"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Cómo hablar con un paciente que usa terapias alternativas",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Hablar con el paciente",
@@ -560,7 +494,7 @@
     {
       "id": "m12",
       "titulo": "Pseudociencia, fraude y ética",
-      "minutos": 42,
+      "minutos": 34,
       "video": "",
       "objetivos": [
         "Reconocer las señales de alerta de la pseudociencia",
@@ -574,12 +508,6 @@
         "El deber de informar"
       ],
       "actividades": [
-        {
-          "tipo": "video",
-          "titulo": "Clase: Pseudociencia, fraude y ética",
-          "minutos": 8,
-          "destino": ""
-        },
         {
           "tipo": "lectura",
           "titulo": "Resumen: Pseudociencia y ética",

@@ -6,6 +6,7 @@ ALG = ("Diagrama: línea del tiempo de la medicina", "algoritmo")
 
 CURSO = {
     "titulo": "Historia de la medicina (especial)",
+    "sinVideos": True,
     "subtitulo": "Curso especial de conocimiento histórico: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
     "especialidad": "Humanidades médicas",
     "nivel": "Introducción · curso especial (conocimiento histórico)",
