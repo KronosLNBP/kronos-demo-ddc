@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "7.20",
+  "actual": "7.21",
   "historial": [
+    {
+      "version": "7.21",
+      "fecha": "27 de diciembre de 2026",
+      "cambios": "Mejora nocturna: 30 términos nuevos de Cirugía en el glosario (signo de Murphy, tríada de Charcot, péntada de Reynolds, escala de Alvarado, clasificación de Hinchey, fórmula de Parkland, regla de los 9, triángulo de Hesselbach, hernia de Richter, cricotiroidotomía, hematoma epidural y subdural, choque neurogénico, síndrome de Brown-Séquard, entre otros)."
+    },
     {
       "version": "7.20",
       "fecha": "26 de diciembre de 2026",

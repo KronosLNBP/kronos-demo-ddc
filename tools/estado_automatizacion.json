@@ -60,7 +60,7 @@
     "investigacion",
     "medicina-basica"
   ],
-  "ultima_mejora_nocturna": "2026-12-26",
+  "ultima_mejora_nocturna": "2026-12-27",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -152,6 +152,11 @@
     {
       "curso": "metabolismo",
       "fecha": "2026-12-26",
+      "terminos": 30
+    },
+    {
+      "curso": "cirugia",
+      "fecha": "2026-12-27",
       "terminos": 30
     }
   ],

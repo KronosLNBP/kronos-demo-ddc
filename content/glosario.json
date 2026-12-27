@@ -5939,6 +5939,323 @@
         "lipasa sensible a hormonas"
       ],
       "definicion": "Enzima del tejido graso que rompe los triglicéridos guardados para liberar ácidos grasos que sirvan de energía. La activan el ayuno, el glucagón y la adrenalina, y la frena la insulina."
+    },
+    {
+      "id": "regla-de-los-9",
+      "termino": "Regla de los 9",
+      "categoria": "Exploración",
+      "formas": [
+        "regla de los 9",
+        "regla de los nueve",
+        "Lund-Browder"
+      ],
+      "definicion": "Método rápido para calcular qué porcentaje del cuerpo está quemado en un adulto: cabeza 9 %, cada brazo 9 %, cada pierna 18 %, frente y espalda del tronco 18 % cada uno y genitales 1 %. En niños se usa la tabla de Lund-Browder, porque la cabeza ocupa más proporción."
+    },
+    {
+      "id": "signo-de-murphy",
+      "termino": "Signo de Murphy",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Murphy",
+        "Murphy ecográfico",
+        "Murphy"
+      ],
+      "definicion": "Al presionar bajo las costillas del lado derecho mientras el paciente toma aire, este frena de golpe la inspiración por dolor. Sugiere inflamación de la vesícula (colecistitis); también puede buscarse presionando con el transductor del ultrasonido."
+    },
+    {
+      "id": "triada-de-charcot",
+      "termino": "Tríada de Charcot",
+      "categoria": "Clínica",
+      "formas": [
+        "tríada de Charcot",
+        "triada de Charcot",
+        "Charcot"
+      ],
+      "definicion": "Combinación de fiebre, ictericia (piel amarilla) y dolor en la parte alta derecha del abdomen. Hace sospechar colangitis, una infección de la vía biliar obstruida que requiere antibiótico y drenaje."
+    },
+    {
+      "id": "pentada-de-reynolds",
+      "termino": "Péntada de Reynolds",
+      "categoria": "Clínica",
+      "formas": [
+        "péntada de Reynolds",
+        "pentada de Reynolds",
+        "Reynolds"
+      ],
+      "definicion": "Los tres datos de la tríada de Charcot más hipotensión y confusión. Indica una colangitis grave con infección generalizada, que necesita drenar la vía biliar de urgencia."
+    },
+    {
+      "id": "colecistectomia",
+      "termino": "Colecistectomía",
+      "categoria": "Procedimientos",
+      "formas": [
+        "colecistectomía",
+        "colecistectomías",
+        "colecistectomía laparoscópica"
+      ],
+      "definicion": "Cirugía para quitar la vesícula biliar. Casi siempre se hace por laparoscopia, con pequeñas incisiones, y es el tratamiento definitivo de los cálculos que dan síntomas y de la colecistitis."
+    },
+    {
+      "id": "clasificacion-de-hinchey",
+      "termino": "Clasificación de Hinchey",
+      "categoria": "Clínica",
+      "formas": [
+        "clasificación de Hinchey",
+        "Hinchey"
+      ],
+      "definicion": "Forma de ordenar la diverticulitis complicada en cuatro grados, desde un absceso pequeño junto al colon hasta la peritonitis con pus o materia fecal. Ayuda a decidir entre antibiótico, drenaje o cirugía urgente."
+    },
+    {
+      "id": "escala-de-alvarado",
+      "termino": "Escala de Alvarado",
+      "categoria": "Exploración",
+      "formas": [
+        "escala de Alvarado",
+        "Alvarado"
+      ],
+      "definicion": "Puntaje de 10 puntos que suma síntomas, signos y leucocitos para estimar qué tan probable es una apendicitis. Un puntaje alto apoya la cirugía y uno intermedio indica pedir un estudio de imagen."
+    },
+    {
+      "id": "formula-de-parkland",
+      "termino": "Fórmula de Parkland",
+      "categoria": "Procedimientos",
+      "formas": [
+        "fórmula de Parkland",
+        "formula de Parkland",
+        "Parkland"
+      ],
+      "definicion": "Cálculo de los líquidos que necesita una persona con quemaduras extensas en las primeras 24 horas: 4 mL por kilo de peso por cada porcentaje de superficie quemada. La mitad se pasa en las primeras 8 horas."
+    },
+    {
+      "id": "triangulo-de-hesselbach",
+      "termino": "Triángulo de Hesselbach",
+      "categoria": "Anatomía",
+      "formas": [
+        "triángulo de Hesselbach",
+        "triangulo de Hesselbach",
+        "Hesselbach"
+      ],
+      "definicion": "Zona débil de la pared baja del abdomen, por dentro de los vasos epigástricos. Por ahí salen las hernias inguinales directas, más comunes en hombres mayores."
+    },
+    {
+      "id": "hernia-de-richter",
+      "termino": "Hernia de Richter",
+      "categoria": "Clínica",
+      "formas": [
+        "hernia de Richter",
+        "Richter"
+      ],
+      "definicion": "Hernia en la que queda atrapada solo una parte de la pared del intestino, no todo su contorno. Puede estrangularse y dañar el intestino sin causar una oclusión completa, por eso es engañosa."
+    },
+    {
+      "id": "hernia-de-littre",
+      "termino": "Hernia de Littré",
+      "categoria": "Clínica",
+      "formas": [
+        "hernia de Littré",
+        "hernia de Littre",
+        "Littré"
+      ],
+      "definicion": "Hernia cuyo contenido es un divertículo de Meckel, una pequeña bolsa del intestino delgado que algunas personas tienen desde el nacimiento."
+    },
+    {
+      "id": "regla-de-goodsall",
+      "termino": "Regla de Goodsall",
+      "categoria": "Exploración",
+      "formas": [
+        "regla de Goodsall",
+        "Goodsall"
+      ],
+      "definicion": "Guía para predecir el trayecto de una fístula perianal según dónde está su orificio externo: si está por delante del ano suele ir en línea recta, y si está por detrás suele curvarse hacia la línea media posterior."
+    },
+    {
+      "id": "triada-de-rigler",
+      "termino": "Tríada de Rigler",
+      "categoria": "Estudios",
+      "formas": [
+        "tríada de Rigler",
+        "triada de Rigler",
+        "Rigler"
+      ],
+      "definicion": "Tres hallazgos de imagen que sugieren íleo biliar: aire dentro de la vía biliar, intestino obstruido y un cálculo fuera de su lugar, casi siempre en el intestino delgado."
+    },
+    {
+      "id": "cricotiroidotomia",
+      "termino": "Cricotiroidotomía",
+      "categoria": "Procedimientos",
+      "formas": [
+        "cricotiroidotomía",
+        "cricotiroidotomia",
+        "cricotiroidotomía quirúrgica",
+        "cricotiroidotomía con aguja"
+      ],
+      "definicion": "Abertura de urgencia en la membrana que une los cartílagos tiroides y cricoides, en el cuello, para que entre aire cuando no se puede intubar ni ventilar. En niños pequeños se prefiere hacerla con aguja."
+    },
+    {
+      "id": "sindrome-de-brown-sequard",
+      "termino": "Síndrome de Brown-Séquard",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Brown-Séquard",
+        "Brown-Séquard",
+        "Brown-Sequard"
+      ],
+      "definicion": "Lesión de la mitad de la médula espinal, a menudo por una herida penetrante. Del mismo lado se pierde la fuerza y la sensación de posición; del lado contrario se pierde la sensibilidad al dolor y a la temperatura."
+    },
+    {
+      "id": "fractura-de-chance",
+      "termino": "Fractura de Chance",
+      "categoria": "Clínica",
+      "formas": [
+        "fractura de Chance"
+      ],
+      "definicion": "Fractura horizontal de una vértebra lumbar o torácica baja causada por flexión brusca, típica de choques con cinturón de seguridad solo abdominal. Con frecuencia se acompaña de lesiones del intestino o de otros órganos del abdomen."
+    },
+    {
+      "id": "escala-de-braden",
+      "termino": "Escala de Braden",
+      "categoria": "Exploración",
+      "formas": [
+        "escala de Braden",
+        "Braden"
+      ],
+      "definicion": "Herramienta de enfermería que califica percepción, humedad, actividad, movilidad, nutrición y roce para estimar el riesgo de úlceras por presión. Entre menor es el puntaje, mayor es el riesgo."
+    },
+    {
+      "id": "procedimiento-de-hartmann",
+      "termino": "Procedimiento de Hartmann",
+      "categoria": "Procedimientos",
+      "formas": [
+        "procedimiento de Hartmann",
+        "operación de Hartmann",
+        "Hartmann"
+      ],
+      "definicion": "Cirugía de urgencia en la que se quita el tramo enfermo del colon, se cierra el recto y se saca el extremo del colon a la piel como colostomía. Se usa en peritonitis por diverticulitis perforada; meses después puede reconectarse."
+    },
+    {
+      "id": "hernia-de-spiegel",
+      "termino": "Hernia de Spiegel",
+      "categoria": "Clínica",
+      "formas": [
+        "hernia de Spiegel",
+        "Spiegel"
+      ],
+      "definicion": "Hernia poco común que sale por el borde lateral del músculo recto del abdomen, por debajo del ombligo. Suele ser pequeña y difícil de palpar, por lo que a veces se necesita ultrasonido o tomografía."
+    },
+    {
+      "id": "signo-de-howship-romberg",
+      "termino": "Signo de Howship-Romberg",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Howship-Romberg",
+        "Howship-Romberg"
+      ],
+      "definicion": "Dolor en la cara interna del muslo que empeora al rotar la cadera, por compresión del nervio obturador. Orienta a una hernia obturatriz, sobre todo en mujeres mayores y delgadas."
+    },
+    {
+      "id": "formula-de-winter",
+      "termino": "Fórmula de Winter",
+      "categoria": "Laboratorio",
+      "formas": [
+        "fórmula de Winter",
+        "formula de Winter",
+        "Winter"
+      ],
+      "definicion": "Cálculo que indica cuánto debería bajar el CO2 de la sangre para compensar una acidosis metabólica: 1.5 × bicarbonato + 8 (± 2). Si el valor medido no coincide, hay otro trastorno respiratorio agregado."
+    },
+    {
+      "id": "esfinterotomia",
+      "termino": "Esfinterotomía",
+      "categoria": "Procedimientos",
+      "formas": [
+        "esfinterotomía",
+        "esfinterotomía lateral interna",
+        "esfinterotomia"
+      ],
+      "definicion": "Corte controlado de una parte del músculo que cierra el ano por dentro (esfínter interno) para relajarlo. Es la cirugía de elección para la fisura anal crónica que no mejora con tratamiento médico."
+    },
+    {
+      "id": "fistulotomia",
+      "termino": "Fistulotomía",
+      "categoria": "Procedimientos",
+      "formas": [
+        "fistulotomía",
+        "fistulotomia"
+      ],
+      "definicion": "Cirugía que abre a lo largo el trayecto de una fístula perianal para que cicatrice desde el fondo. Se usa en fístulas bajas, que atraviesan poco músculo del esfínter y no ponen en riesgo la continencia."
+    },
+    {
+      "id": "hematoma-epidural",
+      "termino": "Hematoma epidural",
+      "categoria": "Clínica",
+      "formas": [
+        "hematoma epidural",
+        "hematomas epidurales",
+        "epidural"
+      ],
+      "definicion": "Sangrado entre el cráneo y la duramadre, casi siempre de la arteria meníngea media tras un golpe en la sien. En la tomografía se ve como una lente biconvexa y es una urgencia quirúrgica."
+    },
+    {
+      "id": "hematoma-subdural",
+      "termino": "Hematoma subdural",
+      "categoria": "Clínica",
+      "formas": [
+        "hematoma subdural",
+        "hematomas subdurales",
+        "subdural"
+      ],
+      "definicion": "Sangrado entre la duramadre y el cerebro por ruptura de venas puente. En la tomografía tiene forma de media luna; es más común en adultos mayores y en personas que toman anticoagulantes o beben alcohol."
+    },
+    {
+      "id": "choque-neurogenico",
+      "termino": "Choque neurogénico",
+      "categoria": "Clínica",
+      "formas": [
+        "choque neurogénico",
+        "choque neurogenico"
+      ],
+      "definicion": "Caída de la presión con pulso lento y piel caliente por una lesión alta de la médula espinal, que apaga los nervios que mantienen el tono de los vasos sanguíneos. No debe confundirse con el choque por sangrado."
+    },
+    {
+      "id": "signo-de-rovsing",
+      "termino": "Signo de Rovsing",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Rovsing",
+        "Rovsing"
+      ],
+      "definicion": "Dolor en la parte baja derecha del abdomen al presionar la parte baja izquierda. Apoya el diagnóstico de apendicitis."
+    },
+    {
+      "id": "intervalo-lucido",
+      "termino": "Intervalo lúcido",
+      "categoria": "Clínica",
+      "formas": [
+        "intervalo lúcido",
+        "intervalo lucido"
+      ],
+      "definicion": "Periodo en que una persona que se golpeó la cabeza despierta y parece estar bien antes de volver a perder el conocimiento. Es típico del hematoma epidural."
+    },
+    {
+      "id": "ringer-lactato",
+      "termino": "Ringer lactato",
+      "categoria": "Farmacología",
+      "formas": [
+        "Ringer lactato",
+        "lactato de Ringer",
+        "solución de Ringer lactato"
+      ],
+      "definicion": "Suero intravenoso con sodio, potasio, calcio y lactato en cantidades parecidas a las de la sangre. Se usa para reponer líquidos en sangrados, quemaduras y deshidratación."
+    },
+    {
+      "id": "hernia-obturatriz",
+      "termino": "Hernia obturatriz",
+      "categoria": "Clínica",
+      "formas": [
+        "hernia obturatriz",
+        "hernias obturatrices"
+      ],
+      "definicion": "Hernia que sale por el agujero obturador de la pelvis. Es rara, afecta sobre todo a mujeres mayores y delgadas, y suele descubrirse cuando ya causa una oclusión intestinal."
     }
   ]
 }
