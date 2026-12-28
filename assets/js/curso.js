@@ -180,9 +180,11 @@ function mostrarSeccion() {
     sub = `Sección ${idx + 1} de ${secs.length}`;
     if (secs[idx + 1]) sigTxt = secs[idx + 1].titulo;
   }
-  $('ubiTitulo').textContent = titulo; $('ubiSub').textContent = `${sub} · ${DATA.titulo}`;
+  $('ubiTitulo').textContent = titulo; $('ubiSub').textContent = sub;
+  // El nombre del curso va aparte para ocultarlo en celular y dejar espacio al título.
+  const ubiCurso = document.createElement('span'); ubiCurso.className = 'ubi-curso'; ubiCurso.textContent = ` · ${DATA.titulo}`; $('ubiSub').appendChild(ubiCurso);
   $('ubiAnt').disabled = !ant; $('ubiAnt').onclick = ant;
-  $('ubiSig').disabled = !sig; $('ubiSig').onclick = sig; $('ubiSigTxt').textContent = sigTxt;
+  $('ubiSig').disabled = !sig; $('ubiSig').onclick = sig; $('ubiSigTxt').textContent = sigTxt; $('ubiSig').setAttribute('aria-label', sigTxt);
   $('ubiModulos').hidden = s.id !== 'clases';
 
   const mismaSeccion = seccionPrevia === s.id;

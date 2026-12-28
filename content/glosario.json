@@ -6256,6 +6256,293 @@
         "hernias obturatrices"
       ],
       "definicion": "Hernia que sale por el agujero obturador de la pelvis. Es rara, afecta sobre todo a mujeres mayores y delgadas, y suele descubrirse cuando ya causa una oclusión intestinal."
+    },
+    {
+      "id": "mareo-cinetico",
+      "termino": "Mareo cinético",
+      "categoria": "Clínica",
+      "formas": [
+        "mareo cinético",
+        "mareo por movimiento",
+        "mareos cinéticos"
+      ],
+      "definicion": "Malestar con palidez, sudor frío, náusea y vómito que aparece al viajar en barco, auto o avión. Se produce porque el oído interno siente movimiento mientras la vista no lo ve, y el cerebro recibe señales que no coinciden."
+    },
+    {
+      "id": "escopolamina",
+      "termino": "Escopolamina",
+      "categoria": "Farmacología",
+      "formas": [
+        "escopolamina"
+      ],
+      "definicion": "Medicamento que bloquea la acetilcolina y previene el mareo por movimiento; en viajes se usa como parche detrás de la oreja horas antes de salir. Causa boca seca y somnolencia, y puede confundir a los adultos mayores."
+    },
+    {
+      "id": "dimenhidrinato",
+      "termino": "Dimenhidrinato",
+      "categoria": "Farmacología",
+      "formas": [
+        "dimenhidrinato"
+      ],
+      "definicion": "Antihistamínico que se toma antes de viajar para prevenir náusea y vómito por movimiento. Da sueño, por lo que quien lo toma no debe manejar ni operar maquinaria."
+    },
+    {
+      "id": "meclizina",
+      "termino": "Meclizina",
+      "categoria": "Farmacología",
+      "formas": [
+        "meclizina"
+      ],
+      "definicion": "Antihistamínico para prevenir y tratar el mareo por movimiento y el vértigo. Su efecto dura más que el de otros fármacos parecidos y también puede causar somnolencia."
+    },
+    {
+      "id": "hipotermia",
+      "termino": "Hipotermia",
+      "categoria": "Clínica",
+      "formas": [
+        "hipotermia",
+        "hipotermias"
+      ],
+      "definicion": "Temperatura central del cuerpo por debajo de 35 °C. Al principio causa temblor y torpeza; al empeorar, el temblor se detiene, baja el estado de alerta y aumenta el riesgo de arritmias graves."
+    },
+    {
+      "id": "choque-por-frio",
+      "termino": "Choque por frío",
+      "categoria": "Fisiología",
+      "formas": [
+        "choque por frío"
+      ],
+      "definicion": "Reacción del primer minuto al caer en agua fría: jadeo involuntario, respiración muy rápida y subida brusca de la presión y el pulso. Es peligrosa porque la persona puede tragar o aspirar agua antes de poder reaccionar."
+    },
+    {
+      "id": "caida-posrescate",
+      "termino": "Caída posrescate",
+      "categoria": "Clínica",
+      "formas": [
+        "caída posrescate"
+      ],
+      "definicion": "Descenso de la temperatura central que continúa después de sacar a una persona con hipotermia del agua o del frío. Por eso se le sigue vigilando y se le maneja con suavidad aunque ya esté a salvo."
+    },
+    {
+      "id": "laringoespasmo",
+      "termino": "Laringoespasmo",
+      "categoria": "Fisiología",
+      "formas": [
+        "laringoespasmo"
+      ],
+      "definicion": "Cierre brusco e involuntario de las cuerdas vocales que impide el paso del aire. Puede ocurrir cuando entra agua u otra sustancia a la laringe y empeora la falta de oxígeno."
+    },
+    {
+      "id": "circulacion-extracorporea",
+      "termino": "Circulación extracorpórea",
+      "categoria": "Procedimientos",
+      "formas": [
+        "circulación extracorpórea"
+      ],
+      "definicion": "Técnica en la que una máquina saca la sangre del cuerpo, la oxigena y, si es necesario, la calienta antes de regresarla. Se usa en cirugía de corazón y para recalentar a pacientes en paro por hipotermia grave."
+    },
+    {
+      "id": "cnidarios",
+      "termino": "Cnidarios",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "cnidarios",
+        "cnidario"
+      ],
+      "definicion": "Grupo de animales marinos, como medusas, anémonas y corales, que tienen células urticantes con pequeños arpones llenos de veneno. Al rozar la piel disparan el veneno y causan dolor, ronchas y a veces reacciones graves."
+    },
+    {
+      "id": "carabela-portuguesa",
+      "termino": "Carabela portuguesa",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "carabela portuguesa"
+      ],
+      "definicion": "Animal marino parecido a una medusa, con una vela azul o morada que flota y tentáculos muy largos y venenosos. Su picadura es muy dolorosa; en ella no se recomienda usar vinagre."
+    },
+    {
+      "id": "cubomedusa",
+      "termino": "Cubomedusa",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "cubomedusa",
+        "cubomedusas"
+      ],
+      "definicion": "Medusa con forma de caja, propia de mares cálidos, cuyo veneno puede ser muy peligroso y en algunas especies mortal. Para su picadura sí se recomienda enjuagar con vinagre."
+    },
+    {
+      "id": "vibrio-vulnificus",
+      "termino": "Vibrio vulnificus",
+      "categoria": "Microbiología",
+      "formas": [
+        "Vibrio vulnificus",
+        "V. vulnificus"
+      ],
+      "definicion": "Bacteria que vive en agua de mar cálida y en mariscos crudos como los ostiones. Puede infectar heridas o pasar a la sangre y es especialmente grave en personas con enfermedad del hígado o diabetes."
+    },
+    {
+      "id": "mycobacterium-marinum",
+      "termino": "Mycobacterium marinum",
+      "categoria": "Microbiología",
+      "formas": [
+        "Mycobacterium marinum",
+        "M. marinum",
+        "granuloma de las peceras"
+      ],
+      "definicion": "Bacteria de agua de mar y de acuarios que entra por pequeñas heridas de la piel. Semanas después forma nódulos en manos o brazos, conocidos como granuloma de las peceras."
+    },
+    {
+      "id": "norovirus",
+      "termino": "Norovirus",
+      "categoria": "Microbiología",
+      "formas": [
+        "norovirus"
+      ],
+      "definicion": "Virus muy contagioso que causa vómito y diarrea de inicio brusco y suele provocar brotes en cruceros, escuelas y hospitales. El gel de alcohol lo elimina mal, por eso se recomienda lavarse con agua y jabón y limpiar con cloro."
+    },
+    {
+      "id": "legionella",
+      "termino": "Legionella",
+      "categoria": "Microbiología",
+      "formas": [
+        "Legionella"
+      ],
+      "definicion": "Bacteria que crece en agua tibia estancada de tuberías, regaderas, tinas de hidromasaje y aire acondicionado. Al respirar gotitas contaminadas puede causar una neumonía grave."
+    },
+    {
+      "id": "ley-de-boyle",
+      "termino": "Ley de Boyle",
+      "categoria": "Fisiología",
+      "formas": [
+        "ley de Boyle"
+      ],
+      "definicion": "Ley física que dice que, a temperatura constante, el volumen de un gas disminuye cuando la presión aumenta y crece cuando la presión baja. Explica por qué el aire del oído y de los pulmones se comprime al bucear y se expande al subir."
+    },
+    {
+      "id": "ley-de-henry",
+      "termino": "Ley de Henry",
+      "categoria": "Fisiología",
+      "formas": [
+        "ley de Henry"
+      ],
+      "definicion": "Ley física que dice que, a mayor presión, más gas se disuelve en un líquido. En el buceo explica por qué los tejidos acumulan nitrógeno en la profundidad y forman burbujas si el buzo sube demasiado rápido."
+    },
+    {
+      "id": "barotrauma",
+      "termino": "Barotrauma",
+      "categoria": "Clínica",
+      "formas": [
+        "barotrauma",
+        "barotraumas"
+      ],
+      "definicion": "Lesión causada por cambios de presión que no se igualan dentro de espacios con aire del cuerpo, como el oído medio, los senos paranasales o los pulmones. Es frecuente al bucear o volar; el más común es el del oído."
+    },
+    {
+      "id": "enfermedad-por-descompresion",
+      "termino": "Enfermedad por descompresión",
+      "categoria": "Clínica",
+      "formas": [
+        "enfermedad por descompresión",
+        "enfermedad descompresiva"
+      ],
+      "definicion": "Problema que aparece cuando el nitrógeno disuelto en los tejidos forma burbujas al bajar la presión demasiado rápido, sobre todo al ascender un buzo. Causa dolor en articulaciones, manchas en la piel y, en casos graves, síntomas neurológicos o respiratorios."
+    },
+    {
+      "id": "embolismo-gaseoso-arterial",
+      "termino": "Embolismo gaseoso arterial",
+      "categoria": "Clínica",
+      "formas": [
+        "embolismo gaseoso arterial",
+        "embolia gaseosa arterial"
+      ],
+      "definicion": "Paso de burbujas de aire a las arterias, por ejemplo cuando un buzo sube aguantando la respiración y se rompen alvéolos. Las burbujas pueden tapar arterias del cerebro y causar síntomas parecidos a un infarto cerebral; es una urgencia."
+    },
+    {
+      "id": "camara-hiperbarica",
+      "termino": "Cámara hiperbárica",
+      "categoria": "Procedimientos",
+      "formas": [
+        "cámara hiperbárica",
+        "cámaras hiperbáricas"
+      ],
+      "definicion": "Cabina cerrada donde se aumenta la presión del aire y el paciente respira oxígeno puro. Se usa para tratar la enfermedad por descompresión, el embolismo gaseoso y la intoxicación por monóxido de carbono, entre otros problemas."
+    },
+    {
+      "id": "espacio-confinado",
+      "termino": "Espacio confinado",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "espacio confinado",
+        "espacios confinados"
+      ],
+      "definicion": "Lugar cerrado, con entrada y salida difíciles y poca ventilación, como tanques, bodegas o cisternas. Puede tener poco oxígeno o gases tóxicos, así que nadie debe entrar sin medir el aire, ventilar y usar equipo de respiración."
+    },
+    {
+      "id": "medevac",
+      "termino": "Evacuación médica (MEDEVAC)",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "MEDEVAC",
+        "evacuación médica"
+      ],
+      "definicion": "Traslado urgente de un paciente desde un barco, plataforma o lugar aislado hacia un hospital, por helicóptero, lancha u otro medio. Se decide comparando la gravedad del paciente con los riesgos del clima y del rescate."
+    },
+    {
+      "id": "consulta-radiomedica",
+      "termino": "Consulta radiomédica",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "consulta radiomédica",
+        "asistencia radiomédica"
+      ],
+      "definicion": "Atención médica a distancia por radio o satélite para barcos sin médico a bordo. Un médico en tierra recibe los datos del paciente y orienta al oficial que lo atiende sobre el tratamiento o una posible evacuación."
+    },
+    {
+      "id": "golpe-de-calor",
+      "termino": "Golpe de calor",
+      "categoria": "Clínica",
+      "formas": [
+        "golpe de calor",
+        "golpes de calor"
+      ],
+      "definicion": "Urgencia en la que la temperatura del cuerpo sube muchísimo y aparecen confusión, convulsiones o pérdida del conocimiento. Se trata enfriando a la persona de inmediato, por ejemplo con agua fría y aire."
+    },
+    {
+      "id": "reglamento-sanitario-internacional",
+      "termino": "Reglamento Sanitario Internacional",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "Reglamento Sanitario Internacional"
+      ],
+      "definicion": "Acuerdo de la Organización Mundial de la Salud que siguen casi todos los países para detectar y frenar enfermedades que puedan cruzar fronteras. Pide controles en puertos y aeropuertos sin frenar más de lo necesario los viajes y el comercio."
+    },
+    {
+      "id": "declaracion-maritima-de-sanidad",
+      "termino": "Declaración marítima de sanidad",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "declaración marítima de sanidad"
+      ],
+      "definicion": "Documento que el capitán entrega a la autoridad sanitaria al llegar a puerto, en el que informa si hubo enfermos, brotes o muertes durante el viaje. Con él se decide si el buque necesita revisión o medidas especiales."
+    },
+    {
+      "id": "torniquete",
+      "termino": "Torniquete",
+      "categoria": "Procedimientos",
+      "formas": [
+        "torniquete",
+        "torniquetes"
+      ],
+      "definicion": "Banda que se aprieta alrededor de un brazo o una pierna, por arriba de una herida, para detener una hemorragia grave que no cede con presión directa. Se anota la hora en que se colocó porque no debe dejarse más tiempo del necesario."
+    },
+    {
+      "id": "telemedicina",
+      "termino": "Telemedicina",
+      "categoria": "Conceptos",
+      "formas": [
+        "telemedicina"
+      ],
+      "definicion": "Atención médica a distancia usando teléfono, radio, internet o satélite. Permite que un especialista revise datos, fotos o estudios de un paciente que está lejos y oriente su tratamiento."
     }
   ]
 }

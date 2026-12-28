@@ -58,9 +58,10 @@
     "historia-medicina",
     "embriologia",
     "investigacion",
-    "medicina-basica"
+    "medicina-basica",
+    "medicina-maritima"
   ],
-  "ultima_mejora_nocturna": "2026-12-27",
+  "ultima_mejora_nocturna": "2026-12-28",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -158,6 +159,11 @@
     {
       "curso": "cirugia",
       "fecha": "2026-12-27",
+      "terminos": 30
+    },
+    {
+      "curso": "medicina-maritima",
+      "fecha": "2026-12-28",
       "terminos": 30
     }
   ],

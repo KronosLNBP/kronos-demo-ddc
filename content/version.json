@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.4",
+  "actual": "8.5",
   "historial": [
+    {
+      "version": "8.5",
+      "fecha": "28 de diciembre de 2026",
+      "cambios": "Glosario: 30 términos nuevos de Medicina marítima (mareo cinético, hipotermia, barotrauma, enfermedad por descompresión, Vibrio vulnificus, consulta radiomédica y más) y nueva categoría Medicina marítima. En celular, la barra de avance de los cursos ya no corta el nombre del módulo ni el botón Siguiente."
+    },
     {
       "version": "8.4",
       "fecha": "27 de diciembre de 2026",

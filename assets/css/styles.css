@@ -520,7 +520,9 @@ body.course { overflow-x: clip; }
 .ubi-btn { min-height: 44px; min-width: 44px; padding: 0 14px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
 .ubi-btn:disabled { opacity: .4; cursor: default; }
 .ubi-sig { background: var(--accent); color: #0b1020; border-color: var(--accent); }
-@media (max-width: 560px) { .ubi-mods span { display: none; } .ubi-sig #ubiSigTxt { max-width: 7.5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .ubi-txt strong { font-size: .92rem; } .ubi-txt span { font-size: .75rem; } }
+.ubi-sig-corto { display: none; }
+/* 28 dic: en celular el botón dice solo "Siguiente" (el destino completo queda en aria-label), se oculta el nombre del curso y el título usa hasta 2 líneas, para que no quede cortado. */
+@media (max-width: 560px) { .ubicacion { gap: 10px; padding-left: 12px; padding-right: 12px; } .ubi-btns { gap: 6px; } .ubi-btn { padding: 0 12px; } .ubi-mods span { display: none; } .ubi-sig #ubiSigTxt { display: none; } .ubi-sig .ubi-sig-corto { display: inline; } .ubi-txt .ubi-curso { display: none; } .ubi-txt strong { font-size: .88rem; line-height: 1.2; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; } .ubi-txt span { font-size: .75rem; } }
 .toc-elevador { max-width: 100%; min-width: 0; box-sizing: border-box; position: sticky; top: 64px; z-index: 20; background: rgba(11,16,32,.95); backdrop-filter: blur(6px); padding: 10px 0; margin-top: -10px; }
 .toc-elevador a.activo { background: var(--accent); color: #0b1020; }
 #resumen article.block { scroll-margin-top: 170px; }
