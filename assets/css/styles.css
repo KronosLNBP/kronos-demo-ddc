@@ -527,3 +527,6 @@ body.course { overflow-x: clip; }
 @media (max-width: 760px) { .toc-elevador { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .toc-elevador::-webkit-scrollbar { display: none; } .toc-elevador a { flex: none; } #resumen article.block { scroll-margin-top: 130px; } }
 .kp-wrap { overflow: hidden; } /* la marca de agua de proteccion.js no se sale del video (evita scroll horizontal en celular) */
 .explainer-video, .v3d-item, .capsula, .mod-video, .pasos-estudio li, :has(> .kp-marca) { overflow: hidden; }
+/* 27 dic (3): filtros de flash cards tipo elevador */
+.filtros-elevador { position: sticky; top: 64px; z-index: 20; background: rgba(11,16,32,.95); backdrop-filter: blur(6px); padding: 10px 0; max-width: 100%; min-width: 0; box-sizing: border-box; }
+@media (max-width: 760px) { .filtros-elevador { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; } .filtros-elevador::-webkit-scrollbar { display: none; } .filtros-elevador .chip-btn { flex: none; } }

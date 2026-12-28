@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.2",
+  "actual": "8.3",
   "historial": [
+    {
+      "version": "8.3",
+      "fecha": "27 de diciembre de 2026",
+      "cambios": "La barra de avance ahora sube sola al leer los resúmenes, ver las infografías y repasar las flash cards de cada tema. Los botones de los cursos dicen \"Comenzar curso\", \"Continuar aprendiendo\" o \"¡Terminado! Repasar\" según tu avance, y en Mi perfil aparecen todos tus cursos. Elegir un tema en las flash cards ya no mueve la página y los temas se quedan a la mano mientras bajas. Términos: aclaración de que los planes son individuales. Un nuevo secreto en Nosotros."
+    },
     {
       "version": "8.2",
       "fecha": "27 de diciembre de 2026",

@@ -83,14 +83,14 @@
         import { doc, getDoc, collection, getDocs, setDoc, arrayUnion } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
 
         const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-        let currentUser = null, misCursos = [], isPremium = false;
+        let currentUser = null, misCursos = [], isPremium = false, perfil = {};
 
         requireUser(async (user) => {
             currentUser = user;
             try {
                 const snap = await getDoc(doc(db, 'users', user.uid));
                 if (snap.exists()) {
-                    const d = snap.data();
+                    const d = snap.data(); perfil = d;
                     document.getElementById('nav-user-name').textContent = d.nombre || user.email;
                     misCursos = d.cursosInscritos || [];
                     const vigente = !d.fechaExpiracion || d.fechaExpiracion.toDate() > new Date();
@@ -110,6 +110,9 @@
                 if (qs.empty) { grid.innerHTML = `<p class="text-slate-400 col-span-full py-12 text-center">No hay cursos disponibles.</p>`; return; }
                 let html = '';
                 const docs = qs.docs.sort((a, b) => (a.data().orden || 99) - (b.data().orden || 99));
+                // Estado de cada curso: sin empezar (Comenzar), en curso (Continuar) o terminado (Repasar).
+                const E = await import('./assets/js/estado-cursos.js?v=20261227a');
+                const estados = await E.estadoCursos(docs.map((x) => x.data().contenido || x.id), perfil).catch(() => ({}));
                 docs.forEach((d) => {
                     const c = d.data(), id = d.id;
                     const titulo = esc(c.titulo || 'Curso sin título'), desc = esc(c.descripcion || 'Sin descripción disponible.'), nivel = esc(c.nivel || 'General');
@@ -123,7 +126,15 @@
                         : `<div class="h-48 bg-gradient-to-br from-slate-700 to-slate-800 flex items-center justify-center"><img src="assets/img/logo.png" alt="" class="h-20 opacity-40"></div>`;
                     let boton;
                     if (!isPremium) boton = `<a href="planes.html" class="inline-flex items-center justify-center min-h-[44px] w-full bg-slate-800 hover:bg-amber-500 border border-slate-700 hover:border-amber-400 text-slate-300 hover:text-slate-900 py-2.5 rounded-lg text-sm font-bold transition text-center mt-auto">🔒 Desbloquear Premium</a>`;
-                    else if (inscrito || c.contenido) boton = `<a href="${destino}" class="inline-flex items-center justify-center min-h-[44px] w-full bg-green-700 hover:bg-green-600 text-white py-2.5 rounded-lg text-sm font-semibold transition text-center mt-auto">Continuar aprendiendo →</a>`;
+                    else if (inscrito || c.contenido) {
+                        const est = estados[c.contenido || id] || {};
+                        const barra = est.iniciado ? `<div class="w-full bg-slate-700 rounded-full h-1.5 mb-3 mt-auto" title="${est.pct}% de la ruta"><div class="${est.terminado ? 'bg-amber-400' : 'bg-teal-400'} h-1.5 rounded-full" style="width:${Math.max(est.pct, 2)}%"></div></div><p class="text-xs text-slate-400 -mt-2 mb-3">${est.pct}% de la ruta</p>` : '';
+                        boton = est.terminado
+                            ? `${barra}<a href="${destino}" class="inline-flex items-center justify-center min-h-[44px] w-full bg-amber-500 hover:bg-amber-400 text-slate-900 py-2.5 rounded-lg text-sm font-bold transition text-center">🎉 ¡Terminado! Repasar</a>`
+                            : est.iniciado
+                            ? `${barra}<a href="${destino}" class="inline-flex items-center justify-center min-h-[44px] w-full bg-green-700 hover:bg-green-600 text-white py-2.5 rounded-lg text-sm font-semibold transition text-center">Continuar aprendiendo →</a>`
+                            : `<a href="${destino}" class="inline-flex items-center justify-center min-h-[44px] w-full bg-blue-600 hover:bg-blue-500 text-white py-2.5 rounded-lg text-sm font-semibold transition text-center mt-auto">Comenzar curso →</a>`;
+                    }
                     else boton = `<button id="btn-add-${id}" onclick="agregarCurso('${id}')" class="inline-flex items-center justify-center min-h-[44px] w-full bg-blue-600 hover:bg-blue-700 text-white py-2.5 rounded-lg text-sm font-semibold transition mt-auto">Agregar a mis cursos +</button>`;
                     html += `
                     <div class="bg-slate-800 border border-slate-700 rounded-2xl overflow-hidden hover:border-slate-500 transition flex flex-col relative ${!isPremium ? 'opacity-80' : ''}">

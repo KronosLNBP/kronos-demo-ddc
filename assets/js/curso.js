@@ -62,6 +62,7 @@ function init(data) {
   renderPodcast();
   renderResumen();
   setupElevador();
+  setTimeout(setupAvanceAutomatico, 0);
   renderInfografias();
   renderDescargas();
   setupFlashcards();
@@ -137,6 +138,7 @@ function setupEscuchar() {
 }
 
 let seccionActual = null;
+let seccionPrevia = null;
 function mostrarSeccion() {
   const [id, param] = decodeURIComponent(location.hash.slice(1)).split('/');
   const secs = DATA.secciones;
@@ -182,7 +184,13 @@ function mostrarSeccion() {
   $('ubiSig').disabled = !sig; $('ubiSig').onclick = sig; $('ubiSigTxt').textContent = sigTxt;
   $('ubiModulos').hidden = s.id !== 'clases';
 
-  if (s.id === 'flashcards' && param !== undefined) filtrarFlashcards(param);
+  const mismaSeccion = seccionPrevia === s.id;
+  seccionPrevia = s.id;
+  if (s.id === 'flashcards' && param !== undefined) {
+    filtrarFlashcards(param);
+    // Elegir un tema no mueve la página: solo se asegura de que la tarjeta quede a la vista.
+    if (mismaSeccion) { const r = $('card').getBoundingClientRect(); if (r.top < 120 || r.bottom > innerHeight - 80) $('card').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  }
   if (s.id === 'clases') { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
   const destino = param && document.getElementById(`${s.id}-${param}`);
   if (destino) {
@@ -190,7 +198,7 @@ function mostrarSeccion() {
     destino.classList.add('flash');
     setTimeout(() => destino.classList.remove('flash'), 1600);
     setTimeout(() => destino.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
-  } else {
+  } else if (!mismaSeccion) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }
@@ -402,6 +410,47 @@ function renderResumen() {
     </article>` : ''}`;
 }
 
+// Avance automático: leer un resumen, ver una infografía o repasar todas las tarjetas de un tema
+// marca la actividad correspondiente de la ruta (así sube la barra de avance de arriba).
+function marcarPorTipo(tipo, destino) {
+  DATA.modulos.forEach((m) => m.actividades.forEach((a, ai) => {
+    if (a.tipo !== tipo || a.destino !== destino) return;
+    const id = `${m.id}-${ai}`;
+    if (hecho.has(id)) return;
+    hecho.add(id);
+    const li = document.querySelector(`.act[data-id="${id}"]`);
+    if (li) { li.classList.add('is-done'); const cb = li.querySelector('input'); if (cb) cb.checked = true; }
+    guardar(); actualizarAvance();
+  }));
+}
+function setupAvanceAutomatico() {
+  if (!('IntersectionObserver' in window)) return;
+  // Resumen leído: el tema ocupó el centro de la pantalla al menos 8 segundos.
+  const tiempos = new Map();
+  const obsLectura = new IntersectionObserver((ents) => ents.forEach((e) => {
+    const mid = e.target.id.replace('resumenes-', '');
+    if (e.isIntersecting && e.target.closest('.panel.active')) { if (!tiempos.has(mid)) tiempos.set(mid, setTimeout(() => marcarPorTipo('lectura', mid), 8000)); }
+    else { clearTimeout(tiempos.get(mid)); tiempos.delete(mid); }
+  }), { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+  document.querySelectorAll('#resumen article.block').forEach((b) => obsLectura.observe(b));
+  // Infografía vista: estuvo en el centro de la pantalla al menos 4 segundos.
+  const tInf = new Map();
+  const obsInf = new IntersectionObserver((ents) => ents.forEach((e) => {
+    const id = e.target.id.replace('diagramas-', '');
+    if (e.isIntersecting && e.target.closest('.panel.active')) { if (!tInf.has(id)) tInf.set(id, setTimeout(() => marcarPorTipo('infografia', id), 4000)); }
+    else { clearTimeout(tInf.get(id)); tInf.delete(id); }
+  }), { rootMargin: '-40% 0px -40% 0px', threshold: 0 });
+  document.querySelectorAll('#infografias figure').forEach((f) => obsInf.observe(f));
+  // Temas de flash cards que ya se habían repasado completos antes de este cambio.
+  [...new Set(DATA.flashcards.map((c) => c.tema))].forEach(revisarTemaCompleto);
+}
+// Flash cards: al pasar por todas las tarjetas de un tema (La sé o Repasar después) se marca esa actividad.
+function revisarTemaCompleto(tema) {
+  if (!tema) return;
+  const cards = DATA.flashcards.filter((c) => c.tema === tema);
+  if (cards.length && cards.every((c) => repaso[claveCard(c)])) marcarPorTipo('flashcards', tema);
+}
+
 // Índice de temas tipo "elevador": se queda pegado arriba mientras bajas y marca el tema que estás leyendo.
 function setupElevador() {
   const toc = document.querySelector('#resumen .toc-elevador');
@@ -480,12 +529,13 @@ let fc = { mazo: [], i: 0, sabidas: 0, total: 0, tema: '' };
 function setupFlashcards() {
   const temas = [...new Set(DATA.flashcards.map((c) => c.tema))];
   $('filtros').innerHTML = `<button class="chip-btn chip-hoy" data-tema="__hoy" hidden></button>` + ['', ...temas].map((t) => `<button class="chip-btn" data-tema="${esc(t)}">${t ? esc(t) : 'Todas'}</button>`).join('');
+  $('filtros').classList.add('filtros-elevador');
   $('filtros').addEventListener('click', (e) => { const b = e.target.closest('[data-tema]'); if (b) location.hash = `flashcards/${b.dataset.tema}`; });
   const card = $('card');
   card.addEventListener('click', () => { if (fc.mazo.length) card.classList.toggle('flipped'); });
   card.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); card.click(); } });
-  $('lase').addEventListener('click', () => { if (!fc.mazo.length) return; marcarRepaso(fc.mazo[fc.i], true); fc.mazo.splice(fc.i, 1); fc.sabidas++; fc.i = fc.mazo.length ? fc.i % fc.mazo.length : 0; pintarCard(); });
-  $('repasar').addEventListener('click', () => { if (!fc.mazo.length) return; marcarRepaso(fc.mazo[fc.i], false); fc.i = (fc.i + 1) % fc.mazo.length; pintarCard(); });
+  $('lase').addEventListener('click', () => { if (!fc.mazo.length) return; marcarRepaso(fc.mazo[fc.i], true); revisarTemaCompleto(fc.mazo[fc.i].tema); fc.mazo.splice(fc.i, 1); fc.sabidas++; fc.i = fc.mazo.length ? fc.i % fc.mazo.length : 0; pintarCard(); });
+  $('repasar').addEventListener('click', () => { if (!fc.mazo.length) return; marcarRepaso(fc.mazo[fc.i], false); revisarTemaCompleto(fc.mazo[fc.i].tema); fc.i = (fc.i + 1) % fc.mazo.length; pintarCard(); });
   $('reiniciar').addEventListener('click', () => filtrarFlashcards(fc.tema));
   filtrarFlashcards(DATA.flashcards.some(tocaHoy) ? '__hoy' : '');
 }

@@ -6,7 +6,7 @@
   <title>Nosotros | KronosMedicine</title>
   <meta name="description" content="Misión, visión, filosofía y valores de KronosMedicine.">
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261227d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261227e">
 </head>
 <body class="landing">
   <header class="topbar">
@@ -16,7 +16,7 @@
   <main class="wrap legal nosotros">
     <p class="eyebrow">Nosotros</p>
     <h1>Estudiar medicina con el tiempo a tu favor</h1>
-    <p class="lead">KronosMedicine toma su nombre de Kronos, el dios del tiempo. Nacimos para que los estudiantes de medicina dediquen sus horas a comprender y practicar, no a pasar días armando apuntes.</p>
+    <p class="lead">KronosMedicine toma su nombre de <span id="palabra-equipo">Kronos</span>, el dios del tiempo. Nacimos para que los estudiantes de medicina dediquen sus horas a comprender y practicar, no a pasar días armando apuntes.</p>
 
     <div class="nos-grid">
       <section class="nos-card">
@@ -72,6 +72,12 @@
   <script src="assets/js/temas.js?v=20261220a"></script>
 
   <script src="assets/js/terminos.js?v=20261215f"></script>
+  <script>
+    // Secreto: la palabra "Kronos" del primer párrafo muestra al equipo (assets/js/secreto.js).
+    document.getElementById('palabra-equipo').addEventListener('click', function () {
+      import('./assets/js/secreto.js?v=20261227b').then(function (S) { S.mostrarEquipo(); });
+    });
+  </script>
   <script src="assets/js/proteccion.js"></script>
 </body>
 </html>
