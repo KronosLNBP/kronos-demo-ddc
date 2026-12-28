@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.1",
+  "actual": "8.2",
   "historial": [
+    {
+      "version": "8.2",
+      "fecha": "27 de diciembre de 2026",
+      "cambios": "Ruta de estudio paso a paso: primero la explicación de la Dra. Torres, luego los módulos numerados con su barra de avance y después un módulo a la vez. Barra abajo que indica en qué parte del curso vas. Índice de temas que acompaña al resumen mientras bajas. En Mi perfil aparecen todos los cursos que estás tomando con su avance. Botón de Facebook en el inicio de sesión (en preparación)."
+    },
     {
       "version": "8.1",
       "fecha": "27 de diciembre de 2026",

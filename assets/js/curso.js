@@ -51,6 +51,7 @@ Promise.all([
 
 function init(data) {
   DATA = data;
+  try { const ab = JSON.parse(localStorage.getItem('kronos-cursos-abiertos') || '[]'); if (!ab.includes(CURSO)) localStorage.setItem('kronos-cursos-abiertos', JSON.stringify([...ab, CURSO])); } catch (e) { /* sin almacenamiento */ }
   document.title = `${data.titulo} | KronosMedicine`;
   $('crumb').innerHTML = `<a href="catalogo.html">Catálogo</a> · ${data.especialidad === data.titulo ? '' : `${esc(data.especialidad)} · `}${esc(data.titulo)}`;
   $('drawerTitulo').textContent = data.titulo;
@@ -60,6 +61,7 @@ function init(data) {
   renderRuta();
   renderPodcast();
   renderResumen();
+  setupElevador();
   renderInfografias();
   renderDescargas();
   setupFlashcards();
@@ -156,12 +158,32 @@ function mostrarSeccion() {
   }
   seccionActual = s.id;
 
-  $('anterior').disabled = idx === 0;
-  $('siguiente').disabled = idx === secs.length - 1;
-  $('anterior').onclick = () => { location.hash = secs[idx - 1].id; };
-  $('siguiente').onclick = () => { location.hash = secs[idx + 1].id; };
+  // Barra de abajo (estilo Platzi): en qué parte del curso vas y cómo avanzar.
+  const ir = (h) => () => { location.hash = h; };
+  let titulo, sub, ant = idx > 0 ? ir(secs[idx - 1].id) : null, sig = idx < secs.length - 1 ? ir(secs[idx + 1].id) : null, sigTxt = 'Siguiente';
+  if (s.id === 'clases') {
+    const vista = vistaRuta(param);
+    const mods = DATA.modulos; const mi = mods.findIndex((m) => m.id === vista);
+    if (vista === 'intro') { titulo = 'Ruta de estudio'; sub = `${mods.length} módulos`; sig = ir('clases/modulos'); sigTxt = 'Ver módulos'; }
+    else if (vista === 'modulos') { titulo = 'Módulos del curso'; sub = `Elige uno o empieza por el 1`; ant = ir('clases'); sig = ir(`clases/${mods[0].id}`); sigTxt = 'Módulo 1'; }
+    else {
+      titulo = mods[mi].titulo; sub = `Módulo ${mi + 1} de ${mods.length}`;
+      ant = ir(mi > 0 ? `clases/${mods[mi - 1].id}` : 'clases/modulos');
+      sig = mi < mods.length - 1 ? ir(`clases/${mods[mi + 1].id}`) : (idx < secs.length - 1 ? ir(secs[idx + 1].id) : null);
+      sigTxt = mi < mods.length - 1 ? 'Siguiente módulo' : `Ir a ${secs[idx + 1] ? secs[idx + 1].titulo : ''}`;
+    }
+  } else {
+    titulo = s.id === 'inicio' ? DATA.titulo : s.titulo;
+    sub = `Sección ${idx + 1} de ${secs.length}`;
+    if (secs[idx + 1]) sigTxt = secs[idx + 1].titulo;
+  }
+  $('ubiTitulo').textContent = titulo; $('ubiSub').textContent = `${sub} · ${DATA.titulo}`;
+  $('ubiAnt').disabled = !ant; $('ubiAnt').onclick = ant;
+  $('ubiSig').disabled = !sig; $('ubiSig').onclick = sig; $('ubiSigTxt').textContent = sigTxt;
+  $('ubiModulos').hidden = s.id !== 'clases';
 
   if (s.id === 'flashcards' && param !== undefined) filtrarFlashcards(param);
+  if (s.id === 'clases') { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
   const destino = param && document.getElementById(`${s.id}-${param}`);
   if (destino) {
     if (destino.tagName === 'DETAILS') destino.open = true;
@@ -244,13 +266,35 @@ function enlaceActividad(a) {
 }
 
 function renderRuta() {
-  $('ruta').innerHTML = DATA.modulos.map((m, mi) => `
-    <details class="module" id="clases-${esc(m.id)}" ${mi === 0 ? 'open' : ''}>
-      <summary>
+  // La ruta tiene tres vistas (al estilo de Platzi):
+  //  #clases           → explicación de la Dra. Torres y botón "Siguiente"
+  //  #clases/modulos   → módulos numerados con su barra de avance
+  //  #clases/m3        → un solo módulo con sus actividades; la barra de abajo dice en cuál vas
+  const n = DATA.modulos.length;
+  $('ruta').innerHTML = `
+    <div class="ruta-vista" data-vista="intro">
+      <div class="ruta-intro-cta">
+        <p class="muted">${n} módulos · ${DATA.modulos.reduce((t, m) => t + m.actividades.length, 0)} actividades. Míralos en orden y marca cada actividad al terminarla.</p>
+        <a class="btn" href="#clases/modulos">Siguiente: ver los módulos →</a>
+      </div>
+    </div>
+    <div class="ruta-vista" data-vista="modulos" hidden>
+      <ol class="mod-lista">${DATA.modulos.map((m, mi) => `
+        <li><a href="#clases/${esc(m.id)}" class="mod-item">
+          <span class="mod-num">${mi + 1}</span>
+          <span class="mod-title"><strong>${esc(m.titulo)}</strong><span class="muted">${m.minutos} min · ${m.actividades.length} actividades</span>
+            <span class="mod-barra"><i id="bar-${esc(m.id)}"></i></span></span>
+          <span class="mod-pct" id="pct-${esc(m.id)}">0%</span>
+        </a></li>`).join('')}</ol>
+    </div>
+    ${DATA.modulos.map((m, mi) => `
+    <section class="ruta-vista module abierto" data-vista="${esc(m.id)}" id="clases-${esc(m.id)}" hidden>
+      <div class="mod-cab">
         <span class="mod-num">${mi + 1}</span>
-        <span class="mod-title"><strong>${esc(m.titulo)}</strong><span class="muted">${m.minutos} min · ${m.actividades.length} actividades</span></span>
+        <span class="mod-title"><strong>${esc(m.titulo)}</strong><span class="muted">Módulo ${mi + 1} de ${n} · ${m.minutos} min · ${m.actividades.length} actividades</span>
+          <span class="mod-barra"><i id="bar2-${esc(m.id)}"></i></span></span>
         <span class="mod-done" id="done-${esc(m.id)}"></span>
-      </summary>
+      </div>
       <div class="mod-body">
         ${m.capsula ? `<div class="capsula"><video src="${esc(m.capsula)}" poster="${esc(m.capsulaPoster || '')}" controls preload="none" playsinline></video><p class="muted">🎬 Cápsula animada del módulo ${mi + 1}</p></div>` : ''}
         <div class="mod-cols">
@@ -273,7 +317,7 @@ function renderRuta() {
             : `<div class="placeholder wide">🎬 La clase completa está en producción por el área de Videos.<br><span class="muted">${m.capsula ? 'Mientras tanto, mira la cápsula animada al inicio del módulo.' : 'El guion de este módulo ya está listo.'}</span></div>`}
         </div>
       </div>
-    </details>`).join('');
+    </section>`).join('')}`;
 
   $('ruta').addEventListener('change', (e) => {
     const li = e.target.closest('.act');
@@ -284,6 +328,15 @@ function renderRuta() {
     const b = e.target.closest('[data-video]');
     if (b) { const v = $(`video-${b.dataset.video}`); v.hidden = !v.hidden; }
   });
+}
+
+// Muestra la vista de la ruta que toca: intro, lista de módulos o un módulo.
+function vistaRuta(param) {
+  const vista = !param ? 'intro' : param === 'modulos' ? 'modulos' : (DATA.modulos.some((m) => m.id === param) ? param : 'intro');
+  document.querySelectorAll('#ruta .ruta-vista').forEach((v) => { v.hidden = v.dataset.vista !== vista; });
+  // La explicación de la Dra. Torres solo va al principio de la ruta.
+  $('explainer').hidden = vista !== 'intro' || !DATA.secciones.find((s) => s.id === 'clases').intro;
+  return vista;
 }
 
 function marcar(id, si) {
@@ -302,6 +355,9 @@ function actualizarAvance() {
     total += mt; listos += ml;
     const el = $(`done-${m.id}`);
     if (el) el.innerHTML = ml === mt ? '<span class="badge ok">Completo</span>' : `<span class="ring" style="--p:${(ml / mt) * 100}"></span>`;
+    const mp = Math.round((ml / mt) * 100);
+    [`bar-${m.id}`, `bar2-${m.id}`].forEach((b) => { if ($(b)) $(b).style.width = `${mp}%`; });
+    if ($(`pct-${m.id}`)) $(`pct-${m.id}`).textContent = ml === mt ? '✓' : `${mp}%`;
   });
   const pct = Math.round((listos / total) * 100);
   $('avanceTxt').textContent = `${pct}%`;
@@ -331,7 +387,7 @@ function renderPodcast() {
 /* ---------- Resúmenes ---------- */
 function renderResumen() {
   $('resumen').innerHTML = `
-    <nav class="toc">${DATA.resumen.map((b) => `<a href="#resumenes/${esc(b.id)}">${esc(b.titulo)}</a>`).join('')}</nav>
+    <nav class="toc toc-elevador" aria-label="Temas del resumen">${DATA.resumen.map((b) => `<a href="#resumenes/${esc(b.id)}">${esc(b.titulo)}</a>`).join('')}</nav>
     ${DATA.resumen.map((b) => `
     <article class="block" id="resumenes-${esc(b.id)}">
       <h3>${esc(b.titulo)}</h3>
@@ -344,6 +400,25 @@ function renderResumen() {
       <p class="muted">Guías y fuentes en las que se basa este curso (contenido redactado con palabras propias).</p>
       <ul class="points">${DATA.referencias.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>
     </article>` : ''}`;
+}
+
+// Índice de temas tipo "elevador": se queda pegado arriba mientras bajas y marca el tema que estás leyendo.
+function setupElevador() {
+  const toc = document.querySelector('#resumen .toc-elevador');
+  if (!toc || !('IntersectionObserver' in window)) return;
+  const links = new Map([...toc.querySelectorAll('a')].map((a) => [a.getAttribute('href').split('/')[1], a]));
+  const obs = new IntersectionObserver((entradas) => {
+    entradas.filter((e) => e.isIntersecting).forEach((e) => {
+      const a = links.get(e.target.id.replace('resumenes-', ''));
+      if (!a) return;
+      toc.querySelectorAll('a.activo').forEach((x) => x.classList.remove('activo'));
+      a.classList.add('activo');
+      // En celular el índice es una sola fila: se recorre para que se vea el tema actual.
+      const izq = a.offsetLeft - toc.clientWidth / 2 + a.clientWidth / 2;
+      if (toc.scrollWidth > toc.clientWidth) toc.scrollTo({ left: izq, behavior: 'smooth' });
+    });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  document.querySelectorAll('#resumen article.block').forEach((b) => obs.observe(b));
 }
 
 /* ---------- Infografías ---------- */

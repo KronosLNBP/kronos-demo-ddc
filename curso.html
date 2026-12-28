@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Curso | KronosMedicine</title>
   <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261224a">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261227d">
   <script src="assets/js/consejos.js?v=20261227a"></script>
 </head>
 <body class="course hidden" id="app-body">
@@ -193,16 +193,21 @@
       <div id="examResult" hidden></div>
     </section>
 
-    <nav class="pager">
-      <button class="btn ghost" id="anterior">← Anterior</button>
-      <button class="btn" id="siguiente">Siguiente →</button>
+    <!-- Barra de ubicación (estilo Platzi): en qué parte del curso vas -->
+    <nav class="ubicacion" aria-label="Avance por el curso">
+      <div class="ubi-txt"><strong id="ubiTitulo"></strong><span id="ubiSub"></span></div>
+      <div class="ubi-btns">
+        <button class="ubi-btn" id="ubiAnt" type="button" aria-label="Anterior">◀</button>
+        <a class="ubi-btn ubi-mods" id="ubiModulos" href="#clases/modulos" hidden>☰ <span>Módulos</span></a>
+        <button class="ubi-btn ubi-sig" id="ubiSig" type="button"><span id="ubiSigTxt">Siguiente</span> ▶</button>
+      </div>
     </nav>
     <div data-terminos></div>
   </main>
 
   <script src="assets/js/glosario.js?v=20261215f"></script>
   <script src="assets/js/offline.js?v=20261227a"></script>
-  <script src="assets/js/curso.js?v=20261227a"></script>
+  <script src="assets/js/curso.js?v=20261227b"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {
@@ -257,7 +262,7 @@
   <script type="module">
     // Sesión con Firebase: el curso demo es gratis, pero requiere cuenta para guardar avance y resultados.
     import { db, requireUser, salir } from "./assets/js/firebase.js";
-    import { doc, getDoc, setDoc, addDoc, collection, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
+    import { doc, getDoc, setDoc, addDoc, collection, serverTimestamp, arrayUnion } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
     const params = new URLSearchParams(location.search);
     const curso = (params.get('id') || 'ddc').replace(/[^a-z0-9-]/gi, '');
     if (!window.KRONOS_INVITADO) requireUser(async (user) => {
@@ -290,6 +295,8 @@
         if (!S.desbloqueado(datos)) { location.href = 'app.html'; return; }
       } else if (curso !== 'ddc' && !premium) { location.href = 'planes.html'; return; }
       document.getElementById('userName').textContent = nombre;
+      // Cursos que el alumno ya abrió: aparecen en "Tus cursos y reconocimientos" de Mi perfil aunque vayan en 0 %.
+      setDoc(doc(db, 'users', user.uid), { cursosAbiertos: arrayUnion(curso) }, { merge: true }).catch(() => {});
       let t = null;
       window.KronosCuenta = {
         guardarProgreso(ids) {

@@ -69,6 +69,13 @@
                 <div id="status-msg" class="hidden mt-3 text-center p-2 rounded-lg text-xs font-medium"></div>
             </section>
 
+            <!-- Avance por curso y reconocimientos (incluye el curso secreto cuando ya se empezó) -->
+            <section id="mis-avances" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+                <h2 class="text-2xl font-bold text-white mb-1">Tus cursos y reconocimientos</h2>
+                <p class="text-slate-400 text-sm mb-4">Los cursos que estás tomando y cuánto llevas de cada uno. Al terminar uno puedes imprimir tu reconocimiento.</p>
+                <div id="avances-panel" class="grid grid-cols-1 md:grid-cols-2 gap-3"><p class="text-slate-400 text-sm">Cargando…</p></div>
+            </section>
+
             <!-- Racha de estudio -->
             <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
                 <h2 class="text-2xl font-bold text-white mb-4">Tu racha de <span id="palabra-secreta">estudio</span></h2>
@@ -79,13 +86,6 @@
             <section id="avance" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl scroll-mt-4">
                 <h2 class="text-2xl font-bold text-white mb-4">Mi avance</h2>
                 <div id="avance-panel"><p class="text-slate-400 text-sm">Cargando tus resultados…</p></div>
-            </section>
-
-            <!-- Avance por curso y reconocimientos (incluye el curso secreto cuando ya se empezó) -->
-            <section id="mis-avances" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
-                <h2 class="text-2xl font-bold text-white mb-1">Tus cursos y reconocimientos</h2>
-                <p class="text-slate-400 text-sm mb-4">Al terminar un curso puedes imprimir tu reconocimiento.</p>
-                <div id="avances-panel" class="grid grid-cols-1 md:grid-cols-2 gap-3"><p class="text-slate-400 text-sm">Cargando…</p></div>
             </section>
 
             <!-- Invita a un amigo -->
@@ -283,8 +283,12 @@
                 }
             } catch (e) { /* sin almacenamiento */ }
             const S = await import('./assets/js/secreto.js?v=20261227a').catch(() => null);
-            const ids = Object.keys(prog).filter((id) => (prog[id] || []).length && /^[a-z0-9-]+$/.test(id) && (id !== (S && S.ID) || S.desbloqueado(d)));
-            if (!ids.length) { panel.innerHTML = '<p class="text-slate-400 text-sm col-span-full">Cuando avances en un curso, aquí verás tu progreso.</p>'; return; }
+            // Cursos que estás tomando: los que ya abriste, los que agregaste a tu perfil y los que tienen avance (aunque vayan en 0 %).
+            let abiertosLocal = [];
+            try { abiertosLocal = JSON.parse(localStorage.getItem('kronos-cursos-abiertos') || '[]'); } catch (e) { /* sin almacenamiento */ }
+            const candidatos = [...new Set([...Object.keys(prog).filter((id) => (prog[id] || []).length), ...(d.cursosAbiertos || []), ...abiertosLocal, ...(d.cursosInscritos || [])])];
+            const ids = candidatos.filter((id) => /^[a-z0-9-]+$/.test(id) && (id !== (S && S.ID) || S.desbloqueado(d)));
+            if (!ids.length) { panel.innerHTML = '<p class="text-slate-400 text-sm col-span-full">Cuando abras un curso, aquí verás tu progreso.</p>'; return; }
             const filas = await Promise.all(ids.map(async (id) => {
                 try {
                     const c = await fetch(`content/${id}.json`).then((r) => r.json());
@@ -293,7 +297,7 @@
                     return { id, titulo: c.titulo, pct: Math.round(listos / total * 100), secreto: S && id === S.ID };
                 } catch (e) { return null; }
             }));
-            panel.innerHTML = filas.filter(Boolean).sort((a, b) => b.pct - a.pct).map((f) => `
+            panel.innerHTML = filas.filter(Boolean).sort((a, b) => (b.pct > 0) - (a.pct > 0) || b.pct - a.pct).map((f) => `
                 <div class="bg-slate-800 border ${f.secreto ? 'border-amber-400/60' : 'border-slate-700'} rounded-xl p-4">
                     <div class="flex justify-between gap-3 text-sm mb-2"><a class="font-bold text-white hover:underline" href="curso.html?id=${encodeURIComponent(f.id)}">${f.secreto ? '🗝️ ' : ''}${esc(f.titulo)}</a><span class="text-slate-400">${f.pct}%</span></div>
                     <div class="w-full bg-slate-700 rounded-full h-2"><div class="${f.pct >= 100 ? 'bg-amber-400' : 'bg-teal-400'} h-2 rounded-full" style="width:${f.pct}%"></div></div>

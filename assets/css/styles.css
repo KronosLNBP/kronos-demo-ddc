@@ -500,3 +500,30 @@ body.course { overflow-x: clip; }
 .offline-box > div { flex: 1; min-width: 200px; display: flex; flex-direction: column; }
 .offline-box .btn { white-space: nowrap; }
 .offline-aviso { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 60; max-width: calc(100% - 32px); padding: 10px 16px; border-radius: 999px; background: #1c2547; color: #e8ecf8; border: 1px solid var(--line); font-size: .9rem; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+/* 27 dic (2): ruta en tres vistas, barra de ubicación estilo Platzi e índice "elevador" */
+.ruta-intro-cta { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.ruta-intro-cta p { margin: 0; }
+.mod-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.mod-item { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); text-decoration: none; transition: border-color .15s; }
+.mod-item:hover { border-color: var(--accent); }
+.mod-barra { display: block; height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; margin-top: 8px; }
+.mod-barra i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--accent-2), var(--accent)); transition: width .3s; }
+.mod-pct { font-weight: 800; color: var(--muted); min-width: 3em; text-align: right; }
+.module.abierto { padding-bottom: 4px; }
+.mod-cab { display: flex; align-items: center; gap: 14px; padding: 16px 18px; }
+.lesson { padding-bottom: 110px; }
+.ubicacion { position: fixed; left: 0; right: 0; bottom: 0; z-index: 35; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px max(16px, calc((100vw - 960px) / 2 + 20px)); background: rgba(11,16,32,.96); backdrop-filter: blur(8px); border-top: 1px solid var(--line); }
+.ubi-txt { display: flex; flex-direction: column; min-width: 0; }
+.ubi-txt strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ubi-txt span { color: var(--muted); font-size: .82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ubi-btns { display: flex; gap: 8px; flex: none; }
+.ubi-btn { min-height: 44px; min-width: 44px; padding: 0 14px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.ubi-btn:disabled { opacity: .4; cursor: default; }
+.ubi-sig { background: var(--accent); color: #0b1020; border-color: var(--accent); }
+@media (max-width: 560px) { .ubi-mods span { display: none; } .ubi-sig #ubiSigTxt { max-width: 7.5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .ubi-txt strong { font-size: .92rem; } .ubi-txt span { font-size: .75rem; } }
+.toc-elevador { max-width: 100%; min-width: 0; box-sizing: border-box; position: sticky; top: 64px; z-index: 20; background: rgba(11,16,32,.95); backdrop-filter: blur(6px); padding: 10px 0; margin-top: -10px; }
+.toc-elevador a.activo { background: var(--accent); color: #0b1020; }
+#resumen article.block { scroll-margin-top: 170px; }
+@media (max-width: 760px) { .toc-elevador { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .toc-elevador::-webkit-scrollbar { display: none; } .toc-elevador a { flex: none; } #resumen article.block { scroll-margin-top: 130px; } }
+.kp-wrap { overflow: hidden; } /* la marca de agua de proteccion.js no se sale del video (evita scroll horizontal en celular) */
+.explainer-video, .v3d-item, .capsula, .mod-video, .pasos-estudio li, :has(> .kp-marca) { overflow: hidden; }
