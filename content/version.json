@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.3",
+  "actual": "8.4",
   "historial": [
+    {
+      "version": "8.4",
+      "fecha": "27 de diciembre de 2026",
+      "cambios": "Tu avance ahora solo sube estudiando de verdad: ya no se marcan las actividades a mano, se completan solas al leer, ver y repasar, y si ya dominas un módulo puedes saltarlo aprobando su examen. Mis cursos activos se ordenan del más reciente al más antiguo y muestran el avance del curso y el del módulo en el que vas; los cursos terminados aparecen en Mis reconocimientos. Términos: enlaces a las páginas oficiales de los créditos y las fuentes."
+    },
     {
       "version": "8.3",
       "fecha": "27 de diciembre de 2026",

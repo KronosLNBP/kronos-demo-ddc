@@ -530,3 +530,14 @@ body.course { overflow-x: clip; }
 /* 27 dic (3): filtros de flash cards tipo elevador */
 .filtros-elevador { position: sticky; top: 64px; z-index: 20; background: rgba(11,16,32,.95); backdrop-filter: blur(6px); padding: 10px 0; max-width: 100%; min-width: 0; box-sizing: border-box; }
 @media (max-width: 760px) { .filtros-elevador { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; } .filtros-elevador::-webkit-scrollbar { display: none; } .filtros-elevador .chip-btn { flex: none; } }
+/* 27 dic (4): sin palomitas manuales; estado automático y examen para saltar el módulo */
+.act-estado { width: 26px; height: 26px; flex: none; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-weight: 900; font-size: .8rem; }
+.act.is-done .act-estado { background: var(--ok); border-color: var(--ok); color: #0b1020; }
+.act.is-done .act-estado::after { content: '✓'; }
+.act.en-produccion { opacity: .55; }
+.acts-nota { font-size: .85rem; margin: 12px 0 0; }
+.salto { margin-top: 12px; }
+.salto-caja { margin-top: 12px; padding: 16px; border-radius: 14px; background: var(--surface-2); }
+.salto-caja .q { margin-bottom: 14px; }
+.salto-ok { color: var(--ok); font-weight: 800; }
+.salto-no { color: #f6ad55; font-weight: 700; }

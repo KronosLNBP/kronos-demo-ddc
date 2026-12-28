@@ -69,11 +69,16 @@
                 <div id="status-msg" class="hidden mt-3 text-center p-2 rounded-lg text-xs font-medium"></div>
             </section>
 
-            <!-- Avance por curso y reconocimientos (incluye el curso secreto cuando ya se empezó) -->
+            <!-- Mis cursos activos (del más reciente al más antiguo) y reconocimientos -->
             <section id="mis-avances" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
-                <h2 class="text-2xl font-bold text-white mb-1">Tus cursos y reconocimientos</h2>
-                <p class="text-slate-400 text-sm mb-4">Los cursos que estás tomando y cuánto llevas de cada uno. Al terminar uno puedes imprimir tu reconocimiento.</p>
+                <h2 class="text-2xl font-bold text-white mb-1">Mis cursos activos</h2>
+                <p class="text-slate-400 text-sm mb-4">Primero el que estudiaste más recientemente. Arriba, tu avance en todo el curso; abajo, el del módulo en el que vas.</p>
                 <div id="avances-panel" class="grid grid-cols-1 md:grid-cols-2 gap-3"><p class="text-slate-400 text-sm">Cargando…</p></div>
+            </section>
+            <section id="mis-reconocimientos" class="bg-slate-900 border border-amber-500/30 rounded-2xl p-6 shadow-xl" hidden>
+                <h2 class="text-2xl font-bold text-white mb-1">🎓 Mis reconocimientos</h2>
+                <p class="text-slate-400 text-sm mb-4">Cursos que terminaste. Imprime tu reconocimiento con tu nombre o tu apodo.</p>
+                <div id="reconocimientos-panel" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
             </section>
 
             <!-- Racha de estudio -->
@@ -178,9 +183,8 @@
             const hechos = (d.progreso && d.progreso.ddc) || [];
             try {
                 const curso = await fetch('content/ddc.json').then((r) => r.json());
-                let total = 0, listos = 0;
-                curso.modulos.forEach((m) => m.actividades.forEach((a, i) => { total += a.minutos; if (hechos.includes(`${m.id}-${i}`)) listos += a.minutos; }));
-                const pct = Math.round((listos / total) * 100);
+                const E = await import('./assets/js/estado-cursos.js?v=20261227b');
+                const pct = E.avance(curso, new Set(hechos)).pct;
                 document.getElementById('ddc-pct').textContent = `${pct}%`;
                 document.getElementById('ddc-bar').style.width = `${pct}%`;
             } catch (e) { /* sin contenido */ }
@@ -268,31 +272,37 @@
         async function pintarAvances(d) {
             const panel = document.getElementById('avances-panel');
             const S = await import('./assets/js/secreto.js?v=20261227b').catch(() => null);
-            const E = await import('./assets/js/estado-cursos.js?v=20261227a');
-            // Cursos que estás tomando: los que abriste, agregaste, avanzaste o repasaste (aunque vayan en 0 %).
+            const E = await import('./assets/js/estado-cursos.js?v=20261227b');
+            // Cursos que estás tomando: los que abriste, agregaste, avanzaste o repasaste.
             const leer = (k, def) => { try { return JSON.parse(localStorage.getItem(k) || 'null') ?? def; } catch (e) { return def; } };
             const locales = [];
             try { for (let k = 0; k < localStorage.length; k++) { const m = /^kronos-(.+)-(hecho|repaso)$/.exec(localStorage.key(k)); if (m) locales.push(m[1]); } } catch (e) { /* sin almacenamiento */ }
-            const candidatos = [...new Set([...Object.keys(d.progreso || {}).filter((id) => (d.progreso[id] || []).length), ...(d.cursosAbiertos || []), ...leer('kronos-cursos-abiertos', []), ...(d.cursosInscritos || []), ...locales])];
+            const candidatos = [...new Set([...Object.keys(d.actividad || {}), ...Object.keys(leer('kronos-actividad', {})), ...Object.keys(d.progreso || {}).filter((id) => (d.progreso[id] || []).length), ...(d.cursosAbiertos || []), ...leer('kronos-cursos-abiertos', []), ...(d.cursosInscritos || []), ...locales])];
             const ids = candidatos.filter((id) => /^[a-z0-9-]+$/.test(id) && (id !== (S && S.ID) || S.desbloqueado(d)));
             if (!ids.length) { panel.innerHTML = '<p class="text-slate-400 text-sm col-span-full">Cuando abras un curso, aquí verás tu progreso. <a class="text-teal-300 underline" href="catalogo.html">Ir al catálogo</a></p>'; return; }
             const est = await E.estadoCursos(ids, d);
-            const filas = await Promise.all(ids.map(async (id) => {
-                const c = await E.contenido(id);
-                return c ? { id, ...est[id], titulo: c.titulo, secreto: S && id === S.ID } : null;
-            }));
-            panel.innerHTML = filas.filter(Boolean).sort((a, b) => (b.iniciado - a.iniciado) || (a.terminado - b.terminado) || (b.pct - a.pct)).map((f) => {
-                const accion = f.terminado ? '🎉 ¡Terminado! Repasar' : f.pct > 0 || f.iniciado ? 'Continuar →' : 'Comenzar →';
+            const filas = ids.map((id) => ({ id, ...est[id], secreto: S && id === S.ID })).filter((f) => f.titulo);
+            // Del más reciente al más antiguo (sin importar cuánto llevas).
+            filas.sort((a, b) => (b.ts || 0) - (a.ts || 0));
+            const barra = (pct, color) => `<div class="w-full bg-slate-700 rounded-full h-2"><div class="${color} h-2 rounded-full" style="width:${pct}%"></div></div>`;
+            panel.innerHTML = filas.map((f) => {
+                const m = f.modulo;
+                const accion = f.terminado ? '🎉 ¡Terminado! Repasar' : f.pct > 0 ? 'Continuar →' : 'Comenzar →';
+                const destino = `curso.html?id=${encodeURIComponent(f.id)}${!f.terminado && m && f.pct > 0 ? '#clases/' + m.id : ''}`;
                 return `
-                <div class="bg-slate-800 border ${f.secreto ? 'border-amber-400/60' : f.terminado ? 'border-amber-400/40' : 'border-slate-700'} rounded-xl p-4 flex flex-col">
-                    <div class="flex justify-between gap-3 text-sm mb-2"><span class="font-bold text-white">${f.secreto ? '🗝️ ' : ''}${esc(f.titulo)}</span><span class="text-slate-400">${f.pct}%</span></div>
-                    <div class="w-full bg-slate-700 rounded-full h-2"><div class="${f.terminado ? 'bg-amber-400' : 'bg-teal-400'} h-2 rounded-full" style="width:${f.pct}%"></div></div>
-                    <div class="flex flex-wrap gap-x-4 mt-2">
-                        <a href="curso.html?id=${encodeURIComponent(f.id)}${f.pct > 0 && !f.terminado ? '#clases/modulos' : ''}" class="inline-flex items-center min-h-[44px] text-sm font-bold ${f.terminado ? 'text-amber-300' : 'text-teal-300'} hover:underline">${accion}</a>
-                        ${f.terminado ? `<a href="certificado.html?curso=${encodeURIComponent(f.id)}" class="inline-flex items-center min-h-[44px] text-sm font-bold text-amber-300 hover:underline">🎓 Mi reconocimiento</a>` : ''}
-                    </div>
+                <div class="bg-slate-800 border ${f.secreto ? 'border-amber-400/60' : f.terminado ? 'border-amber-400/40' : 'border-slate-700'} rounded-xl p-4 flex flex-col gap-2">
+                    <div class="flex justify-between gap-3 text-sm"><span class="font-bold text-white">${f.secreto ? '🗝️ ' : ''}${esc(f.titulo)}</span><span class="text-slate-300 font-bold">${f.pct}%</span></div>
+                    ${barra(f.pct, f.terminado ? 'bg-amber-400' : 'bg-teal-400')}
+                    ${m && !f.terminado ? `<div class="flex justify-between gap-3 text-xs text-slate-400 mt-1"><span>Módulo ${m.n}: ${esc(m.titulo)}</span><span>${m.pct}%</span></div>${barra(m.pct, 'bg-indigo-400')}` : ''}
+                    <a href="${destino}" class="inline-flex items-center min-h-[44px] text-sm font-bold ${f.terminado ? 'text-amber-300' : 'text-teal-300'} hover:underline">${accion}</a>
                 </div>`;
             }).join('');
+            // Reconocimientos: cursos terminados.
+            const term = filas.filter((f) => f.terminado);
+            document.getElementById('mis-reconocimientos').hidden = !term.length;
+            document.getElementById('reconocimientos-panel').innerHTML = term.map((f) => `
+                <a href="certificado.html?curso=${encodeURIComponent(f.id)}" class="bg-slate-800 border border-amber-400/40 hover:border-amber-300 rounded-xl p-4 flex items-center gap-3 min-h-[44px]">
+                    <span class="text-2xl" aria-hidden="true">🎓</span><span class="flex-1"><b class="text-white">${esc(f.titulo)}</b><span class="block text-xs text-amber-300">Imprimir mi reconocimiento</span></span></a>`).join('');
         }
 
         // ---------- Secreto: una palabra del perfil abre el curso escondido ----------

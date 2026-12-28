@@ -111,7 +111,7 @@
                 let html = '';
                 const docs = qs.docs.sort((a, b) => (a.data().orden || 99) - (b.data().orden || 99));
                 // Estado de cada curso: sin empezar (Comenzar), en curso (Continuar) o terminado (Repasar).
-                const E = await import('./assets/js/estado-cursos.js?v=20261227a');
+                const E = await import('./assets/js/estado-cursos.js?v=20261227b');
                 const estados = await E.estadoCursos(docs.map((x) => x.data().contenido || x.id), perfil).catch(() => ({}));
                 docs.forEach((d) => {
                     const c = d.data(), id = d.id;

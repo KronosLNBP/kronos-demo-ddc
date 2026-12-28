@@ -207,7 +207,7 @@
 
   <script src="assets/js/glosario.js?v=20261215f"></script>
   <script src="assets/js/offline.js?v=20261227a"></script>
-  <script src="assets/js/curso.js?v=20261227d"></script>
+  <script src="assets/js/curso.js?v=20261227e"></script>
   <script>
     // Modo invitado (sin depender de Firebase): el curso demo se ve sin cuenta y el avance queda en este navegador.
     (function () {
@@ -302,6 +302,9 @@
         guardarProgreso(ids) {
           clearTimeout(t);
           t = setTimeout(() => setDoc(doc(db, 'users', user.uid), { progreso: { [curso]: ids } }, { merge: true }).catch(console.warn), 800);
+        },
+        guardarActividad(a) {
+          setDoc(doc(db, 'users', user.uid), { actividad: { [curso]: a } }, { merge: true }).catch(console.warn);
         },
         guardarResultado(r) {
           return addDoc(collection(db, 'users', user.uid, 'resultados'), { ...r, curso, fecha: serverTimestamp() }).catch(console.warn);

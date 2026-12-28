@@ -34,7 +34,7 @@ function aplicarNube() {
   if (!progresoNube || !DATA) return;
   const antes = hecho.size;
   progresoNube.forEach((id) => hecho.add(id));
-  hecho.forEach((id) => { const li = document.querySelector(`.act[data-id="${id}"]`); if (li) { li.classList.add('is-done'); li.querySelector('input').checked = true; } });
+  hecho.forEach((id) => { const li = document.querySelector(`.act[data-id="${id}"]`); if (li) li.classList.add('is-done'); });
   actualizarAvance();
   if (hecho.size !== antes || progresoNube.length !== hecho.size) guardar();
   progresoNube = null;
@@ -71,6 +71,7 @@ function init(data) {
   setupDrawer();
   setupEscuchar();
   setupOffline();
+  registrarActividad(null);
   actualizarAvance();
 
   window.addEventListener('hashchange', mostrarSeccion);
@@ -312,35 +313,85 @@ function renderRuta() {
         <ol class="acts">${m.actividades.map((a, ai) => {
           const id = `${m.id}-${ai}`;
           const link = enlaceActividad(a);
+          const disp = disponible(m, a);
           return `
-          <li class="act ${hecho.has(id) ? 'is-done' : ''}" data-id="${id}">
-            <label class="check"><input type="checkbox" ${hecho.has(id) ? 'checked' : ''} aria-label="Marcar como hecha"><span></span></label>
+          <li class="act ${hecho.has(id) ? 'is-done' : ''} ${disp ? '' : 'en-produccion'}" data-id="${id}">
+            <span class="act-estado" aria-hidden="true"></span>
             <span class="act-ico" style="background:${TIPOS[a.tipo].color}">${TIPOS[a.tipo].ico}</span>
-            <span class="act-title">${esc(a.titulo)}<span class="muted">${esc(TIPOS[a.tipo].nombre)} · ${a.minutos} min</span></span>
+            <span class="act-title">${esc(a.titulo)}<span class="muted">${esc(TIPOS[a.tipo].nombre)} · ${a.minutos} min${disp ? '' : ' · en producción (no cuenta para tu avance)'}</span></span>
             ${link ? `<a class="btn sm ghost" href="${link}">Abrir</a>` : `<button class="btn sm ghost" type="button" data-video="${esc(m.id)}">Ver</button>`}
           </li>`;
         }).join('')}</ol>
+        <p class="acts-nota muted">Cada actividad se completa sola al estudiarla: leer el resumen, ver la infografía, repasar las flash cards del tema o aprobar el examen.</p>
+        <div class="salto"><button class="btn sm ghost" type="button" data-salto="${esc(m.id)}">⏩ ¿Ya dominas este módulo? Sáltalo con un examen</button><div id="salto-${esc(m.id)}"></div></div>
         <div class="mod-video" id="video-${esc(m.id)}" hidden>
-          ${m.video ? `<video src="${esc(m.video)}" controls preload="none" playsinline></video>`
+          ${m.video ? `<video src="${esc(m.video)}" controls preload="none" playsinline data-clase="${esc(m.id)}"></video>`
             : `<div class="placeholder wide">🎬 La clase completa está en producción por el área de Videos.<br><span class="muted">${m.capsula ? 'Mientras tanto, mira la cápsula animada al inicio del módulo.' : 'El guion de este módulo ya está listo.'}</span></div>`}
         </div>
       </div>
     </section>`).join('')}`;
 
-  $('ruta').addEventListener('change', (e) => {
-    const li = e.target.closest('.act');
-    if (!li) return;
-    marcar(li.dataset.id, e.target.checked);
-  });
   $('ruta').addEventListener('click', (e) => {
     const b = e.target.closest('[data-video]');
     if (b) { const v = $(`video-${b.dataset.video}`); v.hidden = !v.hidden; }
+    const sx = e.target.closest('[data-salto]');
+    if (sx) examenSalto(DATA.modulos.find((m) => m.id === sx.dataset.salto));
   });
+  // La clase en video cuenta al verla casi completa (90 %).
+  $('ruta').addEventListener('timeupdate', (e) => {
+    const v = e.target;
+    if (!v.dataset || !v.dataset.clase || !v.duration || v.currentTime / v.duration < 0.9) return;
+    const m = DATA.modulos.find((x) => x.id === v.dataset.clase);
+    m.actividades.forEach((a, ai) => { if (a.tipo === 'video') marcar(`${m.id}-${ai}`, true); });
+  }, true);
+}
+
+// Una actividad cuenta para el avance solo si su contenido ya existe (las clases en video y los
+// podcast "en producción" no cuentan hasta que se publiquen). Misma regla en estado-cursos.js y certificado.html.
+function disponible(m, a) {
+  if (a.tipo === 'video') return !!m.video;
+  if (a.tipo === 'podcast') { const p = (DATA.podcast || []).find((x) => x.id === a.destino); return !!(p && p.audio); }
+  return true;
+}
+
+// Última actividad del alumno en el curso (para ordenar "Mis cursos activos" y mostrar el módulo reciente).
+function registrarActividad(moduloId) {
+  const act = (() => { try { return JSON.parse(localStorage.getItem('kronos-actividad') || '{}') || {}; } catch (e) { return {}; } })();
+  const prev = act[CURSO] || {};
+  act[CURSO] = { ts: Date.now(), modulo: moduloId || prev.modulo || null };
+  try { localStorage.setItem('kronos-actividad', JSON.stringify(act)); } catch (e) { /* sin almacenamiento */ }
+  if (window.KronosCuenta && window.KronosCuenta.guardarActividad) window.KronosCuenta.guardarActividad(act[CURSO]);
+}
+
+// "¿Ya lo dominas?": examen del módulo para saltarlo (estilo "saltar aquí"). Solo así se completa un módulo sin estudiarlo.
+function examenSalto(m) {
+  const box = $(`salto-${m.id}`);
+  const preguntas = DATA.examen.preguntas.filter((p) => p.modulo === m.id);
+  if (!preguntas.length) { box.innerHTML = '<p class="muted">Este módulo aún no tiene preguntas para saltarlo.</p>'; return; }
+  box.innerHTML = `<div class="salto-caja"><p><strong>Examen para saltar el módulo:</strong> contesta bien las ${preguntas.length} preguntas y el módulo queda completo.</p>
+    ${preguntas.map((p, n) => `<div class="q"><p class="q-meta">Pregunta ${n + 1} de ${preguntas.length}</p><p class="caso">${esc(p.caso)}</p><p class="q-preg">${esc(p.pregunta)}</p>
+      ${p.opciones.map((o, k) => `<label class="opt"><input type="radio" name="salto-${m.id}-${n}" value="${k}"><span class="letra">${String.fromCharCode(65 + k)}</span>${esc(o)}</label>`).join('')}</div>`).join('')}
+    <button class="btn" type="button" data-calificar>Calificar</button> <button class="link" type="button" data-cancelar>Cancelar</button><div class="salto-res"></div></div>`;
+  box.querySelector('[data-cancelar]').onclick = () => { box.innerHTML = ''; };
+  box.querySelector('[data-calificar]').onclick = () => {
+    const bien = preguntas.filter((p, n) => { const r = box.querySelector(`input[name="salto-${m.id}-${n}"]:checked`); return r && Number(r.value) === p.correcta; }).length;
+    const res = box.querySelector('.salto-res');
+    if (bien === preguntas.length) {
+      m.actividades.forEach((a, ai) => { if (disponible(m, a)) hecho.add(`${m.id}-${ai}`); });
+      guardar(); registrarActividad(m.id);
+      document.querySelectorAll(`#clases-${m.id} .act`).forEach((li) => { if (hecho.has(li.dataset.id)) li.classList.add('is-done'); });
+      actualizarAvance();
+      res.innerHTML = '<p class="salto-ok">✅ ¡Lo dominas! El módulo quedó completo.</p>';
+    } else {
+      res.innerHTML = `<p class="salto-no">Tuviste ${bien} de ${preguntas.length}. Para saltarlo necesitas todas bien: repasa el módulo y vuelve a intentarlo.</p>`;
+    }
+  };
 }
 
 // Muestra la vista de la ruta que toca: intro, lista de módulos o un módulo.
 function vistaRuta(param) {
   const vista = !param ? 'intro' : param === 'modulos' ? 'modulos' : (DATA.modulos.some((m) => m.id === param) ? param : 'intro');
+  if (vista !== 'intro' && vista !== 'modulos') registrarActividad(vista);
   document.querySelectorAll('#ruta .ruta-vista').forEach((v) => { v.hidden = v.dataset.vista !== vista; });
   // La explicación de la Dra. Torres solo va al principio de la ruta.
   $('explainer').hidden = vista !== 'intro' || !DATA.secciones.find((s) => s.id === 'clases').intro;
@@ -348,10 +399,12 @@ function vistaRuta(param) {
 }
 
 function marcar(id, si) {
+  if (si === hecho.has(id)) return;
   if (si) hecho.add(id); else hecho.delete(id);
   guardar();
+  registrarActividad(id.split('-')[0]);
   const li = document.querySelector(`.act[data-id="${id}"]`);
-  if (li) { li.classList.toggle('is-done', si); li.querySelector('input').checked = si; }
+  if (li) li.classList.toggle('is-done', si);
   actualizarAvance();
 }
 
@@ -359,15 +412,15 @@ function actualizarAvance() {
   let total = 0; let listos = 0;
   DATA.modulos.forEach((m) => {
     let mt = 0; let ml = 0;
-    m.actividades.forEach((a, ai) => { mt += a.minutos; if (hecho.has(`${m.id}-${ai}`)) ml += a.minutos; });
+    m.actividades.forEach((a, ai) => { if (!disponible(m, a)) return; mt += a.minutos; if (hecho.has(`${m.id}-${ai}`)) ml += a.minutos; });
     total += mt; listos += ml;
     const el = $(`done-${m.id}`);
-    if (el) el.innerHTML = ml === mt ? '<span class="badge ok">Completo</span>' : `<span class="ring" style="--p:${(ml / mt) * 100}"></span>`;
-    const mp = Math.round((ml / mt) * 100);
+    if (el) el.innerHTML = mt && ml === mt ? '<span class="badge ok">Completo</span>' : `<span class="ring" style="--p:${mt ? (ml / mt) * 100 : 0}"></span>`;
+    const mp = mt ? Math.round((ml / mt) * 100) : 0;
     [`bar-${m.id}`, `bar2-${m.id}`].forEach((b) => { if ($(b)) $(b).style.width = `${mp}%`; });
     if ($(`pct-${m.id}`)) $(`pct-${m.id}`).textContent = ml === mt ? '✓' : `${mp}%`;
   });
-  const pct = Math.round((listos / total) * 100);
+  const pct = total ? Math.round((listos / total) * 100) : 0;
   $('avanceTxt').textContent = `${pct}%`;
   $('avanceBar').style.width = `${pct}%`;
   // Curso terminado: reconocimiento imprimible (y, en Medicina marítima, el secreto).
@@ -388,8 +441,14 @@ function renderPodcast() {
     <li class="episode" id="podcast-${esc(p.id)}">
       <span class="ep-num">${i + 1}</span>
       <span class="ep-title"><strong>${esc(p.titulo)}</strong><span class="muted">Módulo ${moduloDe[p.id] || '–'} · ${p.minutos} min</span></span>
-      ${p.audio ? `<audio src="${esc(p.audio)}" controls preload="none"></audio>` : '<span class="badge">En producción</span>'}
+      ${p.audio ? `<audio src="${esc(p.audio)}" controls preload="none" data-podcast="${esc(p.id)}"></audio>` : '<span class="badge">En producción</span>'}
     </li>`).join('')}</ol>`;
+  // El episodio cuenta al escucharlo casi completo.
+  $('podcast').addEventListener('timeupdate', (e) => {
+    const a = e.target;
+    if (!a.dataset || !a.dataset.podcast || !a.duration || a.currentTime / a.duration < 0.9) return;
+    marcarPorTipo('podcast', a.dataset.podcast);
+  }, true);
 }
 
 /* ---------- Resúmenes ---------- */
@@ -415,12 +474,7 @@ function renderResumen() {
 function marcarPorTipo(tipo, destino) {
   DATA.modulos.forEach((m) => m.actividades.forEach((a, ai) => {
     if (a.tipo !== tipo || a.destino !== destino) return;
-    const id = `${m.id}-${ai}`;
-    if (hecho.has(id)) return;
-    hecho.add(id);
-    const li = document.querySelector(`.act[data-id="${id}"]`);
-    if (li) { li.classList.add('is-done'); const cb = li.querySelector('input'); if (cb) cb.checked = true; }
-    guardar(); actualizarAvance();
+    marcar(`${m.id}-${ai}`, true);
   }));
 }
 function setupAvanceAutomatico() {
@@ -659,7 +713,7 @@ function setupExamen() {
       porTema: Object.fromEntries(Object.entries(temas).map(([k, v]) => [k, { ok: v.ok, n: v.n }])),
     }, { nube: false })).catch(() => {});
 
-    if (modo === 'cronometrado') {
+    if (modo === 'cronometrado' && aprobado) {
       DATA.modulos.forEach((m) => m.actividades.forEach((a, ai) => { if (a.tipo === 'examen') marcar(`${m.id}-${ai}`, true); }));
     }
 

@@ -102,9 +102,9 @@
       // Avance: el de la cuenta más el de este navegador.
       const hechos = new Set((perfil.progreso && perfil.progreso[CURSO]) || []);
       try { JSON.parse(localStorage.getItem(`kronos-${CURSO}-hecho`) || '[]').forEach((x) => hechos.add(x)); } catch (e) { /* sin almacenamiento */ }
-      let total = 0, listos = 0;
-      curso.modulos.forEach((m) => m.actividades.forEach((a, i) => { total += a.minutos; if (hechos.has(`${m.id}-${i}`)) listos += a.minutos; }));
-      const pct = Math.round((listos / total) * 100);
+      // Misma regla que el curso: lo que sigue en producción (videos y podcast sin publicar) no cuenta.
+      const E = await import('./assets/js/estado-cursos.js?v=20261227b');
+      const pct = E.avance(curso, hechos).pct;
       const titulo = curso.titulo.replace(/\s*\((experimental|especial)\)/i, '');
       if (pct < 100) {
         estado(`<h2 style="margin-top:0">Aún no terminas ${titulo}</h2><p class="muted">Llevas ${pct}% de la ruta de estudio. Al completar todas las actividades podrás imprimir tu reconocimiento.</p><div class="bar"><i style="width:${pct}%"></i></div><a class="btn" href="curso.html?id=${encodeURIComponent(CURSO)}#clases">Continuar el curso</a>`);
