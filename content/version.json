@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.6",
+  "actual": "8.7",
   "historial": [
+    {
+      "version": "8.7",
+      "fecha": "29 de diciembre de 2026",
+      "cambios": "Glosario: 30 términos nuevos de Microbiología (rifampicina, tosferina, priones, arbovirus, manchas de Koplik, mononucleosis, cisticercosis y más) y de Circulación (reflejo de Bainbridge, reflejo de Bezold-Jarisch, mácula densa, acuaporina, diabetes insípida, vasovagal y más). En celular, la barra de avance de los cursos ya no corta las palabras largas del nombre del módulo."
+    },
     {
       "version": "8.6",
       "fecha": "28 de diciembre de 2026",

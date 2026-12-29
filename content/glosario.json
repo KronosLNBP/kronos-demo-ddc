@@ -6833,6 +6833,294 @@
         "antirretrovirales"
       ],
       "definicion": "Combinación de medicamentos que frena la multiplicación del VIH. Tomado todos los días, permite una vida larga y, con el virus indetectable, no se transmite por vía sexual."
+    },
+    {
+      "id": "rifampicina",
+      "termino": "Rifampicina",
+      "categoria": "Farmacología",
+      "formas": [
+        "rifampicina"
+      ],
+      "definicion": "Antibiótico clave contra la tuberculosis y la lepra; forma parte del esquema inicial de cuatro fármacos. Pinta de color naranja la orina, el sudor y las lágrimas, y reduce el efecto de otros medicamentos como los anticonceptivos."
+    },
+    {
+      "id": "doxiciclina",
+      "termino": "Doxiciclina",
+      "categoria": "Farmacología",
+      "formas": [
+        "doxiciclina"
+      ],
+      "definicion": "Antibiótico del grupo de las tetraciclinas que funciona contra bacterias atípicas, rickettsias y la enfermedad de Lyme. No se da en el embarazo ni, por lo general, en niños pequeños porque puede manchar los dientes en formación."
+    },
+    {
+      "id": "vancomicina",
+      "termino": "Vancomicina",
+      "categoria": "Farmacología",
+      "formas": [
+        "vancomicina"
+      ],
+      "definicion": "Antibiótico que se reserva para bacterias Gram positivas resistentes, como el estafilococo resistente a meticilina (SARM). Por vía oral se usa contra la colitis por Clostridioides difficile."
+    },
+    {
+      "id": "tosferina",
+      "termino": "Tosferina (tos ferina)",
+      "categoria": "Clínica",
+      "formas": [
+        "tosferina",
+        "tos ferina"
+      ],
+      "definicion": "Infección respiratoria por la bacteria Bordetella pertussis que causa ataques de tos seguidos de un silbido al inspirar. Es grave en bebés pequeños; se previene con la vacuna, también aplicada en el embarazo."
+    },
+    {
+      "id": "prion",
+      "termino": "Prion (prión)",
+      "categoria": "Microbiología",
+      "formas": [
+        "priones",
+        "prion",
+        "prión"
+      ],
+      "definicion": "Proteína mal plegada que no tiene material genético y que obliga a otras proteínas normales del cerebro a deformarse igual. Causa enfermedades mortales como la de Creutzfeldt-Jakob y resiste la esterilización habitual."
+    },
+    {
+      "id": "arbovirus",
+      "termino": "Arbovirus",
+      "categoria": "Microbiología",
+      "formas": [
+        "arbovirus"
+      ],
+      "definicion": "Nombre que agrupa a los virus transmitidos por artrópodos, sobre todo mosquitos y garrapatas. Incluye a los del dengue, chikungunya, Zika y fiebre amarilla."
+    },
+    {
+      "id": "peptidoglicano",
+      "termino": "Peptidoglicano",
+      "categoria": "Microbiología",
+      "formas": [
+        "peptidoglicano"
+      ],
+      "definicion": "Material que forma la pared de las bacterias, como una malla que les da forma y resistencia. Es grueso en las Gram positivas y delgado en las Gram negativas; muchos antibióticos actúan sobre él."
+    },
+    {
+      "id": "lipopolisacarido",
+      "termino": "Lipopolisacárido (LPS)",
+      "categoria": "Microbiología",
+      "formas": [
+        "lipopolisacárido",
+        "lipopolisacáridos"
+      ],
+      "definicion": "Molécula de la membrana externa de las bacterias Gram negativas. Al liberarse en la sangre actúa como endotoxina y puede desencadenar fiebre, caída de la presión y choque séptico."
+    },
+    {
+      "id": "coagulasa",
+      "termino": "Coagulasa",
+      "categoria": "Laboratorio",
+      "formas": [
+        "coagulasa"
+      ],
+      "definicion": "Enzima que hace coagular el plasma. En el laboratorio se busca para distinguir a Staphylococcus aureus (coagulasa positivo) de los demás estafilococos de la piel (coagulasa negativos)."
+    },
+    {
+      "id": "tetanospasmina",
+      "termino": "Tetanospasmina",
+      "categoria": "Microbiología",
+      "formas": [
+        "tetanospasmina"
+      ],
+      "definicion": "Toxina de Clostridium tetani que bloquea los nervios que relajan los músculos. Por eso el tétanos causa contracciones intensas, como la mandíbula trabada (trismo); se previene con la vacuna."
+    },
+    {
+      "id": "anticuerpos-heterofilos",
+      "termino": "Anticuerpos heterófilos",
+      "categoria": "Laboratorio",
+      "formas": [
+        "anticuerpos heterófilos",
+        "heterófilos"
+      ],
+      "definicion": "Anticuerpos que aparecen en la mononucleosis por virus de Epstein-Barr y reaccionan con glóbulos rojos de otros animales. Son la base de la prueba rápida (monotest); en niños pequeños puede salir negativa."
+    },
+    {
+      "id": "manchas-koplik",
+      "termino": "Manchas de Koplik",
+      "categoria": "Exploración",
+      "formas": [
+        "manchas de Koplik",
+        "Koplik"
+      ],
+      "definicion": "Puntitos blancos sobre fondo rojo en la parte interna de las mejillas que aparecen en el sarampión uno o dos días antes del exantema. Son muy características, pero duran poco."
+    },
+    {
+      "id": "mononucleosis",
+      "termino": "Mononucleosis infecciosa",
+      "categoria": "Clínica",
+      "formas": [
+        "mononucleosis infecciosa",
+        "mononucleosis"
+      ],
+      "definicion": "Infección, casi siempre por el virus de Epstein-Barr, que se contagia por saliva. Da fiebre, dolor de garganta, ganglios inflamados y cansancio; el bazo puede crecer, por eso se evitan los deportes de contacto unas semanas."
+    },
+    {
+      "id": "cisticercosis",
+      "termino": "Cisticercosis",
+      "categoria": "Clínica",
+      "formas": [
+        "neurocisticercosis",
+        "cisticercosis",
+        "cisticercos"
+      ],
+      "definicion": "Infección por las larvas (cisticercos) de la Taenia solium, que se adquiere al tragar huevos del parásito por agua o alimentos contaminados con heces. Cuando las larvas llegan al cerebro (neurocisticercosis) pueden causar convulsiones."
+    },
+    {
+      "id": "probiotico",
+      "termino": "Probiótico",
+      "categoria": "Microbiología",
+      "formas": [
+        "probióticos",
+        "probiótico"
+      ],
+      "definicion": "Microorganismo vivo, como ciertos Lactobacillus, que al tomarse en cantidad suficiente da un beneficio a la salud. No es lo mismo que un prebiótico, que es la fibra que alimenta a esas bacterias."
+    },
+    {
+      "id": "reflejo-bainbridge",
+      "termino": "Reflejo de Bainbridge",
+      "categoria": "Fisiología",
+      "formas": [
+        "reflejo de Bainbridge",
+        "Bainbridge"
+      ],
+      "definicion": "Aumento de la frecuencia cardiaca cuando la aurícula derecha se estira porque le llega más sangre. Ayuda al corazón a bombear el volumen extra que regresa por las venas."
+    },
+    {
+      "id": "reflejo-bezold-jarisch",
+      "termino": "Reflejo de Bezold-Jarisch",
+      "categoria": "Fisiología",
+      "formas": [
+        "reflejo de Bezold-Jarisch",
+        "Bezold-Jarisch"
+      ],
+      "definicion": "Reflejo que nace en receptores de los ventrículos y provoca bradicardia, vasodilatación e hipotensión. Puede aparecer en el infarto de la cara inferior del corazón y en algunos desmayos."
+    },
+    {
+      "id": "nervio-hering",
+      "termino": "Nervio de Hering",
+      "categoria": "Anatomía",
+      "formas": [
+        "nervio de Hering"
+      ],
+      "definicion": "Rama del nervio glosofaríngeo que lleva al cerebro la información de los barorreceptores del seno carotídeo, es decir, cómo está la presión arterial en el cuello."
+    },
+    {
+      "id": "capacitancia",
+      "termino": "Vasos de capacitancia",
+      "categoria": "Fisiología",
+      "formas": [
+        "vasos de capacitancia",
+        "capacitancia"
+      ],
+      "definicion": "Se llama así a las venas porque guardan la mayor parte de la sangre del cuerpo, alrededor de dos tercios. Al contraerse empujan esa reserva hacia el corazón."
+    },
+    {
+      "id": "contractilidad",
+      "termino": "Contractilidad",
+      "categoria": "Fisiología",
+      "formas": [
+        "contractilidad"
+      ],
+      "definicion": "Fuerza propia con la que se contrae el músculo del corazón, sin contar cuánto se llenó. La aumentan la adrenalina y el sistema simpático; disminuye en la insuficiencia cardiaca."
+    },
+    {
+      "id": "neprilisina",
+      "termino": "Neprilisina",
+      "categoria": "Fisiología",
+      "formas": [
+        "neprilisina"
+      ],
+      "definicion": "Enzima que destruye los péptidos natriuréticos, sustancias que ayudan al cuerpo a eliminar sodio y agua. Inhibirla (con sacubitrilo) prolonga su efecto en la insuficiencia cardiaca."
+    },
+    {
+      "id": "sacubitrilo",
+      "termino": "Sacubitrilo-valsartán",
+      "categoria": "Farmacología",
+      "formas": [
+        "sacubitrilo-valsartán",
+        "sacubitrilo"
+      ],
+      "definicion": "Combinación de un inhibidor de la neprilisina con un bloqueador de la angiotensina que se usa en la insuficiencia cardiaca con el corazón débil. Nunca se combina con un IECA por el riesgo de angioedema."
+    },
+    {
+      "id": "metildopa",
+      "termino": "Metildopa",
+      "categoria": "Farmacología",
+      "formas": [
+        "metildopa"
+      ],
+      "definicion": "Medicamento para la presión alta que actúa en el cerebro y reduce las señales del sistema simpático. Es uno de los más usados en el embarazo por su seguridad para el bebé."
+    },
+    {
+      "id": "angiotensinogeno",
+      "termino": "Angiotensinógeno",
+      "categoria": "Fisiología",
+      "formas": [
+        "angiotensinógeno"
+      ],
+      "definicion": "Proteína que fabrica el hígado y que la renina convierte en angiotensina I. Es el punto de partida del sistema renina-angiotensina-aldosterona, que sube la presión arterial."
+    },
+    {
+      "id": "celulas-yuxtaglomerulares",
+      "termino": "Células yuxtaglomerulares",
+      "categoria": "Anatomía",
+      "formas": [
+        "células yuxtaglomerulares",
+        "yuxtaglomerulares"
+      ],
+      "definicion": "Células de la pared de la arteriola que entra al glomérulo del riñón. Fabrican y liberan renina cuando baja la presión que llega al riñón o cuando las estimula el sistema simpático."
+    },
+    {
+      "id": "macula-densa",
+      "termino": "Mácula densa",
+      "categoria": "Anatomía",
+      "formas": [
+        "mácula densa"
+      ],
+      "definicion": "Grupo de células del túbulo del riñón que vigila cuánta sal pasa por la orina en formación. Si detecta poca, avisa a las células vecinas para que liberen renina y ajusten el filtrado."
+    },
+    {
+      "id": "osmorreceptor",
+      "termino": "Osmorreceptores",
+      "categoria": "Fisiología",
+      "formas": [
+        "osmorreceptores",
+        "osmorreceptor"
+      ],
+      "definicion": "Neuronas del hipotálamo que detectan si la sangre está más concentrada de lo normal. Cuando eso ocurre provocan sed y la liberación de hormona antidiurética para retener agua."
+    },
+    {
+      "id": "acuaporina",
+      "termino": "Acuaporina",
+      "categoria": "Fisiología",
+      "formas": [
+        "acuaporina 2",
+        "acuaporinas",
+        "acuaporina"
+      ],
+      "definicion": "Canal de proteína que deja pasar agua a través de la membrana de las células. La hormona antidiurética coloca acuaporinas en el riñón para recuperar agua y concentrar la orina."
+    },
+    {
+      "id": "diabetes-insipida",
+      "termino": "Diabetes insípida",
+      "categoria": "Clínica",
+      "formas": [
+        "diabetes insípida"
+      ],
+      "definicion": "Trastorno en el que falta hormona antidiurética o el riñón no le responde, por lo que se orina mucha agua muy diluida y hay mucha sed. No tiene relación con el azúcar de la sangre."
+    },
+    {
+      "id": "vasovagal",
+      "termino": "Vasovagal",
+      "categoria": "Fisiología",
+      "formas": [
+        "vasovagal"
+      ],
+      "definicion": "Describe la reacción en la que el nervio vago frena el corazón y los vasos se dilatan, de modo que baja la presión. Es la causa más común de desmayo, por ejemplo al ver sangre o estar mucho tiempo de pie."
     }
   ]
 }
