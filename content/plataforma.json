@@ -310,13 +310,13 @@
       "id": "historia-medicina",
       "titulo": "Historia de la medicina (especial)",
       "especialidad": "Humanidades médicas",
-      "horas": 3.6,
+      "horas": 5.0,
       "recursos": [
-        "14 módulos",
+        "20 módulos",
         "Podcast",
         "Línea del tiempo",
-        "56 flash cards",
-        "Banco de 42 preguntas",
+        "80 flash cards",
+        "Banco de 60 preguntas",
         "PDF imprimibles"
       ],
       "disponible": true,

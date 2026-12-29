@@ -6543,6 +6543,296 @@
         "telemedicina"
       ],
       "definicion": "Atención médica a distancia usando teléfono, radio, internet o satélite. Permite que un especialista revise datos, fotos o estudios de un paciente que está lejos y oriente su tratamiento."
+    },
+    {
+      "id": "dedalera",
+      "termino": "Dedalera (Digitalis)",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "dedalera",
+        "Digitalis"
+      ],
+      "definicion": "Planta de flores en forma de dedal cuyas hojas contienen sustancias que hacen latir al corazón con más fuerza y más despacio. De ella se obtiene la digoxina; en dosis altas es tóxica."
+    },
+    {
+      "id": "hidropesia",
+      "termino": "Hidropesía",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "hidropesía"
+      ],
+      "definicion": "Nombre antiguo de la acumulación de líquido en el cuerpo, sobre todo hinchazón de piernas y abdomen. Hoy se sabe que suele deberse a insuficiencia cardiaca, renal o hepática."
+    },
+    {
+      "id": "morfina",
+      "termino": "Morfina",
+      "categoria": "Farmacología",
+      "formas": [
+        "morfina"
+      ],
+      "definicion": "Analgésico muy potente que se obtiene del opio. Calma el dolor intenso, pero puede deprimir la respiración y causar dependencia, por eso se usa con control médico."
+    },
+    {
+      "id": "quinina",
+      "termino": "Quinina",
+      "categoria": "Farmacología",
+      "formas": [
+        "quinina"
+      ],
+      "definicion": "Sustancia amarga de la corteza del árbol de la quina. Fue el primer tratamiento eficaz contra el paludismo y todavía se usa en algunos casos."
+    },
+    {
+      "id": "paludismo",
+      "termino": "Paludismo (malaria)",
+      "categoria": "Clínica",
+      "formas": [
+        "paludismo",
+        "malaria"
+      ],
+      "definicion": "Infección causada por un parásito (Plasmodium) que transmite la picadura del mosquito Anopheles. Da fiebre en accesos, escalofríos y anemia; sin tratamiento puede ser mortal."
+    },
+    {
+      "id": "acido-acetilsalicilico",
+      "termino": "Ácido acetilsalicílico (aspirina)",
+      "categoria": "Farmacología",
+      "formas": [
+        "ácido acetilsalicílico",
+        "aspirina"
+      ],
+      "definicion": "Medicamento que baja el dolor, la fiebre y la inflamación y, en dosis bajas, evita que las plaquetas formen coágulos. Puede irritar el estómago y causar sangrado."
+    },
+    {
+      "id": "salvarsan",
+      "termino": "Salvarsán",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "salvarsán"
+      ],
+      "definicion": "Compuesto con arsénico que presentó Paul Ehrlich en 1910 contra la sífilis. Fue el primer medicamento químico diseñado para atacar a un microbio concreto; la penicilina lo sustituyó."
+    },
+    {
+      "id": "sulfonamida",
+      "termino": "Sulfonamidas",
+      "categoria": "Farmacología",
+      "formas": [
+        "sulfonamidas",
+        "sulfonamida"
+      ],
+      "definicion": "Primeros antibacterianos sintéticos de uso amplio (años treinta). Impiden que la bacteria fabrique ácido fólico; algunas se siguen usando, como el trimetoprim con sulfametoxazol."
+    },
+    {
+      "id": "talidomida",
+      "termino": "Talidomida",
+      "categoria": "Farmacología",
+      "formas": [
+        "talidomida"
+      ],
+      "definicion": "Medicamento que se vendió como sedante para embarazadas y causó graves malformaciones en los bebés; se retiró en 1961. Hoy se usa solo en casos muy específicos y con controles estrictos."
+    },
+    {
+      "id": "focomelia",
+      "termino": "Focomelia",
+      "categoria": "Clínica",
+      "formas": [
+        "focomelia"
+      ],
+      "definicion": "Malformación de nacimiento en la que los brazos o las piernas quedan muy cortos o faltan, y las manos o los pies salen casi pegados al tronco."
+    },
+    {
+      "id": "esfigmomanometro",
+      "termino": "Esfigmomanómetro",
+      "categoria": "Exploración",
+      "formas": [
+        "esfigmomanómetro",
+        "esfigmomanómetros",
+        "baumanómetro"
+      ],
+      "definicion": "Aparato para medir la presión arterial: un brazalete que se infla alrededor del brazo y un medidor. Con el estetoscopio se escuchan los ruidos de Korotkov al desinflarlo."
+    },
+    {
+      "id": "tomografia-computarizada",
+      "termino": "Tomografía computarizada (TC)",
+      "categoria": "Estudios",
+      "formas": [
+        "tomografía computarizada",
+        "tomógrafo computarizado",
+        "tomógrafo"
+      ],
+      "definicion": "Estudio que usa rayos X y una computadora para obtener imágenes del cuerpo en cortes, como rebanadas. Es rápido y muy útil en urgencias, pero emite radiación."
+    },
+    {
+      "id": "resonancia-magnetica",
+      "termino": "Resonancia magnética",
+      "categoria": "Estudios",
+      "formas": [
+        "resonancia magnética"
+      ],
+      "definicion": "Estudio de imagen que usa un imán potente y ondas de radio, sin rayos X. Muestra con gran detalle el cerebro, la médula, las articulaciones y otros tejidos blandos."
+    },
+    {
+      "id": "ultrasonido",
+      "termino": "Ultrasonido (ecografía)",
+      "categoria": "Estudios",
+      "formas": [
+        "ultrasonido",
+        "ultrasonidos",
+        "ecografía",
+        "ecografías"
+      ],
+      "definicion": "Estudio que usa ondas de sonido que el oído no escucha para formar imágenes del interior del cuerpo en tiempo real. No emite radiación; se usa mucho en el embarazo."
+    },
+    {
+      "id": "grupos-sanguineos",
+      "termino": "Grupos sanguíneos",
+      "categoria": "Laboratorio",
+      "formas": [
+        "grupos sanguíneos",
+        "grupo sanguíneo"
+      ],
+      "definicion": "Clasificación de la sangre según las sustancias que tienen los glóbulos rojos en su superficie (sistema ABO: A, B, AB y O). Recibir sangre de un grupo incompatible causa reacciones graves."
+    },
+    {
+      "id": "factor-rh",
+      "termino": "Factor Rh",
+      "categoria": "Laboratorio",
+      "formas": [
+        "factor Rh"
+      ],
+      "definicion": "Proteína que puede estar (Rh positivo) o no (Rh negativo) en los glóbulos rojos. Importa en las transfusiones y en el embarazo, cuando la madre es Rh negativo y el bebé positivo."
+    },
+    {
+      "id": "anastomosis",
+      "termino": "Anastomosis",
+      "categoria": "Procedimientos",
+      "formas": [
+        "anastomosis"
+      ],
+      "definicion": "Unión quirúrgica de dos estructuras huecas, como dos vasos sanguíneos o dos partes del intestino, para que el contenido vuelva a circular."
+    },
+    {
+      "id": "inmunosupresor",
+      "termino": "Inmunosupresor",
+      "categoria": "Farmacología",
+      "formas": [
+        "inmunosupresores",
+        "inmunosupresor"
+      ],
+      "definicion": "Medicamento que baja la actividad del sistema inmune. Se usa para que el cuerpo no rechace un órgano trasplantado y en algunas enfermedades autoinmunes; aumenta el riesgo de infecciones."
+    },
+    {
+      "id": "ciclosporina",
+      "termino": "Ciclosporina",
+      "categoria": "Farmacología",
+      "formas": [
+        "ciclosporina"
+      ],
+      "definicion": "Inmunosupresor obtenido de un hongo que, desde los años ochenta, hizo que los órganos trasplantados duraran mucho más. Requiere vigilar la función de los riñones."
+    },
+    {
+      "id": "laparoscopia",
+      "termino": "Laparoscopia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "laparoscopia",
+        "laparoscopía",
+        "laparoscópica",
+        "laparoscópico"
+      ],
+      "definicion": "Cirugía que se hace por pequeñas incisiones, con una cámara y pinzas largas, viendo el interior del abdomen en una pantalla. Causa menos dolor y la recuperación es más rápida."
+    },
+    {
+      "id": "antipsicotico",
+      "termino": "Antipsicótico",
+      "categoria": "Farmacología",
+      "formas": [
+        "antipsicótico",
+        "antipsicóticos"
+      ],
+      "definicion": "Medicamento que reduce las alucinaciones, los delirios y la agitación de la psicosis, como en la esquizofrenia. El primero fue la clorpromazina (1952)."
+    },
+    {
+      "id": "clorpromazina",
+      "termino": "Clorpromazina",
+      "categoria": "Farmacología",
+      "formas": [
+        "clorpromazina"
+      ],
+      "definicion": "Primer antipsicótico, usado desde 1952. Su llegada permitió que muchas personas con psicosis dejaran los hospitales psiquiátricos."
+    },
+    {
+      "id": "litio",
+      "termino": "Litio",
+      "categoria": "Farmacología",
+      "formas": [
+        "litio"
+      ],
+      "definicion": "Sal que estabiliza el ánimo y previene las crisis de manía y depresión del trastorno bipolar. Su dosis se ajusta con análisis de sangre porque es tóxica si se eleva."
+    },
+    {
+      "id": "esquizofrenia",
+      "termino": "Esquizofrenia",
+      "categoria": "Clínica",
+      "formas": [
+        "esquizofrenia"
+      ],
+      "definicion": "Trastorno mental grave que altera el pensamiento y la percepción: puede haber alucinaciones, ideas falsas firmes (delirios) y aislamiento. Tiene tratamiento y requiere atención profesional."
+    },
+    {
+      "id": "psicoanalisis",
+      "termino": "Psicoanálisis",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "psicoanálisis"
+      ],
+      "definicion": "Método creado por Sigmund Freud a finales del siglo XIX para tratar los problemas emocionales hablando con el paciente y explorando sus recuerdos y pensamientos."
+    },
+    {
+      "id": "escala-apgar",
+      "termino": "Escala de Apgar",
+      "categoria": "Exploración",
+      "formas": [
+        "escala de Apgar",
+        "Apgar"
+      ],
+      "definicion": "Calificación del recién nacido al minuto y a los cinco minutos de nacer, de 0 a 10, según frecuencia cardiaca, respiración, tono muscular, reflejos y color de la piel."
+    },
+    {
+      "id": "artemisinina",
+      "termino": "Artemisinina",
+      "categoria": "Farmacología",
+      "formas": [
+        "artemisinina"
+      ],
+      "definicion": "Medicamento contra el paludismo obtenido de la planta Artemisia annua, descubierto por Tu Youyou (Nobel 2015). Es la base del tratamiento actual de la malaria."
+    },
+    {
+      "id": "cocoliztli",
+      "termino": "Cocoliztli",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "cocoliztli"
+      ],
+      "definicion": "Palabra náhuatl con la que se nombró a las epidemias de 1545 y 1576 en la Nueva España, con fiebre alta y sangrados, que causaron millones de muertes. Su causa exacta aún se investiga."
+    },
+    {
+      "id": "yersinia-pestis",
+      "termino": "Yersinia pestis",
+      "categoria": "Microbiología",
+      "formas": [
+        "Yersinia pestis"
+      ],
+      "definicion": "Bacteria que causa la peste. Pasa de las ratas a las personas por la picadura de pulgas; fue la causa de la peste negra del siglo XIV y hoy se cura con antibióticos."
+    },
+    {
+      "id": "antirretroviral",
+      "termino": "Tratamiento antirretroviral",
+      "categoria": "Farmacología",
+      "formas": [
+        "tratamiento antirretroviral",
+        "antirretroviral",
+        "antirretrovirales"
+      ],
+      "definicion": "Combinación de medicamentos que frena la multiplicación del VIH. Tomado todos los días, permite una vida larga y, con el virus indetectable, no se transmite por vía sexual."
     }
   ]
 }

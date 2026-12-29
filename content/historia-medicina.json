@@ -2,9 +2,9 @@
   "_nota": "Contenido redactado por Kronos a partir de los temas de los resúmenes de referencia y las GPC. Debe validarlo el Creador de producto.",
   "id": "historia-medicina",
   "titulo": "Historia de la medicina (especial)",
-  "subtitulo": "Curso especial de conocimiento histórico: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
+  "subtitulo": "Curso especial de conocimiento histórico: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, los trasplantes, las pioneras de la medicina, las grandes pandemias, la medicina en México y la bioética",
   "especialidad": "Humanidades médicas",
-  "duracionMin": 219,
+  "duracionMin": 303,
   "nivel": "Introducción · curso especial (conocimiento histórico)",
   "palabrasClave": [
     "Hipócrates y los humores",
@@ -13,7 +13,10 @@
     "Harvey 1628",
     "Jenner y la vacuna",
     "Teoría microbiana",
-    "Penicilina 1928"
+    "Penicilina 1928",
+    "Landsteiner 1901",
+    "Matilde Montoya 1887",
+    "Pandemias"
   ],
   "secciones": [
     {
@@ -555,7 +558,7 @@
     {
       "id": "m14",
       "titulo": "La medicina de hoy y del futuro",
-      "minutos": 34,
+      "minutos": 14,
       "video": "",
       "objetivos": [
         "Explicar qué es la medicina basada en evidencia",
@@ -586,6 +589,227 @@
           "titulo": "Flash cards: Medicina actual",
           "minutos": 3,
           "destino": "Medicina actual"
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "titulo": "Historia de los medicamentos: de las plantas a la farmacovigilancia",
+      "minutos": 14,
+      "video": "",
+      "objetivos": [
+        "Reconocer los primeros medicamentos obtenidos de plantas y de la química",
+        "Explicar por qué hoy se exige probar la seguridad de un fármaco"
+      ],
+      "temas": [
+        "Withering y la dedalera",
+        "Morfina y quinina",
+        "La aspirina",
+        "Ehrlich y la «bala mágica»",
+        "Talidomida y farmacovigilancia"
+      ],
+      "actividades": [
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Medicamentos",
+          "minutos": 5,
+          "destino": "m15"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 15: De la dedalera y la corteza de sauce a la talidomida",
+          "minutos": 6,
+          "destino": "p15"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Medicamentos",
+          "minutos": 3,
+          "destino": "Medicamentos"
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "titulo": "Ver dentro del cuerpo: la historia del diagnóstico moderno",
+      "minutos": 14,
+      "video": "",
+      "objetivos": [
+        "Ubicar en el tiempo los principales instrumentos de diagnóstico",
+        "Relacionar cada avance con lo que permitió ver o medir"
+      ],
+      "temas": [
+        "Presión arterial: Riva-Rocci y Korotkov",
+        "Electrocardiograma de Einthoven",
+        "Ultrasonido",
+        "Tomografía computarizada y resonancia magnética"
+      ],
+      "actividades": [
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Diagnóstico moderno",
+          "minutos": 5,
+          "destino": "m16"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 16: Del esfigmomanómetro a la resonancia magnética",
+          "minutos": 6,
+          "destino": "p16"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Diagnóstico moderno",
+          "minutos": 3,
+          "destino": "Diagnóstico moderno"
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "titulo": "Sangre, bisturí y órganos: transfusión, cirugía moderna y trasplantes",
+      "minutos": 14,
+      "video": "",
+      "objetivos": [
+        "Explicar cómo los grupos sanguíneos hicieron segura la transfusión",
+        "Ubicar los hitos de la cirugía moderna y de los trasplantes"
+      ],
+      "temas": [
+        "Landsteiner y los grupos sanguíneos",
+        "Halsted y la residencia quirúrgica",
+        "Carrel y la sutura de vasos",
+        "Trasplantes de riñón y corazón",
+        "Cirugía de mínima invasión"
+      ],
+      "actividades": [
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Transfusión y trasplantes",
+          "minutos": 5,
+          "destino": "m17"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 17: Grupos sanguíneos, gemelos y el primer corazón trasplantado",
+          "minutos": 6,
+          "destino": "p17"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Transfusión y trasplantes",
+          "minutos": 3,
+          "destino": "Transfusión y trasplantes"
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "titulo": "Historia de la salud mental y la psiquiatría",
+      "minutos": 14,
+      "video": "",
+      "objetivos": [
+        "Describir cómo cambió la forma de entender y tratar los trastornos mentales",
+        "Reconocer los hitos de la salud mental en México"
+      ],
+      "temas": [
+        "Pinel y el trato humano",
+        "Kraepelin, Bleuler y Freud",
+        "Primeros psicofármacos",
+        "San Hipólito y La Castañeda",
+        "Atención comunitaria"
+      ],
+      "actividades": [
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Salud mental",
+          "minutos": 5,
+          "destino": "m18"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 18: De las cadenas a la atención en la comunidad",
+          "minutos": 6,
+          "destino": "p18"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Salud mental",
+          "minutos": 3,
+          "destino": "Salud mental"
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "titulo": "Las mujeres en la historia de la medicina",
+      "minutos": 14,
+      "video": "",
+      "objetivos": [
+        "Reconocer a mujeres clave en la historia de la medicina y la ciencia",
+        "Valorar las barreras que enfrentaron para estudiar y ejercer"
+      ],
+      "temas": [
+        "Trotula de Salerno",
+        "Elizabeth Blackwell",
+        "Matilde Montoya",
+        "Marie Curie",
+        "Virginia Apgar y otras premiadas"
+      ],
+      "actividades": [
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Mujeres en la medicina",
+          "minutos": 5,
+          "destino": "m19"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 19: Médicas, científicas y pioneras que abrieron camino",
+          "minutos": 6,
+          "destino": "p19"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Mujeres en la medicina",
+          "minutos": 3,
+          "destino": "Mujeres en la medicina"
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "titulo": "Grandes epidemias y pandemias que cambiaron la historia",
+      "minutos": 34,
+      "video": "",
+      "objetivos": [
+        "Comparar las grandes epidemias de la historia y sus consecuencias",
+        "Explicar qué enseñaron a la salud pública"
+      ],
+      "temas": [
+        "Peste negra",
+        "Viruela y cocoliztli en la Nueva España",
+        "Gripe de 1918",
+        "VIH/sida",
+        "Influenza A(H1N1) 2009 y COVID-19"
+      ],
+      "actividades": [
+        {
+          "tipo": "lectura",
+          "titulo": "Resumen: Epidemias y pandemias",
+          "minutos": 5,
+          "destino": "m20"
+        },
+        {
+          "tipo": "podcast",
+          "titulo": "Episodio 20: De la peste negra a la COVID-19",
+          "minutos": 6,
+          "destino": "p20"
+        },
+        {
+          "tipo": "flashcards",
+          "titulo": "Flash cards: Epidemias y pandemias",
+          "minutos": 3,
+          "destino": "Epidemias y pandemias"
         },
         {
           "tipo": "examen",
@@ -764,6 +988,78 @@
         "La inteligencia artificial ya ayuda a leer imágenes, organizar información y estudiar, pero no reemplaza el juicio clínico ni la responsabilidad del médico: es una herramienta, igual que esta plataforma."
       ],
       "perla": "Medicina basada en evidencia = mejor evidencia + experiencia clínica + valores del paciente. Proyecto Genoma Humano concluido en 2003. La IA apoya, no sustituye al médico."
+    },
+    {
+      "id": "m15",
+      "titulo": "Historia de los medicamentos: de las plantas a la farmacovigilancia",
+      "puntos": [
+        "En 1785 el médico inglés William Withering publicó sus observaciones sobre la dedalera (Digitalis) para tratar la hidropesía, la acumulación de líquido que hoy relacionamos con la insuficiencia cardiaca; de esa planta proviene la digoxina.",
+        "A inicios del siglo XIX la química empezó a aislar el principio activo de las plantas: Friedrich Sertürner obtuvo la morfina del opio (hacia 1804) y Pelletier y Caventou la quinina de la corteza de quina (1820), usada contra el paludismo.",
+        "La corteza de sauce se usaba desde la Antigüedad contra el dolor y la fiebre. En 1897 Felix Hoffmann, químico de Bayer, obtuvo una forma estable del ácido acetilsalicílico, que se vendió desde 1899 con el nombre de aspirina.",
+        "Paul Ehrlich buscaba una «bala mágica» que atacara al microbio sin dañar al paciente; en 1910 presentó el salvarsán contra la sífilis, primer quimioterápico moderno. En los años treinta Gerhard Domagk dio a conocer las sulfonamidas, primeros antibacterianos de uso amplio.",
+        "La talidomida, vendida como sedante para embarazadas, se retiró en 1961 tras causar miles de bebés con malformaciones de las extremidades (focomelia). La tragedia endureció las pruebas de seguridad antes de aprobar un fármaco y dio impulso a la farmacovigilancia; en México la vigila hoy la COFEPRIS."
+      ],
+      "perla": "Withering (1785) dedalera → digoxina. Sertürner: morfina; Pelletier y Caventou: quinina. Hoffmann (1897) aspirina. Ehrlich (1910) salvarsán. Talidomida (1961) → farmacovigilancia."
+    },
+    {
+      "id": "m16",
+      "titulo": "Ver dentro del cuerpo: la historia del diagnóstico moderno",
+      "puntos": [
+        "En 1896 Scipione Riva-Rocci presentó un esfigmomanómetro de mercurio con brazalete inflable; en 1905 Nikolái Korotkov describió los ruidos que se escuchan con el estetoscopio al desinflarlo. Así se mide la presión arterial hasta hoy.",
+        "Willem Einthoven registró la actividad eléctrica del corazón con un galvanómetro de cuerda a inicios del siglo XX y nombró las ondas P, Q, R, S y T; recibió el Nobel en 1924 por el electrocardiograma.",
+        "El ultrasonido se desarrolló a partir del sonar; en 1958 Ian Donald publicó su uso para estudiar el abdomen y el embarazo, sin radiación. Hoy es básico en obstetricia, urgencias y a la cabecera del paciente.",
+        "Godfrey Hounsfield construyó el primer tomógrafo computarizado y en 1971 se obtuvo la primera imagen del cerebro de un paciente; compartió el Nobel de 1979 con Allan Cormack. La TC muestra cortes del cuerpo combinando rayos X y computadora.",
+        "La resonancia magnética usa campos magnéticos y ondas de radio, sin rayos X; las primeras imágenes del cuerpo humano son de finales de los años setenta y Paul Lauterbur y Peter Mansfield recibieron el Nobel en 2003."
+      ],
+      "perla": "Riva-Rocci (1896) brazalete + Korotkov (1905) ruidos = presión arterial. Einthoven: ECG (Nobel 1924). Ian Donald (1958) ultrasonido obstétrico. Hounsfield (1971) TC. RM: Nobel 2003."
+    },
+    {
+      "id": "m17",
+      "titulo": "Sangre, bisturí y órganos: transfusión, cirugía moderna y trasplantes",
+      "puntos": [
+        "Las primeras transfusiones solían terminar en reacciones mortales. En 1901 Karl Landsteiner describió los grupos sanguíneos A, B y O (después se agregó el AB) y en 1940 participó en el descubrimiento del factor Rh: desde entonces se cruza la sangre antes de transfundir.",
+        "William Halsted, en el Hospital Johns Hopkins, organizó a finales del siglo XIX la formación de cirujanos por etapas con responsabilidad creciente: el modelo de la residencia que se usa en todo el mundo. También defendió operar con delicadeza, sin perder sangre innecesaria.",
+        "Alexis Carrel perfeccionó la sutura de vasos sanguíneos (anastomosis) y recibió el Nobel en 1912; sin esa técnica no existirían los trasplantes ni la cirugía vascular.",
+        "En 1954 Joseph Murray, en Boston, hizo el primer trasplante de riñón exitoso, entre gemelos idénticos (así se evitaba el rechazo). En 1963 se hizo el primer trasplante renal de México, en el IMSS, y en 1967 Christiaan Barnard trasplantó el primer corazón humano en Sudáfrica. Los inmunosupresores como la ciclosporina, en los años ochenta, hicieron que los injertos duraran mucho más.",
+        "La cirugía de mínima invasión cambió el quirófano: en 1985 Erich Mühe hizo en Alemania la primera colecistectomía por laparoscopia y desde finales de los años noventa existe la cirugía asistida por robot. Menos dolor y recuperación más rápida, con el mismo principio de no dañar."
+      ],
+      "perla": "Landsteiner (1901) grupos ABO; factor Rh (1940). Carrel: anastomosis (Nobel 1912). Murray (1954) riñón entre gemelos; México 1963 (IMSS); Barnard (1967) corazón. Mühe (1985) colecistectomía laparoscópica."
+    },
+    {
+      "id": "m18",
+      "titulo": "Historia de la salud mental y la psiquiatría",
+      "puntos": [
+        "Durante siglos los trastornos mentales se explicaron como posesión, castigo o desequilibrio de los humores, y muchos enfermos vivían encerrados o encadenados. A finales del siglo XVIII Philippe Pinel, en París, retiró las cadenas a los internados y promovió un trato humano basado en la observación.",
+        "A finales del siglo XIX Emil Kraepelin ordenó los trastornos según su evolución; en 1908 Eugen Bleuler propuso el término esquizofrenia. En la misma época Sigmund Freud desarrolló el psicoanálisis, que daba importancia a hablar con el paciente.",
+        "Los psicofármacos llegaron a mediados del siglo XX: John Cade publicó en 1949 el efecto del litio en la manía y en 1952 la clorpromazina se convirtió en el primer antipsicótico; poco después aparecieron los primeros antidepresivos.",
+        "En la Ciudad de México, fray Bernardino Álvarez fundó en la década de 1560 el Hospital de San Hipólito, considerado el primero de América para enfermos mentales. En 1910 se inauguró el Manicomio General de La Castañeda, que se cerró en 1968 por hacinamiento y se sustituyó por hospitales psiquiátricos más pequeños.",
+        "Desde la segunda mitad del siglo XX se impulsa atender a las personas en su comunidad, con sus derechos y su familia, en lugar de aislarlas. Hoy se reconoce que no hay salud sin salud mental y que pedir ayuda profesional es parte del cuidado."
+      ],
+      "perla": "Pinel (fines del s. XVIII) retiró las cadenas. Bleuler (1908) «esquizofrenia». Cade (1949) litio; clorpromazina (1952) primer antipsicótico. México: San Hipólito (s. XVI) y La Castañeda (1910–1968)."
+    },
+    {
+      "id": "m19",
+      "titulo": "Las mujeres en la historia de la medicina",
+      "puntos": [
+        "Durante siglos las mujeres cuidaron enfermos y atendieron partos, pero casi siempre se les negó estudiar medicina en la universidad. En la Escuela de Salerno (siglos XI–XII) se atribuyen a Trotula textos sobre la salud de la mujer.",
+        "Elizabeth Blackwell se tituló en 1849 en Nueva York: fue la primera mujer con título de medicina en Estados Unidos y después abrió un hospital atendido por mujeres.",
+        "Matilde Montoya presentó su examen profesional el 24 de agosto de 1887 en la Escuela Nacional de Medicina y se convirtió en la primera médica de México, después de que le negaran la inscripción y tuviera que pedir apoyo al presidente para poder titularse.",
+        "Marie Curie descubrió el polonio y el radio (1898), ganó dos premios Nobel (Física 1903 y Química 1911) y en la Primera Guerra Mundial organizó unidades móviles de rayos X para atender heridos.",
+        "En 1952 la anestesióloga Virginia Apgar propuso la escala que lleva su nombre para valorar al recién nacido en su primer minuto de vida. Gerty Cori fue en 1947 la primera mujer en ganar el Nobel de Fisiología o Medicina, y Tu Youyou lo obtuvo en 2015 por la artemisinina contra el paludismo."
+      ],
+      "perla": "Blackwell (1849) primera médica de EE. UU. Matilde Montoya (1887) primera médica de México. Curie: radio y dos Nobel. Apgar (1952) escala del recién nacido. Gerty Cori (1947) primer Nobel de Medicina para una mujer."
+    },
+    {
+      "id": "m20",
+      "titulo": "Grandes epidemias y pandemias que cambiaron la historia",
+      "puntos": [
+        "La peste negra (1347–1351) llegó a Europa por las rutas comerciales y mató a cerca de un tercio de su población; hoy sabemos que la causa Yersinia pestis, transmitida por las pulgas de las ratas. De ella surgieron la cuarentena y los primeros servicios de sanidad de las ciudades.",
+        "En 1520 la viruela llegó a México con los españoles y se extendió entre una población que nunca la había tenido, en pleno sitio de Tenochtitlan. Después, las epidemias de cocoliztli de 1545 y 1576 causaron millones de muertes; su causa exacta aún se discute.",
+        "La gripe de 1918, llamada «española» aunque no empezó en España, fue causada por un virus de influenza A(H1N1) y mató a decenas de millones de personas en todo el mundo, muchas de ellas jóvenes.",
+        "En 1981 se describieron los primeros casos de sida; en 1983 Françoise Barré-Sinoussi y Luc Montagnier identificaron el virus (VIH) y en 1996 el tratamiento antirretroviral combinado convirtió una enfermedad casi siempre mortal en una enfermedad crónica controlable.",
+        "En abril de 2009 México detectó un brote de influenza A(H1N1) y la OMS declaró la pandemia en junio de ese año. La OMS declaró pandemia la COVID-19 el 11 de marzo de 2020 y dio por terminada la emergencia internacional en mayo de 2023. Cada epidemia reforzó la vigilancia, la vacunación y la cooperación entre países."
+      ],
+      "perla": "Peste negra (1347–1351, Yersinia pestis) → cuarentena. Viruela en México (1520) y cocoliztli (1545, 1576). Gripe de 1918: H1N1. VIH identificado en 1983; antirretrovirales combinados en 1996. COVID-19: pandemia desde el 11 de marzo de 2020."
     }
   ],
   "infografias": [
@@ -1060,6 +1356,126 @@
       "tema": "Medicina actual",
       "frente": "Institución que publica las Guías de Práctica Clínica en México",
       "reverso": "El CENETEC (Secretaría de Salud)."
+    },
+    {
+      "tema": "Medicamentos",
+      "frente": "Planta que estudió William Withering en 1785",
+      "reverso": "La dedalera (Digitalis), origen de la digoxina."
+    },
+    {
+      "tema": "Medicamentos",
+      "frente": "Primer quimioterápico moderno y su autor",
+      "reverso": "El salvarsán, de Paul Ehrlich (1910), contra la sífilis."
+    },
+    {
+      "tema": "Medicamentos",
+      "frente": "Árbol cuya corteza inspiró el ácido acetilsalicílico",
+      "reverso": "El sauce; Felix Hoffmann obtuvo la aspirina en 1897."
+    },
+    {
+      "tema": "Medicamentos",
+      "frente": "Medicamento cuya tragedia de 1961 impulsó la farmacovigilancia",
+      "reverso": "La talidomida (malformaciones de las extremidades)."
+    },
+    {
+      "tema": "Diagnóstico moderno",
+      "frente": "Quién describió los ruidos que se oyen al medir la presión arterial",
+      "reverso": "Nikolái Korotkov (1905)."
+    },
+    {
+      "tema": "Diagnóstico moderno",
+      "frente": "Inventor del electrocardiograma y año de su Nobel",
+      "reverso": "Willem Einthoven, 1924."
+    },
+    {
+      "tema": "Diagnóstico moderno",
+      "frente": "Médico que difundió el ultrasonido en obstetricia (1958)",
+      "reverso": "Ian Donald."
+    },
+    {
+      "tema": "Diagnóstico moderno",
+      "frente": "Ingeniero que construyó el primer tomógrafo computarizado",
+      "reverso": "Godfrey Hounsfield (primera imagen de un paciente en 1971)."
+    },
+    {
+      "tema": "Transfusión y trasplantes",
+      "frente": "Quién describió los grupos sanguíneos y en qué año",
+      "reverso": "Karl Landsteiner, 1901."
+    },
+    {
+      "tema": "Transfusión y trasplantes",
+      "frente": "Por qué el primer trasplante renal exitoso (1954) fue entre gemelos idénticos",
+      "reverso": "Porque al ser genéticamente iguales no había rechazo del órgano."
+    },
+    {
+      "tema": "Transfusión y trasplantes",
+      "frente": "Cirujano que hizo el primer trasplante de corazón humano",
+      "reverso": "Christiaan Barnard, en Sudáfrica, en 1967."
+    },
+    {
+      "tema": "Transfusión y trasplantes",
+      "frente": "Año e institución del primer trasplante renal en México",
+      "reverso": "1963, en el IMSS (Centro Médico Nacional)."
+    },
+    {
+      "tema": "Salud mental",
+      "frente": "Médico francés que retiró las cadenas a los enfermos mentales",
+      "reverso": "Philippe Pinel (finales del siglo XVIII)."
+    },
+    {
+      "tema": "Salud mental",
+      "frente": "Primer antipsicótico y año",
+      "reverso": "La clorpromazina, 1952."
+    },
+    {
+      "tema": "Salud mental",
+      "frente": "Hospital fundado por fray Bernardino Álvarez en el siglo XVI",
+      "reverso": "El Hospital de San Hipólito, primero de América para enfermos mentales."
+    },
+    {
+      "tema": "Salud mental",
+      "frente": "Años de apertura y cierre de La Castañeda",
+      "reverso": "Se inauguró en 1910 y se cerró en 1968."
+    },
+    {
+      "tema": "Mujeres en la medicina",
+      "frente": "Primera médica titulada de México y año",
+      "reverso": "Matilde Montoya, 1887."
+    },
+    {
+      "tema": "Mujeres en la medicina",
+      "frente": "Escala que propuso Virginia Apgar en 1952",
+      "reverso": "La valoración del recién nacido en sus primeros minutos (escala de Apgar)."
+    },
+    {
+      "tema": "Mujeres en la medicina",
+      "frente": "Primera mujer con Nobel de Fisiología o Medicina",
+      "reverso": "Gerty Cori (1947)."
+    },
+    {
+      "tema": "Mujeres en la medicina",
+      "frente": "Elementos que descubrió Marie Curie",
+      "reverso": "El polonio y el radio (1898)."
+    },
+    {
+      "tema": "Epidemias y pandemias",
+      "frente": "Bacteria causante de la peste negra",
+      "reverso": "Yersinia pestis, transmitida por pulgas de ratas."
+    },
+    {
+      "tema": "Epidemias y pandemias",
+      "frente": "Enfermedad que llegó a México en 1520 y diezmó a la población indígena",
+      "reverso": "La viruela."
+    },
+    {
+      "tema": "Epidemias y pandemias",
+      "frente": "Quiénes identificaron el VIH en 1983",
+      "reverso": "Françoise Barré-Sinoussi y Luc Montagnier."
+    },
+    {
+      "tema": "Epidemias y pandemias",
+      "frente": "Fecha en que la OMS declaró pandemia la COVID-19",
+      "reverso": "El 11 de marzo de 2020."
     }
   ],
   "podcast": [
@@ -1144,6 +1560,42 @@
     {
       "id": "p14",
       "titulo": "Evidencia, genoma e inteligencia artificial",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p15",
+      "titulo": "De la dedalera y la corteza de sauce a la talidomida",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p16",
+      "titulo": "Del esfigmomanómetro a la resonancia magnética",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p17",
+      "titulo": "Grupos sanguíneos, gemelos y el primer corazón trasplantado",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p18",
+      "titulo": "De las cadenas a la atención en la comunidad",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p19",
+      "titulo": "Médicas, científicas y pioneras que abrieron camino",
+      "minutos": 6,
+      "audio": ""
+    },
+    {
+      "id": "p20",
+      "titulo": "De la peste negra a la COVID-19",
       "minutos": 6,
       "audio": ""
     }
@@ -1742,6 +2194,258 @@
         ],
         "correcta": 0,
         "explicacion": "La IA es una herramienta de apoyo; la decisión y la responsabilidad son del médico."
+      },
+      {
+        "tema": "Medicamentos",
+        "modulo": "m15",
+        "caso": "Un médico inglés del siglo XVIII anota que una infusión de la planta de una curandera mejora a pacientes con piernas hinchadas y falta de aire.",
+        "pregunta": "¿De qué planta y qué fármaco actual se trata?",
+        "opciones": [
+          "Sauce; aspirina",
+          "Amapola; morfina",
+          "Quina; quinina",
+          "Dedalera; digoxina"
+        ],
+        "correcta": 3,
+        "explicacion": "Withering describió la dedalera en 1785; de ella proviene la digoxina."
+      },
+      {
+        "tema": "Medicamentos",
+        "modulo": "m15",
+        "caso": "A comienzos de los años sesenta nacen en varios países miles de bebés con extremidades muy cortas; sus madres tomaron un sedante durante el embarazo.",
+        "pregunta": "¿Qué medicamento fue y qué cambió después?",
+        "opciones": [
+          "Talidomida; se reforzaron las pruebas de seguridad y la farmacovigilancia",
+          "Penicilina; se prohibieron los antibióticos",
+          "Aspirina; se retiró del mercado mundial",
+          "Insulina; se dejó de usar en embarazadas"
+        ],
+        "correcta": 0,
+        "explicacion": "La talidomida se retiró en 1961 y su tragedia cambió las reglas de aprobación de fármacos."
+      },
+      {
+        "tema": "Medicamentos",
+        "modulo": "m15",
+        "caso": "Un investigador alemán busca una sustancia que ataque solo al microbio de la sífilis y la llama «bala mágica».",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Robert Koch",
+          "Alexander Fleming",
+          "Paul Ehrlich",
+          "Louis Pasteur"
+        ],
+        "correcta": 2,
+        "explicacion": "Ehrlich presentó el salvarsán en 1910."
+      },
+      {
+        "tema": "Diagnóstico moderno",
+        "modulo": "m16",
+        "caso": "Al medir la presión de un paciente, un estudiante infla el brazalete y escucha con el estetoscopio unos golpes que aparecen y luego desaparecen.",
+        "pregunta": "¿Quién describió esos ruidos?",
+        "opciones": [
+          "René Laennec",
+          "Nikolái Korotkov",
+          "Willem Einthoven",
+          "William Harvey"
+        ],
+        "correcta": 1,
+        "explicacion": "Korotkov describió en 1905 los ruidos que permiten medir la presión sistólica y diastólica."
+      },
+      {
+        "tema": "Diagnóstico moderno",
+        "modulo": "m16",
+        "caso": "Una embarazada se realiza un estudio que muestra al feto sin usar radiación, una técnica difundida desde 1958.",
+        "pregunta": "¿Qué estudio es?",
+        "opciones": [
+          "Tomografía computarizada",
+          "Ultrasonido",
+          "Radiografía simple",
+          "Gammagrafía"
+        ],
+        "correcta": 1,
+        "explicacion": "Ian Donald publicó en 1958 el uso del ultrasonido en obstetricia; no emite radiación ionizante."
+      },
+      {
+        "tema": "Diagnóstico moderno",
+        "modulo": "m16",
+        "caso": "En 1971 un hospital de Londres obtiene la primera imagen en cortes del cerebro de una paciente combinando rayos X y computadora.",
+        "pregunta": "¿Qué técnica nació?",
+        "opciones": [
+          "La resonancia magnética",
+          "La tomografía computarizada",
+          "El electroencefalograma",
+          "La angiografía"
+        ],
+        "correcta": 1,
+        "explicacion": "Hounsfield desarrolló la tomografía computarizada; la primera imagen clínica fue en 1971."
+      },
+      {
+        "tema": "Transfusión y trasplantes",
+        "modulo": "m17",
+        "caso": "A inicios del siglo XX muchos pacientes morían después de recibir sangre de otra persona, y otros no tenían problema.",
+        "pregunta": "¿Qué descubrimiento explicó la diferencia?",
+        "opciones": [
+          "La teoría humoral",
+          "Los postulados de Koch",
+          "La circulación de Harvey",
+          "Los grupos sanguíneos ABO de Landsteiner"
+        ],
+        "correcta": 3,
+        "explicacion": "Landsteiner describió los grupos sanguíneos en 1901; la sangre incompatible causa reacciones graves."
+      },
+      {
+        "tema": "Transfusión y trasplantes",
+        "modulo": "m17",
+        "caso": "En 1954 un cirujano de Boston trasplanta un riñón a un paciente con insuficiencia renal y el órgano funciona por años; el donador fue su hermano gemelo idéntico.",
+        "pregunta": "¿Por qué eligieron a un gemelo idéntico?",
+        "opciones": [
+          "Para evitar el rechazo, porque aún no había inmunosupresores eficaces",
+          "Porque era el único que aceptó donar",
+          "Porque la ley lo exigía",
+          "Porque así no se necesitaba anestesia"
+        ],
+        "correcta": 0,
+        "explicacion": "Al ser genéticamente idénticos, el sistema inmune no rechazó el riñón."
+      },
+      {
+        "tema": "Transfusión y trasplantes",
+        "modulo": "m17",
+        "caso": "Un cirujano de finales del siglo XIX propone que los médicos jóvenes aprendan cirugía viviendo en el hospital y asumiendo más responsabilidad cada año.",
+        "pregunta": "¿Qué modelo de formación creó?",
+        "opciones": [
+          "El internado de pregrado obligatorio",
+          "El servicio social",
+          "Las escuelas monásticas",
+          "La residencia médica (William Halsted)"
+        ],
+        "correcta": 3,
+        "explicacion": "Halsted organizó en Johns Hopkins el modelo de residencia quirúrgica."
+      },
+      {
+        "tema": "Salud mental",
+        "modulo": "m18",
+        "caso": "En un hospital de París de finales del siglo XVIII, un médico ordena quitar los grilletes a los internados y conversar con ellos.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Sigmund Freud",
+          "Philippe Pinel",
+          "Louis Pasteur",
+          "Emil Kraepelin"
+        ],
+        "correcta": 1,
+        "explicacion": "Pinel promovió el trato humano de los enfermos mentales."
+      },
+      {
+        "tema": "Salud mental",
+        "modulo": "m18",
+        "caso": "A partir de 1952 muchos pacientes con psicosis pudieron salir de los hospitales gracias a un medicamento nuevo.",
+        "pregunta": "¿Cuál fue?",
+        "opciones": [
+          "La penicilina",
+          "La clorpromazina",
+          "El ácido acetilsalicílico",
+          "La insulina"
+        ],
+        "correcta": 1,
+        "explicacion": "La clorpromazina fue el primer antipsicótico."
+      },
+      {
+        "tema": "Salud mental",
+        "modulo": "m18",
+        "caso": "Un estudiante investiga un gran hospital psiquiátrico de la Ciudad de México abierto en 1910 y cerrado en 1968 por sobrepoblación.",
+        "pregunta": "¿Cuál es?",
+        "opciones": [
+          "El Hospital de Jesús",
+          "El Manicomio General de La Castañeda",
+          "El Hospital Infantil de México",
+          "El Hospital de San Hipólito"
+        ],
+        "correcta": 1,
+        "explicacion": "La Castañeda funcionó de 1910 a 1968; San Hipólito es del siglo XVI."
+      },
+      {
+        "tema": "Mujeres en la medicina",
+        "modulo": "m19",
+        "caso": "En 1887, tras años de rechazo, una joven presenta su examen profesional en la Escuela Nacional de Medicina con el apoyo del presidente de la República.",
+        "pregunta": "¿Quién fue?",
+        "opciones": [
+          "Elizabeth Blackwell",
+          "Matilde Montoya",
+          "Rosalind Franklin",
+          "Florence Nightingale"
+        ],
+        "correcta": 1,
+        "explicacion": "Matilde Montoya fue la primera médica titulada de México."
+      },
+      {
+        "tema": "Mujeres en la medicina",
+        "modulo": "m19",
+        "caso": "Al minuto de nacer, un pediatra califica la frecuencia cardiaca, la respiración, el tono, los reflejos y el color de la piel de un bebé.",
+        "pregunta": "¿Quién propuso esa escala?",
+        "opciones": [
+          "Virginia Apgar",
+          "Marie Curie",
+          "Gerty Cori",
+          "Trotula de Salerno"
+        ],
+        "correcta": 0,
+        "explicacion": "Virginia Apgar presentó su escala en 1952."
+      },
+      {
+        "tema": "Mujeres en la medicina",
+        "modulo": "m19",
+        "caso": "Una científica gana el Nobel de 2015 por un medicamento contra el paludismo obtenido de una planta usada en la medicina tradicional china.",
+        "pregunta": "¿Qué fármaco descubrió?",
+        "opciones": [
+          "La artemisinina (Tu Youyou)",
+          "La quinina (Pelletier)",
+          "La penicilina (Fleming)",
+          "La cloroquina"
+        ],
+        "correcta": 0,
+        "explicacion": "Tu Youyou recibió el Nobel de 2015 por la artemisinina."
+      },
+      {
+        "tema": "Epidemias y pandemias",
+        "modulo": "m20",
+        "caso": "Un cronista de la Nueva España describe en 1545 una enfermedad con fiebre muy alta y sangrado que mata a gran parte de la población indígena; los mexicas la llamaron con una palabra náhuatl.",
+        "pregunta": "¿Cómo se conoce esa epidemia?",
+        "opciones": [
+          "Peste negra",
+          "Gripe española",
+          "Cocoliztli",
+          "Fiebre amarilla"
+        ],
+        "correcta": 2,
+        "explicacion": "Las epidemias de cocoliztli (1545 y 1576) fueron de las más mortales de la historia de México."
+      },
+      {
+        "tema": "Epidemias y pandemias",
+        "modulo": "m20",
+        "caso": "En 1996 los pacientes con VIH empiezan a recibir varios medicamentos combinados y su supervivencia aumenta de forma notable.",
+        "pregunta": "¿Qué cambió en la historia de la enfermedad?",
+        "opciones": [
+          "Se logró erradicar el virus",
+          "Se descubrió la vacuna definitiva",
+          "Pasó de ser casi siempre mortal a una enfermedad crónica controlable",
+          "Se demostró que no la causa un virus"
+        ],
+        "correcta": 2,
+        "explicacion": "El tratamiento antirretroviral combinado convirtió la infección por VIH en una enfermedad crónica."
+      },
+      {
+        "tema": "Epidemias y pandemias",
+        "modulo": "m20",
+        "caso": "Una pandemia de 1918 mató a decenas de millones de personas, muchas de ellas adultos jóvenes, al final de la Primera Guerra Mundial.",
+        "pregunta": "¿Qué la causó?",
+        "opciones": [
+          "Yersinia pestis",
+          "El virus de la viruela",
+          "Vibrio cholerae",
+          "Un virus de influenza A(H1N1)"
+        ],
+        "correcta": 3,
+        "explicacion": "La gripe de 1918 fue causada por un virus de influenza A(H1N1)."
       }
     ]
   },
@@ -1773,5 +2477,15 @@
       }
     ]
   },
+  "referencias": [
+    "Organización Mundial de la Salud (OMS): erradicación de la viruela (1980), pandemia de influenza A(H1N1) 2009 y pandemia de COVID-19 (2020–2023).",
+    "Organización Panamericana de la Salud (OPS): comunicados sobre la pandemia de influenza A(H1N1), 2009.",
+    "Instituto Mexicano del Seguro Social (IMSS): historia del primer trasplante renal en México (1963).",
+    "Secretaría de Salud: Matilde Montoya, primera médica mexicana (examen profesional de 1887).",
+    "Instituto de Investigaciones Históricas de la UNAM: obras sobre el Manicomio General de La Castañeda y la historia de la psiquiatría en México.",
+    "Fundación Nobel (nobelprize.org): premios de Fisiología o Medicina citados en el curso (Carrel 1912, Einthoven 1924, Cori 1947, Hounsfield y Cormack 1979, Murray 1990, Lauterbur y Mansfield 2003, Barré-Sinoussi y Montagnier 2008, Tu Youyou 2015).",
+    "Asociación Médica Mundial: Declaración de Helsinki y Declaración de Ginebra.",
+    "Obras generales de historia de la medicina y artículos de revisión histórica (por ejemplo, sobre Erich Mühe y la colecistectomía laparoscópica de 1985)."
+  ],
   "sinVideos": true
 }

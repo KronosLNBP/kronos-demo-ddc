@@ -123,14 +123,14 @@
     {
       "id": "historia-medicina",
       "titulo": "Historia de la medicina (especial)",
-      "descripcion": "Curso experimental de introducción: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, la medicina en México y la bioética",
+      "descripcion": "Curso especial de conocimiento histórico: de la trepanación y Galeno a Vesalio, Pasteur, la penicilina, los trasplantes, las pioneras de la medicina, las grandes pandemias, la medicina en México y la bioética",
       "especialidad": "Humanidades médicas",
       "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-historia-medicina.jpg",
-      "modulos": 14,
-      "horas": 3.6,
-      "preguntas": 42,
-      "flashcards": 56
+      "modulos": 20,
+      "horas": 5.0,
+      "preguntas": 60,
+      "flashcards": 80
     },
     {
       "id": "investigacion",

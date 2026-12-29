@@ -124,7 +124,8 @@ FLUJOS = {
         ("1543 Vesalio: anatomía moderna · 1628 Harvey: circulación", 'box', None),
         ("1796 Jenner: vacuna · 1847 Semmelweis: lavado de manos", 'box', None),
         ("1846 anestesia · 1867 Lister · 1882 Koch · 1895 rayos X", 'box', None),
-        ("1928 penicilina · 1943 IMSS · 1953 ADN · 1980 viruela erradicada", 'act', None),
+        ("1901 grupos sanguíneos · 1910 salvarsán · 1921 insulina · 1928 penicilina", 'box', None),
+        ("1943 IMSS · 1953 ADN · 1954 trasplante renal · 1971 tomografía · 1980 viruela erradicada", 'act', None),
         ("1947 Núremberg · 1990s medicina basada en evidencia · 2003 genoma humano", 'end', None),
     ]),
     'medicina-basica': ("Adulto que no responde: RCP básica", [
