@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.8",
+  "actual": "8.9",
   "historial": [
+    {
+      "version": "8.9",
+      "fecha": "30 de diciembre de 2026",
+      "cambios": "Glosario: 30 términos nuevos de Fundamentos de la investigación (falacia ecológica, sesgo de Berkson, efecto Hawthorne, criterios de Bradford Hill, CONSORT, PRISMA, Kaplan-Meier, intención de tratar y más) y de Medicina básica (decúbito, farmacodinamia, naloxona, opioides, maniobra de Heimlich, inmunidad innata y adaptativa, signos vitales, repaso espaciado y más). Corrección ortográfica en una pregunta de egreso."
+    },
     {
       "version": "8.8",
       "fecha": "29 de diciembre de 2026",

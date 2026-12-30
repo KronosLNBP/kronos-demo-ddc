@@ -61,7 +61,7 @@
     "medicina-basica",
     "medicina-maritima"
   ],
-  "ultima_mejora_nocturna": "2026-12-29",
+  "ultima_mejora_nocturna": "2026-12-30",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -179,6 +179,16 @@
     {
       "curso": "circulacion",
       "fecha": "2026-12-29",
+      "terminos": 15
+    },
+    {
+      "curso": "investigacion",
+      "fecha": "2026-12-30",
+      "terminos": 15
+    },
+    {
+      "curso": "medicina-basica",
+      "fecha": "2026-12-30",
       "terminos": 15
     }
   ],

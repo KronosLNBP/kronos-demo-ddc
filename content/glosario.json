@@ -7121,6 +7121,295 @@
         "vasovagal"
       ],
       "definicion": "Describe la reacción en la que el nervio vago frena el corazón y los vasos se dilatan, de modo que baja la presión. Es la causa más común de desmayo, por ejemplo al ver sangre o estar mucho tiempo de pie."
+    },
+    {
+      "id": "falacia-ecologica",
+      "termino": "Falacia ecológica",
+      "categoria": "Investigación",
+      "formas": [
+        "falacia ecológica"
+      ],
+      "definicion": "Error de interpretación que consiste en suponer que lo observado en grupos completos (países, ciudades) se cumple en cada persona. Es el principal riesgo de los estudios ecológicos."
+    },
+    {
+      "id": "sesgo-berkson",
+      "termino": "Sesgo de Berkson",
+      "categoria": "Investigación",
+      "formas": [
+        "sesgo de Berkson"
+      ],
+      "definicion": "Sesgo de selección que aparece cuando el estudio solo incluye pacientes hospitalizados. Como esas personas suelen tener más enfermedades a la vez, pueden aparecer asociaciones que no existen en la población general."
+    },
+    {
+      "id": "efecto-hawthorne",
+      "termino": "Efecto Hawthorne",
+      "categoria": "Investigación",
+      "formas": [
+        "efecto Hawthorne"
+      ],
+      "definicion": "Cambio en la conducta de las personas solo porque saben que las están observando o estudiando. Puede hacer que una intervención parezca funcionar mejor de lo que realmente funciona."
+    },
+    {
+      "id": "sesgo-tiempo-anticipacion",
+      "termino": "Sesgo de tiempo de anticipación",
+      "categoria": "Investigación",
+      "formas": [
+        "sesgo de tiempo de anticipación",
+        "tiempo de anticipación"
+      ],
+      "definicion": "Error propio de los programas de detección temprana: como la enfermedad se diagnostica antes, parece que el paciente vive más tiempo, aunque la fecha de la muerte no haya cambiado."
+    },
+    {
+      "id": "criterios-bradford-hill",
+      "termino": "Criterios de Bradford Hill",
+      "categoria": "Investigación",
+      "formas": [
+        "criterios de causalidad de Bradford Hill",
+        "criterios de Bradford Hill",
+        "Bradford Hill"
+      ],
+      "definicion": "Lista de puntos que ayudan a juzgar si una asociación probablemente es de causa y efecto, como la fuerza de la asociación, la consistencia entre estudios, la temporalidad y la relación dosis-respuesta. La temporalidad (que la causa vaya antes del efecto) es indispensable."
+    },
+    {
+      "id": "guia-consort",
+      "termino": "CONSORT",
+      "categoria": "Investigación",
+      "formas": [
+        "CONSORT"
+      ],
+      "definicion": "Guía internacional que indica qué información debe reportar el artículo de un ensayo clínico aleatorizado, con una lista de verificación y un diagrama del flujo de participantes. Sirve para escribir y para leer críticamente estos estudios."
+    },
+    {
+      "id": "guia-prisma",
+      "termino": "PRISMA",
+      "categoria": "Investigación",
+      "formas": [
+        "PRISMA"
+      ],
+      "definicion": "Guía de reporte para revisiones sistemáticas y metaanálisis. Pide explicar cómo se buscaron, eligieron y descartaron los estudios, normalmente con un diagrama de flujo."
+    },
+    {
+      "id": "rango-intercuartilico",
+      "termino": "Rango intercuartílico",
+      "categoria": "Investigación",
+      "formas": [
+        "rango intercuartílico"
+      ],
+      "definicion": "Medida de dispersión que va del percentil 25 al 75, es decir, abarca la mitad central de los datos. Se usa junto con la mediana cuando los datos no siguen una distribución normal."
+    },
+    {
+      "id": "muestreo-conglomerados",
+      "termino": "Muestreo por conglomerados",
+      "categoria": "Investigación",
+      "formas": [
+        "muestreo por conglomerados",
+        "por conglomerados"
+      ],
+      "definicion": "Forma de elegir la muestra en la que se sortean grupos completos (escuelas, colonias, hospitales) en lugar de personas una por una. Es práctico y barato cuando la población está muy dispersa."
+    },
+    {
+      "id": "chi-cuadrada",
+      "termino": "Chi cuadrada",
+      "categoria": "Investigación",
+      "formas": [
+        "chi cuadrada"
+      ],
+      "definicion": "Prueba estadística que compara proporciones entre grupos con variables cualitativas, por ejemplo, el porcentaje de fumadores con y sin cáncer. Si las frecuencias esperadas son muy pequeñas se prefiere la prueba exacta de Fisher."
+    },
+    {
+      "id": "kaplan-meier",
+      "termino": "Kaplan-Meier",
+      "categoria": "Investigación",
+      "formas": [
+        "Kaplan-Meier"
+      ],
+      "definicion": "Método para estimar y graficar la supervivencia a lo largo del tiempo, en una curva en forma de escalones. Permite incluir a pacientes que dejaron el estudio antes de terminar el seguimiento."
+    },
+    {
+      "id": "declaracion-helsinki",
+      "termino": "Declaración de Helsinki",
+      "categoria": "Investigación",
+      "formas": [
+        "Declaración de Helsinki",
+        "Helsinki"
+      ],
+      "definicion": "Conjunto de principios éticos de la Asociación Médica Mundial para la investigación con seres humanos, publicado en 1964 y actualizado varias veces. Pide, entre otras cosas, consentimiento informado y revisión por un comité de ética."
+    },
+    {
+      "id": "informe-belmont",
+      "termino": "Informe Belmont",
+      "categoria": "Investigación",
+      "formas": [
+        "Informe Belmont",
+        "Belmont"
+      ],
+      "definicion": "Documento de Estados Unidos (1979) que resumió la ética de la investigación en tres principios: respeto a las personas, beneficencia y justicia. Sigue siendo una base para los comités de ética."
+    },
+    {
+      "id": "intencion-de-tratar",
+      "termino": "Análisis por intención de tratar",
+      "categoria": "Investigación",
+      "formas": [
+        "análisis por intención de tratar",
+        "intención de tratar"
+      ],
+      "definicion": "Forma de analizar un ensayo clínico en la que cada paciente se cuenta en el grupo que le tocó por sorteo, aunque haya abandonado o cambiado de tratamiento. Conserva el beneficio de la aleatorización y refleja lo que pasa en la vida real."
+    },
+    {
+      "id": "no-inferioridad",
+      "termino": "Ensayo de no inferioridad",
+      "categoria": "Investigación",
+      "formas": [
+        "ensayos de no inferioridad",
+        "ensayo de no inferioridad",
+        "no inferioridad"
+      ],
+      "definicion": "Ensayo clínico que no busca demostrar que un tratamiento nuevo es mejor, sino que no es peor que el estándar más allá de un margen aceptado de antemano. Se usa cuando lo nuevo tiene otras ventajas, como ser más barato o más cómodo."
+    },
+    {
+      "id": "decubito",
+      "termino": "Decúbito",
+      "categoria": "Exploración",
+      "formas": [
+        "decúbito supino",
+        "decúbito prono",
+        "decúbito lateral",
+        "decúbito"
+      ],
+      "definicion": "Posición de una persona acostada. En decúbito supino está boca arriba, en decúbito prono boca abajo y en decúbito lateral sobre un costado."
+    },
+    {
+      "id": "plano-sagital",
+      "termino": "Plano sagital",
+      "categoria": "Anatomía",
+      "formas": [
+        "plano sagital",
+        "sagital"
+      ],
+      "definicion": "Corte imaginario vertical que divide el cuerpo en una parte derecha y una izquierda. Junto con el coronal y el transversal, sirve para describir la ubicación de los órganos y las imágenes de estudios."
+    },
+    {
+      "id": "farmacodinamia",
+      "termino": "Farmacodinamia",
+      "categoria": "Farmacología",
+      "formas": [
+        "farmacodinamia"
+      ],
+      "definicion": "Parte de la farmacología que estudia qué le hace el medicamento al cuerpo: dónde actúa, cómo produce su efecto y qué tan intenso es. Es la pareja de la farmacocinética, que estudia qué le hace el cuerpo al medicamento."
+    },
+    {
+      "id": "naloxona",
+      "termino": "Naloxona",
+      "categoria": "Farmacología",
+      "formas": [
+        "naloxona"
+      ],
+      "definicion": "Medicamento que bloquea los receptores opioides y revierte en minutos la sobredosis de morfina, heroína o fentanilo, sobre todo la respiración lenta. Su efecto dura menos que el de muchos opioides, por eso hay que vigilar al paciente."
+    },
+    {
+      "id": "opioides",
+      "termino": "Opioides",
+      "categoria": "Farmacología",
+      "formas": [
+        "opioides",
+        "opioide"
+      ],
+      "definicion": "Grupo de medicamentos y drogas, como la morfina o el fentanilo, que actúan sobre receptores del sistema nervioso para quitar el dolor intenso. En dosis altas deprimen la respiración y pueden causar dependencia."
+    },
+    {
+      "id": "punzocortantes",
+      "termino": "Punzocortantes",
+      "categoria": "Procedimientos",
+      "formas": [
+        "punzocortantes",
+        "punzocortante"
+      ],
+      "definicion": "Objetos que pueden picar o cortar la piel, como agujas, lancetas y bisturís. Después de usarse se tiran sin reencapuchar en un contenedor rígido especial, porque pueden transmitir infecciones."
+    },
+    {
+      "id": "maniobra-heimlich",
+      "termino": "Maniobra de Heimlich",
+      "categoria": "Procedimientos",
+      "formas": [
+        "maniobra de Heimlich"
+      ],
+      "definicion": "Compresiones fuertes hacia adentro y hacia arriba en la parte alta del abdomen para expulsar un objeto que tapa la vía aérea de una persona atragantada. Si la persona pierde el conocimiento se inicia la reanimación."
+    },
+    {
+      "id": "inmunidad-innata",
+      "termino": "Inmunidad innata",
+      "categoria": "Fisiología",
+      "formas": [
+        "inmunidad innata",
+        "innata"
+      ],
+      "definicion": "Defensa con la que nacemos: piel, mucosas, fiebre, inflamación y células que comen microbios. Responde rápido y de la misma forma ante cualquier amenaza, pero no guarda memoria."
+    },
+    {
+      "id": "inmunidad-adaptativa",
+      "termino": "Inmunidad adaptativa",
+      "categoria": "Fisiología",
+      "formas": [
+        "inmunidad adaptativa",
+        "adaptativa"
+      ],
+      "definicion": "Defensa que se aprende al contacto con cada microbio o vacuna, gracias a los linfocitos B y T. Tarda más en arrancar, pero es específica y guarda memoria para responder mejor la siguiente vez."
+    },
+    {
+      "id": "linfocitos",
+      "termino": "Linfocitos",
+      "categoria": "Fisiología",
+      "formas": [
+        "linfocitos",
+        "linfocito"
+      ],
+      "definicion": "Glóbulos blancos que dirigen la defensa específica del cuerpo. Los linfocitos B fabrican anticuerpos y los T destruyen células infectadas o coordinan la respuesta."
+    },
+    {
+      "id": "bioseguridad",
+      "termino": "Bioseguridad",
+      "categoria": "Procedimientos",
+      "formas": [
+        "bioseguridad"
+      ],
+      "definicion": "Conjunto de medidas para que el personal de salud y los pacientes no se contagien ni se lastimen durante la atención: lavado de manos, guantes y cubrebocas, manejo de punzocortantes y de residuos."
+    },
+    {
+      "id": "no-maleficencia",
+      "termino": "No maleficencia",
+      "categoria": "Conceptos",
+      "formas": [
+        "no maleficencia"
+      ],
+      "definicion": "Principio de la bioética que obliga a no causar al paciente un daño innecesario. Se resume en la frase «primero, no hacer daño» y se equilibra con buscar su beneficio."
+    },
+    {
+      "id": "clostridioides-difficile",
+      "termino": "Clostridioides difficile",
+      "categoria": "Microbiología",
+      "formas": [
+        "Clostridioides difficile",
+        "C. difficile"
+      ],
+      "definicion": "Bacteria que causa diarrea, a veces grave, sobre todo después de tomar antibióticos. Forma esporas que el gel con alcohol no elimina, por eso con estos pacientes hay que lavarse las manos con agua y jabón."
+    },
+    {
+      "id": "signos-vitales",
+      "termino": "Signos vitales",
+      "categoria": "Exploración",
+      "formas": [
+        "signos vitales"
+      ],
+      "definicion": "Mediciones básicas que muestran cómo funciona el cuerpo en ese momento: temperatura, frecuencia cardiaca, frecuencia respiratoria, presión arterial y saturación de oxígeno. Se toman en casi toda consulta."
+    },
+    {
+      "id": "repaso-espaciado",
+      "termino": "Repaso espaciado",
+      "categoria": "Formación médica",
+      "formas": [
+        "repaso espaciado"
+      ],
+      "definicion": "Técnica de estudio que consiste en repasar un tema varias veces dejando cada vez más días entre una sesión y otra. Ayuda a recordar a largo plazo mejor que estudiar todo de golpe."
     }
   ]
 }
