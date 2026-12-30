@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.7",
+  "actual": "8.8",
   "historial": [
+    {
+      "version": "8.8",
+      "fecha": "29 de diciembre de 2026",
+      "cambios": "20 casos clínicos nuevos en Preparación para tus exámenes de egreso (275 en total): estrés postraumático, número necesario a tratar, fragilidad, intoxicación por litio, apnea del sueño, profilaxis contra tétanos y VIH, sangrado por várices, absceso periamigdalino, pericarditis, reacción transfusional, picadura de alacrán y otras áreas que tenían menos preguntas."
+    },
     {
       "version": "8.7",
       "fecha": "29 de diciembre de 2026",

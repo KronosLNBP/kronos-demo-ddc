@@ -3316,6 +3316,266 @@
    ],
    "correcta": 1,
    "explicacion": "Sospecha de asma ocupacional por harina. El registro seriado del flujo espiratorio máximo (varias veces al día, en días laborales y de descanso) muestra el patrón ligado al trabajo; la radiografía suele ser normal y la prueba del parche es para dermatitis por contacto."
+  },
+  {
+   "n": 256,
+   "area": "Salud mental",
+   "caso": "Mujer de 30 años que fue asaltada a mano armada en el transporte público hace tres meses. Desde entonces tiene pesadillas, recuerdos del asalto que le llegan sin querer, evita tomar esa ruta, se sobresalta con cualquier ruido y está irritable. Ya faltó varias veces al trabajo.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Trastorno de estrés agudo",
+    "Trastorno de estrés postraumático",
+    "Trastorno de ansiedad generalizada"
+   ],
+   "correcta": 1,
+   "explicacion": "Reexperimentar el evento, evitar lo que lo recuerda y vivir en alerta por más de un mes tras un trauma define el estrés postraumático; el estrés agudo dura menos de un mes y la ansiedad generalizada no surge de un trauma. La psicoterapia centrada en el trauma es el tratamiento de primera línea."
+  },
+  {
+   "n": 257,
+   "area": "Medicina familiar",
+   "caso": "Hombre de 56 años con diabetes tipo 2 desde hace 8 años y hemoglobina glucosilada de 7.2 %. No tiene molestias en los pies ni heridas.",
+   "pregunta": "¿Qué revisión de los pies le corresponde?",
+   "opciones": [
+    "Exploración completa al menos una vez al año, con monofilamento, pulsos, piel y uñas",
+    "Revisarlos solo cuando refiera dolor o una herida",
+    "Radiografía de ambos pies cada año"
+   ],
+   "correcta": 0,
+   "explicacion": "La neuropatía diabética suele no dar síntomas al principio, por eso se busca cada año con monofilamento, pulsos e inspección, y con más frecuencia si ya hay riesgo; esperar a una herida retrasa la prevención del pie diabético."
+  },
+  {
+   "n": 258,
+   "area": "Medicina basada en evidencia",
+   "caso": "En un ensayo clínico a cinco años, el 10 % del grupo con placebo tuvo un evento vascular cerebral, contra el 6 % del grupo que recibió el medicamento.",
+   "pregunta": "¿Cuántos pacientes hay que tratar para evitar un evento?",
+   "opciones": [
+    "4",
+    "40",
+    "25"
+   ],
+   "correcta": 2,
+   "explicacion": "La reducción absoluta del riesgo es 10 % − 6 % = 4 % (0.04); el número necesario a tratar es 1 / 0.04 = 25 pacientes durante cinco años."
+  },
+  {
+   "n": 259,
+   "area": "Ética médica",
+   "caso": "A un hombre hospitalizado se le aplicó por error una dosis doble de un antibiótico. Lo vigilaron y no tuvo ningún efecto.",
+   "pregunta": "¿Qué es lo correcto?",
+   "opciones": [
+    "No decirle nada porque no hubo daño",
+    "Informarle con honestidad, anotarlo en el expediente y notificar el evento",
+    "Avisar solo a su familia para no preocuparlo"
+   ],
+   "correcta": 1,
+   "explicacion": "La veracidad y la seguridad del paciente obligan a explicar el error al paciente, registrarlo y reportarlo para corregir la causa, aunque no haya causado daño; ocultarlo rompe la confianza y no evita que se repita."
+  },
+  {
+   "n": 260,
+   "area": "Sistemas de salud",
+   "caso": "Un médico va a abrir una clínica con sala de procedimientos y quiere recetar medicamentos controlados y anunciar sus servicios.",
+   "pregunta": "¿Qué organismo regula y vigila los riesgos sanitarios de establecimientos, medicamentos y publicidad?",
+   "opciones": [
+    "La Comisión Nacional de Arbitraje Médico (Conamed)",
+    "El Instituto Mexicano del Seguro Social (IMSS)",
+    "La Comisión Federal para la Protección contra Riesgos Sanitarios (Cofepris)"
+   ],
+   "correcta": 2,
+   "explicacion": "La Cofepris, órgano de la Secretaría de Salud, se encarga de la regulación y el control sanitario: avisos y licencias de funcionamiento, recetarios de medicamentos controlados y publicidad. La Conamed atiende quejas entre pacientes y médicos, y el IMSS presta servicios."
+  },
+  {
+   "n": 261,
+   "area": "Salud global",
+   "caso": "Un país prohíbe la publicidad de cigarros, sube sus impuestos, pone advertencias con imágenes en las cajetillas y declara espacios cerrados 100 % libres de humo.",
+   "pregunta": "¿En qué tratado internacional se basan estas medidas?",
+   "opciones": [
+    "El Convenio Marco de la OMS para el Control del Tabaco",
+    "El Reglamento Sanitario Internacional",
+    "La Declaración de Alma-Ata"
+   ],
+   "correcta": 0,
+   "explicacion": "El Convenio Marco para el Control del Tabaco (2003) fue el primer tratado negociado en la OMS y México lo ratificó en 2004; obliga a medidas como estas. El Reglamento Sanitario Internacional trata de emergencias de salud pública y Alma-Ata, de atención primaria."
+  },
+  {
+   "n": 262,
+   "area": "Educación para la salud",
+   "caso": "Una promotora de salud quiere enseñar a un grupo de madres a preparar correctamente el suero oral para sus hijos con diarrea.",
+   "pregunta": "¿Qué técnica logra mejor el aprendizaje?",
+   "opciones": [
+    "Plática expositiva de 45 minutos",
+    "Entregar un folleto con las instrucciones",
+    "Demostración seguida de práctica de cada madre, con corrección en el momento"
+   ],
+   "correcta": 2,
+   "explicacion": "Los adultos aprenden mejor haciendo: la demostración con práctica supervisada permite comprobar que cada madre domina la habilidad y corregir errores; la plática y el folleto informan, pero no aseguran que sepan hacerlo."
+  },
+  {
+   "n": 263,
+   "area": "Salud sexual",
+   "caso": "Mujer de 20 años que sufrió una agresión sexual con penetración vaginal hace 12 horas por un desconocido. Además de su atención médica y psicológica y de ofrecerle anticoncepción de emergencia, se valora el riesgo de VIH.",
+   "pregunta": "¿Qué corresponde respecto al VIH?",
+   "opciones": [
+    "Esperar el resultado de una prueba de VIH a las seis semanas",
+    "Iniciar profilaxis postexposición con antirretrovirales lo antes posible, dentro de las primeras 72 horas, por 28 días",
+    "Dar solo orientación y condones"
+   ],
+   "correcta": 1,
+   "explicacion": "La profilaxis postexposición funciona mejor mientras más pronto se inicia y no se recomienda después de 72 horas; se toma 28 días con pruebas de seguimiento. Esperar la prueba haría perder esa oportunidad."
+  },
+  {
+   "n": 264,
+   "area": "Comprensión y redacción",
+   "caso": "Elija la oración en la que «por qué», «porque» o «porqué» se usa correctamente.",
+   "pregunta": "¿Cuál es la correcta?",
+   "opciones": [
+    "No entiendo por qué suspendió el tratamiento.",
+    "Explicó el por que de su decisión.",
+    "Faltó a la cita por qué estaba enferma."
+   ],
+   "correcta": 0,
+   "explicacion": "«Por qué» (separado y con tilde) introduce preguntas directas o indirectas; «porque» expresa causa (faltó porque estaba enferma) y «porqué» es sustantivo y va con artículo (explicó el porqué)."
+  },
+  {
+   "n": 265,
+   "area": "Geriatría",
+   "caso": "Mujer de 80 años que vive sola. En el último año perdió 5 kg sin proponérselo, dice sentirse agotada casi todos los días, su fuerza de prensión es baja y camina más lento que antes.",
+   "pregunta": "Según los criterios de Fried, ¿cómo se clasifica?",
+   "opciones": [
+    "Frágil",
+    "Prefrágil",
+    "Robusta"
+   ],
+   "correcta": 0,
+   "explicacion": "Los criterios de Fried son pérdida de peso no intencional, agotamiento, debilidad de prensión, marcha lenta y poca actividad física; con tres o más se considera fragilidad y con uno o dos, prefragilidad. Ella cumple cuatro."
+  },
+  {
+   "n": 266,
+   "area": "Psiquiatría",
+   "caso": "Mujer de 45 años con trastorno bipolar, estable con litio desde hace años. Hace dos semanas inició hidroclorotiazida por hipertensión. Ahora tiene temblor grueso, vómito, diarrea, marcha inestable y confusión.",
+   "pregunta": "¿Qué es lo primero que debe hacerse?",
+   "opciones": [
+    "Aumentar la dosis de litio por una posible recaída",
+    "Suspender el litio, medir su nivel en sangre e hidratar",
+    "Agregar haloperidol para controlar la confusión"
+   ],
+   "correcta": 1,
+   "explicacion": "El cuadro sugiere intoxicación por litio: las tiazidas (igual que los AINE y los IECA) reducen su eliminación por el riñón. Se suspende, se mide la litemia, se hidrata y, si es grave, se valora hemodiálisis."
+  },
+  {
+   "n": 267,
+   "area": "Neumología",
+   "caso": "Hombre de 52 años con IMC de 34 y cuello de 44 cm. Su esposa dice que ronca muy fuerte y que deja de respirar por momentos mientras duerme. Se queda dormido manejando y su hipertensión es difícil de controlar.",
+   "pregunta": "¿Qué estudio confirma el diagnóstico?",
+   "opciones": [
+    "Espirometría",
+    "Gasometría arterial",
+    "Polisomnografía"
+   ],
+   "correcta": 2,
+   "explicacion": "Se sospecha apnea obstructiva del sueño; la polisomnografía (o una poligrafía respiratoria en casa si la sospecha es alta) mide el índice de apnea-hipopnea y confirma el diagnóstico. El tratamiento incluye CPAP y bajar de peso."
+  },
+  {
+   "n": 268,
+   "area": "Dermatología",
+   "caso": "Mujer de 19 años con acné de nódulos y quistes en cara y espalda que ya deja cicatrices. No mejoró tras tres meses de doxiciclina oral con peróxido de benzoilo y un retinoide tópico.",
+   "pregunta": "¿Qué tratamiento sigue?",
+   "opciones": [
+    "Isotretinoína oral, con prueba de embarazo y anticoncepción eficaz",
+    "Seguir con doxiciclina durante un año más",
+    "Prednisona oral por tiempo prolongado"
+   ],
+   "correcta": 0,
+   "explicacion": "El acné noduloquístico que deja cicatrices o no responde a antibiótico oral se trata con isotretinoína. Como causa malformaciones graves, antes y durante el tratamiento se descarta el embarazo y se usa anticoncepción eficaz. Prolongar el antibiótico favorece la resistencia."
+  },
+  {
+   "n": 269,
+   "area": "Infectología",
+   "caso": "Hombre de 40 años que se clavó un clavo oxidado en el pie dentro de un establo; la herida está sucia de tierra y estiércol. Nunca completó su esquema de vacunación contra el tétanos.",
+   "pregunta": "Además de lavar y desbridar la herida, ¿qué profilaxis corresponde?",
+   "opciones": [
+    "Solo toxoide tetánico (Td)",
+    "Toxoide tetánico (Td) más inmunoglobulina antitetánica humana, y completar el esquema",
+    "Solo antibiótico oral"
+   ],
+   "correcta": 1,
+   "explicacion": "Una herida con riesgo de tétanos en alguien con menos de tres dosis o esquema desconocido requiere toxoide y también inmunoglobulina antitetánica, aplicados en sitios distintos; después se completa el esquema. El antibiótico no sustituye la profilaxis."
+  },
+  {
+   "n": 270,
+   "area": "Gastroenterología",
+   "caso": "Hombre de 54 años con cirrosis por alcohol que llega con vómito de sangre abundante, presión de 90/60 mmHg y frecuencia cardiaca de 115. Ya tiene dos accesos venosos y se inició la reanimación.",
+   "pregunta": "¿Qué debe iniciarse antes de la endoscopia?",
+   "opciones": [
+    "Propranolol intravenoso",
+    "Transfundir hasta llevar la hemoglobina a 12 g/dL",
+    "Un vasoactivo (octreotida o terlipresina) y antibiótico profiláctico, como ceftriaxona"
+   ],
+   "correcta": 2,
+   "explicacion": "En la sospecha de sangrado por várices se da cuanto antes un vasoactivo y antibiótico profiláctico (reducen el resangrado y la mortalidad), y se hace endoscopia con ligadura en las primeras 12 horas. La transfusión es restrictiva (meta de hemoglobina de 7 a 8 g/dL) y el betabloqueador no se usa en la fase aguda."
+  },
+  {
+   "n": 271,
+   "area": "Otorrinolaringología",
+   "caso": "Hombre de 24 años con dolor de garganta desde hace cinco días que empeoró de un lado. No puede abrir bien la boca, habla como «con una papa caliente» y tiene abombado el pilar amigdalino izquierdo, con la úvula desviada a la derecha.",
+   "pregunta": "¿Cuál es el manejo adecuado?",
+   "opciones": [
+    "Solo antibiótico oral en casa por 10 días",
+    "Drenaje por punción o incisión, más antibiótico",
+    "Programar amigdalectomía en seis meses sin tratamiento ahora"
+   ],
+   "correcta": 1,
+   "explicacion": "Trismus, voz apagada, abombamiento del pilar y desviación de la úvula indican absceso periamigdalino; se drena y se da antibiótico (por ejemplo, amoxicilina con ácido clavulánico, o clindamicina en alergia a penicilina). El antibiótico solo no basta."
+  },
+  {
+   "n": 272,
+   "area": "Ginecología",
+   "caso": "Mujer de 58 años, con menopausia a los 51 y obesidad, sin terapia hormonal. Desde hace dos semanas tiene un sangrado vaginal escaso.",
+   "pregunta": "¿Cuál es el primer estudio a realizar?",
+   "opciones": [
+    "Ultrasonido transvaginal para medir el grosor del endometrio",
+    "Esperar a ver si el sangrado se repite",
+    "Mastografía"
+   ],
+   "correcta": 0,
+   "explicacion": "Todo sangrado después de la menopausia debe estudiarse para descartar cáncer de endometrio. Un endometrio mayor de 4 mm en el ultrasonido transvaginal (o la persistencia del sangrado) obliga a tomar biopsia."
+  },
+  {
+   "n": 273,
+   "area": "Urgencias",
+   "caso": "Niño de 3 años de Morelos que fue picado por un alacrán hace 30 minutos. Está inquieto y llorando, tiene salivación abundante, movimientos raros de los ojos, se talla la nariz y tiene taquicardia.",
+   "pregunta": "¿Cuál es el tratamiento indicado?",
+   "opciones": [
+    "Solo hielo local y un antihistamínico",
+    "Observación en casa",
+    "Faboterápico antialacrán intravenoso lo antes posible"
+   ],
+   "correcta": 2,
+   "explicacion": "Los signos sistémicos (sialorrea, nistagmo, inquietud, sensación de cuerpo extraño en la garganta, taquicardia) indican intoxicación por alacrán que requiere faboterápico intravenoso; en niños pequeños se aplica sin demora porque se agravan rápido."
+  },
+  {
+   "n": 274,
+   "area": "Cardiología",
+   "caso": "Hombre de 28 años que una semana después de un cuadro gripal tiene dolor torácico punzante que empeora al acostarse y mejora al inclinarse hacia adelante. Se ausculta un frote. El ECG muestra elevación cóncava del ST en casi todas las derivaciones con descenso del PR; la troponina es normal.",
+   "pregunta": "¿Cuál es el tratamiento de primera línea?",
+   "opciones": [
+    "Trombólisis",
+    "Un AINE (ibuprofeno o ácido acetilsalicílico) más colchicina",
+    "Prednisona a dosis altas"
+   ],
+   "correcta": 1,
+   "explicacion": "Es una pericarditis aguda, casi siempre viral. El AINE más colchicina por unos tres meses alivia el dolor y reduce las recurrencias; los esteroides quedan como segunda opción porque aumentan las recaídas, y no es un infarto, así que no se trombolisa."
+  },
+  {
+   "n": 275,
+   "area": "Hematología",
+   "caso": "Mujer de 60 años a la que, 10 minutos después de iniciar la transfusión de un concentrado eritrocitario, le dan fiebre, escalofríos, dolor lumbar, baja la presión y su orina se vuelve oscura.",
+   "pregunta": "¿Qué debe hacerse primero?",
+   "opciones": [
+    "Detener la transfusión, mantener la vena con solución salina y verificar la identificación de la paciente y de la unidad",
+    "Bajar la velocidad de la transfusión y dar paracetamol",
+    "Terminar la unidad y después avisar al banco de sangre"
+   ],
+   "correcta": 0,
+   "explicacion": "Es una reacción hemolítica aguda, casi siempre por incompatibilidad ABO debida a un error de identificación. Se suspende de inmediato, se sostiene la presión y la diuresis, y se envían la unidad y muestras al banco de sangre."
   }
  ]
 }
