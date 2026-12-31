@@ -7689,6 +7689,312 @@
         "autosómica recesiva"
       ],
       "definicion": "Forma de herencia en la que la enfermedad aparece solo si la persona recibe la copia alterada del gen de ambos padres. Los padres suelen ser portadores sanos y cada hijo tiene 25 % de probabilidad de enfermar."
+    },
+    {
+      "id": "linea-hilgenreiner",
+      "termino": "Línea de Hilgenreiner",
+      "categoria": "Estudios",
+      "formas": [
+        "línea de Hilgenreiner",
+        "líneas de Hilgenreiner",
+        "Hilgenreiner"
+      ],
+      "definicion": "Línea horizontal que se traza en la radiografía de la pelvis del bebé uniendo los cartílagos en forma de Y de ambas caderas. Sirve de referencia para ver si la cabeza del fémur está en su lugar o se ha subido."
+    },
+    {
+      "id": "linea-perkins",
+      "termino": "Línea de Perkins",
+      "categoria": "Estudios",
+      "formas": [
+        "línea de Perkins",
+        "Perkins"
+      ],
+      "definicion": "Línea vertical que se traza en la radiografía de la pelvis desde el borde externo del acetábulo, perpendicular a la línea de Hilgenreiner. Junto con ella forma cuatro cuadrantes; en una cadera sana, el fémur queda en el cuadrante de abajo y hacia dentro."
+    },
+    {
+      "id": "falso-perfil-lequesne",
+      "termino": "Falso perfil de Lequesne",
+      "categoria": "Estudios",
+      "formas": [
+        "falso perfil de Lequesne",
+        "falso perfil",
+        "Lequesne"
+      ],
+      "definicion": "Radiografía de la cadera tomada con el cuerpo girado de lado, que permite ver qué tanto cubre el acetábulo a la cabeza del fémur por delante. Se usa en adolescentes y adultos con sospecha de displasia."
+    },
+    {
+      "id": "artrorresonancia",
+      "termino": "Artrorresonancia",
+      "categoria": "Estudios",
+      "formas": [
+        "artrorresonancia",
+        "artrorresonancias"
+      ],
+      "definicion": "Resonancia magnética de una articulación a la que antes se le inyecta un medio de contraste. Muestra con detalle el cartílago y el labrum, por lo que ayuda a encontrar roturas que no se ven en la radiografía."
+    },
+    {
+      "id": "artroscopia",
+      "termino": "Artroscopia",
+      "categoria": "Procedimientos",
+      "formas": [
+        "artroscopia",
+        "artroscopias",
+        "artroscópica",
+        "artroscópico"
+      ],
+      "definicion": "Cirugía de mínima invasión en la que se mete una cámara delgada y pequeños instrumentos a una articulación por incisiones de menos de un centímetro. Permite revisar y reparar el cartílago, los meniscos o el labrum."
+    },
+    {
+      "id": "criterios-kocher",
+      "termino": "Criterios de Kocher",
+      "categoria": "Clínica",
+      "formas": [
+        "criterios de Kocher",
+        "Kocher"
+      ],
+      "definicion": "Cuatro datos que ayudan a distinguir una infección de la cadera de una inflamación pasajera en un niño que cojea: fiebre alta, no poder apoyar la pierna, velocidad de sedimentación elevada y leucocitos altos. Entre más datos tenga, más probable es la artritis séptica."
+    },
+    {
+      "id": "luxacion-teratologica",
+      "termino": "Luxación teratológica de cadera",
+      "categoria": "Clínica",
+      "formas": [
+        "luxación teratológica",
+        "luxaciones teratológicas",
+        "teratológica",
+        "teratológicas"
+      ],
+      "definicion": "Cadera que ya está fuera de su lugar desde antes de nacer y que no se puede acomodar con maniobras. Suele acompañar a enfermedades de los nervios o los músculos, como el mielomeningocele o la artrogriposis, y casi siempre requiere cirugía."
+    },
+    {
+      "id": "isquion",
+      "termino": "Isquion",
+      "categoria": "Anatomía",
+      "formas": [
+        "isquion",
+        "isquiones"
+      ],
+      "definicion": "Hueso de la parte baja y de atrás de la pelvis; es el que se apoya al sentarse. Junto con el ilion y el pubis forma el acetábulo, la cavidad donde entra la cabeza del fémur."
+    },
+    {
+      "id": "ilion",
+      "termino": "Ilion",
+      "categoria": "Anatomía",
+      "formas": [
+        "ilion",
+        "iliones"
+      ],
+      "definicion": "El más grande de los huesos de la pelvis, con forma de ala; su borde superior es la cresta que se toca en la cintura. Forma la parte de arriba del acetábulo."
+    },
+    {
+      "id": "ligamento-transverso",
+      "termino": "Ligamento transverso del acetábulo",
+      "categoria": "Anatomía",
+      "formas": [
+        "ligamento transverso del acetábulo",
+        "ligamento transverso"
+      ],
+      "definicion": "Banda fibrosa que cierra por abajo el borde del acetábulo, donde el hueso deja un hueco. En la displasia de cadera puede quedar acortado y estorbar para que la cabeza del fémur vuelva a su lugar."
+    },
+    {
+      "id": "coxa-vara",
+      "termino": "Coxa vara",
+      "categoria": "Clínica",
+      "formas": [
+        "coxa vara"
+      ],
+      "definicion": "Deformidad en la que el cuello del fémur queda más horizontal de lo normal, con un ángulo menor al habitual respecto al cuerpo del hueso. La pierna se acorta y la persona camina balanceándose hacia un lado."
+    },
+    {
+      "id": "cojera",
+      "termino": "Cojera",
+      "categoria": "Exploración",
+      "formas": [
+        "cojera",
+        "cojeras",
+        "cojea",
+        "cojean"
+      ],
+      "definicion": "Forma de caminar desigual en la que la persona apoya menos tiempo o con menos fuerza una de las piernas. En un niño siempre se busca la causa, porque puede deberse desde un golpe hasta una infección o un problema de cadera."
+    },
+    {
+      "id": "fibrocartilago",
+      "termino": "Fibrocartílago",
+      "categoria": "Anatomía",
+      "formas": [
+        "fibrocartílago",
+        "fibrocartílagos",
+        "fibrocartilaginoso"
+      ],
+      "definicion": "Tipo de cartílago muy resistente, con muchas fibras, que aguanta presión y tirones. Forma estructuras como el labrum de la cadera, los meniscos de la rodilla y los discos de la columna."
+    },
+    {
+      "id": "ehlers-danlos",
+      "termino": "Síndrome de Ehlers-Danlos",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Ehlers-Danlos",
+        "Ehlers-Danlos"
+      ],
+      "definicion": "Grupo de enfermedades hereditarias del colágeno en las que la piel se estira de más y las articulaciones son demasiado flexibles y se zafan con facilidad. Algunas formas debilitan también los vasos sanguíneos, como la aorta."
+    },
+    {
+      "id": "aductores",
+      "termino": "Músculos aductores",
+      "categoria": "Anatomía",
+      "formas": [
+        "músculos aductores",
+        "aductores",
+        "aductor"
+      ],
+      "definicion": "Músculos de la cara interna del muslo que juntan las piernas. Cuando están muy tensos limitan que la cadera se abra; en la displasia a veces se corta uno de sus tendones (tenotomía) para lograr acomodarla."
+    },
+    {
+      "id": "clasificacion-stanford",
+      "termino": "Clasificación de Stanford",
+      "categoria": "Clínica",
+      "formas": [
+        "clasificación de Stanford",
+        "Stanford"
+      ],
+      "definicion": "Forma de dividir la disección de la aorta según dónde está el desgarro. Tipo A: afecta la aorta que sale del corazón (ascendente) y casi siempre requiere cirugía urgente; tipo B: solo la descendente y muchas veces se trata con medicamentos."
+    },
+    {
+      "id": "mobitz-i",
+      "termino": "Bloqueo Mobitz I (Wenckebach)",
+      "categoria": "Clínica",
+      "formas": [
+        "Mobitz I",
+        "fenómeno de Wenckebach",
+        "Wenckebach"
+      ],
+      "definicion": "Bloqueo del corazón de segundo grado en el que el paso del impulso de las aurículas a los ventrículos se va retrasando latido tras latido hasta que uno no pasa, y luego el ciclo empieza otra vez. Suele ser benigno."
+    },
+    {
+      "id": "mobitz-ii",
+      "termino": "Bloqueo Mobitz II",
+      "categoria": "Clínica",
+      "formas": [
+        "Mobitz II"
+      ],
+      "definicion": "Bloqueo del corazón de segundo grado en el que, sin aviso previo, algunos impulsos de las aurículas no llegan a los ventrículos. Es más peligroso que el Mobitz I porque puede pasar a bloqueo completo y suele necesitar marcapasos."
+    },
+    {
+      "id": "nifedipino",
+      "termino": "Nifedipino",
+      "categoria": "Farmacología",
+      "formas": [
+        "nifedipino",
+        "nifedipina"
+      ],
+      "definicion": "Medicamento que relaja las arterias al bloquear la entrada de calcio a sus músculos, y así baja la presión arterial. Se usa en hipertensión, en la angina por espasmo y en la presión alta del embarazo."
+    },
+    {
+      "id": "labetalol",
+      "termino": "Labetalol",
+      "categoria": "Farmacología",
+      "formas": [
+        "labetalol"
+      ],
+      "definicion": "Medicamento que baja la presión arterial y la frecuencia cardiaca al bloquear receptores alfa y beta. Se da por vena en crisis hipertensivas y es de los preferidos durante el embarazo."
+    },
+    {
+      "id": "nitroglicerina",
+      "termino": "Nitroglicerina",
+      "categoria": "Farmacología",
+      "formas": [
+        "nitroglicerina",
+        "nitroglicerinas"
+      ],
+      "definicion": "Medicamento que dilata las venas y las arterias del corazón, con lo que baja el trabajo cardiaco y alivia el dolor de la angina. Se pone bajo la lengua o por vena; no debe mezclarse con sildenafilo porque baja demasiado la presión."
+    },
+    {
+      "id": "warfarina",
+      "termino": "Warfarina",
+      "categoria": "Farmacología",
+      "formas": [
+        "warfarina"
+      ],
+      "definicion": "Anticoagulante en tabletas que frena la formación de factores de coagulación que dependen de la vitamina K. Su efecto se vigila con el INR y cambia con muchos alimentos y medicamentos; se prefiere en válvulas mecánicas."
+    },
+    {
+      "id": "furosemida",
+      "termino": "Furosemida",
+      "categoria": "Farmacología",
+      "formas": [
+        "furosemida"
+      ],
+      "definicion": "Diurético potente que hace orinar mucho al impedir que el riñón recupere sal en el asa de Henle. Quita el exceso de líquido en la insuficiencia cardiaca y el edema pulmonar; puede bajar el potasio."
+    },
+    {
+      "id": "atropina",
+      "termino": "Atropina",
+      "categoria": "Farmacología",
+      "formas": [
+        "atropina"
+      ],
+      "definicion": "Medicamento que bloquea el efecto del nervio vago, por lo que acelera el corazón y seca las secreciones. Es el primer fármaco en una frecuencia cardiaca muy lenta con síntomas y es el antídoto de algunos insecticidas."
+    },
+    {
+      "id": "verapamilo",
+      "termino": "Verapamilo",
+      "categoria": "Farmacología",
+      "formas": [
+        "verapamilo"
+      ],
+      "definicion": "Bloqueador de los canales de calcio que actúa sobre todo en el corazón: hace más lento el paso del impulso por el nodo AV y baja la frecuencia. Se usa en algunas taquicardias y para controlar la frecuencia en la fibrilación auricular."
+    },
+    {
+      "id": "espironolactona",
+      "termino": "Espironolactona",
+      "categoria": "Farmacología",
+      "formas": [
+        "espironolactona"
+      ],
+      "definicion": "Diurético suave que bloquea a la aldosterona y ahorra potasio. En la insuficiencia cardiaca con fracción de eyección reducida alarga la vida; hay que vigilar que el potasio no suba de más."
+    },
+    {
+      "id": "norepinefrina",
+      "termino": "Norepinefrina",
+      "categoria": "Farmacología",
+      "formas": [
+        "norepinefrina",
+        "noradrenalina"
+      ],
+      "definicion": "Sustancia del sistema nervioso que contrae los vasos sanguíneos y sube la presión arterial. Como medicamento se da por vena en goteo continuo y es el vasopresor de elección en el choque séptico."
+    },
+    {
+      "id": "valvula-aortica-bicuspide",
+      "termino": "Válvula aórtica bicúspide",
+      "categoria": "Clínica",
+      "formas": [
+        "válvula aórtica bicúspide",
+        "válvula bicúspide",
+        "aorta bicúspide",
+        "bicúspide"
+      ],
+      "definicion": "Válvula aórtica que nace con dos hojas en lugar de tres. Es la malformación del corazón más común; con los años tiende a endurecerse o a fugar antes de tiempo y se asocia con dilatación de la aorta y con coartación."
+    },
+    {
+      "id": "signo-rivero-carvallo",
+      "termino": "Signo de Rivero-Carvallo",
+      "categoria": "Exploración",
+      "formas": [
+        "signo de Rivero-Carvallo",
+        "Rivero-Carvallo"
+      ],
+      "definicion": "Aumento de un soplo del lado derecho del corazón cuando el paciente toma aire profundo. Ayuda a reconocer que el soplo viene de la válvula tricúspide; lo describió el cardiólogo mexicano José Manuel Rivero Carvallo."
+    },
+    {
+      "id": "criterios-duke",
+      "termino": "Criterios de Duke",
+      "categoria": "Clínica",
+      "formas": [
+        "criterios de Duke",
+        "criterios mayores de Duke",
+        "Duke"
+      ],
+      "definicion": "Conjunto de datos para diagnosticar una endocarditis infecciosa. Los mayores son los hemocultivos positivos con un germen típico y la imagen de una vegetación o absceso en el ecocardiograma; los menores incluyen fiebre, factores de riesgo y lesiones embólicas o inmunológicas."
     }
   ]
 }

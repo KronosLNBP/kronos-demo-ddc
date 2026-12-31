@@ -61,7 +61,7 @@
     "medicina-basica",
     "medicina-maritima"
   ],
-  "ultima_mejora_nocturna": "2026-12-30",
+  "ultima_mejora_nocturna": "2026-12-31",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -195,6 +195,18 @@
       "curso": "neumologia",
       "fecha": "2026-12-30",
       "terminos": 30
+    },
+    {
+      "curso": "ddc",
+      "fecha": "2026-12-31",
+      "terminos": 15,
+      "nota": "tercera ronda"
+    },
+    {
+      "curso": "cardiologia",
+      "fecha": "2026-12-31",
+      "terminos": 15,
+      "nota": "tercera ronda"
     }
   ],
   "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario (se buscaron mapas nuevos en Lucid el 2026-12-30: no hay): los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Ya se mejoraron Alergología (2026-12-23), DDC (2026-12-25), Historia de la medicina (2026-12-28) y Neumología (2026-12-30, ahora 20 módulos); el siguiente es Endocrinología (18 módulos). El viernes 2027-01-01 también toca publicar Medicina marítima (ver publicar_programado). Fisioterapia sigue con fecha fija el 2027-02-01.",

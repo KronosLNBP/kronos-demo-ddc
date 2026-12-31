@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.10",
+  "actual": "8.11",
   "historial": [
+    {
+      "version": "8.11",
+      "fecha": "31 de diciembre de 2026",
+      "cambios": "Glosario: 30 términos nuevos de Displasia del desarrollo de la cadera (líneas de Hilgenreiner y Perkins, criterios de Kocher, luxación teratológica, artroscopia y más) y de Cardiología (clasificación de Stanford, bloqueos Mobitz I y II, criterios de Duke, signo de Rivero-Carvallo, nitroglicerina, warfarina y más). Revisión de ortografía y de diseño en celular y computadora sin errores."
+    },
     {
       "version": "8.10",
       "fecha": "30 de diciembre de 2026",
