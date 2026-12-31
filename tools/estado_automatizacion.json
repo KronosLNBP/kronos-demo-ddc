@@ -43,7 +43,7 @@
     }
   ],
   "egreso_preguntas": 275,
-  "ultima_corrida": "2026-12-29",
+  "ultima_corrida": "2026-12-30",
   "glosario_cursos": [
     "cardiologia",
     "endocrinologia",
@@ -190,9 +190,14 @@
       "curso": "medicina-basica",
       "fecha": "2026-12-30",
       "terminos": 15
+    },
+    {
+      "curso": "neumologia",
+      "fecha": "2026-12-30",
+      "terminos": 30
     }
   ],
-  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario (se buscaron mapas nuevos en Lucid el 2026-12-28: no hay): los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Ya se mejoraron Alergología (2026-12-23), DDC (2026-12-25) e Historia de la medicina (2026-12-28, ahora 20 módulos); el siguiente es Neumología (17 módulos) y después Endocrinología (18). Medicina marítima se publica el 2027-01-01 y Fisioterapia sigue con fecha fija el 2027-02-01.",
+  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario (se buscaron mapas nuevos en Lucid el 2026-12-30: no hay): los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Ya se mejoraron Alergología (2026-12-23), DDC (2026-12-25), Historia de la medicina (2026-12-28) y Neumología (2026-12-30, ahora 20 módulos); el siguiente es Endocrinología (18 módulos). El viernes 2027-01-01 también toca publicar Medicina marítima (ver publicar_programado). Fisioterapia sigue con fecha fija el 2027-02-01.",
   "cursos_mejorados": [
     {
       "id": "alergologia",
@@ -232,6 +237,20 @@
         "descripción del catálogo corregida de 'experimental' a 'especial'"
       ],
       "pendiente": "Ninguno de videos: es curso especial sin videos (sinVideos). Faltan los audios del podcast (20 episodios), como en los demás cursos."
+    },
+    {
+      "id": "neumologia",
+      "fecha": "2026-12-30",
+      "antes": "17 módulos, 68 flash cards, 51 preguntas, 6.7 h",
+      "despues": "20 módulos, 80 flash cards, 60 preguntas, 7.8 h",
+      "frentes": [
+        "3 módulos nuevos al final (m18–m20: SDRA y ventilación, influenza y COVID-19, sarcoidosis y fibrosis quística) para no mover los ids",
+        "referencias (10 guías)",
+        "revisión de los 17 módulos contra GINA, GOLD, ATS/IDSA, NOM-006 y ESC: sin datos que corregir",
+        "30 términos de glosario",
+        "infografía, portada y PDF regenerados; fuentes de Neumología ampliadas en terminos.html"
+      ],
+      "pendiente": "Videos de clase de los 20 módulos (el curso solo tiene el video corto 'En los alvéolos') y audios de los 20 episodios del podcast."
     }
   ],
   "curso_secreto": {

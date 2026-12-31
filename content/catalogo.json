@@ -63,14 +63,14 @@
     {
       "id": "neumologia",
       "titulo": "Neumología",
-      "descripcion": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio y TEP con enfoque ENARM",
+      "descripcion": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio, TEP, SDRA, influenza y COVID-19, sarcoidosis y fibrosis quística con enfoque ENARM",
       "especialidad": "Neumología",
       "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-neumologia.jpg",
-      "modulos": 17,
-      "horas": 6.7,
-      "preguntas": 51,
-      "flashcards": 68
+      "modulos": 20,
+      "horas": 7.8,
+      "preguntas": 60,
+      "flashcards": 80
     },
     {
       "id": "microbiologia",

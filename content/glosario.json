@@ -7410,6 +7410,285 @@
         "repaso espaciado"
       ],
       "definicion": "Técnica de estudio que consiste en repasar un tema varias veces dejando cada vez más días entre una sesión y otra. Ayuda a recordar a largo plazo mejor que estudiar todo de golpe."
+    },
+    {
+      "id": "sdra",
+      "termino": "Síndrome de dificultad respiratoria aguda (SDRA)",
+      "categoria": "Clínica",
+      "formas": [
+        "SDRA",
+        "síndrome de dificultad respiratoria aguda"
+      ],
+      "definicion": "Falla grave de los pulmones en la que los alvéolos se llenan de líquido por una inflamación intensa (por neumonía, sepsis u otras causas). La sangre no logra oxigenarse aunque se dé mucho oxígeno, y casi siempre se necesita ventilador."
+    },
+    {
+      "id": "peep",
+      "termino": "PEEP",
+      "categoria": "Procedimientos",
+      "formas": [
+        "PEEP",
+        "presión positiva al final de la espiración"
+      ],
+      "definicion": "Presión que el ventilador deja en los pulmones al terminar cada exhalación. Mantiene abiertos los alvéolos que tienden a cerrarse y mejora la oxigenación."
+    },
+    {
+      "id": "presion-meseta",
+      "termino": "Presión meseta",
+      "categoria": "Procedimientos",
+      "formas": [
+        "presión meseta"
+      ],
+      "definicion": "Presión que hay dentro de los alvéolos al final de una inspiración del ventilador, medida con una pausa breve. Si pasa de 30 cmH2O, el pulmón se está estirando de más y puede dañarse."
+    },
+    {
+      "id": "volumen-corriente",
+      "termino": "Volumen corriente",
+      "categoria": "Fisiología",
+      "formas": [
+        "volumen corriente"
+      ],
+      "definicion": "Cantidad de aire que entra y sale de los pulmones en cada respiración normal, en reposo. En un adulto es de alrededor de medio litro; en el ventilador se calcula según el peso predicho."
+    },
+    {
+      "id": "peso-predicho",
+      "termino": "Peso predicho",
+      "categoria": "Procedimientos",
+      "formas": [
+        "peso predicho"
+      ],
+      "definicion": "Peso que le correspondería a una persona según su estatura y su sexo, sin importar cuánto pese en realidad. Se usa para programar el ventilador porque el tamaño de los pulmones depende de la talla, no de la grasa corporal."
+    },
+    {
+      "id": "mascarilla-venturi",
+      "termino": "Mascarilla Venturi",
+      "categoria": "Procedimientos",
+      "formas": [
+        "mascarilla Venturi",
+        "Venturi"
+      ],
+      "definicion": "Mascarilla de oxígeno con una pieza de colores que mezcla aire y oxígeno en una proporción fija. Permite dar un porcentaje de oxígeno exacto, útil en pacientes que retienen dióxido de carbono, como en la EPOC."
+    },
+    {
+      "id": "alto-flujo",
+      "termino": "Cánula nasal de alto flujo",
+      "categoria": "Procedimientos",
+      "formas": [
+        "cánula nasal de alto flujo",
+        "alto flujo"
+      ],
+      "definicion": "Sistema que manda por la nariz aire caliente y húmedo a mucho flujo (hasta 60 litros por minuto) con la cantidad de oxígeno que se necesite. Es más cómodo que una mascarilla y puede evitar algunas intubaciones."
+    },
+    {
+      "id": "ecmo",
+      "termino": "ECMO",
+      "categoria": "Procedimientos",
+      "formas": [
+        "ECMO"
+      ],
+      "definicion": "Oxigenación por membrana extracorpórea: una máquina saca la sangre del cuerpo, le pone oxígeno, le quita el dióxido de carbono y la regresa. Se usa en centros especializados cuando los pulmones o el corazón fallan a pesar de todo el tratamiento."
+    },
+    {
+      "id": "membrana-hialina",
+      "termino": "Membranas hialinas",
+      "categoria": "Patología",
+      "formas": [
+        "membranas hialinas",
+        "membrana hialina"
+      ],
+      "definicion": "Capas de proteínas y restos de células muertas que tapizan por dentro los alvéolos dañados. Dificultan el paso del oxígeno y se ven al microscopio en el SDRA y en el síndrome de dificultad respiratoria del prematuro."
+    },
+    {
+      "id": "oseltamivir",
+      "termino": "Oseltamivir",
+      "categoria": "Farmacología",
+      "formas": [
+        "oseltamivir"
+      ],
+      "definicion": "Medicamento antiviral en cápsulas o suspensión que frena la salida del virus de la influenza de las células infectadas. Funciona mejor si se empieza pronto, idealmente en los primeros dos días de síntomas."
+    },
+    {
+      "id": "influenza",
+      "termino": "Influenza",
+      "categoria": "Clínica",
+      "formas": [
+        "influenza",
+        "gripe"
+      ],
+      "definicion": "Infección respiratoria por los virus de la influenza A o B, que llega de golpe con fiebre alta, dolor de cuerpo, dolor de cabeza y tos. Se previene con una vacuna cada año porque el virus cambia."
+    },
+    {
+      "id": "sindrome-reye",
+      "termino": "Síndrome de Reye",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Reye"
+      ],
+      "definicion": "Enfermedad rara y grave en niños y adolescentes que daña el hígado y el cerebro. Se relaciona con tomar ácido acetilsalicílico (aspirina) durante una infección viral como la influenza o la varicela."
+    },
+    {
+      "id": "covid-19",
+      "termino": "COVID-19",
+      "categoria": "Clínica",
+      "formas": [
+        "COVID-19",
+        "SARS-CoV-2"
+      ],
+      "definicion": "Enfermedad causada por el coronavirus SARS-CoV-2, que apareció a finales de 2019 y causó una pandemia. Va desde un resfriado leve hasta neumonía grave con falta de oxígeno; se previene con vacunación."
+    },
+    {
+      "id": "dexametasona",
+      "termino": "Dexametasona",
+      "categoria": "Farmacología",
+      "formas": [
+        "dexametasona"
+      ],
+      "definicion": "Corticoide potente y de efecto prolongado que baja la inflamación. Se usa, por ejemplo, en el crup de los niños y en la COVID-19 grave que necesita oxígeno."
+    },
+    {
+      "id": "nirmatrelvir-ritonavir",
+      "termino": "Nirmatrelvir-ritonavir",
+      "categoria": "Farmacología",
+      "formas": [
+        "nirmatrelvir-ritonavir"
+      ],
+      "definicion": "Antiviral oral contra el SARS-CoV-2 que se da en los primeros días de la COVID-19 a personas con riesgo de enfermar gravemente. El ritonavir aumenta el efecto del nirmatrelvir, pero interfiere con muchos otros medicamentos."
+    },
+    {
+      "id": "tromboprofilaxis",
+      "termino": "Tromboprofilaxis",
+      "categoria": "Farmacología",
+      "formas": [
+        "tromboprofilaxis"
+      ],
+      "definicion": "Medidas para prevenir que se formen coágulos en las venas en pacientes con riesgo, como los hospitalizados o recién operados. Suele hacerse con dosis bajas de heparina inyectada o medias de compresión."
+    },
+    {
+      "id": "sarcoidosis",
+      "termino": "Sarcoidosis",
+      "categoria": "Clínica",
+      "formas": [
+        "sarcoidosis"
+      ],
+      "definicion": "Enfermedad de causa desconocida en la que el sistema inmune forma pequeños nódulos de inflamación (granulomas) en varios órganos, sobre todo pulmones y ganglios del tórax. Muchas veces se cura sola."
+    },
+    {
+      "id": "eritema-nodoso",
+      "termino": "Eritema nodoso",
+      "categoria": "Clínica",
+      "formas": [
+        "eritema nodoso"
+      ],
+      "definicion": "Bolitas rojas, calientes y dolorosas bajo la piel, casi siempre en la parte delantera de las piernas. Es una reacción del cuerpo a infecciones, medicamentos, embarazo o enfermedades como la sarcoidosis."
+    },
+    {
+      "id": "sindrome-lofgren",
+      "termino": "Síndrome de Löfgren",
+      "categoria": "Clínica",
+      "formas": [
+        "síndrome de Löfgren",
+        "Löfgren"
+      ],
+      "definicion": "Forma aguda de la sarcoidosis con eritema nodoso, ganglios inflamados en ambos lados del tórax y artritis de tobillos. Tiene buen pronóstico y suele desaparecer sola en meses."
+    },
+    {
+      "id": "uveitis",
+      "termino": "Uveítis",
+      "categoria": "Clínica",
+      "formas": [
+        "uveítis"
+      ],
+      "definicion": "Inflamación de la capa media del ojo (la úvea). Causa ojo rojo, dolor, molestia con la luz y visión borrosa; puede aparecer en enfermedades como la sarcoidosis y necesita atención del oftalmólogo."
+    },
+    {
+      "id": "calcitriol",
+      "termino": "Calcitriol",
+      "categoria": "Fisiología",
+      "formas": [
+        "calcitriol"
+      ],
+      "definicion": "Forma activa de la vitamina D, que normalmente se produce en el riñón. Hace que el intestino absorba más calcio; en la sarcoidosis los granulomas la fabrican de más y sube el calcio en la sangre."
+    },
+    {
+      "id": "ebus",
+      "termino": "Ultrasonido endobronquial (EBUS)",
+      "categoria": "Estudios",
+      "formas": [
+        "ultrasonido endobronquial",
+        "EBUS"
+      ],
+      "definicion": "Broncoscopia con una pequeña sonda de ultrasonido en la punta que permite ver los ganglios del mediastino desde dentro de los bronquios y tomarles una biopsia con aguja, sin abrir el tórax."
+    },
+    {
+      "id": "fibrosis-quistica",
+      "termino": "Fibrosis quística",
+      "categoria": "Clínica",
+      "formas": [
+        "fibrosis quística"
+      ],
+      "definicion": "Enfermedad hereditaria en la que el moco y otras secreciones son muy espesos. Tapa los bronquios y el páncreas, causa infecciones pulmonares repetidas, mala digestión de las grasas y sudor muy salado."
+    },
+    {
+      "id": "cftr",
+      "termino": "CFTR",
+      "categoria": "Fisiología",
+      "formas": [
+        "CFTR"
+      ],
+      "definicion": "Proteína que funciona como canal de cloro en la superficie de las células de los bronquios, el páncreas y las glándulas del sudor. Cuando su gen tiene mutaciones en las dos copias, aparece la fibrosis quística."
+    },
+    {
+      "id": "ileo-meconial",
+      "termino": "Íleo meconial",
+      "categoria": "Clínica",
+      "formas": [
+        "íleo meconial"
+      ],
+      "definicion": "Obstrucción del intestino del recién nacido porque el meconio (su primera evacuación) es tan espeso que no avanza. Es con frecuencia la primera señal de una fibrosis quística."
+    },
+    {
+      "id": "esteatorrea",
+      "termino": "Esteatorrea",
+      "categoria": "Clínica",
+      "formas": [
+        "esteatorrea"
+      ],
+      "definicion": "Evacuaciones con mucha grasa: abundantes, pálidas, brillosas, de olor muy fuerte y que flotan. Indica que el cuerpo no digiere o no absorbe bien las grasas, por ejemplo cuando falla el páncreas."
+    },
+    {
+      "id": "cloro-en-sudor",
+      "termino": "Prueba de cloro en sudor",
+      "categoria": "Laboratorio",
+      "formas": [
+        "cloro en sudor"
+      ],
+      "definicion": "Estudio que estimula la sudoración en un área pequeña del brazo y mide cuánto cloro tiene el sudor. Un valor de 60 mmol/L o más confirma la fibrosis quística."
+    },
+    {
+      "id": "dornasa-alfa",
+      "termino": "Dornasa alfa",
+      "categoria": "Farmacología",
+      "formas": [
+        "dornasa alfa"
+      ],
+      "definicion": "Medicamento nebulizado que corta el ADN de las células muertas que hay en el moco y lo vuelve más líquido, para que se pueda expulsar mejor. Se usa en la fibrosis quística."
+    },
+    {
+      "id": "vitaminas-liposolubles",
+      "termino": "Vitaminas liposolubles",
+      "categoria": "Fisiología",
+      "formas": [
+        "vitaminas liposolubles"
+      ],
+      "definicion": "Vitaminas A, D, E y K, que se disuelven en grasa y se absorben junto con ella. Si el cuerpo no digiere las grasas, como en la fibrosis quística, faltan y hay que darlas como suplemento."
+    },
+    {
+      "id": "autosomica-recesiva",
+      "termino": "Herencia autosómica recesiva",
+      "categoria": "Conceptos",
+      "formas": [
+        "autosómica recesiva"
+      ],
+      "definicion": "Forma de herencia en la que la enfermedad aparece solo si la persona recibe la copia alterada del gen de ambos padres. Los padres suelen ser portadores sanos y cada hijo tiene 25 % de probabilidad de enfermar."
     }
   ]
 }

@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.9",
+  "actual": "8.10",
   "historial": [
+    {
+      "version": "8.10",
+      "fecha": "30 de diciembre de 2026",
+      "cambios": "Neumología crece a 20 módulos, 80 flash cards y 60 preguntas: módulos nuevos de SDRA, oxigenoterapia y ventilación mecánica; influenza y COVID-19; y sarcoidosis y fibrosis quística, con referencias del curso. Glosario: 30 términos nuevos (SDRA, PEEP, mascarilla Venturi, oseltamivir, síndrome de Reye, sarcoidosis, síndrome de Löfgren, fibrosis quística, prueba de cloro en sudor y más)."
+    },
     {
       "version": "8.9",
       "fecha": "30 de diciembre de 2026",

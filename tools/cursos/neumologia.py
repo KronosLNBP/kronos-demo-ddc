@@ -2,11 +2,25 @@
 INF = ("Infografía: Neumología de un vistazo", "infografia")
 ALG = ("Diagrama de flujo: neumonía adquirida en la comunidad", "algoritmo")
 
+REFERENCIAS = [
+    "Global Initiative for Asthma (GINA): Global Strategy for Asthma Management and Prevention, actualización 2024.",
+    "Global Initiative for Chronic Obstructive Lung Disease (GOLD): informe 2025 de diagnóstico, tratamiento y prevención de la EPOC.",
+    "American Thoracic Society / Infectious Diseases Society of America (ATS/IDSA): guía de neumonía adquirida en la comunidad en adultos, 2019, y guía de neumonía intrahospitalaria y asociada a ventilador, 2016.",
+    "NOM-006-SSA2-2013 para la prevención y control de la tuberculosis, y Organización Mundial de la Salud (OMS): guías consolidadas de tratamiento de la tuberculosis.",
+    "Sociedad Europea de Cardiología (ESC): guía de diagnóstico y tratamiento de la embolia pulmonar aguda, 2019, y guía ESC/ERS de hipertensión pulmonar, 2022.",
+    "Definición de Berlín del síndrome de dificultad respiratoria aguda (2012), su actualización global (American Thoracic Society, 2023) y guía de la European Society of Intensive Care Medicine (ESICM) sobre SDRA, 2023.",
+    "Centros para el Control y la Prevención de Enfermedades (CDC) y Secretaría de Salud de México: recomendaciones de tratamiento antiviral y vacunación contra la influenza, temporada 2025–2026.",
+    "Organización Mundial de la Salud (OMS) e Institutos Nacionales de Salud de EUA (NIH): guías de tratamiento de la COVID-19.",
+    "Guía de la American Thoracic Society (ATS) para el diagnóstico y la detección de la sarcoidosis, 2020, y guía de tratamiento de la European Respiratory Society (ERS), 2021.",
+    "Cystic Fibrosis Foundation: guías de diagnóstico de la fibrosis quística (consenso 2017) y Catálogo Maestro de Guías de Práctica Clínica del CENETEC (asma, EPOC, neumonía, tuberculosis, tromboembolia pulmonar y fibrosis quística).",
+]
+
 CURSO = {
     "titulo": "Neumología",
-    "subtitulo": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio y TEP con enfoque ENARM",
+    "subtitulo": "Semiología del tórax, asma, EPOC, neumonías, tuberculosis, pleura, intersticio, TEP, SDRA, influenza y COVID-19, sarcoidosis y fibrosis quística con enfoque ENARM",
     "especialidad": "Neumología",
-    "palabrasClave": ["VEF1/CVF < 0.70", "CURB-65", "Esteroide inhalado", "BAAR y GeneXpert", "Criterios de Light", "Wells y dímero D", "Neumotórax a tensión: aguja"],
+    "palabrasClave": ["VEF1/CVF < 0.70", "CURB-65", "Esteroide inhalado", "BAAR y GeneXpert", "Criterios de Light", "Wells y dímero D", "Neumotórax a tensión: aguja", "SDRA: 6 mL/kg y prono", "Oseltamivir", "Cloro en sudor"],
+    "referencias": REFERENCIAS,
     "infografias": [
         {"id": "infografia", "titulo": "Neumología de un vistazo", "imagen": "assets/img/infografias/neumologia-infografia.svg", "alt": "Infografía de Neumología: asma, EPOC, neumonía, tuberculosis y pleura"},
         {"id": "algoritmo", "titulo": "Diagrama de flujo: neumonía adquirida en la comunidad", "imagen": "assets/img/infografias/neumologia-algoritmo.svg", "alt": "Algoritmo de estratificación y tratamiento de la neumonía adquirida en la comunidad"},
@@ -375,5 +389,72 @@ MODULOS = [
    ("Hombre de 50 años, IMC 36, cuello de 45 cm, con ronquido fuerte, somnolencia al manejar y HTA de difícil control.", "¿Qué estudio confirma la sospecha?", ["Polisomnografía", "Espirometría", "Electroencefalograma de vigilia", "TAC de cráneo"], 0, "La polisomnografía confirma el SAOS y mide el IAH."),
    ("Paciente con SAOS e índice apnea-hipopnea de 38 eventos por hora.", "¿Cuál es el tratamiento de elección además de bajar de peso?", ["CPAP nocturna", "Benzodiacepina para dormir", "Oxígeno solo", "Teofilina"], 0, "SAOS grave: CPAP. Las benzodiacepinas empeoran el colapso de la vía aérea."),
    ("Niño de 5 años que ronca, hace pausas respiratorias al dormir y tiene amígdalas grado IV.", "¿Cuál es el tratamiento de primera línea?", ["Adenoamigdalectomía", "CPAP de por vida", "Antibiótico", "Esteroide oral prolongado"], 0, "En niños el SAOS suele deberse a hipertrofia adenoamigdalina: la cirugía es el tratamiento de primera línea."),
+  ]},
+]
+
+# Ampliación 2026-12-30: tres módulos nuevos al final (m18–m20) para no mover los ids del avance guardado.
+MODULOS += [
+ {"titulo": "SDRA, oxigenoterapia y ventilación mecánica", "corto": "SDRA y ventilación",
+  "podcast": "SDRA: pulmón rígido, volúmenes pequeños y prono",
+  "objetivos": ["Diagnosticar y clasificar el SDRA con la PaO2/FiO2", "Elegir el dispositivo de oxígeno y programar una ventilación protectora"],
+  "temas": ["Definición y clasificación del SDRA", "Causas y fisiopatología", "Ventilación protectora", "Prono y SDRA grave", "Dispositivos de oxígeno"],
+  "puntos": [
+   "SDRA (definición de Berlín): inicio en la primera semana tras una agresión conocida, opacidades bilaterales que no se explican por derrame, atelectasia o nódulos, y edema que no se explica solo por falla cardiaca o sobrecarga de líquidos. Con PEEP ≥ 5 cmH2O, la PaO2/FiO2 lo clasifica: leve 201–300, moderado 101–200 y grave ≤ 100.",
+   "Causas directas: neumonía (la más frecuente), aspiración de contenido gástrico, contusión pulmonar, ahogamiento e inhalación de humo. Indirectas: sepsis (la más frecuente fuera del pulmón), pancreatitis, politraumatismo, quemaduras y transfusiones múltiples. Se daña la membrana alveolocapilar, el alvéolo se llena de edema rico en proteínas, se forman membranas hialinas y aparece un cortocircuito que no corrige bien con oxígeno.",
+   "Ventilación protectora: volumen corriente de 6 mL/kg de peso predicho (se calcula con la talla y el sexo, no con el peso real), presión meseta ≤ 30 cmH2O, presión de distensión idealmente < 15 cmH2O y PEEP ajustada a la FiO2. Se acepta algo de hipercapnia (hipercapnia permisiva) para no lastimar el pulmón con volúmenes grandes.",
+   "SDRA moderado a grave con PaO2/FiO2 < 150: posición prono al menos 12–16 horas al día (reduce la mortalidad), balance de líquidos conservador una vez superado el choque y, en casos seleccionados, bloqueo neuromuscular temprano. Si la hipoxemia es refractaria, valorar ECMO en un centro con experiencia.",
+   "Oxígeno: puntas nasales 1–6 L/min (FiO2 aproximada de 24–40 %), mascarilla simple 5–10 L/min, mascarilla Venturi con FiO2 exacta de 24–60 % (ideal en EPOC con riesgo de hipercapnia), mascarilla con reservorio 10–15 L/min (FiO2 alta) y cánula nasal de alto flujo hasta 60 L/min con FiO2 hasta 100 %. Meta habitual de SatO2 92–96 %; 88–92 % si hay riesgo de retener CO2.",
+  ],
+  "perla": "SDRA = PaO2/FiO2 ≤ 300 con PEEP ≥ 5. Ventila con 6 mL/kg de peso PREDICHO y meseta ≤ 30; si la PaO2/FiO2 cae por debajo de 150, voltea al paciente a prono.",
+  "flash": [("Clasificación del SDRA por PaO2/FiO2 (con PEEP ≥ 5)", "Leve 201–300, moderado 101–200 y grave ≤ 100."),
+            ("Volumen corriente de la ventilación protectora", "6 mL/kg de peso predicho (rango 4–8), con presión meseta ≤ 30 cmH2O."),
+            ("Medida que reduce la mortalidad en el SDRA con PaO2/FiO2 < 150", "Posición prono al menos 12–16 horas al día."),
+            ("Dispositivo que da una FiO2 precisa, útil en EPOC", "Mascarilla Venturi.")],
+  "preguntas": [
+   ("Hombre de 45 años con pancreatitis grave que al tercer día presenta disnea e infiltrados bilaterales; el ecocardiograma muestra función ventricular normal. Intubado con PEEP de 8 cmH2O tiene PaO2 de 75 mmHg con FiO2 de 0.6.", "¿Cuál es el diagnóstico?", ["SDRA moderado", "SDRA leve", "Edema pulmonar cardiogénico", "SDRA grave"], 0, "PaO2/FiO2 = 75/0.6 = 125 (entre 101 y 200) con PEEP ≥ 5 y sin falla cardiaca: SDRA moderado."),
+   ("Mujer de 1.60 m con SDRA por neumonía recién intubada en urgencias.", "¿Cómo debe programarse el ventilador?", ["Volumen corriente de 6 mL/kg de peso predicho con presión meseta ≤ 30 cmH2O", "Volumen corriente de 10–12 mL/kg de peso real para corregir rápido el CO2", "PEEP de 0 para evitar barotrauma", "FiO2 de 100 % sin PEEP de forma indefinida"], 0, "La ventilación protectora con volúmenes bajos calculados por el peso predicho y meseta ≤ 30 reduce la mortalidad en el SDRA."),
+   ("Paciente con SDRA y PaO2/FiO2 de 90 a pesar de ventilación protectora y PEEP alta durante 12 horas.", "¿Qué medida está indicada?", ["Colocarlo en posición prono al menos 16 horas al día", "Aumentar el volumen corriente a 12 mL/kg", "Retirar la PEEP", "Administrar más líquidos intravenosos para mejorar la oxigenación"], 0, "En el SDRA con PaO2/FiO2 < 150, el prono prolongado mejora la oxigenación y reduce la mortalidad."),
+  ]},
+ {"titulo": "Influenza y COVID-19", "corto": "Influenza y COVID-19",
+  "podcast": "Influenza y COVID-19: a quién tratar y con qué",
+  "objetivos": ["Reconocer la influenza y la COVID-19 y sus grupos de riesgo", "Indicar el antiviral, el esteroide y la vacuna en el momento correcto"],
+  "temas": ["Influenza: cuadro clínico y grupos de riesgo", "Oseltamivir y vacunación", "Complicaciones de la influenza", "COVID-19: diagnóstico y gravedad", "Tratamiento de la COVID-19"],
+  "puntos": [
+   "Influenza A y B: inicio súbito con fiebre alta, mialgias, cefalea, ataque al estado general y tos seca; se transmite por gotas y contacto y se incuba de 1 a 4 días. En México circula sobre todo de octubre a marzo. Grupos de riesgo: menores de 5 años (en especial menores de 2), adultos de 65 o más, embarazo y puerperio, obesidad, diabetes, cardiopatía, enfermedad pulmonar crónica e inmunosupresión.",
+   "En temporada el diagnóstico es clínico; la RT-PCR (más sensible) o la prueba rápida de antígeno se usan en hospitalizados y grupos de riesgo. Tratamiento: oseltamivir 75 mg cada 12 horas por 5 días, mejor en las primeras 48 horas, pero en casos graves, hospitalizados o de riesgo se da aunque hayan pasado más de 48 horas. Para la fiebre, paracetamol; nunca ácido acetilsalicílico en niños y adolescentes (síndrome de Reye).",
+   "Complicaciones: neumonía viral primaria, neumonía bacteriana secundaria (neumococo y Staphylococcus aureus, incluido el resistente a meticilina) que aparece cuando el paciente ya mejoraba, miositis, miocarditis y descompensación de enfermedades crónicas. Prevención: vacuna anual a partir de los 6 meses de edad, prioritaria en grupos de riesgo y personal de salud, más lavado de manos y etiqueta respiratoria.",
+   "COVID-19 (SARS-CoV-2): fiebre, tos, dolor de garganta, fatiga y, con menor frecuencia en las variantes recientes, pérdida del olfato o el gusto. Se confirma con RT-PCR o prueba de antígeno. Las formas graves dan neumonía con vidrio despulido bilateral de predominio periférico, hipoxemia y SDRA, y aumentan el riesgo de trombosis.",
+   "Tratamiento de la COVID-19: en el paciente leve con alto riesgo de complicarse, nirmatrelvir-ritonavir en los primeros 5 días (revisar interacciones) o remdesivir por 3 días. Hospitalizado que necesita oxígeno: dexametasona 6 mg al día hasta 10 días y tromboprofilaxis con heparina; tocilizumab o baricitinib si progresa. Sin necesidad de oxígeno, la dexametasona no ayuda. Ivermectina e hidroxicloroquina no tienen beneficio.",
+  ],
+  "perla": "Oseltamivir: cuanto antes mejor, pero si es grave, está hospitalizado o es de riesgo, se da aunque pasen 48 horas. En COVID-19, dexametasona solo si necesita oxígeno.",
+  "flash": [("Antiviral de elección en la influenza y su dosis en adultos", "Oseltamivir 75 mg cada 12 horas por 5 días."),
+            ("Antipirético prohibido en niños con influenza", "Ácido acetilsalicílico (riesgo de síndrome de Reye)."),
+            ("Paciente con COVID-19 que se beneficia de dexametasona", "El hospitalizado que necesita oxígeno o ventilación."),
+            ("Bacteria típica de la neumonía grave después de una influenza", "Staphylococcus aureus (además del neumococo).")],
+  "preguntas": [
+   ("Embarazada de 28 semanas atendida en enero con fiebre súbita de 39 °C, mialgias intensas y tos seca de 72 horas de evolución; SatO2 de 95 %.", "¿Cuál es la conducta más adecuada?", ["Iniciar oseltamivir de inmediato aunque hayan pasado más de 48 horas", "No dar antiviral porque ya pasaron 48 horas", "Amoxicilina por 7 días", "Ácido acetilsalicílico y reposo"], 0, "El embarazo es grupo de riesgo: el oseltamivir se indica aunque hayan pasado más de 48 horas desde el inicio."),
+   ("Hombre de 60 años hospitalizado por COVID-19 con SatO2 de 89 % al aire ambiente que requiere oxígeno por puntas nasales.", "¿Qué tratamiento ha demostrado reducir la mortalidad en su caso?", ["Dexametasona 6 mg al día y tromboprofilaxis con heparina", "Ivermectina", "Hidroxicloroquina con azitromicina", "Esperar a que necesite intubación para dar esteroide"], 0, "En COVID-19 con necesidad de oxígeno, la dexametasona reduce la mortalidad; se agrega tromboprofilaxis."),
+   ("Hombre de 70 años con influenza que mejoraba y al quinto día vuelve a tener fiebre alta, esputo purulento e hipoxemia; la radiografía muestra infiltrados con cavitaciones bilaterales.", "¿Qué agente es el más probable?", ["Staphylococcus aureus", "Mycoplasma pneumoniae", "Pneumocystis jirovecii", "Virus sincitial respiratorio"], 0, "La neumonía bacteriana secundaria tras influenza, con cavitaciones o neumatoceles, sugiere S. aureus."),
+  ]},
+ {"titulo": "Sarcoidosis y fibrosis quística", "corto": "Sarcoidosis y FQ",
+  "podcast": "Granulomas sin caseum y sudor salado",
+  "objetivos": ["Reconocer la sarcoidosis y el síndrome de Löfgren", "Sospechar, confirmar y tratar la fibrosis quística"],
+  "temas": ["Sarcoidosis: granulomas no caseificantes", "Síndrome de Löfgren y estadios radiográficos", "Diagnóstico y tratamiento de la sarcoidosis", "Fibrosis quística: gen CFTR y cuadro clínico", "Diagnóstico y tratamiento de la fibrosis quística"],
+  "puntos": [
+   "Sarcoidosis: enfermedad de causa desconocida con granulomas no caseificantes en varios órganos, más frecuente entre los 20 y 40 años. El pulmón y los ganglios del tórax se afectan en más de 90 %: tos seca, disnea o el hallazgo casual de adenopatías hiliares bilaterales y simétricas. También afecta piel (eritema nodoso, lupus pernio), ojos (uveítis), corazón (bloqueos y arritmias) y produce hipercalcemia porque los macrófagos del granuloma fabrican calcitriol.",
+   "Síndrome de Löfgren: eritema nodoso, adenopatías hiliares bilaterales y artritis de tobillos, a veces con fiebre; tiene buen pronóstico y suele remitir solo. Estadios radiográficos de Scadding: 0 normal, I solo adenopatías, II adenopatías con infiltrado, III solo infiltrado y IV fibrosis.",
+   "Diagnóstico: cuadro compatible, biopsia con granulomas no caseificantes (por ejemplo, de ganglios del mediastino con ultrasonido endobronquial o EBUS) y exclusión de tuberculosis, hongos y linfoma. La enzima convertidora de angiotensina elevada apoya, pero no confirma. Muchos pacientes no necesitan tratamiento; se da prednisona si hay síntomas importantes, deterioro de la función pulmonar o afección cardiaca, ocular, neurológica o hipercalcemia, y metotrexato como ahorrador de esteroide.",
+   "Fibrosis quística: enfermedad autosómica recesiva por mutaciones del gen CFTR (cromosoma 7; la más común es F508del) que altera un canal de cloro y espesa las secreciones. Da infecciones respiratorias de repetición y bronquiectasias, insuficiencia pancreática con esteatorrea y desnutrición, íleo meconial en el recién nacido, infertilidad masculina por ausencia de conductos deferentes y sudor muy salado. Gérmenes: S. aureus en la infancia y Pseudomonas aeruginosa (mucoide) en adolescentes y adultos.",
+   "Diagnóstico: tamiz neonatal (tripsinógeno inmunorreactivo) y confirmación con cloro en sudor ≥ 60 mmol/L (30–59 es intermedio) o con dos mutaciones de CFTR. Tratamiento: fisioterapia respiratoria diaria, dornasa alfa y solución salina hipertónica nebulizadas, antibióticos (tobramicina inhalada contra Pseudomonas, azitromicina crónica), enzimas pancreáticas, vitaminas liposolubles (A, D, E y K) y dieta alta en calorías; moduladores de CFTR (elexacaftor-tezacaftor-ivacaftor) en mutaciones que responden y trasplante pulmonar en etapa terminal.",
+  ],
+  "perla": "Adenopatías hiliares bilaterales + eritema nodoso + artritis de tobillos = Löfgren: sarcoidosis de buen pronóstico. Niño con neumonías de repetición y esteatorrea: cloro en sudor ≥ 60 mmol/L confirma fibrosis quística.",
+  "flash": [("Lesión histológica característica de la sarcoidosis", "Granuloma no caseificante."),
+            ("Tríada del síndrome de Löfgren", "Eritema nodoso, adenopatías hiliares bilaterales y artritis de tobillos."),
+            ("Prueba que confirma la fibrosis quística", "Cloro en sudor ≥ 60 mmol/L (o dos mutaciones de CFTR)."),
+            ("Germen que coloniza los pulmones de adultos con fibrosis quística", "Pseudomonas aeruginosa (forma mucoide).")],
+  "preguntas": [
+   ("Mujer de 30 años con nódulos rojos y dolorosos en ambas espinillas, dolor e inflamación de tobillos y febrícula. La radiografía muestra adenopatías hiliares bilaterales simétricas sin infiltrados.", "¿Cuál es la conducta más adecuada?", ["Vigilancia y antiinflamatorio para el dolor, porque suele remitir sola", "Tratamiento antifímico por 6 meses", "Quimioterapia por linfoma", "Prednisona en dosis altas por 2 años"], 0, "Es un síndrome de Löfgren (sarcoidosis aguda de buen pronóstico): casi siempre remite sin esteroides."),
+   ("Hombre de 35 años con tos seca y adenopatías hiliares bilaterales; calcio sérico de 11.8 mg/dL. La biopsia por EBUS muestra granulomas no caseificantes y los cultivos son negativos.", "¿Cuál es el mecanismo de la hipercalcemia?", ["Producción de calcitriol por los macrófagos del granuloma", "Adenoma de paratiroides", "Péptido relacionado con la PTH secretado por un tumor", "Metástasis óseas líticas"], 0, "En la sarcoidosis los macrófagos activados convierten la vitamina D en calcitriol, que eleva la absorción de calcio."),
+   ("Niño de 3 años con bajo peso, evacuaciones abundantes, grasosas y fétidas, y tres neumonías en el último año; la madre nota que su piel sabe salada.", "¿Qué estudio confirma el diagnóstico más probable?", ["Prueba de cloro en sudor", "Espirometría", "Biopsia intestinal para enfermedad celiaca", "Prueba de aliento con urea"], 0, "Neumonías de repetición con insuficiencia pancreática y sudor salado sugieren fibrosis quística; se confirma con cloro en sudor ≥ 60 mmol/L."),
   ]},
 ]
