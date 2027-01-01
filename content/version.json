@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.12",
+  "actual": "8.13",
   "historial": [
+    {
+      "version": "8.13",
+      "fecha": "1 de enero de 2027",
+      "cambios": "Glosario: 30 términos nuevos de Fundamentos de la investigación (validez interna y externa, estudio transversal, estudio ecológico, errores tipo I y II, sesgo de memoria, sesgo de publicación, coeficiente kappa, PubMed y más) y de Medicina marítima (ahogamiento, hipoxia, ventilaciones de rescate, valoración ABCDE, tétanos, monóxido de carbono, ácido sulfhídrico, vitamina C, James Lind y más). Revisión de ortografía y de diseño en celular y computadora sin errores."
+    },
     {
       "version": "8.12",
       "fecha": "31 de diciembre de 2026",

@@ -7995,6 +7995,298 @@
         "Duke"
       ],
       "definicion": "Conjunto de datos para diagnosticar una endocarditis infecciosa. Los mayores son los hemocultivos positivos con un germen típico y la imagen de una vegetación o absceso en el ecocardiograma; los menores incluyen fiebre, factores de riesgo y lesiones embólicas o inmunológicas."
+    },
+    {
+      "id": "validez-interna",
+      "termino": "Validez interna",
+      "categoria": "Investigación",
+      "formas": [
+        "validez interna"
+      ],
+      "definicion": "Qué tan confiable es la conclusión de un estudio para las personas que participaron en él. Es alta cuando el diseño evita sesgos y factores de confusión, de modo que el resultado se debe realmente a lo que se estudió."
+    },
+    {
+      "id": "validez-externa",
+      "termino": "Validez externa",
+      "categoria": "Investigación",
+      "formas": [
+        "validez externa"
+      ],
+      "definicion": "Qué tanto se pueden aplicar los resultados de un estudio a otras personas, lugares o momentos. Un ensayo hecho solo en hombres jóvenes, por ejemplo, tiene poca validez externa para mujeres mayores."
+    },
+    {
+      "id": "estudio-transversal",
+      "termino": "Estudio transversal",
+      "categoria": "Investigación",
+      "formas": [
+        "estudio transversal",
+        "estudios transversales"
+      ],
+      "definicion": "Estudio que mide a un grupo de personas una sola vez, como una fotografía, para saber cuántas tienen una enfermedad o una característica en ese momento. Sirve para calcular prevalencia, pero no para saber qué apareció primero."
+    },
+    {
+      "id": "estudio-ecologico",
+      "termino": "Estudio ecológico",
+      "categoria": "Investigación",
+      "formas": [
+        "estudio ecológico",
+        "estudios ecológicos"
+      ],
+      "definicion": "Estudio que compara grupos completos (países, estados o ciudades) en lugar de personas, usando promedios o tasas. Es barato y rápido para generar ideas, pero lo que pasa en el grupo no siempre le pasa a cada individuo."
+    },
+    {
+      "id": "muestreo-probabilistico",
+      "termino": "Muestreo probabilístico",
+      "categoria": "Investigación",
+      "formas": [
+        "muestreo probabilístico",
+        "muestreos probabilísticos"
+      ],
+      "definicion": "Forma de elegir a los participantes en la que todas las personas de la población tienen una probabilidad conocida de ser seleccionadas, por ejemplo por sorteo. Hace que la muestra se parezca más a la población y reduce el sesgo de selección."
+    },
+    {
+      "id": "confiabilidad",
+      "termino": "Confiabilidad",
+      "categoria": "Investigación",
+      "formas": [
+        "confiabilidad",
+        "test-retest"
+      ],
+      "definicion": "Capacidad de un instrumento (un cuestionario, una báscula, una escala) de dar el mismo resultado cuando se mide lo mismo varias veces. Una forma de comprobarla es aplicarlo dos veces a las mismas personas (test-retest)."
+    },
+    {
+      "id": "variable-independiente",
+      "termino": "Variable independiente",
+      "categoria": "Investigación",
+      "formas": [
+        "variable independiente",
+        "variables independientes"
+      ],
+      "definicion": "La variable que el investigador propone como causa o que modifica a propósito, como el tratamiento o la exposición. Se estudia para ver cómo influye en el resultado."
+    },
+    {
+      "id": "variable-dependiente",
+      "termino": "Variable dependiente",
+      "categoria": "Investigación",
+      "formas": [
+        "variable dependiente",
+        "variables dependientes"
+      ],
+      "definicion": "El resultado que se mide en un estudio y que se espera que cambie según la variable independiente; por ejemplo, la presión arterial después de dar un fármaco."
+    },
+    {
+      "id": "coeficiente-kappa",
+      "termino": "Coeficiente kappa",
+      "categoria": "Investigación",
+      "formas": [
+        "índice kappa",
+        "coeficiente kappa",
+        "kappa"
+      ],
+      "definicion": "Número que indica qué tanto coinciden dos observadores al clasificar lo mismo (por ejemplo, dos radiólogos leyendo las mismas placas), descontando lo que coincidirían por simple azar. Va de 0 a 1: más cerca de 1, mejor acuerdo."
+    },
+    {
+      "id": "temporalidad",
+      "termino": "Temporalidad",
+      "categoria": "Investigación",
+      "formas": [
+        "temporalidad"
+      ],
+      "definicion": "Criterio de causalidad que exige que la causa aparezca antes que el efecto. Es el único indispensable: si la enfermedad ya existía antes de la exposición, esta no pudo causarla."
+    },
+    {
+      "id": "sesgo-memoria",
+      "termino": "Sesgo de memoria",
+      "categoria": "Investigación",
+      "formas": [
+        "sesgo de memoria",
+        "sesgos de memoria"
+      ],
+      "definicion": "Error que aparece cuando los participantes recuerdan el pasado de forma distinta según su situación actual. Es típico de los estudios de casos y controles: quien está enfermo suele buscar y recordar más sus exposiciones que quien está sano."
+    },
+    {
+      "id": "sesgo-publicacion",
+      "termino": "Sesgo de publicación",
+      "categoria": "Investigación",
+      "formas": [
+        "sesgo de publicación",
+        "gráfica de embudo"
+      ],
+      "definicion": "Tendencia a que se publiquen más los estudios con resultados positivos o llamativos que los negativos. Hace que una revisión parezca más favorable de lo real; se busca con una gráfica en forma de embudo."
+    },
+    {
+      "id": "error-tipo-i",
+      "termino": "Error tipo I",
+      "categoria": "Investigación",
+      "formas": [
+        "error tipo I",
+        "errores tipo I"
+      ],
+      "definicion": "Concluir que hay una diferencia o un efecto cuando en realidad no existe (un falso positivo del estudio). Su probabilidad máxima se fija antes de empezar, casi siempre en 5 % (alfa = 0.05)."
+    },
+    {
+      "id": "error-tipo-ii",
+      "termino": "Error tipo II",
+      "categoria": "Investigación",
+      "formas": [
+        "error tipo II",
+        "errores tipo II"
+      ],
+      "definicion": "Concluir que no hay diferencia cuando en realidad sí existe (un falso negativo del estudio). Es más probable cuando la muestra es pequeña; se reduce aumentando el poder estadístico."
+    },
+    {
+      "id": "pubmed",
+      "termino": "PubMed",
+      "categoria": "Investigación",
+      "formas": [
+        "PubMed",
+        "MEDLINE"
+      ],
+      "definicion": "Buscador gratuito de la Biblioteca Nacional de Medicina de Estados Unidos que reúne millones de artículos médicos; su base principal se llama MEDLINE. Es la herramienta más usada para buscar evidencia científica."
+    },
+    {
+      "id": "ahogamiento",
+      "termino": "Ahogamiento",
+      "categoria": "Clínica",
+      "formas": [
+        "ahogamiento",
+        "ahogamientos"
+      ],
+      "definicion": "Problema respiratorio causado por quedar bajo el agua u otro líquido, que impide respirar. Puede terminar en recuperación, en daño permanente o en muerte; el daño principal se debe a la falta de oxígeno."
+    },
+    {
+      "id": "hipoxia",
+      "termino": "Hipoxia",
+      "categoria": "Fisiología",
+      "formas": [
+        "hipoxia"
+      ],
+      "definicion": "Falta de oxígeno en los tejidos del cuerpo. El cerebro y el corazón son los más sensibles: en pocos minutos puede causar confusión, pérdida del conocimiento y paro cardiaco."
+    },
+    {
+      "id": "ventilaciones-de-rescate",
+      "termino": "Ventilaciones de rescate",
+      "categoria": "Procedimientos",
+      "formas": [
+        "ventilaciones de rescate",
+        "ventilación de rescate"
+      ],
+      "definicion": "Respiraciones que el rescatista da a una persona que no respira, boca a boca o con bolsa y mascarilla, para meter aire en sus pulmones. En el ahogamiento se empieza con cinco antes de las compresiones."
+    },
+    {
+      "id": "conflicto-sensorial",
+      "termino": "Conflicto sensorial",
+      "categoria": "Fisiología",
+      "formas": [
+        "conflicto sensorial"
+      ],
+      "definicion": "Situación en la que el oído interno y la vista envían al cerebro información distinta sobre el movimiento. Es la explicación del mareo en barcos, autos o aviones: el cuerpo se mueve, pero los ojos ven todo quieto."
+    },
+    {
+      "id": "glaucoma",
+      "termino": "Glaucoma",
+      "categoria": "Clínica",
+      "formas": [
+        "glaucoma de ángulo cerrado",
+        "glaucoma"
+      ],
+      "definicion": "Enfermedad del ojo en la que el nervio óptico se daña, casi siempre por presión alta dentro del ojo, y puede llevar a ceguera. En el de ángulo cerrado la presión sube de golpe; algunos fármacos, como la escopolamina, pueden desencadenarlo."
+    },
+    {
+      "id": "colageno",
+      "termino": "Colágeno",
+      "categoria": "Fisiología",
+      "formas": [
+        "colágeno"
+      ],
+      "definicion": "Proteína más abundante del cuerpo; forma fibras resistentes que dan firmeza a la piel, los vasos sanguíneos, los huesos, los tendones y las cicatrices. Para formarse bien necesita vitamina C."
+    },
+    {
+      "id": "james-lind",
+      "termino": "James Lind",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "James Lind"
+      ],
+      "definicion": "Cirujano naval escocés del siglo XVIII. En 1747 comparó varios tratamientos en marinos con escorbuto y vio que los cítricos los curaban; se le considera autor de uno de los primeros ensayos clínicos controlados."
+    },
+    {
+      "id": "acido-sulfhidrico",
+      "termino": "Ácido sulfhídrico",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "ácido sulfhídrico",
+        "sulfuro de hidrógeno"
+      ],
+      "definicion": "Gas tóxico con olor a huevo podrido que se forma cuando se pudre materia orgánica, por ejemplo en bodegas, tanques o drenajes. En concentraciones altas deja de olerse y puede causar desmayo y muerte en minutos."
+    },
+    {
+      "id": "monoxido-de-carbono",
+      "termino": "Monóxido de carbono",
+      "categoria": "Clínica",
+      "formas": [
+        "monóxido de carbono"
+      ],
+      "definicion": "Gas sin olor ni color que se produce cuando algo se quema de forma incompleta (motores, calentadores, incendios). Se une a la hemoglobina con más fuerza que el oxígeno e impide que este llegue a los tejidos."
+    },
+    {
+      "id": "valoracion-abcde",
+      "termino": "Valoración ABCDE",
+      "categoria": "Procedimientos",
+      "formas": [
+        "ABCDE"
+      ],
+      "definicion": "Orden para revisar a un paciente grave atendiendo primero lo que mata más rápido: A, vía aérea; B, respiración; C, circulación y sangrado; D, estado neurológico; E, exposición cuidando la temperatura."
+    },
+    {
+      "id": "tetanos",
+      "termino": "Tétanos",
+      "categoria": "Microbiología",
+      "formas": [
+        "tétanos"
+      ],
+      "definicion": "Infección causada por la toxina de una bacteria (Clostridium tetani) que entra por heridas sucias o profundas. Provoca contracciones musculares muy dolorosas y puede ser mortal; se previene con la vacuna y sus refuerzos."
+    },
+    {
+      "id": "deshidratacion",
+      "termino": "Deshidratación",
+      "categoria": "Clínica",
+      "formas": [
+        "deshidratación",
+        "deshidratado",
+        "deshidratada",
+        "deshidratados"
+      ],
+      "definicion": "Pérdida de más agua y sales de las que se reponen, por calor, sudor, vómito o diarrea. Da sed, boca seca, orina escasa y oscura y mareo al ponerse de pie; en casos graves afecta los riñones y la presión arterial."
+    },
+    {
+      "id": "via-aerea",
+      "termino": "Vía aérea",
+      "categoria": "Anatomía",
+      "formas": [
+        "vía aérea",
+        "vías aéreas"
+      ],
+      "definicion": "Camino por el que pasa el aire desde la nariz y la boca hasta los pulmones: faringe, laringe, tráquea y bronquios. Mantenerla abierta es lo primero al atender a alguien inconsciente."
+    },
+    {
+      "id": "vitamina-c",
+      "termino": "Vitamina C",
+      "categoria": "Fisiología",
+      "formas": [
+        "vitamina C",
+        "ácido ascórbico"
+      ],
+      "definicion": "Vitamina que el cuerpo no puede fabricar y obtiene de frutas y verduras frescas, como los cítricos. Es necesaria para formar colágeno y para la cicatrización; su falta causa escorbuto."
+    },
+    {
+      "id": "guia-medica-a-bordo",
+      "termino": "Guía médica internacional de a bordo",
+      "categoria": "Medicina marítima",
+      "formas": [
+        "Guía médica internacional de a bordo"
+      ],
+      "definicion": "Manual de la OMS, la OIT y la OMI que explica cómo atender enfermedades y lesiones en un barco sin médico. Lo usa el oficial encargado de la salud junto con la consulta por radio a tierra."
     }
   ]
 }
