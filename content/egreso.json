@@ -3576,6 +3576,266 @@
    ],
    "correcta": 0,
    "explicacion": "Es una reacción hemolítica aguda, casi siempre por incompatibilidad ABO debida a un error de identificación. Se suspende de inmediato, se sostiene la presión y la diuresis, y se envían la unidad y muestras al banco de sangre."
+  },
+  {
+   "n": 276,
+   "area": "Salud mental",
+   "caso": "Mujer de 61 años cuyo esposo murió hace dos meses. Llora con frecuencia al recordarlo, duerme un poco menos y a ratos siente que lo escucha en la casa. Sigue cocinando, ve a sus nietos y disfruta algunos momentos. No tiene ideas de muerte ni se culpa de todo.",
+   "pregunta": "¿Cuál es la conducta más adecuada?",
+   "opciones": [
+    "Iniciar un antidepresivo de inmediato",
+    "Enviarla a psiquiatría por síntomas psicóticos",
+    "Explicarle que es un duelo normal, acompañarla y citarla a seguimiento"
+   ],
+   "correcta": 2,
+   "explicacion": "La tristeza por oleadas, los recuerdos vívidos y conservar el funcionamiento y el disfrute son propios del duelo normal. Se acompaña y se vigila; si aparecen ideas suicidas, culpa excesiva o el deterioro se prolonga, se reevalúa."
+  },
+  {
+   "n": 277,
+   "area": "Farmacología",
+   "caso": "Mujer de 24 años que usa anticonceptivos orales combinados desde hace un año. Le diagnostican tuberculosis pulmonar e inicia tratamiento con isoniazida, rifampicina, pirazinamida y etambutol.",
+   "pregunta": "¿Qué se le debe recomendar sobre su anticoncepción?",
+   "opciones": [
+    "Usar un método no hormonal o de barrera, porque la rifampicina acelera el metabolismo de las hormonas y baja su eficacia",
+    "Duplicar la dosis de la isoniazida para compensar la interacción",
+    "No hacer cambios, porque no hay interacción entre estos fármacos"
+   ],
+   "correcta": 0,
+   "explicacion": "La rifampicina es un inductor potente del CYP3A4 y reduce los niveles de estrógenos y progestágenos. Se recomienda un método que no dependa de ese metabolismo, como el DIU de cobre o el condón, durante el tratamiento y unas semanas después."
+  },
+  {
+   "n": 278,
+   "area": "Nutrición",
+   "caso": "Hombre de 52 años con alcoholismo, que llevaba casi tres semanas comiendo muy poco. Al hospitalizarlo se inicia nutrición por sonda con el aporte calórico completo. Al tercer día tiene debilidad intensa, edema, arritmia y fósforo sérico de 1.1 mg/dL.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Síndrome de Wernicke",
+    "Síndrome de realimentación",
+    "Pancreatitis aguda por la sonda"
+   ],
+   "correcta": 1,
+   "explicacion": "Al realimentar de golpe a un paciente desnutrido, la insulina mete fósforo, potasio y magnesio a las células y bajan en sangre. Se previene iniciando con pocas calorías, aumentándolas poco a poco, dando tiamina y vigilando electrolitos."
+  },
+  {
+   "n": 279,
+   "area": "Medicina familiar",
+   "caso": "Mujer de 66 años, sana, que nunca se ha fracturado. Pregunta qué estudios le tocan en su revisión. Nunca le han medido la densidad de los huesos.",
+   "pregunta": "¿Qué estudio de tamizaje está indicado?",
+   "opciones": [
+    "Radiografía de columna lumbar",
+    "Calcio y fósforo en sangre cada año",
+    "Densitometría ósea (DXA) de cadera y columna"
+   ],
+   "correcta": 2,
+   "explicacion": "Se recomienda buscar osteoporosis con densitometría por DXA en todas las mujeres de 65 años o más, y antes si tienen factores de riesgo. La radiografía y los estudios de sangre no sirven para el tamizaje."
+  },
+  {
+   "n": 280,
+   "area": "Cirugía",
+   "caso": "Mujer de 44 años con dolor continuo en hipocondrio derecho desde hace 24 horas, fiebre de 38.2 °C y signo de Murphy positivo. No tiene ictericia. El ultrasonido muestra litos, pared vesicular engrosada y líquido alrededor de la vesícula. Está estable.",
+   "pregunta": "¿Cuál es el tratamiento definitivo recomendado?",
+   "opciones": [
+    "Colecistectomía laparoscópica temprana, durante el mismo internamiento",
+    "Solo antibióticos y cirugía si vuelve a tener dolor",
+    "Colangiopancreatografía retrógrada endoscópica de urgencia"
+   ],
+   "correcta": 0,
+   "explicacion": "En la colecistitis aguda litiásica de una paciente que tolera la cirugía, la colecistectomía laparoscópica temprana, junto con antibióticos y analgesia, reduce complicaciones y reingresos. La CPRE se reserva para cálculos en el colédoco o colangitis."
+  },
+  {
+   "n": 281,
+   "area": "Nefrología",
+   "caso": "Hombre de 63 años con enfermedad renal crónica G4 por diabetes. Se siente bien. En sus estudios tiene bicarbonato sérico de 16 mEq/L, potasio de 4.8 mEq/L y un pH venoso de 7.31.",
+   "pregunta": "¿Qué medida se recomienda para la acidosis?",
+   "opciones": [
+    "Iniciar hemodiálisis de inmediato",
+    "Bicarbonato de sodio por vía oral",
+    "Restringir por completo las proteínas de la dieta"
+   ],
+   "correcta": 1,
+   "explicacion": "En la enfermedad renal crónica con bicarbonato persistentemente menor de 18 mEq/L se sugiere dar bicarbonato oral para proteger hueso y músculo y frenar la progresión. La acidosis leve y estable no es por sí sola indicación de diálisis."
+  },
+  {
+   "n": 282,
+   "area": "Bioestadística",
+   "caso": "Un estudio de cohorte reporta que tomar café se asocia con un riesgo relativo de diabetes de 0.82, con intervalo de confianza del 95 % de 0.61 a 1.09.",
+   "pregunta": "¿Cómo se interpreta este resultado?",
+   "opciones": [
+    "El café reduce el riesgo de diabetes en 18 %",
+    "El resultado no es estadísticamente significativo, porque el intervalo incluye el 1",
+    "El café aumenta el riesgo de diabetes"
+   ],
+   "correcta": 1,
+   "explicacion": "Si el intervalo de confianza de un riesgo relativo incluye el 1 (sin efecto), no se puede descartar que no haya diferencia; el resultado no es significativo con p menor de 0.05."
+  },
+  {
+   "n": 283,
+   "area": "Medicina basada en evidencia",
+   "caso": "En un ensayo clínico sobre un nuevo antihipertensivo, el 15 % de los pacientes dejó de tomar su tratamiento o cambió de grupo. Los autores analizan a todos los pacientes en el grupo al que fueron asignados al azar, los hayan tomado o no.",
+   "pregunta": "¿Cómo se llama este tipo de análisis?",
+   "opciones": [
+    "Análisis por protocolo",
+    "Análisis de subgrupos",
+    "Análisis por intención de tratar"
+   ],
+   "correcta": 2,
+   "explicacion": "El análisis por intención de tratar respeta la asignación aleatoria y conserva la comparabilidad de los grupos; refleja mejor lo que pasa en la práctica real. El análisis por protocolo solo incluye a quienes cumplieron el tratamiento."
+  },
+  {
+   "n": 284,
+   "area": "Neurología",
+   "caso": "Hombre de 68 años con temblor en la mano derecha desde hace un año, que aparece cuando la mano está en reposo y disminuye al moverla. Camina con pasos cortos, se mueve lento y tiene rigidez en rueda dentada del brazo derecho.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Enfermedad de Parkinson",
+    "Temblor esencial",
+    "Enfermedad de Huntington"
+   ],
+   "correcta": 0,
+   "explicacion": "Temblor de reposo asimétrico, bradicinesia y rigidez son el núcleo del parkinsonismo; en un adulto mayor sin otras causas sugieren enfermedad de Parkinson. El temblor esencial aparece al mantener una postura o al moverse y suele ser bilateral."
+  },
+  {
+   "n": 285,
+   "area": "Ética médica",
+   "caso": "Un representante de un laboratorio le ofrece a un médico familiar un viaje con todo pagado a la playa si durante el año receta su marca de antihipertensivo a la mayoría de sus pacientes.",
+   "pregunta": "¿Qué debe hacer el médico?",
+   "opciones": [
+    "Aceptar, porque el medicamento está aprobado",
+    "Rechazar el ofrecimiento, porque es un conflicto de interés que pone su beneficio por encima del de los pacientes",
+    "Aceptar solo si lo receta a la mitad de sus pacientes"
+   ],
+   "correcta": 1,
+   "explicacion": "La prescripción debe basarse en la evidencia y en las necesidades de cada paciente. Recibir regalos a cambio de recetar una marca es un conflicto de interés que daña la confianza y la independencia del juicio clínico."
+  },
+  {
+   "n": 286,
+   "area": "Medicina legal",
+   "caso": "Mujer de 33 años que llega a urgencias con hematomas en brazos y cara. Al interrogarla, dice que su pareja la golpeó anoche. Está asustada y pide que la atiendan.",
+   "pregunta": "Además de dar la atención médica, ¿qué corresponde hacer según la NOM-046?",
+   "opciones": [
+    "Dar aviso al Ministerio Público con el formato oficial y ofrecer orientación y referencia a servicios de apoyo",
+    "No anotar nada en el expediente para proteger su privacidad",
+    "Pedirle que regrese con una denuncia ya hecha antes de atenderla"
+   ],
+   "correcta": 0,
+   "explicacion": "La NOM-046-SSA2-2005 pide atender de inmediato, registrar las lesiones en el expediente, dar aviso al Ministerio Público cuando las lesiones probablemente se deban a violencia, y ofrecer consejería, plan de seguridad y referencia. La atención nunca se condiciona a una denuncia."
+  },
+  {
+   "n": 287,
+   "area": "Salud ocupacional",
+   "caso": "Mujer de 41 años que trabaja desde hace 10 años capturando datos en computadora, 8 horas al día. Tiene hormigueo en el pulgar, índice y dedo medio de la mano derecha que la despierta en la noche. La percusión en la cara anterior de la muñeca reproduce el hormigueo.",
+   "pregunta": "¿Qué nervio está afectado?",
+   "opciones": [
+    "Cubital",
+    "Radial",
+    "Mediano"
+   ],
+   "correcta": 2,
+   "explicacion": "Es un síndrome del túnel del carpo: compresión del nervio mediano en la muñeca, favorecida por movimientos repetitivos. El signo de Tinel positivo y los síntomas nocturnos en los tres primeros dedos lo sugieren; se confirma con estudios de conducción nerviosa."
+  },
+  {
+   "n": 288,
+   "area": "Epidemiología",
+   "caso": "Una prueba rápida de influenza se aplica a 500 personas: 100 tienen la enfermedad y 400 no. La prueba sale positiva en 90 de los enfermos y en 40 de los sanos.",
+   "pregunta": "¿Cuál es el valor predictivo negativo de la prueba?",
+   "opciones": [
+    "90 %",
+    "97 %",
+    "69 %"
+   ],
+   "correcta": 1,
+   "explicacion": "Negativos verdaderos: 400 − 40 = 360; falsos negativos: 100 − 90 = 10. VPN = 360 / (360 + 10) = 97 %. El 69 % es el valor predictivo positivo (90/130) y el 90 % es la sensibilidad y la especificidad."
+  },
+  {
+   "n": 289,
+   "area": "Sistemas de salud",
+   "caso": "Trabajadora de 29 años afiliada al IMSS, con 35 semanas de embarazo y las cotizaciones necesarias. Pregunta cuánto tiempo de incapacidad le corresponde por maternidad.",
+   "pregunta": "¿Qué le corresponde?",
+   "opciones": [
+    "84 días con el 100 % de su salario: 42 antes y 42 después del parto",
+    "30 días con el 60 % de su salario, solo después del parto",
+    "No le corresponde incapacidad, solo permiso sin goce de sueldo"
+   ],
+   "correcta": 0,
+   "explicacion": "La Ley del Seguro Social otorga a la asegurada un subsidio del 100 % de su salario durante 42 días antes y 42 después del parto; la Ley Federal del Trabajo permite, con autorización médica, pasar parte del periodo previo al posterior."
+  },
+  {
+   "n": 290,
+   "area": "Salud global",
+   "caso": "En 1978, representantes de más de 130 países se reunieron en una conferencia internacional y declararon que la atención primaria de salud es la clave para lograr la meta de \"Salud para todos\".",
+   "pregunta": "¿Qué documento surgió de esa reunión?",
+   "opciones": [
+    "La Carta de Ottawa",
+    "El Reglamento Sanitario Internacional",
+    "La Declaración de Alma-Ata"
+   ],
+   "correcta": 2,
+   "explicacion": "La Declaración de Alma-Ata (1978, OMS y UNICEF) puso a la atención primaria de salud como el eje para alcanzar la salud para todos. La Carta de Ottawa (1986) trata sobre promoción de la salud."
+  },
+  {
+   "n": 291,
+   "area": "Medicina preventiva",
+   "caso": "Hombre de 68 años que fumó una cajetilla diaria durante 30 años y dejó de fumar hace 5. No tiene molestias y acude a revisión. Nunca le han hecho estudios de imagen del abdomen.",
+   "pregunta": "¿Qué tamizaje está indicado por su edad, sexo y tabaquismo?",
+   "opciones": [
+    "Ultrasonido abdominal una sola vez para buscar aneurisma de la aorta abdominal",
+    "Tomografía de abdomen cada año",
+    "Radiografía de tórax cada seis meses"
+   ],
+   "correcta": 0,
+   "explicacion": "En hombres de 65 a 75 años que han fumado alguna vez se recomienda un ultrasonido abdominal único para detectar aneurisma de la aorta abdominal. La radiografía de tórax no sirve para tamizar cáncer de pulmón; para eso se usa tomografía de baja dosis en candidatos seleccionados."
+  },
+  {
+   "n": 292,
+   "area": "Adicciones",
+   "caso": "Hombre de 27 años al que encuentran inconsciente en un baño público con una jeringa a su lado. Respira 6 veces por minuto, tiene pupilas puntiformes y saturación de 82 %.",
+   "pregunta": "Después de asegurar la vía aérea y ventilar, ¿qué medicamento se debe aplicar?",
+   "opciones": [
+    "Flumazenil",
+    "Naloxona",
+    "Atropina"
+   ],
+   "correcta": 1,
+   "explicacion": "La tríada de depresión respiratoria, miosis y alteración de la conciencia sugiere intoxicación por opioides. La naloxona revierte el efecto; dura menos que muchos opioides, como el fentanilo, por lo que hay que vigilar y repetir dosis si es necesario."
+  },
+  {
+   "n": 293,
+   "area": "Oncología",
+   "caso": "Mujer de 58 años con cáncer de mama y metástasis óseas. Su familia la trae porque en los últimos días está somnolienta, confundida, con sed intensa, estreñimiento y orina mucho. Su calcio sérico es de 14.2 mg/dL.",
+   "pregunta": "¿Cuál es el primer paso del tratamiento?",
+   "opciones": [
+    "Dar calcio y vitamina D por vía oral",
+    "Iniciar furosemida sin dar líquidos",
+    "Hidratar con solución salina intravenosa y después dar un bisfosfonato, como ácido zoledrónico"
+   ],
+   "correcta": 2,
+   "explicacion": "La hipercalcemia maligna grave deshidrata al paciente; lo primero es reponer volumen con solución salina, y luego dar un bisfosfonato (o denosumab) para frenar la resorción ósea. La furosemida solo se usa si hay sobrecarga de volumen una vez hidratado."
+  },
+  {
+   "n": 294,
+   "area": "Urología",
+   "caso": "Hombre de 22 años que nota desde hace meses un abultamiento blando en el lado izquierdo del escroto, que al tacto se siente como \"una bolsa de gusanos\". Crece cuando está de pie o puja y disminuye al acostarse. No tiene dolor intenso ni fiebre.",
+   "pregunta": "¿Cuál es el diagnóstico más probable?",
+   "opciones": [
+    "Hidrocele",
+    "Varicocele",
+    "Torsión testicular"
+   ],
+   "correcta": 1,
+   "explicacion": "El varicocele es la dilatación de las venas del plexo pampiniforme, casi siempre izquierdo porque la vena gonadal izquierda drena en ángulo recto a la renal. Se confirma con ultrasonido Doppler; el hidrocele transilumina y la torsión da dolor agudo."
+  },
+  {
+   "n": 295,
+   "area": "Salud sexual",
+   "caso": "Mujer de 23 años con dolor ardoroso en la vulva desde hace 3 días, fiebre leve y ganglios inguinales dolorosos. Tiene varias vesículas agrupadas y úlceras pequeñas y muy dolorosas en los labios menores. Es su primer episodio.",
+   "pregunta": "¿Cuál es el tratamiento indicado?",
+   "opciones": [
+    "Aciclovir o valaciclovir por vía oral de 7 a 10 días",
+    "Penicilina benzatínica intramuscular en dosis única",
+    "Metronidazol oral durante 7 días"
+   ],
+   "correcta": 0,
+   "explicacion": "Vesículas agrupadas y úlceras dolorosas con síntomas generales en un primer episodio sugieren herpes genital. Los antivirales acortan los síntomas; no eliminan el virus, y se aconseja condón y avisar a la pareja."
   }
  ]
 }
