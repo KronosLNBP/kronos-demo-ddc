@@ -155,6 +155,18 @@
       "horas": 7.3,
       "preguntas": 57,
       "flashcards": 76
+    },
+    {
+      "id": "medicina-maritima",
+      "titulo": "Medicina marítima (experimental)",
+      "descripcion": "Curso experimental: cómo atender a bordo de barcos, cruceros y submarinos, y en muelles y bahías: ahogamiento, hipotermia, mareo, escorbuto, buceo, animales marinos, brotes y telemedicina",
+      "especialidad": "Medicina marítima",
+      "nivel": "CURSO ENARM",
+      "poster": "assets/img/posters/curso-medicina-maritima.jpg",
+      "modulos": 14,
+      "horas": 5.6,
+      "preguntas": 42,
+      "flashcards": 56
     }
   ]
 }

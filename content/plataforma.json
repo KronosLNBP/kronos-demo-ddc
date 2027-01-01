@@ -283,10 +283,17 @@
       "id": "medicina-maritima",
       "titulo": "Medicina marítima (experimental)",
       "especialidad": "Medicina marítima",
-      "fecha": "1 de enero de 2027",
-      "horas": "—",
-      "recursos": [],
-      "disponible": false
+      "horas": 5.6,
+      "recursos": [
+        "14 módulos",
+        "Podcast",
+        "Infografía y diagrama de flujo",
+        "56 flash cards",
+        "Banco de 42 preguntas",
+        "PDF imprimibles"
+      ],
+      "disponible": true,
+      "premium": true
     },
     {
       "id": "medicina-deportiva",
