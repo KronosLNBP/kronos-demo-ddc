@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.14",
+  "actual": "8.15",
   "historial": [
+    {
+      "version": "8.15",
+      "fecha": "1 de enero de 2027",
+      "cambios": "Endocrinología mejorado: pasa a 20 módulos (nuevos: hipoglucemia en el paciente sin diabetes e insulinoma, y endocrinología del embarazo: diabetes gestacional y tiroides), 80 flash cards, banco de 60 preguntas y 7.8 h, con lista de referencias. 28 términos nuevos en el glosario."
+    },
     {
       "version": "8.14",
       "fecha": "1 de enero de 2027",

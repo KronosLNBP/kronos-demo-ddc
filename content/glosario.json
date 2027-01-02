@@ -8287,6 +8287,275 @@
         "Guía médica internacional de a bordo"
       ],
       "definicion": "Manual de la OMS, la OIT y la OMI que explica cómo atender enfermedades y lesiones en un barco sin médico. Lo usa el oficial encargado de la salud junto con la consulta por radio a tierra."
+    },
+    {
+      "id": "triada-whipple",
+      "termino": "Tríada de Whipple",
+      "categoria": "Clínica",
+      "formas": [
+        "tríada de Whipple",
+        "triada de Whipple"
+      ],
+      "definicion": "Tres condiciones que deben cumplirse para hablar de una hipoglucemia verdadera: síntomas de azúcar baja, una glucosa baja medida en ese momento y mejoría cuando se corrige. Evita estudiar a personas que solo se sienten mal sin tener la glucosa baja."
+    },
+    {
+      "id": "proinsulina",
+      "termino": "Proinsulina",
+      "categoria": "Laboratorio",
+      "formas": [
+        "proinsulina"
+      ],
+      "definicion": "Forma inicial de la insulina antes de partirse en insulina y péptido C. Sale en exceso en algunos tumores que producen insulina, como el insulinoma."
+    },
+    {
+      "id": "neuroglucopenia",
+      "termino": "Neuroglucopenia",
+      "categoria": "Clínica",
+      "formas": [
+        "neuroglucopénicos",
+        "neuroglucopénico",
+        "neuroglucopenia"
+      ],
+      "definicion": "Falta de glucosa en el cerebro. Se manifiesta con confusión, cambios de conducta, visión borrosa, convulsiones y, si no se corrige, pérdida del conocimiento."
+    },
+    {
+      "id": "sintomas-adrenergicos",
+      "termino": "Síntomas adrenérgicos",
+      "categoria": "Clínica",
+      "formas": [
+        "adrenérgicos",
+        "adrenérgico"
+      ],
+      "definicion": "Molestias que provoca la descarga de adrenalina cuando baja el azúcar: temblor, sudor, palpitaciones, ansiedad y hambre. Son la primera alarma del cuerpo ante una hipoglucemia."
+    },
+    {
+      "id": "ayuno-supervisado",
+      "termino": "Ayuno supervisado de 72 horas",
+      "categoria": "Estudios",
+      "formas": [
+        "ayuno supervisado",
+        "ayuno de 72 horas"
+      ],
+      "definicion": "Prueba en la que la persona deja de comer en el hospital, con vigilancia, hasta por 72 horas, para ver si aparece una hipoglucemia y medir en ese momento insulina y otras sustancias. Es la prueba clásica para encontrar un insulinoma."
+    },
+    {
+      "id": "hiperinsulinismo-endogeno",
+      "termino": "Hiperinsulinismo endógeno",
+      "categoria": "Patología",
+      "formas": [
+        "hiperinsulinismo endógeno",
+        "hiperinsulinismo"
+      ],
+      "definicion": "Exceso de insulina producida por el propio páncreas, por ejemplo por un tumor. Se reconoce porque la insulina y el péptido C están altos al mismo tiempo."
+    },
+    {
+      "id": "hipoglucemia-facticia",
+      "termino": "Hipoglucemia facticia",
+      "categoria": "Clínica",
+      "formas": [
+        "hipoglucemia facticia"
+      ],
+      "definicion": "Baja de azúcar provocada a escondidas por la propia persona al aplicarse insulina o tomar pastillas para la diabetes sin necesitarlas. Se descubre con los estudios de péptido C y la búsqueda de sulfonilureas."
+    },
+    {
+      "id": "betahidroxibutirato",
+      "termino": "Betahidroxibutirato",
+      "categoria": "Laboratorio",
+      "formas": [
+        "betahidroxibutirato"
+      ],
+      "definicion": "Cuerpo cetónico que el hígado fabrica con la grasa cuando falta insulina. En el ayuno normal sube; si la insulina está alta, como en el insulinoma, se queda bajo."
+    },
+    {
+      "id": "diazoxido",
+      "termino": "Diazóxido",
+      "categoria": "Farmacología",
+      "formas": [
+        "diazóxido",
+        "diazoxido"
+      ],
+      "definicion": "Medicamento que frena la salida de insulina del páncreas. Se usa para evitar las hipoglucemias cuando un insulinoma no se puede operar."
+    },
+    {
+      "id": "enucleacion",
+      "termino": "Enucleación",
+      "categoria": "Procedimientos",
+      "formas": [
+        "enucleación",
+        "enucleacion"
+      ],
+      "definicion": "Cirugía que saca un tumor pequeño y bien delimitado separándolo del órgano, sin quitar el tejido sano de alrededor. Es la forma habitual de operar un insulinoma."
+    },
+    {
+      "id": "ultrasonido-endoscopico",
+      "termino": "Ultrasonido endoscópico",
+      "categoria": "Estudios",
+      "formas": [
+        "ultrasonido endoscópico",
+        "ultrasonido endoscopico"
+      ],
+      "definicion": "Estudio en el que se introduce por la boca un tubo flexible con una sonda de ultrasonido en la punta para ver muy de cerca el páncreas y otros órganos cercanos al tubo digestivo. Encuentra tumores muy pequeños."
+    },
+    {
+      "id": "tumor-neuroendocrino",
+      "termino": "Tumor neuroendocrino",
+      "categoria": "Patología",
+      "formas": [
+        "tumor neuroendocrino",
+        "tumores neuroendocrinos"
+      ],
+      "definicion": "Tumor formado por células que liberan hormonas, como las del páncreas o del intestino. Algunos producen síntomas por la hormona que fabrican, como el insulinoma con la insulina."
+    },
+    {
+      "id": "cirugia-bariatrica",
+      "termino": "Cirugía bariátrica",
+      "categoria": "Procedimientos",
+      "formas": [
+        "cirugía bariátrica",
+        "cirugia bariatrica"
+      ],
+      "definicion": "Operaciones del estómago y el intestino para tratar la obesidad, como el bypass gástrico o la manga gástrica. Años después pueden causar bajas de azúcar después de comer."
+    },
+    {
+      "id": "diabetes-gestacional",
+      "termino": "Diabetes gestacional",
+      "categoria": "Patología",
+      "formas": [
+        "diabetes gestacional"
+      ],
+      "definicion": "Diabetes que aparece por primera vez durante el embarazo, casi siempre en la segunda mitad. Suele quitarse al nacer el bebé, pero aumenta el riesgo de que la madre tenga diabetes tipo 2 más adelante."
+    },
+    {
+      "id": "diabetes-pregestacional",
+      "termino": "Diabetes pregestacional",
+      "categoria": "Patología",
+      "formas": [
+        "diabetes pregestacional"
+      ],
+      "definicion": "Diabetes que la mujer ya tenía antes de embarazarse, se supiera o no. Si está mal controlada al inicio del embarazo, aumenta el riesgo de malformaciones del bebé."
+    },
+    {
+      "id": "curva-tolerancia-glucosa",
+      "termino": "Curva de tolerancia a la glucosa",
+      "categoria": "Estudios",
+      "formas": [
+        "curva de tolerancia oral",
+        "curva de tolerancia",
+        "curva de 75 g"
+      ],
+      "definicion": "Prueba en la que se toma una bebida con una cantidad fija de glucosa (por ejemplo 75 g) y se mide el azúcar en la sangre en ayuno y después de una y dos horas. Sirve para diagnosticar diabetes, sobre todo en el embarazo."
+    },
+    {
+      "id": "macrosomia",
+      "termino": "Macrosomía",
+      "categoria": "Clínica",
+      "formas": [
+        "macrosomía",
+        "macrosomia"
+      ],
+      "definicion": "Bebé que nace con un peso mucho mayor al esperado (en general más de 4 kg). Es más común cuando la madre tiene la glucosa alta en el embarazo y hace más difícil el parto."
+    },
+    {
+      "id": "distocia-hombros",
+      "termino": "Distocia de hombros",
+      "categoria": "Clínica",
+      "formas": [
+        "distocia de hombros"
+      ],
+      "definicion": "Urgencia del parto en la que, después de salir la cabeza, los hombros del bebé se atoran detrás del hueso de la pelvis de la madre. Es más frecuente en bebés muy grandes."
+    },
+    {
+      "id": "polihidramnios",
+      "termino": "Polihidramnios",
+      "categoria": "Clínica",
+      "formas": [
+        "polihidramnios"
+      ],
+      "definicion": "Exceso de líquido amniótico alrededor del bebé durante el embarazo. Puede deberse a diabetes de la madre o a problemas del bebé para tragar."
+    },
+    {
+      "id": "hipoglucemia-neonatal",
+      "termino": "Hipoglucemia neonatal",
+      "categoria": "Clínica",
+      "formas": [
+        "hipoglucemia neonatal"
+      ],
+      "definicion": "Baja de azúcar en el recién nacido. Es frecuente en hijos de madres con diabetes, porque el bebé se acostumbró a producir mucha insulina dentro del útero."
+    },
+    {
+      "id": "preeclampsia",
+      "termino": "Preeclampsia",
+      "categoria": "Patología",
+      "formas": [
+        "preeclampsia"
+      ],
+      "definicion": "Enfermedad del embarazo, después de las 20 semanas, con presión arterial alta y daño a órganos como riñón, hígado o cerebro. Puede ser grave para la madre y el bebé y se vigila en cada consulta."
+    },
+    {
+      "id": "regresion-caudal",
+      "termino": "Síndrome de regresión caudal",
+      "categoria": "Embriología",
+      "formas": [
+        "regresión caudal",
+        "regresion caudal"
+      ],
+      "definicion": "Malformación rara en la que la parte baja de la columna, la pelvis y a veces las piernas no se forman bien. Se asocia sobre todo a diabetes mal controlada de la madre al inicio del embarazo."
+    },
+    {
+      "id": "hiperemesis",
+      "termino": "Hiperemesis gravídica",
+      "categoria": "Clínica",
+      "formas": [
+        "hiperemesis gravídica",
+        "hiperemesis"
+      ],
+      "definicion": "Náusea y vómito muy intensos en el embarazo que causan deshidratación y pérdida de peso, más que las molestias habituales. Se relaciona con niveles muy altos de hCG."
+    },
+    {
+      "id": "tiroiditis-posparto",
+      "termino": "Tiroiditis posparto",
+      "categoria": "Patología",
+      "formas": [
+        "tiroiditis posparto"
+      ],
+      "definicion": "Inflamación de la tiroides que aparece en el primer año después del parto. Primero puede causar exceso de hormona tiroidea por unos meses y luego falta de ella; muchas mujeres se recuperan solas."
+    },
+    {
+      "id": "acido-folico",
+      "termino": "Ácido fólico",
+      "categoria": "Farmacología",
+      "formas": [
+        "ácido fólico",
+        "acido folico"
+      ],
+      "definicion": "Vitamina del grupo B necesaria para formar células nuevas. Tomarla antes y al inicio del embarazo disminuye el riesgo de defectos del tubo neural del bebé."
+    },
+    {
+      "id": "automonitoreo",
+      "termino": "Automonitoreo de glucosa",
+      "categoria": "Procedimientos",
+      "formas": [
+        "automonitoreo"
+      ],
+      "definicion": "Medición de la glucosa que hace la propia persona en casa, con un glucómetro o un sensor, para saber cómo va su control y ajustar la comida o el tratamiento."
+    },
+    {
+      "id": "osteopenia",
+      "termino": "Osteopenia",
+      "categoria": "Patología",
+      "formas": [
+        "osteopenia"
+      ],
+      "definicion": "Masa ósea más baja de lo normal, pero sin llegar a osteoporosis. En la densitometría corresponde a un T-score entre −1.0 y −2.4."
+    },
+    {
+      "id": "glibenclamida",
+      "termino": "Glibenclamida",
+      "categoria": "Farmacología",
+      "formas": [
+        "glibenclamida"
+      ],
+      "definicion": "Pastilla para la diabetes del grupo de las sulfonilureas, que obliga al páncreas a liberar más insulina. Puede causar bajas de azúcar, sobre todo en adultos mayores."
     }
   ]
 }

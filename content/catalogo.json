@@ -51,14 +51,14 @@
     {
       "id": "endocrinologia",
       "titulo": "Endocrinología",
-      "descripcion": "Hipófisis, diabetes, obesidad, lípidos, tiroides, calcio, hueso y suprarrenales con enfoque ENARM",
+      "descripcion": "Hipófisis, diabetes, obesidad, lípidos, tiroides, calcio, hueso, suprarrenales, hipoglucemia y endocrinología del embarazo con enfoque ENARM",
       "especialidad": "Endocrinología",
       "nivel": "CURSO ENARM",
       "poster": "assets/img/posters/curso-endocrinologia.jpg",
-      "modulos": 18,
-      "horas": 7.0,
-      "preguntas": 54,
-      "flashcards": 72
+      "modulos": 20,
+      "horas": 7.8,
+      "preguntas": 60,
+      "flashcards": 80
     },
     {
       "id": "neumologia",

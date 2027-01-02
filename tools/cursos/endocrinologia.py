@@ -2,11 +2,25 @@
 INF = ("Infografía: Endocrinología de un vistazo", "infografia")
 ALG = ("Diagrama de flujo: tratamiento de la diabetes tipo 2", "algoritmo")
 
+REFERENCIAS = [
+    "American Diabetes Association (ADA): Standards of Care in Diabetes 2025 (diagnóstico, tratamiento farmacológico, complicaciones, hipoglucemia y diabetes en el embarazo).",
+    "NOM-015-SSA2-2010 para la prevención, tratamiento y control de la diabetes mellitus, y NOM-008-SSA3-2017 para el tratamiento integral del sobrepeso y la obesidad.",
+    "Catálogo Maestro de Guías de Práctica Clínica del CENETEC: diabetes tipo 2, diabetes gestacional, hipotiroidismo, hipertiroidismo, nódulo tiroideo, osteoporosis y dislipidemias.",
+    "Endocrine Society: guía de evaluación y manejo de la hipoglucemia en adultos (2009) y guía de manejo de la hipoglucemia en personas con diabetes (2023).",
+    "American Thyroid Association (ATA): guía de hipertiroidismo y otras causas de tirotoxicosis (2016), guía de enfermedad tiroidea en el embarazo y el posparto (2017) y guía de nódulo tiroideo y cáncer diferenciado (2015); Sistema Bethesda para citopatología tiroidea (2023).",
+    "Endocrine Society: guías de síndrome de Cushing (2008), insuficiencia suprarrenal primaria (2016), feocromocitoma y paraganglioma (2014) e hiperaldosteronismo primario (2016); ESE/ENSAT: guía de incidentaloma suprarrenal (2023).",
+    "Bone Health and Osteoporosis Foundation: guía clínica para la prevención y el tratamiento de la osteoporosis (2022).",
+    "Sociedad Europea de Cardiología y Sociedad Europea de Aterosclerosis (ESC/EAS): guía de dislipidemias (2019) y su actualización enfocada (2025).",
+    "International Association of the Diabetes and Pregnancy Study Groups (IADPSG): criterios de diagnóstico de diabetes gestacional con carga de 75 g, y Colegio Americano de Obstetras y Ginecólogos (ACOG): boletín de diabetes gestacional.",
+    "European Neuroendocrine Tumor Society (ENETS): guía de tumores neuroendocrinos pancreáticos funcionales, incluido el insulinoma (2023).",
+]
+
 CURSO = {
     "titulo": "Endocrinología",
-    "subtitulo": "Hipófisis, diabetes, obesidad, lípidos, tiroides, calcio, hueso y suprarrenales con enfoque ENARM",
+    "subtitulo": "Hipófisis, diabetes, obesidad, lípidos, tiroides, calcio, hueso, suprarrenales, hipoglucemia y endocrinología del embarazo con enfoque ENARM",
     "especialidad": "Endocrinología",
-    "palabrasClave": ["HbA1c ≥ 6.5 %", "Metformina primero", "iSGLT2 y arGLP-1", "TSH primero", "Bethesda", "Cortisol nocturno", "T-score ≤ −2.5"],
+    "palabrasClave": ["HbA1c ≥ 6.5 %", "Metformina primero", "iSGLT2 y arGLP-1", "TSH primero", "Bethesda", "Cortisol nocturno", "T-score ≤ −2.5", "Tríada de Whipple", "CTOG 75 g a las 24–28 SDG"],
+    "referencias": REFERENCIAS,
     "infografias": [
         {"id": "infografia", "titulo": "Endocrinología de un vistazo", "imagen": "assets/img/infografias/endocrinologia-infografia.svg", "alt": "Infografía de Endocrinología: diabetes, tiroides, suprarrenales y hueso"},
         {"id": "algoritmo", "titulo": "Diagrama de flujo: tratamiento de la diabetes tipo 2", "imagen": "assets/img/infografias/endocrinologia-algoritmo.svg", "alt": "Algoritmo de tratamiento farmacológico de la diabetes tipo 2"},
@@ -320,7 +334,7 @@ MODULOS = [
   "puntos": [
    "Enfermedad con baja masa ósea y deterioro de la microarquitectura que aumenta las fracturas (vértebras, cadera, muñeca). El pico de masa ósea se alcanza alrededor de los 30–35 años.",
    "Factores de riesgo: mujer posmenopáusica, edad, delgadez, antecedente familiar de fractura de cadera, tabaco, alcohol, esteroides (la causa secundaria más común), hipogonadismo, hipertiroidismo, hiperparatiroidismo, anticonvulsivos inductores (fenitoína, carbamazepina, fenobarbital).",
-   "Densitometría (DXA) de cadera y columna: T-score (comparación con adulto joven) ≤ −2.5 = osteoporosis; −1 a −2.5 = osteopenia. Z-score (comparación con su misma edad y sexo) se usa en premenopáusicas y hombres jóvenes. Una fractura por fragilidad de cadera o vértebra diagnostica osteoporosis sin importar la DXA.",
+   "Densitometría (DXA) de cadera y columna: T-score (comparación con adulto joven) ≤ −2.5 = osteoporosis; entre −1.0 y −2.4 = osteopenia (baja masa ósea). Z-score (comparación con su misma edad y sexo) se usa en premenopáusicas y hombres jóvenes. Una fractura por fragilidad de cadera o vértebra diagnostica osteoporosis sin importar la DXA.",
    "Tamizaje con DXA en mujeres ≥ 65 años y hombres ≥ 70, o antes con factores de riesgo. FRAX calcula el riesgo de fractura a 10 años.",
    "Tratamiento: calcio, vitamina D, ejercicio de carga y prevención de caídas; primera línea: bifosfonatos (alendronato, risedronato; zoledronato IV). Tomar el alendronato en ayunas con agua y quedarse de pie 30 min (esofagitis). Alternativas: denosumab, teriparatida en casos graves.",
   ],
@@ -396,5 +410,46 @@ MODULOS = [
    ("Hombre de 35 años con crisis de cefalea, sudoración profusa y palpitaciones, con TA de 210/120 durante los episodios. Metanefrinas plasmáticas muy elevadas y masa suprarrenal de 4 cm.", "¿Qué fármaco debe iniciarse antes de la cirugía?", ["Alfabloqueador (fenoxibenzamina o doxazosina)", "Propranolol solo", "Hidroclorotiazida", "Espironolactona"], 0, "El bloqueo alfa debe preceder al beta para evitar una crisis hipertensiva."),
    ("Mujer de 45 años con HTA que requiere 4 fármacos, potasio de 3.0 mEq/L y alcalosis metabólica.", "¿Qué estudio de tamizaje corresponde?", ["Cociente aldosterona/renina", "Metanefrinas en orina", "Cortisol salival nocturno", "Ecocardiograma"], 0, "HTA resistente con hipopotasemia: tamizar hiperaldosteronismo primario."),
    ("En una TAC por cólico renal se encuentra una masa suprarrenal de 2 cm, homogénea, de 5 UH, en un paciente normotenso.", "¿Qué estudios hormonales deben solicitarse?", ["Metanefrinas y supresión con 1 mg de dexametasona", "Ninguno, es benigna", "Solo TSH", "Biopsia percutánea"], 0, "Todo incidentaloma requiere descartar feocromocitoma y Cushing subclínico; la biopsia no se hace sin descartar feocromocitoma."),
+  ]}, {"titulo": "Hipoglucemia en el paciente sin diabetes e insulinoma", "corto": "Hipoglucemia e insulinoma",
+  "podcast": "Azúcar baja sin diabetes: la pista del insulinoma",
+  "objetivos": ["Confirmar una hipoglucemia verdadera con la tríada de Whipple", "Interpretar insulina, péptido C y proinsulina para encontrar la causa"],
+  "temas": ["Tríada de Whipple", "Síntomas adrenérgicos y neuroglucopénicos", "Causas de hipoglucemia", "Ayuno de 72 horas", "Insulinoma"],
+  "puntos": [
+   "En una persona sin diabetes solo se estudia la hipoglucemia que cumple la tríada de Whipple: síntomas compatibles, glucosa plasmática baja medida en ese momento (< 55 mg/dL) y mejoría de los síntomas al corregirla.",
+   "Los síntomas son de dos tipos: adrenérgicos o autonómicos (temblor, sudoración, palpitaciones, ansiedad y hambre) y neuroglucopénicos, por falta de glucosa en el cerebro (confusión, cambios de conducta, visión borrosa, convulsiones y coma).",
+   "Causas según el contexto: en el paciente enfermo o que toma medicamentos, fármacos (insulina, sulfonilureas, alcohol), insuficiencia hepática o renal, sepsis y déficit de cortisol; en el paciente que se ve sano, hiperinsulinismo endógeno (insulinoma), hipoglucemia posterior a cirugía bariátrica o uso oculto de insulina o sulfonilureas (hipoglucemia facticia).",
+   "Si el episodio no se presenta espontáneamente, se provoca con un ayuno supervisado de hasta 72 horas. Al haber hipoglucemia se miden insulina, péptido C, proinsulina, betahidroxibutirato y búsqueda de sulfonilureas. Insulina y péptido C altos con sulfonilureas negativas = hiperinsulinismo endógeno; insulina alta con péptido C suprimido = insulina aplicada desde fuera.",
+   "El insulinoma es el tumor neuroendocrino funcional más frecuente del páncreas: casi siempre único, pequeño (< 2 cm) y benigno; cerca de 10 % se asocia a MEN 1 y entonces suele ser múltiple. Se localiza con TAC, RM o ultrasonido endoscópico y se cura con cirugía (enucleación o pancreatectomía parcial); si no es operable, diazóxido.",
+  ],
+  "perla": "Insulina alta + péptido C alto + sulfonilureas negativas = insulinoma. Péptido C bajo = insulina inyectada.",
+  "flash": [("Componentes de la tríada de Whipple", "Síntomas de hipoglucemia, glucosa baja medida y alivio al corregirla."),
+            ("Prueba para provocar la hipoglucemia del insulinoma", "Ayuno supervisado de hasta 72 horas."),
+            ("Perfil de la hipoglucemia por insulina exógena", "Insulina alta con péptido C suprimido."),
+            ("Tratamiento del insulinoma localizado", "Resección quirúrgica (enucleación).")],
+  "preguntas": [
+   ("Mujer de 38 años sin diabetes con episodios de confusión y sudoración en ayuno que ceden al comer. En el ayuno supervisado, a las 20 h tiene glucosa de 40 mg/dL con insulina y péptido C elevados, proinsulina alta y búsqueda de sulfonilureas negativa.", "¿Cuál es el diagnóstico más probable?", ["Insulinoma", "Hipoglucemia facticia por insulina", "Insuficiencia suprarrenal", "Hipoglucemia posprandial por cirugía bariátrica"], 0, "Hiperinsulinismo endógeno sin sulfonilureas: insulinoma."),
+   ("Enfermera de 29 años sin diabetes llega con glucosa de 35 mg/dL. Sus estudios muestran insulina muy alta y péptido C indetectable.", "¿Qué explica el cuadro?", ["Aplicación oculta de insulina", "Insulinoma", "Uso de sulfonilureas", "Ayuno prolongado"], 0, "Insulina alta con péptido C suprimido indica insulina exógena."),
+   ("Hombre de 45 años con síntomas de hipoglucemia; le toman una glucosa capilar de 60 mg/dL mientras está asintomático y la glucosa plasmática venosa es normal.", "¿Cuál es la conducta adecuada?", ["No iniciar estudio de hipoglucemia, porque no cumple la tríada de Whipple", "Solicitar TAC de páncreas", "Iniciar diazóxido", "Hacer ayuno de 72 horas de inmediato"], 0, "Sin tríada de Whipple documentada no se estudia como hipoglucemia verdadera."),
+  ]},
+ {"titulo": "Endocrinología del embarazo: diabetes gestacional y tiroides", "corto": "Embarazo endocrino",
+  "podcast": "Embarazo, glucosa y tiroides",
+  "objetivos": ["Tamizar, diagnosticar y tratar la diabetes gestacional", "Ajustar el tratamiento tiroideo antes, durante y después del embarazo"],
+  "temas": ["Tamizaje y diagnóstico de diabetes gestacional", "Metas y tratamiento", "Complicaciones y seguimiento posparto", "Tiroides en el embarazo", "Tiroiditis posparto"],
+  "puntos": [
+   "En la primera consulta prenatal se busca diabetes previa no diagnosticada: glucosa en ayuno ≥ 126 mg/dL o HbA1c ≥ 6.5 % es diabetes pregestacional, no gestacional. La diabetes gestacional se tamiza entre las 24 y 28 semanas con curva de tolerancia oral de 75 g (un paso): basta un valor alterado (ayuno ≥ 92, 1 h ≥ 180 o 2 h ≥ 153 mg/dL). También se acepta el método de dos pasos (carga de 50 g y, si sale alterada, curva de 100 g).",
+   "Metas de glucosa capilar: ayuno < 95, 1 h después de comer < 140 o 2 h < 120 mg/dL. Primero nutrición, actividad física y automonitoreo; si en 1 a 2 semanas no se alcanzan las metas, la insulina es el fármaco de elección. La metformina es una alternativa, pero atraviesa la placenta; la glibenclamida no es de primera línea.",
+   "Riesgos del mal control: macrosomía, distocia de hombros, cesárea, preeclampsia, polihidramnios e hipoglucemia neonatal. En la diabetes pregestacional mal controlada al inicio del embarazo aumentan las malformaciones (cardiopatías, defectos del tubo neural, regresión caudal), por eso se busca HbA1c < 6.5 % antes de embarazarse y se da ácido fólico.",
+   "La diabetes gestacional suele desaparecer al nacer el bebé, pero aumenta mucho el riesgo de diabetes tipo 2: curva de 75 g a las 4–12 semanas del parto y después tamizaje cada 1 a 3 años de por vida. La lactancia ayuda a disminuir ese riesgo.",
+   "Tiroides: la hCG estimula el receptor de TSH, por eso en el primer trimestre la TSH baja (hipertiroidismo gestacional transitorio, sobre todo con hiperemesis). La mujer con hipotiroidismo debe subir su levotiroxina cerca de 25–30 % en cuanto confirma el embarazo (por ejemplo, dos dosis extra a la semana) y mantener la TSH en la mitad inferior del rango del trimestre. La tiroiditis posparto (anti-TPO positivos) da hipertiroidismo transitorio a los 1–4 meses y luego hipotiroidismo: se trata con betabloqueador si hay síntomas, nunca con antitiroideos.",
+  ],
+  "perla": "Curva de 75 g a las 24–28 semanas: un solo valor alterado basta (92 / 180 / 153). Si no llega a metas: insulina.",
+  "flash": [("Semanas para tamizar diabetes gestacional", "Entre las 24 y 28 semanas de gestación."),
+            ("Valores de la curva de 75 g en el embarazo", "Ayuno ≥ 92, 1 h ≥ 180 o 2 h ≥ 153 mg/dL (basta uno)."),
+            ("Fármaco de elección en diabetes gestacional sin control con dieta", "Insulina."),
+            ("Ajuste de levotiroxina al confirmar el embarazo", "Aumentar cerca de 25–30 % (dos dosis extra por semana).")],
+  "preguntas": [
+   ("Mujer de 31 años con 26 semanas de gestación. Curva de tolerancia con 75 g: ayuno 88, 1 h 186 y 2 h 140 mg/dL.", "¿Cuál es el diagnóstico?", ["Diabetes gestacional", "Curva normal", "Diabetes pregestacional", "Intolerancia a la glucosa que se repite en 4 semanas"], 0, "Con la curva de 75 g basta un valor alterado (1 h ≥ 180)."),
+   ("Embarazada de 30 semanas con diabetes gestacional que tras 2 semanas de dieta y ejercicio mantiene glucosas en ayuno de 105 mg/dL.", "¿Cuál es el tratamiento de elección?", ["Insulina", "Glibenclamida", "Empagliflozina", "Continuar solo con dieta"], 0, "Si no se alcanzan metas con estilo de vida, la insulina es de elección en el embarazo."),
+   ("Mujer de 29 años con hipotiroidismo bien controlado con levotiroxina 100 µg al día; hoy tiene prueba de embarazo positiva a las 5 semanas.", "¿Qué debe hacerse con su tratamiento?", ["Aumentar la levotiroxina cerca de 25–30 % y medir TSH en 4 semanas", "Suspender la levotiroxina durante el primer trimestre", "Cambiar a propiltiouracilo", "Mantener la misma dosis hasta el segundo trimestre"], 0, "El embarazo aumenta la necesidad de levotiroxina desde el inicio."),
   ]},
 ]

@@ -43,7 +43,7 @@
     }
   ],
   "egreso_preguntas": 295,
-  "ultima_corrida": "2026-12-31",
+  "ultima_corrida": "2027-01-01",
   "glosario_cursos": [
     "cardiologia",
     "endocrinologia",
@@ -221,7 +221,7 @@
       "nota": "tercera ronda"
     }
   ],
-  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario (se buscaron mapas nuevos en Lucid el 2026-12-30: no hay): los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Ya se mejoraron Alergología (2026-12-23), DDC (2026-12-25), Historia de la medicina (2026-12-28) y Neumología (2026-12-30, ahora 20 módulos); el siguiente es Endocrinología (18 módulos). Medicina marítima se publicó el 2027-01-01 (ver publicados_programados). Fisioterapia sigue con fecha fija el 2027-02-01.",
+  "proximo_dia_de_curso": "Ya no quedan mapas de Lucid ni cursos sin mapa aprobados del calendario (se buscaron mapas nuevos en Lucid el 2026-12-30: no hay): los días de curso (L/Mi/V) se dedican a mejorar un curso existente, del más pequeño al más grande. Ya se mejoraron Alergología (2026-12-23), DDC (2026-12-25), Historia de la medicina (2026-12-28) Neumología (2026-12-30, ahora 20 módulos) y Endocrinología (2027-01-01, ahora 20 módulos); el siguiente es Medicina marítima (experimental, 14 módulos) y después los de 19 módulos (Circulación, Metabolismo, Embriología, Investigación y Medicina básica). Medicina marítima se publicó el 2027-01-01 (ver publicados_programados). Fisioterapia sigue con fecha fija el 2027-02-01.",
   "cursos_mejorados": [
     {
       "id": "alergologia",
@@ -275,6 +275,20 @@
         "infografía, portada y PDF regenerados; fuentes de Neumología ampliadas en terminos.html"
       ],
       "pendiente": "Videos de clase de los 20 módulos (el curso solo tiene el video corto 'En los alvéolos') y audios de los 20 episodios del podcast."
+    },
+    {
+      "id": "endocrinologia",
+      "fecha": "2027-01-01",
+      "antes": "18 módulos, 72 flash cards, 54 preguntas, 7.0 h",
+      "despues": "20 módulos, 80 flash cards, 60 preguntas, 7.8 h",
+      "frentes": [
+        "2 módulos nuevos al final (m19: hipoglucemia en el paciente sin diabetes e insulinoma; m20: endocrinología del embarazo, diabetes gestacional y tiroides) para no mover los ids",
+        "referencias (10 guías)",
+        "revisión de los 18 módulos contra ADA 2025, NOM-015, ATA, Endocrine Society y ESC/EAS: 1 corrección (rango de osteopenia −1.0 a −2.4)",
+        "28 términos de glosario",
+        "infografía, portada y PDF regenerados; fuentes de Endocrinología ampliadas en terminos.html"
+      ],
+      "pendiente": "Videos de clase de los 20 módulos (el curso no tiene videos propios) y audios de los 20 episodios del podcast."
     }
   ],
   "curso_secreto": {
