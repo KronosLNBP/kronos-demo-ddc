@@ -168,7 +168,7 @@ function mostrarSeccion() {
     const vista = vistaRuta(param);
     const mods = DATA.modulos; const mi = mods.findIndex((m) => m.id === vista);
     if (vista === 'intro') { titulo = 'Ruta de estudio'; sub = `${mods.length} módulos`; sig = ir('clases/modulos'); sigTxt = 'Ver módulos'; }
-    else if (vista === 'modulos') { titulo = 'Módulos del curso'; sub = `Elige uno o empieza por el 1`; ant = ir('clases'); sig = ir(`clases/${mods[0].id}`); sigTxt = 'Módulo 1'; }
+    else if (vista === 'modulos') { titulo = 'Módulos del curso'; sub = `Elige un módulo`; ant = ir('clases'); sig = ir(`clases/${mods[0].id}`); sigTxt = 'Módulo 1'; }
     else {
       titulo = mods[mi].titulo; sub = `Módulo ${mi + 1} de ${mods.length}`;
       ant = ir(mi > 0 ? `clases/${mods[mi - 1].id}` : 'clases/modulos');

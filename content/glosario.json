@@ -8556,6 +8556,303 @@
         "glibenclamida"
       ],
       "definicion": "Pastilla para la diabetes del grupo de las sulfonilureas, que obliga al páncreas a liberar más insulina. Puede causar bajas de azúcar, sobre todo en adultos mayores."
+    },
+    {
+      "id": "laringe",
+      "termino": "Laringe",
+      "categoria": "Anatomía",
+      "formas": [
+        "laringe"
+      ],
+      "definicion": "Conducto del cuello, entre la faringe y la tráquea, donde están las cuerdas vocales. Sirve para producir la voz y, con la epiglotis, evita que la comida pase a las vías respiratorias."
+    },
+    {
+      "id": "traquea",
+      "termino": "Tráquea",
+      "categoria": "Anatomía",
+      "formas": [
+        "tráquea",
+        "tráqueas",
+        "traquea"
+      ],
+      "definicion": "Tubo de anillos de cartílago que lleva el aire desde la laringe hasta el pecho, donde se divide en los dos bronquios principales."
+    },
+    {
+      "id": "bronquiolos",
+      "termino": "Bronquiolos",
+      "categoria": "Anatomía",
+      "formas": [
+        "bronquiolos",
+        "bronquiolo"
+      ],
+      "definicion": "Ramas más delgadas de las vías respiratorias, sin cartílago, que salen de los bronquios y terminan en los alvéolos."
+    },
+    {
+      "id": "auricula",
+      "termino": "Aurícula",
+      "categoria": "Anatomía",
+      "formas": [
+        "aurícula",
+        "aurículas",
+        "auricula",
+        "auriculas"
+      ],
+      "definicion": "Cada una de las dos cavidades superiores del corazón. Reciben la sangre que llega por las venas y la pasan a los ventrículos."
+    },
+    {
+      "id": "duodeno",
+      "termino": "Duodeno",
+      "categoria": "Anatomía",
+      "formas": [
+        "duodeno"
+      ],
+      "definicion": "Primera parte del intestino delgado, justo después del estómago. Ahí llegan la bilis y los jugos del páncreas para seguir la digestión."
+    },
+    {
+      "id": "yeyuno",
+      "termino": "Yeyuno",
+      "categoria": "Anatomía",
+      "formas": [
+        "yeyuno"
+      ],
+      "definicion": "Parte media del intestino delgado, entre el duodeno y el íleon, donde se absorbe buena parte de los nutrientes."
+    },
+    {
+      "id": "amilasa",
+      "termino": "Amilasa",
+      "categoria": "Fisiología",
+      "formas": [
+        "amilasa"
+      ],
+      "definicion": "Enzima de la saliva y del páncreas que rompe los almidones en azúcares más pequeños. En sangre se mide para buscar inflamación del páncreas."
+    },
+    {
+      "id": "tripsina",
+      "termino": "Tripsina",
+      "categoria": "Fisiología",
+      "formas": [
+        "tripsina"
+      ],
+      "definicion": "Enzima que produce el páncreas y se activa en el intestino para cortar las proteínas de los alimentos en piezas más pequeñas."
+    },
+    {
+      "id": "albumina",
+      "termino": "Albúmina",
+      "categoria": "Laboratorio",
+      "formas": [
+        "albúmina",
+        "albumina"
+      ],
+      "definicion": "La proteína más abundante de la sangre; la fabrica el hígado. Ayuda a retener líquido dentro de los vasos y a transportar sustancias; baja en la desnutrición y en enfermedades del hígado o del riñón."
+    },
+    {
+      "id": "hipotalamo",
+      "termino": "Hipotálamo",
+      "categoria": "Anatomía",
+      "formas": [
+        "hipotálamo",
+        "hipotalamo"
+      ],
+      "definicion": "Pequeña zona en la base del cerebro que controla la temperatura, el hambre, la sed y el sueño, y dirige a la hipófisis, que a su vez regula a otras glándulas."
+    },
+    {
+      "id": "glandulas-suprarrenales",
+      "termino": "Glándulas suprarrenales",
+      "categoria": "Anatomía",
+      "formas": [
+        "glándulas suprarrenales",
+        "glándula suprarrenal",
+        "suprarrenales",
+        "suprarrenal"
+      ],
+      "definicion": "Dos glándulas pequeñas que están sobre los riñones. Producen cortisol, aldosterona y adrenalina, hormonas que ayudan a responder al estrés y a controlar la presión y el azúcar."
+    },
+    {
+      "id": "epidermis",
+      "termino": "Epidermis",
+      "categoria": "Anatomía",
+      "formas": [
+        "epidermis"
+      ],
+      "definicion": "Capa más externa de la piel. No tiene vasos sanguíneos y funciona como barrera contra microbios, agua y rayos del sol."
+    },
+    {
+      "id": "hipodermis",
+      "termino": "Hipodermis",
+      "categoria": "Anatomía",
+      "formas": [
+        "hipodermis",
+        "tejido subcutáneo"
+      ],
+      "definicion": "Capa más profunda de la piel, formada sobre todo por grasa. Aísla del frío, amortigua golpes y guarda energía."
+    },
+    {
+      "id": "epigastrio",
+      "termino": "Epigastrio",
+      "categoria": "Exploración",
+      "formas": [
+        "epigastrio"
+      ],
+      "definicion": "Región del abdomen que está arriba y al centro, justo debajo de las costillas, en la \"boca del estómago\"."
+    },
+    {
+      "id": "agonista",
+      "termino": "Agonista",
+      "categoria": "Farmacología",
+      "formas": [
+        "agonista",
+        "agonistas"
+      ],
+      "definicion": "Fármaco que se une a un receptor y lo activa, imitando a la sustancia natural del cuerpo; por ejemplo, la morfina en los receptores de opioides."
+    },
+    {
+      "id": "antagonista",
+      "termino": "Antagonista",
+      "categoria": "Farmacología",
+      "formas": [
+        "antagonista",
+        "antagonistas"
+      ],
+      "definicion": "Fármaco que se une a un receptor sin activarlo y así bloquea el efecto de otra sustancia; por ejemplo, la naloxona frente a los opioides."
+    },
+    {
+      "id": "cenetec",
+      "termino": "CENETEC",
+      "categoria": "Conceptos",
+      "formas": [
+        "CENETEC"
+      ],
+      "definicion": "Centro Nacional de Excelencia Tecnológica en Salud, de la Secretaría de Salud de México. Coordina y publica las Guías de Práctica Clínica del país."
+    },
+    {
+      "id": "codigo-hammurabi",
+      "termino": "Código de Hammurabi",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Código de Hammurabi",
+        "Hammurabi"
+      ],
+      "definicion": "Conjunto de leyes de Babilonia, de hacia 1750 a. C. Entre otras cosas fijaba cuánto cobraba el médico y qué castigo recibía si dañaba al paciente: es una de las primeras reglas escritas sobre la práctica médica."
+    },
+    {
+      "id": "sushruta",
+      "termino": "Sushruta",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Sushruta Samhita",
+        "Sushruta"
+      ],
+      "definicion": "Cirujano de la India antigua al que se atribuye el Sushruta Samhita, texto que describe cientos de instrumentos y operaciones, como la reconstrucción de la nariz con piel de la frente."
+    },
+    {
+      "id": "huangdi-neijing",
+      "termino": "Huangdi Neijing",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Huangdi Neijing"
+      ],
+      "definicion": "Texto clásico de la medicina tradicional china, conocido como Canon interno del Emperador Amarillo. Explica la salud como equilibrio del yin y el yang y del qi que corre por los meridianos."
+    },
+    {
+      "id": "asclepio",
+      "termino": "Asclepio",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "bastón de Asclepio",
+        "Asclepio"
+      ],
+      "definicion": "Dios griego de la medicina. Su bastón con una sola serpiente enrollada es el símbolo correcto de la medicina; el caduceo, con dos serpientes y alas, pertenece a Hermes."
+    },
+    {
+      "id": "hipocrates",
+      "termino": "Hipócrates",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Hipócrates de Cos",
+        "Hipócrates"
+      ],
+      "definicion": "Médico griego del siglo V a. C., llamado padre de la medicina. Enseñó a buscar causas naturales de la enfermedad, a observar al paciente con cuidado y a no hacer daño."
+    },
+    {
+      "id": "corpus-hippocraticum",
+      "termino": "Corpus hippocraticum",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Corpus hippocraticum",
+        "Corpus hipocrático"
+      ],
+      "definicion": "Colección de unos 60 escritos griegos atribuidos a Hipócrates y a sus alumnos, con descripciones de enfermedades, pronósticos, aforismos y el juramento médico."
+    },
+    {
+      "id": "galeno",
+      "termino": "Galeno",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Galeno de Pérgamo",
+        "Galeno"
+      ],
+      "definicion": "Médico griego que trabajó en Roma en el siglo II d. C. Hizo experimentos y escribió muchísimo, pero basó su anatomía en animales; sus ideas dominaron la medicina durante más de mil años."
+    },
+    {
+      "id": "valetudinaria",
+      "termino": "Valetudinaria",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "valetudinaria",
+        "valetudinarium"
+      ],
+      "definicion": "Hospitales militares del Imperio romano, construidos en los campamentos para curar a soldados heridos o enfermos; son antecedentes de los hospitales actuales."
+    },
+    {
+      "id": "avicena",
+      "termino": "Avicena",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Avicena",
+        "Ibn Sina"
+      ],
+      "definicion": "Médico y filósofo persa (980–1037) que escribió el Canon de medicina, obra que reunió el saber griego y árabe y se usó como libro de texto en universidades europeas durante siglos."
+    },
+    {
+      "id": "vesalio",
+      "termino": "Vesalio",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Andrés Vesalio",
+        "Vesalio"
+      ],
+      "definicion": "Anatomista del Renacimiento (1514–1564). En 1543 publicó De humani corporis fabrica, atlas basado en disecciones de cuerpos humanos que corrigió muchos errores de Galeno."
+    },
+    {
+      "id": "codice-cruz-badiano",
+      "termino": "Códice de la Cruz-Badiano",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Códice de la Cruz-Badiano",
+        "Códice Badiano",
+        "Códice de la Cruz Badiano"
+      ],
+      "definicion": "Libro de plantas medicinales mexicanas de 1552, escrito en náhuatl por el médico indígena Martín de la Cruz y traducido al latín por Juan Badiano. Es el primer libro de herbolaria de América."
+    },
+    {
+      "id": "expedicion-balmis",
+      "termino": "Expedición Balmis",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "expedición Balmis",
+        "Real Expedición Filantrópica de la Vacuna"
+      ],
+      "definicion": "Viaje organizado por España (1803–1806) y dirigido por el médico Francisco Javier Balmis para llevar la vacuna contra la viruela a América y Asia, pasándola de brazo en brazo entre niños para mantenerla viva."
+    },
+    {
+      "id": "codigo-nuremberg",
+      "termino": "Código de Núremberg",
+      "categoria": "Historia de la medicina",
+      "formas": [
+        "Código de Núremberg",
+        "Código de Nuremberg"
+      ],
+      "definicion": "Documento de 1947, surgido del juicio a médicos nazis, con diez principios para investigar en personas. El primero dice que el consentimiento voluntario del participante es indispensable."
     }
   ]
 }

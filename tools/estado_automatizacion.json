@@ -61,7 +61,7 @@
     "medicina-basica",
     "medicina-maritima"
   ],
-  "ultima_mejora_nocturna": "2027-01-01",
+  "ultima_mejora_nocturna": "2027-01-02",
   "cursos_sin_mapa": [
     {
       "id": "medicina-deportiva",
@@ -218,6 +218,18 @@
       "curso": "medicina-maritima",
       "fecha": "2027-01-01",
       "terminos": 15,
+      "nota": "tercera ronda"
+    },
+    {
+      "curso": "medicina-basica",
+      "fecha": "2027-01-02",
+      "terminos": 17,
+      "nota": "tercera ronda"
+    },
+    {
+      "curso": "historia-medicina",
+      "fecha": "2027-01-02",
+      "terminos": 13,
       "nota": "tercera ronda"
     }
   ],

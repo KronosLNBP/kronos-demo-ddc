@@ -1,7 +1,12 @@
 {
   "_nota": "Versión de la plataforma. Número entero = cambio grande (nuevas funciones, páginas o secciones). Decimal = cambio pequeño (cursos o preguntas nuevas, correcciones y ajustes). Agregar arriba cada versión nueva.",
-  "actual": "8.15",
+  "actual": "8.16",
   "historial": [
+    {
+      "version": "8.16",
+      "fecha": "2 de enero de 2027",
+      "cambios": "Glosario: 30 términos nuevos de Medicina básica (laringe, tráquea, bronquiolos, aurícula, duodeno, yeyuno, amilasa, tripsina, albúmina, hipotálamo, glándulas suprarrenales, epidermis, hipodermis, epigastrio, agonista, antagonista y CENETEC) y de Historia de la medicina (Código de Hammurabi, Sushruta, Huangdi Neijing, Asclepio, Hipócrates, Corpus hippocraticum, Galeno, valetudinaria, Avicena, Vesalio, Códice de la Cruz-Badiano, expedición Balmis y Código de Núremberg). En celular, la barra de abajo de la lista de módulos ya no corta su texto."
+    },
     {
       "version": "8.15",
       "fecha": "1 de enero de 2027",
